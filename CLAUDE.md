@@ -1,6 +1,6 @@
 # Orarito — project memory for Claude Code
 
-Read this first, then `docs/01-website-build-prompt.md` (the full brief, the source of truth) and `README.md` (what is built / not built).
+Read this first, then `docs/FULL-HANDOFF.md` (EVERYTHING from the first chat: timeline, casting per section, missing images, open questions), `docs/image-prompts-used.md` (all 22 prompts verbatim), then `docs/01-website-build-prompt.md` (the full brief, the source of truth) and `README.md` (what is built / not built). Where FULL-HANDOFF and this file differ, this file is newer (it holds the 25 Nov cloud-session decisions).
 Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthetic dentist, Kuwait) in a previous Claude chat (24–25 Nov 2026).
 
 ## How to work with the founder
@@ -28,14 +28,14 @@ Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthet
 - Image models chosen: GPT 2.6 (Magnific) Medium for people and tool still lifes; Nano Banana 2.1 for step video posters.
 
 ## Session log
-- 25 Nov 2026 (cloud session, repo yumii25/Yummi-brand-, folder `orarito-website/`): project imported from the zip. Done: fonts now via `next/font` (self-hosted, Arabic families not preloaded on EN); all photos via `next/image` (optimised on Vercel, unoptimised only in the static preview); canvas Report Card uses the loaded brand fonts + Arabic fonts/RTL on /ar; per-page canonical + hreflang (absolute, from `SITE_URL` / `NEXT_PUBLIC_SITE_URL`); `on-olive-muted` text token set to linen #F1EFE4 (was #E1E4D2, failed AA 4.4:1 → now 4.9:1). Her 3 photos received: close-up laugh replaced `smile-closeup-01` (now `smile-closeup-02`, live on /health); two hijabi photos registered (`hijabiSpa`, `hijabiWide`) but NOT placed: proposal in `docs/proposals/` (wide = desktop home hero, mobile keeps the current hero; spa laugh = About page instead of the repeated group photo) waits her yes.
+- 25 Nov 2026 (cloud session, repo yumii25/Yummi-brand-, folder `orarito-website/`): project imported from the zip. Done: fonts now via `next/font` (self-hosted, Arabic families not preloaded on EN); all photos via `next/image` (optimised on Vercel, unoptimised only in the static preview); canvas Report Card uses the loaded brand fonts + Arabic fonts/RTL on /ar; per-page canonical + hreflang (absolute, from `SITE_URL` / `NEXT_PUBLIC_SITE_URL`); `on-olive-muted` text token set to linen #F1EFE4 (was #E1E4D2, failed AA 4.4:1 → now 4.9:1). Her 3 photos received: close-up laugh replaced `smile-closeup-01` (now `smile-closeup-02`, live on /health); two hijabi photos registered as `hijabi` (`hijabi-lounge-01.jpg`, wide) and `hijabiClose` (`hijabi-closeup-01.jpg`), names as in FULL-HANDOFF, NOT placed. Two placement ideas exist, neither confirmed: mine (docs/proposals/: lounge = desktop home hero, closeup = About) and the first chat's (lounge = About or Founding Members; closeup = Home "Every age" card).
 - Lighthouse mobile (local `next start`, 13 pages EN+AR): Accessibility 96–100, Best practices 100, SEO 66–69 (only because Prototype Mode blocks indexing, intended). Performance 86–95 on content pages; 69–73 on /ritual, /routine, /shelf (client components render nothing until localStorage is read → late LCP; fix next: server-render the static shell). LCP 2.8–4.0 s (target < 2.5 s): hero/preview images are 600×800 previews; recheck on Vercel with the 2K originals.
 
 ## Images (22, all AI, all image_source = Temporary)
 Registry with Magnific creation IDs: `src/content/images.ts`. `/public/img` has preview-size copies (600–1024 px) — download the 2K originals from her Magnific Personal project before launch.
 Known issues:
 - `smile-closeup-01`: REJECTED by the founder; REPLACED 25 Nov by her own file `smile-closeup-02.jpg` (origin/licence to record; teeth need her anatomical OK).
-- Her hijabi photos arrived 25 Nov (`hijabi-laugh-spa-01.jpg`, `hijabi-bench-wide-01.jpg`): registered, placement waits her yes (see Session log).
+- Her hijabi photos arrived 25 Nov (`hijabi-lounge-01.jpg` 1672×941, `hijabi-closeup-01.jpg` 1536×1024; original in docs/references/founder-hijabi-original.jpg): registered, ask for 2K+, placement waits her yes (see Session log).
 - Magnific credits spent so far: 2,620 (270 tests + 2,350 for the 20 approved images). Balance at the time ≈ 12,770. Prices seen: GPT 2.6 Medium 2K = 135, High = 175; Nano Banana 2.1 2K = 65 (1K = 50). GPT 2.6 has no 4:5 (snaps to 3:4).
 - Magnific previews can't be downloaded from the CDN inside the cloud sandbox (proxy blocks pikaso.cdnpk.net); she downloads the 2K originals from her Magnific project.
 - `poster-brushing-technique`: brush is on the chewing surface, not the gum line → reshoot.
