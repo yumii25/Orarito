@@ -11,6 +11,10 @@ Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthet
 - PAID TOOLS (Magnific, Higgsfield, ElevenLabs…): NEVER spend credits without her explicit yes. Always state model, cost and number of outputs first. One output asked = exactly one generated.
 - Image prompts with people are written as a professional photographer's brief, in her XML structure: persona → context/task → shot (lens, framing) → lighting (where light falls, where shadows go) → eyes (real catchlights, not everyone staring away) → teeth (natural VITA A1–A2, translucency, papillae, not veneers) → skin → constraints → output_format.
 
+## Team
+- Arabic copy: agent `orarito-arabic-copywriter` (repo `.claude/agents/`, hired at her request 25 Nov). Every Arabic line on Orarito passes it before she sees it. Website Arabic = simplified MSA; her Instagram `arabic-editor` rules do NOT apply to Orarito.
+- Hero intro: she REJECTED «روتين بشرتك فيه خمس خطوات… / وفمك؟ خطوة واحدة؟» (does not deliver "oral care as skincare"). Copywriter's recommendation waiting her yes: «تنظيف. توازن. ترطيب. حماية.» / «…هذه المرة، لفمكِ.» (EN "Cleanse. Balance. Hydrate. Protect." / "…this time, for your mouth."). Mouthloob = inspiration of the idea only, never its wording.
+
 ## Decisions taken (beyond the brief)
 - Brand: Orarito, always in Latin letters. English is the default homepage (/en), full Arabic RTL (/ar), Arabic touch on the English home.
 - Launch library topics: GLP-1/weight-loss injections & the mouth (featured), gums & diabetes, bleeding gums, microbiome, keep your teeth as you age. MENOPAUSE moved to "Later". (Already updated in the brief.)
