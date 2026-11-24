@@ -18,6 +18,7 @@ Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthet
 - «رفّي» rejected by her. Editor proposes the nav family EN "Home · My routine · My tools · My guide · My health" / AR «الرئيسية · روتيني · أدواتي · دليلي · صحتي»; SHE CHOSE the 5th label "My oral health" → AR «صحة فمي» (editor), H1 same; fits one line at 360px (mock docs/proposals/nav-*.png); full set waits her yes. Also proposed (waits): CTA → "Start tonight's step" «ابدئي خطوة الليلة» + "Day 1 of 21"; Dyson card shorter, no unsourced "six years"; "every age" line shorter. Her promise line untouched (kasra inconsistency in بشرتك/بلغتك flagged).
 
 ## Decisions taken (beyond the brief)
+- 25 Nov (her words): do NOT present her as "a dentist in Kuwait"; say "a dentist" and talk about her vision. Kuwait stays only in practical market lines (KWD prices, where to buy). About line 1 changed accordingly (overrides brief §3.7 "from Kuwait"). "Our vision" block (from brief §1 only) proposed by the creative editor, waits her yes.
 - Brand: Orarito, always in Latin letters. English is the default homepage (/en), full Arabic RTL (/ar), Arabic touch on the English home.
 - Launch library topics: GLP-1/weight-loss injections & the mouth (featured), gums & diabetes, bleeding gums, microbiome, keep your teeth as you age. MENOPAUSE moved to "Later". (Already updated in the brief.)
 - Sign-up is 18+ only (checkbox). No parent-consent flow in the MVP. Teens can read everything. (In the brief §3.1b.)
