@@ -3,7 +3,7 @@ import type { Locale } from "@/lib/config";
 import { t } from "@/lib/i18n";
 import { img } from "@/content/images";
 import { articleBySlug } from "@/content/articles";
-import { Photo, Eyebrow, H2, EvidenceMeter, Arrow } from "@/components/bits";
+import { Photo, H2, EvidenceMeter, Arrow } from "@/components/bits";
 import { FoundingMembers } from "@/components/Forms";
 
 export default async function Home({ params }: { params: Promise<{ locale: Locale }> }) {
@@ -26,7 +26,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       {/* 1. Hero: the reveal */}
       <section className="relative">
         <div className="relative h-[78vh] min-h-[540px] max-h-[860px] md:mx-auto md:max-w-5xl md:mt-4 md:panel overflow-hidden">
-          <Photo image={img.hero} locale={locale} priority className="object-[50%_70%]" />
+          <Photo image={img.hero} locale={locale} priority sizes="100vw" className="object-[50%_70%]" />
           <div className="absolute inset-0 bg-gradient-to-b from-cream/85 via-cream/30 to-transparent" />
           <div className="absolute inset-x-0 top-0 p-7 md:p-12 text-center grid gap-3">
             <p className="reveal-1 font-display text-[30px] md:text-[46px] leading-tight">
@@ -126,7 +126,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       {/* Every age, one ritual */}
       <section className="mx-auto max-w-5xl px-4 pt-14">
         <div className="relative panel overflow-hidden h-[360px] md:h-[520px]">
-          <Photo image={img.group} locale={locale} className="object-[30%_60%]" />
+          <Photo image={img.group} locale={locale} sizes="(min-width: 1024px) 1024px, 100vw" className="object-[30%_60%]" />
           <div className="absolute inset-x-0 top-0 p-7 md:p-10 bg-gradient-to-b from-cream/85 to-transparent">
             <h2 className="font-display text-[30px] md:text-[44px] leading-tight max-w-lg">{en ? "Every age. One ritual." : "كل الأعمار. طقس واحد."}</h2>
             <p className="text-[15px] max-w-md mt-2">{en ? "Keeping your own teeth, and eating comfortably as the years go by, starts with a step tonight." : "أن تحتفظي بأسنانك وتأكلي براحة مع مرور السنين يبدأ بخطوة الليلة."}</p>

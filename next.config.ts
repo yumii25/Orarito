@@ -6,6 +6,7 @@ const isStatic = process.env.STATIC_EXPORT === "1";
 const nextConfig: NextConfig = {
   ...(isStatic ? { output: "export" as const } : {}),
   trailingSlash: true,
-  images: { unoptimized: true },
+  // next/image: optimised (AVIF/WebP, responsive sizes) on Vercel; the static preview cannot optimise.
+  images: { unoptimized: isStatic, formats: ["image/avif", "image/webp"] },
 };
 export default nextConfig;

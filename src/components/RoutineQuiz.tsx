@@ -9,7 +9,7 @@ import { img } from "@/content/images";
 import { track } from "@/lib/track";
 import { useStored } from "@/lib/store";
 import { MagicLink } from "./Forms";
-import { BASE } from "@/lib/base";
+import { Photo } from "./bits";
 
 export function RoutineQuiz({ locale }: { locale: Locale }) {
   const en = locale === "en";
@@ -76,8 +76,7 @@ export function RoutineQuiz({ locale }: { locale: Locale }) {
           <p className="text-[17px] leading-relaxed text-muted">{t(r.why, locale)}</p>
           {r.hub && <Link href={`/${locale}/braces`} className="underline underline-offset-4">{en ? "Open the braces & aligners guide" : "افتحي دليل التقويم والشفافات"}</Link>}
         </div>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={BASE + img.profile.src} alt={t(img.profile.alt, locale)} className="panel h-64 w-full object-cover" />
+        <div className="panel h-64 overflow-hidden"><Photo image={img.profile} locale={locale} sizes="(min-width: 768px) 220px, 100vw" /></div>
       </section>
       <section className="grid gap-3"><h2 className="font-display text-[26px]">{en ? "Morning" : "الصباح"}</h2><StepList slugs={r.morning} /></section>
       <section className="grid gap-3"><h2 className="font-display text-[26px]">{en ? "Evening" : "المساء"}</h2><StepList slugs={r.evening} /></section>

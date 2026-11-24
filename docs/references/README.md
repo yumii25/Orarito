@@ -2,7 +2,7 @@
 
 The founder REJECTED `smile-closeup-01` ("not energetic, not catchy to the eye").
 She sent these 3 references and said: "Don't generate, I will do it."
-→ Do NOT generate this image. Wait for her file, then replace `smile-closeup-01` in `src/content/images.ts` and `/public/img`.
+→ DONE 25 Nov 2026: she sent her own image; it is now `public/img/smile-closeup-02.jpg` (registry key `closeup`). Nothing was generated.
 
 | File | What it shows |
 |---|---|

@@ -11,3 +11,12 @@ export const PROTOTYPE_MODE = process.env.NEXT_PUBLIC_PROTOTYPE_MODE !== "off";
 export const LOCALES = ["en", "ar"] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = "en";
+
+// Absolute site URL (hreflang, canonical, magic-link redirects). The domain is an open decision
+// (orarito.com is taken), so it is never hard-coded: set NEXT_PUBLIC_SITE_URL once it exists.
+// On Vercel previews the deployment URL is used automatically.
+export const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "") ||
+  (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "") ||
+  "http://localhost:3000";

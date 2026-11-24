@@ -9,6 +9,7 @@ import { stepBySlug } from "@/content/steps";
 import { track } from "@/lib/track";
 import { useStored } from "@/lib/store";
 import { MagicLink } from "./Forms";
+import { serifEn, serifAr, bodyEn, bodyAr } from "@/lib/fonts";
 
 type Check = Record<string, number>;
 type State = { started: string | null; day: number; checkins: Record<number, { did: boolean; bleed: boolean }>; day1?: Check; day21?: Check; track: "standard" | "ortho" };
@@ -41,34 +42,43 @@ function Ring({ done, total = 21 }: { done: number; total?: number }) {
     <svg width="132" height="132" viewBox="0 0 132 132" role="img" aria-label={`${done} / ${total}`}>
       <circle cx="66" cy="66" r={r} fill="none" stroke="#E6E3D3" strokeWidth="8" />
       <circle cx="66" cy="66" r={r} fill="none" stroke="#5F6B4B" strokeWidth="8" strokeLinecap="round" strokeDasharray={c} strokeDashoffset={c * (1 - done / total)} transform="rotate(-90 66 66)" />
-      <text x="66" y="74" textAnchor="middle" fontFamily="Cormorant Garamond, serif" fontSize="30" fill="#2A231B">{done}</text>
+      <text x="66" y="74" textAnchor="middle" fontFamily={serifEn.style.fontFamily} fontSize="30" fill="#2A231B">{done}</text>
     </svg>
   );
 }
 
 // Day 21 "Smile Report Card": story-size image in brand design, no user photos (brief §3.1b).
-function reportCard(s: State, locale: Locale, size: [number, number]) {
+// Uses the self-hosted brand fonts (Arabic card in Markazi Text / IBM Plex Sans Arabic).
+async function reportCard(s: State, locale: Locale, size: [number, number]) {
   const [w, h] = size;
+  const ar = locale === "ar";
+  const serif = (ar ? serifAr : serifEn).style.fontFamily;
+  const body = (ar ? bodyAr : bodyEn).style.fontFamily;
+  const latinSerif = serifEn.style.fontFamily;
+  try {
+    await Promise.all([`400 40px ${latinSerif}`, `400 40px ${serif}`, `400 40px ${body}`].map((f) => document.fonts.load(f, ar ? "ابتسامة" : "Smile")));
+  } catch {}
   const cv = document.createElement("canvas"); cv.width = w; cv.height = h;
   const g = cv.getContext("2d")!;
+  g.direction = ar ? "rtl" : "ltr";
   g.fillStyle = "#FEFCF4"; g.fillRect(0, 0, w, h);
   g.fillStyle = "#5F6B4B"; g.fillRect(0, h * 0.62, w, h * 0.38);
   g.fillStyle = "#2A231B"; g.textAlign = "center";
-  g.font = `400 ${w * 0.07}px "Cormorant Garamond", serif`; g.fillText(BRAND_NAME, w / 2, h * 0.1);
-  g.font = `400 ${w * 0.09}px "Cormorant Garamond", serif`;
-  g.fillText(locale === "en" ? "21-Day Smile Ritual" : "طقس الابتسامة ٢١ يومًا", w / 2, h * 0.25);
+  g.font = `400 ${w * 0.07}px ${latinSerif}`; g.fillText(BRAND_NAME, w / 2, h * 0.1);
+  g.font = `${ar ? 500 : 400} ${w * (ar ? 0.075 : 0.09)}px ${serif}`;
+  g.fillText(ar ? "طقس الابتسامة ٢١ يومًا" : "21-Day Smile Ritual", w / 2, h * 0.25);
   const done = Object.values(s.checkins).filter((c) => c.did).length;
-  g.font = `400 ${w * 0.2}px "Cormorant Garamond", serif`; g.fillStyle = "#5F6B4B";
+  g.font = `400 ${w * 0.2}px ${latinSerif}`; g.fillStyle = "#5F6B4B";
   g.fillText(String(done), w / 2, h * 0.45);
-  g.font = `400 ${w * 0.04}px sans-serif`; g.fillStyle = "#6B6058";
-  g.fillText(locale === "en" ? "nights completed" : "ليلة مكتملة", w / 2, h * 0.5);
-  g.fillStyle = "#FEFCF4"; g.font = `400 ${w * 0.038}px sans-serif`;
+  g.font = `400 ${w * 0.04}px ${body}`; g.fillStyle = "#6B6058";
+  g.fillText(ar ? "ليلة مكتملة" : "nights completed", w / 2, h * 0.5);
+  g.fillStyle = "#FEFCF4"; g.font = `400 ${w * 0.038}px ${body}`;
   const b = (k: string) => `${s.day1?.[k] ?? "–"} → ${s.day21?.[k] ?? "–"}`;
-  [[locale === "en" ? "Morning breath (1–5)" : "رائحة الصباح", b("breath")], [locale === "en" ? "Feeling clean (1–5)" : "الإحساس بالنظافة", b("clean")]].forEach(([l, v], i) => {
+  [[ar ? "رائحة الصباح (١–٥)" : "Morning breath (1–5)", b("breath")], [ar ? "الإحساس بالنظافة (١–٥)" : "Feeling clean (1–5)", b("clean")]].forEach(([l, v], i) => {
     g.fillText(`${l}:  ${v}`, w / 2, h * (0.72 + i * 0.07));
   });
-  g.font = `400 ${w * 0.028}px sans-serif`;
-  g.fillText(locale === "en" ? "Results vary · educational, not a dental exam" : "النتائج تختلف · محتوى تعليمي لا يغني عن الفحص", w / 2, h * 0.93);
+  g.font = `400 ${w * 0.028}px ${body}`;
+  g.fillText(ar ? "النتائج تختلف · محتوى تعليمي لا يغني عن الفحص" : "Results vary · educational, not a dental exam", w / 2, h * 0.93);
   return cv.toDataURL("image/png");
 }
 
@@ -159,9 +169,13 @@ export function Ritual({ locale }: { locale: Locale }) {
           <h2 className="font-display text-[30px]">{en ? "Your Smile Report Card" : "بطاقة ابتسامتك"}</h2>
           <div className="flex flex-wrap gap-3">
             {([[1080, 1920], [1080, 1080]] as [number, number][]).map((sz) => (
-              <a key={sz.join("x")} className="btn-primary" download={`orarito-report-${sz.join("x")}.png`} href="#" onClick={(e) => { (e.currentTarget as HTMLAnchorElement).href = reportCard(s, locale, sz); track("report_card_downloaded", { size: sz.join("x") }); }}>
+              <button key={sz.join("x")} className="btn-primary" onClick={async () => {
+                const a = document.createElement("a");
+                a.href = await reportCard(s, locale, sz); a.download = `orarito-report-${sz.join("x")}.png`; a.click();
+                track("report_card_downloaded", { size: sz.join("x") });
+              }}>
                 {en ? `Download ${sz[0]}×${sz[1]}` : `تنزيل ${sz[0]}×${sz[1]}`}
-              </a>
+              </button>
             ))}
           </div>
           <p className="text-[13px] text-muted">{en ? "Your results are private. We publish nothing without your explicit consent, and only anonymously." : "نتائجك خاصة. لا ننشر شيئًا دون موافقتك الصريحة، وبلا اسم فقط."}</p>

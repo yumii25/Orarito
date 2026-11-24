@@ -21,11 +21,15 @@ Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthet
 - Product photos: NEVER downloaded/copied from brand or store sites (copyright + brief). Use official media kits with permission or her own standardised shoot. Brand photos may be viewed for reference only.
 - Image models chosen: GPT 2.6 (Magnific) Medium for people and tool still lifes; Nano Banana 2.1 for step video posters.
 
+## Session log
+- 25 Nov 2026 (cloud session, repo yumii25/Yummi-brand-, folder `orarito-website/`): project imported from the zip. Done: fonts now via `next/font` (self-hosted, Arabic families not preloaded on EN); all photos via `next/image` (optimised on Vercel, unoptimised only in the static preview); canvas Report Card uses the loaded brand fonts + Arabic fonts/RTL on /ar; per-page canonical + hreflang (absolute, from `SITE_URL` / `NEXT_PUBLIC_SITE_URL`); `on-olive-muted` text token set to linen #F1EFE4 (was #E1E4D2, failed AA 4.4:1 → now 4.9:1). Her 3 photos received: close-up laugh replaced `smile-closeup-01` (now `smile-closeup-02`, live on /health); two hijabi photos registered (`hijabiSpa`, `hijabiWide`) but NOT placed: proposal in `docs/proposals/` (wide = desktop home hero, mobile keeps the current hero; spa laugh = About page instead of the repeated group photo) waits her yes.
+- Lighthouse mobile (local `next start`, 13 pages EN+AR): Accessibility 96–100, Best practices 100, SEO 66–69 (only because Prototype Mode blocks indexing, intended). Performance 86–95 on content pages; 69–73 on /ritual, /routine, /shelf (client components render nothing until localStorage is read → late LCP; fix next: server-render the static shell). LCP 2.8–4.0 s (target < 2.5 s): hero/preview images are 600×800 previews; recheck on Vercel with the 2K originals.
+
 ## Images (22, all AI, all image_source = Temporary)
 Registry with Magnific creation IDs: `src/content/images.ts`. `/public/img` has preview-size copies (600–1024 px) — download the 2K originals from her Magnific Personal project before launch.
 Known issues:
-- `smile-closeup-01`: REJECTED by the founder (not energetic). She said "Don't generate, I will do it." Her 3 references + the proposed swaps (not yet approved) are in `docs/references/README.md`. Replace the image when she sends hers.
-- Her own hijabi photo (late 30s) has NOT been sent yet — ask for it; until then the hijabi slot stays empty/placeholder.
+- `smile-closeup-01`: REJECTED by the founder; REPLACED 25 Nov by her own file `smile-closeup-02.jpg` (origin/licence to record; teeth need her anatomical OK).
+- Her hijabi photos arrived 25 Nov (`hijabi-laugh-spa-01.jpg`, `hijabi-bench-wide-01.jpg`): registered, placement waits her yes (see Session log).
 - Magnific credits spent so far: 2,620 (270 tests + 2,350 for the 20 approved images). Balance at the time ≈ 12,770. Prices seen: GPT 2.6 Medium 2K = 135, High = 175; Nano Banana 2.1 2K = 65 (1K = 50). GPT 2.6 has no 4:5 (snaps to 3:4).
 - Magnific previews can't be downloaded from the CDN inside the cloud sandbox (proxy blocks pikaso.cdnpk.net); she downloads the 2K originals from her Magnific project.
 - `poster-brushing-technique`: brush is on the chewing surface, not the gum line → reshoot.
@@ -44,7 +48,7 @@ NEXT PASS: Boutiqaat, Sephora ME, Namshi, Noon; tool hygiene, lip care, breath p
 - Built: everything listed in README "What is built" (front end for all MVP pages, bilingual content drafts, 21-day ritual, quiz, shelf, guide, library, braces hub, legal drafts, Prototype Mode, launch checklist at /en/admin, Supabase schema in `supabase/schema.sql`).
 - Static preview (home pages only so far): https://claude.ai/artifact/YRSj9U7ssHn4Z8fzejXXFK
 - NEXT (brief §11 build order from step 2): connect Supabase (magic link, save routine/shelf/challenge), admin CRUD with AR/EN side-by-side + stale-data queue + measurement dashboard + CSV export + user data export/delete, Resend double opt-in, analytics provider, deploy to Vercel in Prototype Mode (set PROTOTYPE_PASSWORD).
-- Technical debt to fix: fonts load via a Google CSS <link> → switch to `next/font` with Arabic/Latin subsetting (brief asks for it); plain `<img>` → `next/image`; no Lighthouse / accessibility (WCAG AA) / RTL visual pass run yet; check every page in /ar.
+- Technical debt: fonts → `next/font` DONE; `<img>` → `next/image` DONE; Lighthouse first pass DONE (see Session log). Still open: perf on /ritual /routine /shelf, LCP < 2.5 s, a full page-by-page /ar visual pass, keyboard pass.
 - Static preview build: `scripts/build-preview.sh` (moves middleware aside, `STATIC_EXPORT=1`). The claude.ai artifact needed `_next` etc. renamed because `_` paths are reserved there — not needed on Vercel.
 - Ideas discussed but NOT built (ask before building): time-of-day hero (morning/evening image + copy), SAMA-style marbled sage panel texture, a standard product-photography brief for her own shoot.
 - Missing from the brief: the `concept-screens/` folder it mentions was never provided, and her concept-design canvas (https://claude.ai/artifact/68CMKQfWyFoxh7JZfiqtew) is claude.ai-only → ask her to export screenshots into `docs/concept-screens/`.

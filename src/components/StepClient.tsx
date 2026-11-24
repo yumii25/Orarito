@@ -7,7 +7,7 @@ import type { Step } from "@/content/steps";
 import type { Img } from "@/content/images";
 import { track } from "@/lib/track";
 import { useStored } from "@/lib/store";
-import { BASE } from "@/lib/base";
+import { Photo } from "./bits";
 
 export function StepClient({ step, locale, poster }: { step: Step; locale: Locale; poster?: Img }) {
   const en = locale === "en";
@@ -25,8 +25,7 @@ export function StepClient({ step, locale, poster }: { step: Step; locale: Local
       {/* Video slot: files are uploaded later; player + poster + captions ready (brief §3.2) */}
       <figure className="grid gap-2">
         <div className="relative aspect-video panel overflow-hidden bg-khaki">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          {poster && <img src={BASE + poster.src} alt={t(poster.alt, locale)} className="absolute inset-0 w-full h-full object-cover" />}
+          {poster && <span className="absolute inset-0"><Photo image={poster} locale={locale} priority sizes="(min-width: 768px) 720px, 100vw" /></span>}
           {!playing ? (
             <button onClick={() => { setPlaying(true); track("video_played", { step: step.slug, pct: 0 }); }} className="absolute inset-0 flex items-center justify-center group" aria-label={en ? "Play the demo video" : "شغّلي الفيديو التوضيحي"}>
               <span className="w-16 h-16 rounded-full bg-cream/90 flex items-center justify-center group-hover:scale-105 transition-transform">

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import type { Locale } from "@/lib/config";
-import { BRAND_NAME, GUIDE_NAME, PROTOTYPE_MODE } from "@/lib/config";
+import { BRAND_NAME, GUIDE_NAME, PROTOTYPE_MODE, SITE_URL } from "@/lib/config";
 import { ui, t, other } from "@/lib/i18n";
 import { track, hasConsent, setConsent } from "@/lib/track";
 
@@ -26,8 +26,15 @@ export function Header({ locale }: { locale: Locale }) {
     ["p/about", { en: "About us", ar: "من نحن" }],
     ["p/how-we-compare", { en: "How we compare", ar: "كيف نقارن" }],
   ];
+  // Per-page canonical + hreflang (React 19 hoists these <link>s into <head>).
+  const enPath = path.replace(/^\/(en|ar)/, "/en"), arPath = path.replace(/^\/(en|ar)/, "/ar");
+  const abs = (p: string) => SITE_URL + (p.endsWith("/") ? p : p + "/");
   return (
     <header className="sticky top-0 z-30 bg-cream/95 backdrop-blur border-b hairline">
+      <link rel="canonical" href={abs(path)} />
+      <link rel="alternate" hrefLang="en" href={abs(enPath)} />
+      <link rel="alternate" hrefLang="ar" href={abs(arPath)} />
+      <link rel="alternate" hrefLang="x-default" href={abs(enPath)} />
       {PROTOTYPE_MODE && (
         <p className="bg-olive text-cream text-center text-xs py-1">{t(ui.prototype, locale)}</p>
       )}
