@@ -12,8 +12,10 @@ Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthet
 - Image prompts with people are written as a professional photographer's brief, in her XML structure: persona → context/task → shot (lens, framing) → lighting (where light falls, where shadows go) → eyes (real catchlights, not everyone staring away) → teeth (natural VITA A1–A2, translucency, papillae, not veneers) → skin → constraints → output_format.
 
 ## Team
+- Lead editor EN + AR (rhythm, voice, final word on copy): agent `orarito-creative-editor` (hired at her request 25 Nov). House rhythm rules: `docs/voice-and-rhythm.md` (DRAFT until her yes).
 - Arabic copy: agent `orarito-arabic-copywriter` (repo `.claude/agents/`, hired at her request 25 Nov). Every Arabic line on Orarito passes it before she sees it. Website Arabic = simplified MSA; her Instagram `arabic-editor` rules do NOT apply to Orarito.
-- Hero intro: she REJECTED «روتين بشرتك فيه خمس خطوات… / وفمك؟ خطوة واحدة؟» (does not deliver "oral care as skincare"). Copywriter's recommendation waiting her yes: «تنظيف. توازن. ترطيب. حماية.» / «…هذه المرة، لفمكِ.» (EN "Cleanse. Balance. Hydrate. Protect." / "…this time, for your mouth."). Mouthloob = inspiration of the idea only, never its wording.
+- Hero intro: she REJECTED «روتين بشرتك فيه خمس خطوات… / وفمك؟ خطوة واحدة؟» (does not deliver "oral care as skincare"). Copywriter's recommendation waiting her yes: «تنظيف. توازن. ترطيب. حماية.» / «…هذه المرة، لفمكِ.» (EN "Cleanse. Balance. Hydrate. Protect." / "…this time, for your mouth."). Mouthloob = inspiration of the idea only, never its wording. Creative editor: keep it unchanged.
+- «رفّي» rejected by her. Editor proposes the nav family EN "Home · My routine · My tools · My guide · My health" / AR «الرئيسية · روتيني · أدواتي · دليلي · صحتي» (waits her yes). Also proposed (waits): CTA → "Start tonight's step" «ابدئي خطوة الليلة» + "Day 1 of 21"; Dyson card shorter, no unsourced "six years"; "every age" line shorter. Her promise line untouched (kasra inconsistency in بشرتك/بلغتك flagged).
 
 ## Decisions taken (beyond the brief)
 - Brand: Orarito, always in Latin letters. English is the default homepage (/en), full Arabic RTL (/ar), Arabic touch on the English home.
