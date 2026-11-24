@@ -5,7 +5,7 @@ export type Page = { slug: string; title: L; body: L[]; draft: true };
 
 export const pages: Page[] = [
   { slug: "about", title: { en: "About Orarito", ar: "من نحن" }, draft: true, body: [
-    { en: "Orarito is an independent oral-care platform, led by a dentist and shaped by her vision.", ar: "Orarito منصة مستقلة للعناية بالفم، تقودها طبيبة أسنان، وتنطلق من رؤيتها." },
+    { en: "Orarito is an oral-care platform, led by a dentist and shaped by her vision.", ar: "Orarito منصة للعناية بالفم، تقودها طبيبة أسنان، وتنطلق من رؤيتها." },
     { en: "Why we exist: she saw a real gap. People, including her own patients, keep asking the same questions about their mouth and can't find clear, trustworthy answers in their language. So she built a place that gives them the information they always ask for, and helps them act on it tonight.", ar: "لماذا نحن هنا: رأت فجوة حقيقية. الناس، ومنهم مرضاها، يسألون الأسئلة نفسها عن أفواههم ولا يجدون إجابات واضحة وموثوقة بلغتهم. فبنت مكانًا يقدّم لهم المعلومة التي يسألون عنها دائمًا، ويساعدهم على تطبيقها الليلة." },
     { en: "What we believe: oral care is a daily ritual. The mouth is a gateway to beauty, health and healthy ageing. Evidence comes before hype.", ar: "ما نؤمن به: العناية بالفم طقس يومي. والفم بوابة إلى الجمال والصحة والتقدّم الصحي في العمر. والدليل قبل الضجيج." },
     { en: "Our values: scientific honesty · simplicity · beauty from health.", ar: "قيمنا: الأمانة العلمية · البساطة · الجمال من الصحة." },
