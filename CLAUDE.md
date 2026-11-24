@@ -1,0 +1,51 @@
+# Orarito — project memory for Claude Code
+
+Read this first, then `docs/01-website-build-prompt.md` (the full brief, the source of truth) and `README.md` (what is built / not built).
+Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthetic dentist, Kuwait) in a previous Claude chat (24–25 Nov 2026).
+
+## How to work with the founder
+- Reply in simple Egyptian Arabic, short, numbered steps. Direct, no softening.
+- Never change her approved copy or brand direction without asking.
+- If you don't know something or can't match a reference: say "I don't know" and ask. Never fill gaps with a guess.
+- When she gives a visual reference: full inventory → reference-vs-ours table → list proposed changes → ask → wait. Follow the reference's STYLE exactly.
+- PAID TOOLS (Magnific, Higgsfield, ElevenLabs…): NEVER spend credits without her explicit yes. Always state model, cost and number of outputs first. One output asked = exactly one generated.
+- Image prompts with people are written as a professional photographer's brief, in her XML structure: persona → context/task → shot (lens, framing) → lighting (where light falls, where shadows go) → eyes (real catchlights, not everyone staring away) → teeth (natural VITA A1–A2, translucency, papillae, not veneers) → skin → constraints → output_format.
+
+## Decisions taken (beyond the brief)
+- Brand: Orarito, always in Latin letters. English is the default homepage (/en), full Arabic RTL (/ar), Arabic touch on the English home.
+- Launch library topics: GLP-1/weight-loss injections & the mouth (featured), gums & diabetes, bleeding gums, microbiome, keep your teeth as you age. MENOPAUSE moved to "Later". (Already updated in the brief.)
+- Sign-up is 18+ only (checkbox). No parent-consent flow in the MVP. Teens can read everything. (In the brief §3.1b.)
+- Visual reference: SAMA Oral Health (sculpted cream plaster, arches, travertine, olive trees, soft window light, centred serif headline on the hero photo). Take the pattern, never their content/logo/clinical photos.
+- Casting across the site: mostly no hijab, some hijabi women; all ages incl. a 15-year-old with braces (braces hub only) and women in their 60s/70s (longevity), confident, never frail. Group photo "Every age. One ritual." on Home + About.
+- The founder has her own photo of a hijabi woman (late 30s) — use it instead of generating one.
+- Product photos: NEVER downloaded/copied from brand or store sites (copyright + brief). Use official media kits with permission or her own standardised shoot. Brand photos may be viewed for reference only.
+- Image models chosen: GPT 2.6 (Magnific) Medium for people and tool still lifes; Nano Banana 2.1 for step video posters.
+
+## Images (22, all AI, all image_source = Temporary)
+Registry with Magnific creation IDs: `src/content/images.ts`. `/public/img` has preview-size copies (600–1024 px) — download the 2K originals from her Magnific Personal project before launch.
+Known issues:
+- `smile-closeup-01`: REJECTED by the founder (not energetic). She said "Don't generate, I will do it." Her 3 references + the proposed swaps (not yet approved) are in `docs/references/README.md`. Replace the image when she sends hers.
+- Her own hijabi photo (late 30s) has NOT been sent yet — ask for it; until then the hijabi slot stays empty/placeholder.
+- Magnific credits spent so far: 2,620 (270 tests + 2,350 for the 20 approved images). Balance at the time ≈ 12,770. Prices seen: GPT 2.6 Medium 2K = 135, High = 175; Nano Banana 2.1 2K = 65 (1K = 50). GPT 2.6 has no 4:5 (snaps to 3:4).
+- Magnific previews can't be downloaded from the CDN inside the cloud sandbox (proxy blocks pikaso.cdnpk.net); she downloads the 2K originals from her Magnific project.
+- `poster-brushing-technique`: brush is on the chewing surface, not the gum line → reshoot.
+- `mirror-morning-01`: reflection logic to check.
+- `group-every-age-01`: check the teen's braces are visible.
+- Every teeth/gum image needs her anatomical check.
+
+## Kuwait market research (first pass, 25 Nov 2026)
+Full data as CSV (98 rows, use this): `docs/kuwait-market-research-2026-11-25.csv`. Original Sheet artifact (claude.ai only, you can't open it): https://claude.ai/artifact/35oMMnpZuX95xz9Uq4X15m.
+Rows flagged "FLAG" (Blink Sonicare 9.900, Tilga Waterpik 12.000, Cosmetis CHX 2.550, Polident 1.570) look wrong — verify before use. Big same-product gaps between stores (e.g. Oral-B Pro 1000: 16.5 vs 25.97) = a "where to buy" feature opportunity.
+Prices came from store listings in search results — each must be opened and confirmed. Findings: Dyson CameraJet not sold in Kuwait (UAE/KSA only); hyaluronic acid only Gengigel (Al Sultan, sold out at check); chlorhexidine 0.2% sold OTC; nano-HA and Biotene only via import marketplaces (Tilga, Desertcart).
+NEXT PASS: Boutiqaat, Sephora ME, Namshi, Noon; tool hygiene, lip care, breath products; which stores have affiliate programmes.
+`src/content/guide.ts` holds 15 SAMPLE products from this pass.
+
+## Where the build stands
+- Built: everything listed in README "What is built" (front end for all MVP pages, bilingual content drafts, 21-day ritual, quiz, shelf, guide, library, braces hub, legal drafts, Prototype Mode, launch checklist at /en/admin, Supabase schema in `supabase/schema.sql`).
+- Static preview (home pages only so far): https://claude.ai/artifact/YRSj9U7ssHn4Z8fzejXXFK
+- NEXT (brief §11 build order from step 2): connect Supabase (magic link, save routine/shelf/challenge), admin CRUD with AR/EN side-by-side + stale-data queue + measurement dashboard + CSV export + user data export/delete, Resend double opt-in, analytics provider, deploy to Vercel in Prototype Mode (set PROTOTYPE_PASSWORD).
+- Technical debt to fix: fonts load via a Google CSS <link> → switch to `next/font` with Arabic/Latin subsetting (brief asks for it); plain `<img>` → `next/image`; no Lighthouse / accessibility (WCAG AA) / RTL visual pass run yet; check every page in /ar.
+- Static preview build: `scripts/build-preview.sh` (moves middleware aside, `STATIC_EXPORT=1`). The claude.ai artifact needed `_next` etc. renamed because `_` paths are reserved there — not needed on Vercel.
+- Ideas discussed but NOT built (ask before building): time-of-day hero (morning/evening image + copy), SAMA-style marbled sage panel texture, a standard product-photography brief for her own shoot.
+- Missing from the brief: the `concept-screens/` folder it mentions was never provided, and her concept-design canvas (https://claude.ai/artifact/68CMKQfWyFoxh7JZfiqtew) is claude.ai-only → ask her to export screenshots into `docs/concept-screens/`.
+- Open decisions (ask her): domain (orarito.com is taken), how her name/title appears, confirmed stores/affiliates, Kuwait legal review items, shoot vs AI photos.

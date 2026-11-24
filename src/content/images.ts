@@ -1,0 +1,47 @@
+import type { L } from "@/lib/i18n";
+
+// Image registry (brief §5). Every image carries image_source.
+// Files in /public/img are preview-size copies; full 2K originals live in the
+// founder's Magnific account (creation id below). All are AI-generated, so
+// they stay "Temporary" until replaced or approved; teeth/gums need a dentist check.
+export type ImageSource = "Temporary" | "Owned" | "Licensed";
+export type Img = { src: string; alt: L; source: ImageSource; note: string; dentistChecked: boolean };
+
+const ai = (id: string, model: string) => `AI-generated (${model}), Magnific creation ${id}`;
+
+export const img = {
+  hero: { src: "/img/hero-smile-01.jpg", alt: { en: "A woman laughing in a calm, sunlit spa room", ar: "امرأة تضحك في غرفة هادئة يغمرها ضوء الشمس" }, source: "Temporary", note: ai("Bh6BdPsoQR", "GPT 2.6"), dentistChecked: false },
+  group: { src: "/img/group-every-age-01.jpg", alt: { en: "Six women of different generations laughing together at a stone table", ar: "ست نساء من أجيال مختلفة يضحكن معًا حول طاولة حجرية" }, source: "Temporary", note: ai("EbWEfnJuuO", "GPT 2.6") + " · teen braces need checking", dentistChecked: false },
+  closeup: { src: "/img/smile-closeup-01.jpg", alt: { en: "Close-up of a natural, healthy smile", ar: "لقطة قريبة لابتسامة طبيعية وصحية" }, source: "Temporary", note: ai("nVgWnP4YQD", "GPT 2.6"), dentistChecked: false },
+  teen: { src: "/img/teen-braces-01.jpg", alt: { en: "A smiling teenager with braces", ar: "مراهقة تبتسم وعلى أسنانها تقويم" }, source: "Temporary", note: ai("0e7V0APTfW", "GPT 2.6"), dentistChecked: false },
+  mirror: { src: "/img/mirror-morning-01.jpg", alt: { en: "A woman smiling at the mirror with her toothbrush in the morning", ar: "امرأة تبتسم أمام المرآة صباحًا وفي يدها فرشاتها" }, source: "Temporary", note: ai("4RqN4yf9Aa", "GPT 2.6") + " · reflection logic to check", dentistChecked: false },
+  profile: { src: "/img/profile-routine-01.jpg", alt: { en: "A woman in profile holding a toothbrush like a skincare serum", ar: "امرأة من الجانب تمسك فرشاتها كأنها سيروم" }, source: "Temporary", note: ai("p84Xd8Jehw", "GPT 2.6"), dentistChecked: false },
+  sixties: { src: "/img/longevity-60s-01.jpg", alt: { en: "An elegant woman with silver hair laughing", ar: "امرأة أنيقة بشعر فضي تضحك" }, source: "Temporary", note: ai("8aRmtEPIrU", "GPT 2.6"), dentistChecked: false },
+  seventies: { src: "/img/keep-teeth-70s-01.jpg", alt: { en: "A warm, confident older woman smiling with a glass of tea", ar: "سيدة مسنّة واثقة تبتسم وفي يدها كوب شاي" }, source: "Temporary", note: ai("jUIls9MLD0", "GPT 2.6"), dentistChecked: false },
+  glp1: { src: "/img/glp1-water-01.jpg", alt: { en: "A woman sipping water in morning light", ar: "امرأة تشرب الماء في ضوء الصباح" }, source: "Temporary", note: ai("KLdr14pkqp", "GPT 2.6"), dentistChecked: false },
+  tBrushes: { src: "/img/tools-brushes-01.jpg", alt: { en: "An electric and a manual toothbrush on travertine", ar: "فرشاة كهربائية وأخرى عادية على حجر الترافرتين" }, source: "Temporary", note: ai("yiF94eyPW9", "GPT 2.6"), dentistChecked: true },
+  tHeads: { src: "/img/tools-heads-01.jpg", alt: { en: "Three replacement brush heads", ar: "ثلاثة رؤوس فرش بديلة" }, source: "Temporary", note: ai("JNuPyXKOq4", "GPT 2.6"), dentistChecked: true },
+  tBetween: { src: "/img/tools-between-01.jpg", alt: { en: "A strand of floss and an interdental brush on ceramic", ar: "خيط أسنان وفرشاة بينية على سيراميك" }, source: "Temporary", note: ai("4Rq6Nv39Aa", "GPT 2.6"), dentistChecked: true },
+  tWater: { src: "/img/tools-waterflosser-01.jpg", alt: { en: "A water flosser beside a glass of water", ar: "جهاز خيط مائي بجانب كوب ماء" }, source: "Temporary", note: ai("CqWQu2bEEy", "GPT 2.6"), dentistChecked: true },
+  tTongue: { src: "/img/tools-tongue-01.jpg", alt: { en: "Copper and steel tongue cleaners on linen", ar: "منظّفا لسان من النحاس والستيل على قماش الكتان" }, source: "Temporary", note: ai("w4COJhx7EI", "GPT 2.6"), dentistChecked: true },
+  tPaste: { src: "/img/tools-toothpaste-01.jpg", alt: { en: "A swirl of toothpaste texture on stone", ar: "قوام معجون الأسنان على الحجر" }, source: "Temporary", note: ai("ov3tIid829", "GPT 2.6"), dentistChecked: true },
+  tRinse: { src: "/img/tools-mouthwash-01.jpg", alt: { en: "A ribbed glass of pale mouthwash", ar: "كوب مضلّع فيه غسول فم فاتح" }, source: "Temporary", note: ai("8aRmtAfIrU", "GPT 2.6"), dentistChecked: true },
+  tOrtho: { src: "/img/tools-ortho-01.jpg", alt: { en: "Braces and aligner care tools laid out like a set", ar: "أدوات العناية بالتقويم والشفافات مرتبة كمجموعة" }, source: "Temporary", note: ai("WDUT0PKcXe", "GPT 2.6"), dentistChecked: true },
+} satisfies Record<string, Img>;
+
+export const posters: Record<string, Img> = {
+  "brushing-technique": { src: "/img/poster-brushing-technique.jpg", alt: { en: "Hands brushing a pearl-finish dental model", ar: "يدان تفرّشان نموذج أسنان لؤلؤي" }, source: "Temporary", note: ai("YMS0c6OWeC", "Nano Banana 2.1") + " · brush is on chewing surface, not gum line: reshoot", dentistChecked: false },
+  "between-the-teeth": { src: "/img/poster-between-the-teeth.jpg", alt: { en: "Hands guiding floss on a dental model", ar: "يدان تمرّران الخيط على نموذج أسنان" }, source: "Temporary", note: ai("8aRmtDkIrU", "Nano Banana 2.1"), dentistChecked: false },
+  tongue: { src: "/img/poster-tongue.jpg", alt: { en: "A hand holding a copper tongue cleaner over a stone basin", ar: "يد تمسك منظّف لسان نحاسيًا فوق حوض حجري" }, source: "Temporary", note: ai("IfZhmdftvE", "Nano Banana 2.1"), dentistChecked: true },
+  "spit-dont-rinse": { src: "/img/poster-spit-dont-rinse.jpg", alt: { en: "A toothbrush on a stone basin beside an untouched glass of water", ar: "فرشاة على حوض حجري بجانب كوب ماء لم يُلمس" }, source: "Temporary", note: ai("lJhUSjCgv9", "Nano Banana 2.1"), dentistChecked: true },
+  "replace-brush-head": { src: "/img/poster-replace-brush-head.jpg", alt: { en: "An old splayed brush head next to a new one", ar: "رأس فرشاة قديم متفرّق بجانب رأس جديد" }, source: "Temporary", note: ai("tC2vhIZmZJ", "Nano Banana 2.1"), dentistChecked: true },
+};
+
+export const categoryImage: Record<string, Img> = {
+  "electric-brushes": img.tBrushes, "manual-brushes": img.tBrushes, "replacement-heads": img.tHeads,
+  floss: img.tBetween, "interdental-brushes": img.tBetween, "water-flossers": img.tWater,
+  "tongue-cleaners": img.tTongue, toothpaste: img.tPaste, mouthwash: img.tRinse,
+  "braces-aligners": img.tOrtho, "dry-mouth": img.glp1, "tool-hygiene": img.tBrushes,
+};
+
+export const allImages: Img[] = [...Object.values(img), ...Object.values(posters)];

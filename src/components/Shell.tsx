@@ -1,0 +1,154 @@
+"use client";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
+import type { Locale } from "@/lib/config";
+import { BRAND_NAME, GUIDE_NAME, PROTOTYPE_MODE } from "@/lib/config";
+import { ui, t, other } from "@/lib/i18n";
+import { track, hasConsent, setConsent } from "@/lib/track";
+
+const icons = {
+  home: <path d="M4 11l8-6 8 6v8H4z" />,
+  routine: <><circle cx="12" cy="12" r="8" /><path d="M12 8v4l3 2" /></>,
+  shelf: <path d="M4 7h16M4 17h16M7 7v10M17 7v10" />,
+  guide: <><circle cx="11" cy="11" r="6" /><path d="M16 16l4 4" /></>,
+  health: <path d="M6 4h9l3 3v13H6z" />,
+};
+
+export function Header({ locale }: { locale: Locale }) {
+  const path = usePathname() || `/${locale}`;
+  const swapped = path.replace(/^\/(en|ar)/, `/${other(locale)}`);
+  const [open, setOpen] = useState(false);
+  const links: [string, { en: string; ar: string }][] = [
+    ["ritual", { en: "21-day ritual", ar: "طقس الـ٢١ يومًا" }],
+    ["show-me-how", { en: "Show me how", ar: "ورّيني الطريقة" }],
+    ["braces", { en: "Braces & aligners", ar: "التقويم والشفافات" }],
+    ["p/about", { en: "About us", ar: "من نحن" }],
+    ["p/how-we-compare", { en: "How we compare", ar: "كيف نقارن" }],
+  ];
+  return (
+    <header className="sticky top-0 z-30 bg-cream/95 backdrop-blur border-b hairline">
+      {PROTOTYPE_MODE && (
+        <p className="bg-olive text-cream text-center text-xs py-1">{t(ui.prototype, locale)}</p>
+      )}
+      <div className="mx-auto max-w-5xl flex items-center justify-between px-5 h-16">
+        {/* Temporary wordmark: name in Cormorant Garamond, Latin letters on both sites (brief §1). */}
+        <Link href={`/${locale}`} className="font-numeral text-[26px] tracking-wide" lang="en">{BRAND_NAME}</Link>
+        <nav className="hidden md:flex gap-6 text-[15px]" aria-label={t(ui.nav.main, locale)}>
+          {(["routine", "shelf", "guide", "health"] as const).map((k) => (
+            <Link key={k} href={`/${locale}/${k}`} className="hover:text-olive">{t(ui.nav[k], locale)}</Link>
+          ))}
+        </nav>
+        <div className="flex items-center gap-2">
+          <Link href={swapped} hrefLang={other(locale)} lang={other(locale)} className="px-3 min-h-11 inline-flex items-center text-[15px] hover:text-olive">
+            {t(ui.switchTo, locale)}
+          </Link>
+          <button aria-label={t(ui.nav.menu, locale)} aria-expanded={open} onClick={() => setOpen(!open)} className="w-11 h-11 flex items-center justify-center">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true"><path d="M4 8h16M4 16h16" /></svg>
+          </button>
+        </div>
+      </div>
+      {open && (
+        <nav className="mx-auto max-w-5xl px-5 pb-4 flex flex-col" aria-label={t(ui.nav.menu, locale)}>
+          {links.map(([href, label]) => (
+            <Link key={href} href={`/${locale}/${href}`} onClick={() => setOpen(false)} className="py-3 border-t hairline">{t(label, locale)}</Link>
+          ))}
+        </nav>
+      )}
+    </header>
+  );
+}
+
+export function BottomNav({ locale }: { locale: Locale }) {
+  const path = usePathname() || "";
+  const items = [["home", ""], ["routine", "routine"], ["shelf", "shelf"], ["guide", "guide"], ["health", "health"]] as const;
+  return (
+    <nav aria-label={t(ui.nav.main, locale)} className="md:hidden fixed bottom-0 inset-x-0 z-30 grid grid-cols-5 bg-cream/95 backdrop-blur border-t hairline pt-2 pb-[max(14px,env(safe-area-inset-bottom))]">
+      {items.map(([k, seg]) => {
+        const href = `/${locale}${seg ? "/" + seg : ""}`;
+        const active = seg ? path.startsWith(href) : path === href || path === href + "/";
+        return (
+          <Link key={k} href={href} aria-current={active ? "page" : undefined} className={`flex flex-col items-center gap-1 min-h-12 justify-center text-[11px] ${active ? "text-ink" : "text-muted"}`}>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">{icons[k]}</svg>
+            {t(ui.nav[k], locale)}
+          </Link>
+        );
+      })}
+    </nav>
+  );
+}
+
+export function Footer({ locale }: { locale: Locale }) {
+  const legal: [string, { en: string; ar: string }][] = [
+    ["about", { en: "About us", ar: "من نحن" }], ["how-we-compare", { en: "How we compare", ar: "كيف نقارن" }],
+    ["privacy", { en: "Privacy", ar: "الخصوصية" }], ["terms", { en: "Terms", ar: "الشروط" }],
+    ["affiliate-disclosure", { en: "Commission disclosure", ar: "الإفصاح عن العمولات" }],
+    ["medical-disclaimer", { en: "Medical disclaimer", ar: "إخلاء المسؤولية الطبية" }],
+    ["cookies", { en: "Cookies", ar: "ملفات الارتباط" }], ["contact", { en: "Contact", ar: "تواصلي معنا" }],
+  ];
+  return (
+    <footer className="bg-linen mt-16 pb-28 md:pb-10">
+      <div className="mx-auto max-w-5xl px-6 py-10 grid gap-6">
+        <p className="font-numeral text-2xl" lang="en">{BRAND_NAME}</p>
+        <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+          {legal.map(([s, l]) => <li key={s}><Link className="underline-offset-4 hover:underline" href={`/${locale}/p/${s}`}>{t(l, locale)}</Link></li>)}
+        </ul>
+        <p className="text-sm text-muted">{t(ui.footerDisclaimer, locale)}</p>
+        <Link href={`/${locale}/admin`} className="text-xs text-muted underline">{locale === "en" ? "Prototype admin & launch checklist" : "لوحة النسخة التجريبية وقائمة الإطلاق"}</Link>
+      </div>
+    </footer>
+  );
+}
+
+// Lama · لمى — icon only in the MVP: no AI, a "coming soon" sheet + notify-me (brief §3.1c).
+export function LamaButton({ locale }: { locale: Locale }) {
+  const [open, setOpen] = useState(false);
+  const [sent, setSent] = useState(false);
+  const name = GUIDE_NAME[locale];
+  return (
+    <>
+      <button
+        onClick={() => { setOpen(true); track("lama_icon_tapped"); }}
+        className="fixed z-40 end-4 bottom-24 md:bottom-8 flex items-center gap-2 rounded-full bg-olive text-cream ps-3 pe-4 min-h-12 shadow-lg"
+      >
+        <span aria-hidden="true" className="w-7 h-7 rounded-full bg-cream/15 flex items-center justify-center font-ar-display text-base">ل</span>
+        <span className="text-sm">{locale === "en" ? `Ask ${name}` : `اسألي ${name}`}</span>
+      </button>
+      {open && (
+        <div role="dialog" aria-modal="true" aria-labelledby="lama-title" className="fixed inset-0 z-50 bg-ink/40 flex items-end md:items-center justify-center" onClick={() => setOpen(false)}>
+          <div className="bg-cream w-full md:max-w-md panel rounded-b-none md:rounded-b-[28px] p-7 grid gap-4" onClick={(e) => e.stopPropagation()}>
+            <h2 id="lama-title" className="font-display text-3xl">{locale === "en" ? `${name} is coming soon` : `${name} قريبًا`}</h2>
+            <p className="text-muted leading-relaxed">{locale === "en" ? "Your guide for the questions you always ask about your mouth." : "دليلكِ للأسئلة التي تسألينها دائمًا عن فمك."}</p>
+            {sent ? (
+              <p className="text-olive">{locale === "en" ? "We'll let you know. Check your inbox to confirm." : "سنخبرك. تحققي من بريدك للتأكيد."}</p>
+            ) : (
+              <form className="grid gap-3" onSubmit={(e) => { e.preventDefault(); setSent(true); track("lama_notify_signup"); }}>
+                <label className="grid gap-1 text-sm">{locale === "en" ? "Email" : "البريد الإلكتروني"}
+                  <input required type="email" className="min-h-12 rounded-full border hairline bg-white px-4" />
+                </label>
+                <button className="btn-primary">{locale === "en" ? "Notify me" : "أخبريني"}</button>
+              </form>
+            )}
+            <button onClick={() => setOpen(false)} className="text-sm underline justify-self-start">{locale === "en" ? "Close" : "إغلاق"}</button>
+          </div>
+        </div>
+      )}
+    </>
+  );
+}
+
+export function ConsentBanner({ locale }: { locale: Locale }) {
+  const [show, setShow] = useState(false);
+  useEffect(() => { try { setShow(localStorage.getItem("orarito_consent") === null); } catch {} }, []);
+  if (!show || hasConsent()) return null;
+  const choose = (v: boolean) => { setConsent(v); setShow(false); };
+  return (
+    <div role="region" aria-label="Cookies" className="fixed z-50 inset-x-3 bottom-24 md:bottom-6 md:start-auto md:end-6 md:max-w-sm bg-white panel p-5 shadow-xl grid gap-3 text-sm">
+      <p>{locale === "en" ? "We use privacy-friendly analytics only if you agree. It helps us learn which steps help." : "نستخدم تحليلات تحترم خصوصيتك فقط إذا وافقتِ، لنعرف أي الخطوات تفيد."}</p>
+      <div className="flex gap-2">
+        <button className="btn-secondary !min-h-11 flex-1" onClick={() => choose(false)}>{locale === "en" ? "Essential only" : "الضروري فقط"}</button>
+        <button className="btn-primary !min-h-11 flex-1" onClick={() => choose(true)}>{locale === "en" ? "Accept" : "موافقة"}</button>
+      </div>
+    </div>
+  );
+}

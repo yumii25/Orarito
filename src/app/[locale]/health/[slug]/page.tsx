@@ -1,0 +1,55 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { LOCALES, type Locale } from "@/lib/config";
+import { t } from "@/lib/i18n";
+import { articles, articleBySlug } from "@/content/articles";
+import { stepBySlug } from "@/content/steps";
+import { img } from "@/content/images";
+import { Photo, Slot, Byline, EvidenceMeter, Num } from "@/components/bits";
+
+const heroFor: Record<string, keyof typeof img> = {
+  "glp1-weight-loss-and-your-mouth": "glp1",
+  "keep-your-teeth-as-you-age": "seventies",
+  "bleeding-gums": "mirror",
+  "oral-microbiome": "tTongue",
+};
+
+export function generateStaticParams() {
+  return LOCALES.flatMap((locale) => articles.map((a) => ({ locale, slug: a.slug })));
+}
+
+export default async function ArticlePage({ params }: { params: Promise<{ locale: Locale; slug: string }> }) {
+  const { locale, slug } = await params;
+  const a = articleBySlug(slug);
+  if (!a) notFound();
+  const en = locale === "en";
+  const step = a.relatedStep ? stepBySlug(a.relatedStep) : undefined;
+  const hero = heroFor[a.slug];
+  return (
+    <article className="mx-auto max-w-2xl px-6 pt-10 grid gap-8">
+      <div className="grid gap-4">
+        <p className="text-[13px] text-olive">{en ? "Mouth & health" : "فمي وصحتي"}</p>
+        <h1 className="font-display text-[38px] md:text-[46px] leading-tight">{t(a.question, locale)}</h1>
+        <Byline locale={locale} minutes={a.minutes} />
+        <div className="h-72 panel overflow-hidden">{hero ? <Photo image={img[hero]} locale={locale} /> : <Slot caption={a.image} locale={locale} className="h-full" />}</div>
+      </div>
+      <p className="text-[20px] leading-relaxed">{t(a.shortAnswer, locale)}</p>
+      <section className="grid gap-3">
+        <h2 className="font-display text-[26px]">{en ? "What it means for you" : "ماذا يعني لكِ عمليًا"}</h2>
+        <ol className="grid gap-3">{a.practice.map((p, i) => <li key={i} className="flex gap-3"><Num n={i + 1} /><span className="text-[17px] leading-relaxed">{t(p, locale)}</span></li>)}</ol>
+      </section>
+      {a.research.length > 0 && (
+        <section className="bg-olive text-cream panel p-7 grid gap-5">
+          <h2 className="font-display text-[26px]">{en ? "What research shows" : "ما تُظهره الأبحاث"}</h2>
+          {a.research.map((r, i) => <div key={i} className="grid gap-2 border-t border-olive-dark pt-4"><EvidenceMeter level={r.level} locale={locale} dark /><p className="leading-relaxed">{t(r.claim, locale)}</p></div>)}
+        </section>
+      )}
+      {a.notSettled.length > 0 && (
+        <section className="grid gap-2"><h2 className="font-display text-[24px]">{en ? "Not yet settled" : "غير محسوم بعد"}</h2>{a.notSettled.map((n, i) => <p key={i} className="text-muted leading-relaxed">{t(n, locale)}</p>)}</section>
+      )}
+      <section className="bg-palesage panel p-6 grid gap-1"><h2 className="font-display text-[22px]">{en ? "When to see a dentist" : "متى تزورين الطبيب"}</h2><p>{t(a.seeDentist, locale)}</p></section>
+      <section className="grid gap-2"><h2 className="font-display text-[22px]">{en ? "Sources" : "المصادر"}</h2><ul className="text-[14px] text-muted grid gap-1">{a.sources.map((s) => <li key={s}>{s}</li>)}</ul></section>
+      {step && <Link href={`/${locale}/show-me-how/${step.slug}`} className="btn-primary justify-self-start">{en ? "Tonight's step: " : "خطوة الليلة: "}{t(step.title, locale)}</Link>}
+    </article>
+  );
+}
