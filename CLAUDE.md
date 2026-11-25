@@ -13,7 +13,7 @@ Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthet
 - Image prompts with people are written as a professional photographer's brief, in her XML structure: persona → context/task → shot (lens, framing) → lighting (where light falls, where shadows go) → eyes (real catchlights, not everyone staring away) → teeth (natural VITA A1–A2, translucency, papillae, not veneers) → skin → constraints → output_format.
 
 ## Team
-- Arabic MARKETING copywriter (transcreation): agent `orarito-arabic-marketing-copywriter`, hired 25 Nov after she rejected the literal Arabic of Mouthloob lines ("very wrong, not marketing"). Owns every Arabic marketing line from now on.
+- Arabic MARKETING copywriter (transcreation): agent `orarito-arabic-marketing-copywriter`, hired 25 Nov after she rejected the literal Arabic of Mouthloob lines ("very wrong, not marketing"). Owns every Arabic marketing line from now on. Hard rule after her last warning (25 Nov, "last time I say it"): every Arabic line must be LOGICAL and connected (no «لا يرتاح يومكِ», no «يثق به فمكِ»).
 - Lead editor EN + AR (rhythm, voice, final word on copy): agent `orarito-creative-editor` (hired at her request 25 Nov). House rhythm rules: `docs/voice-and-rhythm.md` (DRAFT until her yes).
 - Arabic copywriter + creative writer: agent `orarito-arabic-copywriter`, upgraded 25 Nov when she hired the role "in this conversation" (works live in the chat; owns the idea, then the words).
 - (earlier note) Arabic copy: agent `orarito-arabic-copywriter` (repo `.claude/agents/`, hired at her request 25 Nov). Every Arabic line on Orarito passes it before she sees it. Website Arabic = simplified MSA; her Instagram `arabic-editor` rules do NOT apply to Orarito.
