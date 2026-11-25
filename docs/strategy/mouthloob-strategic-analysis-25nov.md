@@ -46,3 +46,9 @@ Check-in started/completed and the feeling chosen (new event), step done tonight
 
 ## 9. Unknowns
 Their hero, traffic, conversion, price, launch status; whether their "first" is true; whether "Ramadan mouth" content fits the founder's clinical view.
+
+## 10. Update after seeing the hero (recordings 4–5)
+- The hero is NOT poetic: it states the OUTCOME as a feeling with a time ("Fresh, hydrated mouth. For hours."), then the category claim and three facts. The action (form) lives inside the hero. Curiosity comes later (sensation question, enemy); the hero earns trust by being clear.
+- Conversion: the same form appears 3 times (hero, sticky bar that expands, final section). One action across the whole page.
+- Founder story pattern: the question they asked → "Nobody had an answer" → why the mouth matters → "Until now" → handwritten signature.
+- Lesson for Orarito: the hero should say the promise plainly and put the first action in the hero. Her own north-star line already does the first half.

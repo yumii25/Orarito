@@ -39,3 +39,14 @@ Still not seen: their hero (top of page) and footer.
 | 14 | Lifestyle photo: two women in robes, laughing, one with a tool at her mouth | intimacy, friendship, real bathroom moment, warm | — |
 | 15 | Founder/story section title | the taboo turned into the brand reason | "THE HOLE THAT TALKS THAT NO ONE TALKS ABOUT" / "Because we are mouth-obsessed, we started…" (cut off) |
 Still not seen: hero and footer.
+
+## Recordings 4 and 5 (13 s + 15 s): the HERO, the story, the waitlist
+| # | Section | What it does | Exact wording seen |
+|---|---|---|---|
+| 0 | HERO: frosted-glass card on a blue water background, logo "(MOUTH) LOOB" | outcome as a FEELING + duration, then category claim + 3 ingredient facts, and the sign-up form INSIDE the hero | "FRESH, HYDRATED MOUTH. FOR HOURS." / "THE FIRST MOUTHWASH DESIGNED LIKE SKINCARE: HYALURONIC ACID-POWERED, PH-BALANCED, ALCOHOL-FREE." / First name · Last name · Email · "I WANT EARLY ACCESS" |
+| 0b | Under the hero: product on a tongue, bubble | category in one line | "*LITERALLY SKINCARE FOR YOUR MOUTH*"; marquee "…DENTISTS • LASTING FRESH BREATH…" |
+| 12b | More testimonials | — | "I've never had anything this nourishing and refreshing." / "This is the best mouthwash I've ever used…" |
+| 15 | Founder story (full) | the taboo → the question they asked → nobody answered → why the mouth matters → "until now", signed by hand | "Because we are mouth-obsessed, we started asking: 'How does your mouth feel right now?' Nobody had an answer. The mouth is the most human, hard-working part of us. The hole that talks, laughs, kisses, eats, breathes, and connects. And somehow, no one made it anything nourishing and beautiful. Until now. XO, Ally and Ash" |
+| 16 | Waitlist section (pale blue) | founding perks, launch offer | "GET IN THE LOOB LOOP" / "Join the waitlist for first access, founding-mouth perks, and the launch offer we're saving for people who were mouthy from the beginning." / "WE CAN'T WAIT TO BE IN YOUR MOUTH" + form |
+| 17 | Footer | social | "GET MOUTHY WITH US @MOUTHLOOB" + Instagram, TikTok |
+| 18 | Sticky top bar | "JOIN THE WAITLIST +" opens the same form in place (+ becomes −) | — |
