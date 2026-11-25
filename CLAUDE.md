@@ -68,5 +68,5 @@ NEXT PASS: Boutiqaat, Sephora ME, Namshi, Noon; tool hygiene, lip care, breath p
 - Technical debt: fonts → `next/font` DONE; `<img>` → `next/image` DONE; Lighthouse first pass DONE (see Session log). Still open: perf on /ritual /routine /shelf, LCP < 2.5 s, a full page-by-page /ar visual pass, keyboard pass.
 - Static preview build: `scripts/build-preview.sh` (moves middleware aside, `STATIC_EXPORT=1`). The claude.ai artifact needed `_next` etc. renamed because `_` paths are reserved there — not needed on Vercel.
 - Ideas discussed but NOT built (ask before building): time-of-day hero (morning/evening image + copy), SAMA-style marbled sage panel texture, a standard product-photography brief for her own shoot.
-- Missing from the brief: the `concept-screens/` folder it mentions was never provided, and her concept-design canvas (https://claude.ai/artifact/68CMKQfWyFoxh7JZfiqtew) is claude.ai-only → ask her to export screenshots into `docs/concept-screens/`.
+- Concept screens: FOUND 25 Nov in her design canvas (artifact 68CMKQfWyFoxh7JZfiqtew) and saved as `docs/concept-screens/` (6 screens + 3 colour directions, PNG renders + source). See its README.
 - Open decisions (ask her): domain (orarito.com is taken), how her name/title appears, confirmed stores/affiliates, Kuwait legal review items, shoot vs AI photos.
