@@ -65,7 +65,7 @@ step and does it tonight. Buying any product is NOT the goal.
   pain, so no push). Our answers: make it desirable · show how · make it visible.
 - Values: scientific honesty · simplicity · beauty from health.
 - Personality (confirmed): a knowledgeable, luxurious dentist in the spirit of SAMA's tone —
-  calm, confident, refined and warm. NOT a "friend". Her story: she saw a real gap — people and
+  calm, confident, refined and warm, and close to the audience, ONE OF THEM (founder, 25 Nov 2026): speaks like a woman who shares her routine, her coffee and her questions, and happens to know the mouth as a dentist; warm and familiar, never preachy, still accurate. Her story: she saw a real gap — people and
   her own patients keep asking the same questions and can't find clear, trustworthy answers —
   so she built this place to give them the information they always ask for.
 - Voice (confirmed): English is primary — elegant, clear, expert but never cold. Arabic is
