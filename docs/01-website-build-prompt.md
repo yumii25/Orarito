@@ -355,7 +355,7 @@ Structure, in this order:
    - irritation and ulcers from brackets/wires;
    - aligners: plaque and saliva trapped under trays, dry mouth, staining of trays, cleaning
      attachments; why removing trays to eat/drink (except water) matters.
-   Each problem: what it looks like (fine-line illustration, no clinical photos), why it
+   Each problem: what it looks like (clinical photos and/or fine-line illustrations, founder's choice), why it
    happens, how to prevent it, and when to contact the orthodontist/dentist.
 2. The orthodontic routine (morning, after meals, evening), as "Show me how" steps.
 3. The tools, starting with the interdental brush: interdental brushes (sizes for under the
@@ -513,9 +513,16 @@ Imagery rules — "Mouth, but beautiful":
   genuine laughter, not posed advertising smiles; same SAMA light and palette in every image.
   Real models need a signed model release. AI-generated smiles must be checked by the dentist
   for anatomical errors and are never shown as results, testimonials or before/after.
-- Never show: dental chairs, instruments, cheek retractors, X-rays, real disease photos
-  (bleeding, plaque, decay), medical before/after, over-whitened stock smiles, anything
-  suggestive. Explain problems with fine-line illustrations in brand colours.
+- SHOW (founder's correction, 25 Nov 2026; replaces the old "Never show" list):
+  · A dental clinic / dental chair wherever the copy talks about a check-up, an examination or
+    seeing the dentist: a calm, beautiful clinic in the SAMA style (re-engineered, never their
+    actual clinic or photos).
+  · Oral-care tools everywhere they are explained (brushes, heads, tongue scrapers, floss,
+    interdental brushes, water flossers…) and dental instruments where the clinic is shown.
+  · Teeth and gum photos, and disease photos (bleeding gums, plaque, decay, white spots,
+    braces problems…) where the content explains them. Fine-line illustrations remain an option.
+  Still not shown: over-whitened stock smiles, anything suggestive, AI images presented as real
+  results/testimonials/before-after. Medical before/after only with consent and her approval.
 - Product images: only from official affiliate/brand media kits with permission, or our own
   photography. No images or descriptions copied from brand websites. Every image has a
   required `image_source` field: Temporary / Owned / Licensed (+ licence note).
@@ -525,8 +532,8 @@ Imagery rules — "Mouth, but beautiful":
     stock (e.g. Unsplash, Pexels) that fits §5; record the source URL and licence.
   · Product images: our own photos, or official affiliate/brand media images with
     permission; record the permission.
-  · Problems and anatomy (e.g. gum inflammation around brackets, white spots): our own
-    fine-line illustrations only, never clinical photos.
+  · Problems and anatomy (e.g. gum inflammation around brackets, white spots): clinical photos
+    (her own or licensed, with consent) and/or our own fine-line illustrations.
   · Reference images collected for research stay internal and are never published.
 
 Mood details ("clues") to keep: deliberate negative space and fine separating lines (a quiet
@@ -568,9 +575,9 @@ AI-generated imagery (e.g. Magnific) is allowed for mood/atmosphere only:
 - One shared style base for consistency: editorial beauty photography, soft diffused morning
   light, cream/linen/sage tones, minimal composition, generous negative space, real skin
   texture, shallow depth of field, calm and refined mood.
-- Negative list: dental clinic, instruments, retractors, x-ray, braces close-up, over-whitened
-  teeth, bleeding, plaque, decay, extra/merged teeth, deformed gums, suggestive poses, text,
-  logos, watermarks.
+- Negative list (updated 25 Nov: clinic, tools, braces and disease imagery are now ALLOWED when the
+  content needs them): over-whitened teeth, extra/merged teeth, deformed gums, suggestive poses,
+  text, logos, watermarks.
 - Every AI image that shows teeth/gums must be checked by the dentist for anatomical errors.
 - AI images are never presented as real results, testimonials or before/after.
 - Name files by placement (hero-smile-01, still-life-tools-01) and mark image_source.

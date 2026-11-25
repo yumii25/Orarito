@@ -73,8 +73,8 @@ Built only from the founder's brief (`docs/01-website-build-prompt.md`), `FULL-H
   - Tools shot like serums.
   - Editorial natural smiles: Gulf/Arab women, mostly without hijab and some with, every age including 60s and 70s (confident, never frail), and a 15-year-old with braces in the braces hub only.
   - Group photo "Every age. One ritual."
-  - Never: dental chairs, instruments, disease photos, over-whitened teeth.
-  - Problems are explained with fine-line illustrations.
+  - Shown when the content needs them (her correction, 25 Nov): a SAMA-style dental clinic for check-ups, oral-care tools and instruments, teeth, gums and disease photos. Never: over-whitened teeth, anything suggestive.
+  - Problems: clinical photos and/or fine-line illustrations.
 - **Product photos:** never copied from brand or store sites.
 
 ## 6. The app as a system (first vision)

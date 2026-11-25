@@ -153,7 +153,7 @@ Each prompt = MASTER block + SHOT block, in her XML order. The master block that
 <lighting>Single large window as key light, camera-left, about 45° to the subject and slightly above eye level, diffused through sheer linen curtains. Soft cream-coloured bounce camera-right lifts the shadows gently (about 1.5 stops darker than the lit side, never black). Shadows fall softly down and to the right with a gradual edge. Warm morning colour temperature (about 5000K). No flash look, no ring light, no beauty dish.</lighting>
 <eyes>Real human eyes: one clear window-shaped catchlight in each eye at 10 o'clock, visible iris texture and limbal ring, natural moisture on the lower waterline, slight natural asymmetry between the eyes, relaxed lower lids that lift with a genuine (Duchenne) smile and light crow's feet when laughing. Pupils are sharp and in focus. No glassy, doll-like or over-sharpened eyes, no empty thousand-yard stare.</eyes>
 <skin>Real skin texture: visible pores, fine vellus hair in side light, natural tone variation. No airbrushed, plastic or waxy skin.</skin>
-<constraints>No dental clinic, instruments, retractors, x-rays or disease. No text, logos or watermarks. No suggestive poses. Do not invent details that are not described; if something is not specified, keep it natural and understated.</constraints>
+<constraints>[SUPERSEDED 25 Nov: clinic, tools and disease imagery are allowed when the content needs them; see brief §5] No dental clinic, instruments, retractors, x-rays or disease. No text, logos or watermarks. No suggestive poses. Do not invent details that are not described; if something is not specified, keep it natural and understated.</constraints>
 ```
 
 Teeth block for close-ups (dentist language):
