@@ -110,6 +110,12 @@ If she gave wording rules in the first chat that are in none of these files, the
 - **Never mention competitors** on the site.
 - **Mouthloob** is her marketing reference: she may take their lines and terms; she decides (25 Nov).
 
+### 4.3b From the MIMO decisions log (docs/02-decisions-log.md)
+- SAMA copy craft: rename the ordinary into signature rituals; "new model" framing, not "first"; "finally" as a feeling; calm contrast "A usual routine · The Orarito Ritual"; no exclamation marks.
+- Signature names: The Morning/Evening Ritual · The Space Between · Your Smile Profile · The 21-Day Smile Ritual · Your Ritual Shelf · The Oral Index (Mouth & health) · The Edit (Guide) · Lama, your personal guide.
+- Reference roles: SAMA = main (luxury Vogue-like feeling, visuals, writing style, marketing idea); Mouthloob = idea origin + explanation structure.
+- Scope: not narrowed to one niche (she rejected "interdental only").
+
 ### 4.4 Fixed wording and labels already in her brief
 - **Home:**
   - CTA "Start tonight's step" / «ابدئي بخطوة الليلة»;
