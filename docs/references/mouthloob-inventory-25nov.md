@@ -31,3 +31,11 @@ Note: Mouthloob itself claims "THE FIRST MOUTHWASH DESIGNED LIKE SKINCARE" (a pr
 | 11 | Sachet photo + marquee | claims ticker | "SUPPORTS ORAL MICROBIOME • HYALURONIC…" |
 | 12 | Testimonials | social proof | "PEOPLE ARE ALREADY GETTING MOUTHY" / a customer quote with a treatment claim (NOT allowed for Orarito: no testimonials as results) |
 Still not seen: their hero (top of page) and footer.
+
+## Third recording (21 s)
+| # | Section | What it does | Exact wording seen |
+|---|---|---|---|
+| 13 | Testimonial carousel (arrows) | social proof, crude humour | "\"I NO LONGER HAVE SH*T MOUTH.\"" (not for Orarito) |
+| 14 | Lifestyle photo: two women in robes, laughing, one with a tool at her mouth | intimacy, friendship, real bathroom moment, warm | — |
+| 15 | Founder/story section title | the taboo turned into the brand reason | "THE HOLE THAT TALKS THAT NO ONE TALKS ABOUT" / "Because we are mouth-obsessed, we started…" (cut off) |
+Still not seen: hero and footer.
