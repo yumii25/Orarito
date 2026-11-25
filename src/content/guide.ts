@@ -35,6 +35,19 @@ const motion = { label: v("Head motion", "حركة الرأس") };
 const sensor = { label: v("Pressure sensor", "حسّاس الضغط") };
 
 export const products: Product[] = [
+  // Marvis toothpaste (founder: a key brand, 25 Nov). Facts only from the Kuwait research listings; fluoride ppm not yet verified.
+  { id: "marvis-whitening-mint", category: "toothpaste", brand: "Marvis", name: "Whitening Mint 85 ml",
+    specs: [{ label: v("Active ingredient", "المكوّن الفعّال"), value: VERIFY }, { label: v("Fluoride (ppm)", "الفلورايد (جزء في المليون)"), value: VERIFY }],
+    offers: [{ store: "Pinoy Hyper", priceKWD: 2.49, url: "https://pinoyhyper.com/products/marvis-toothpaste-brightening-mint-85ml", verifiedAt: d, stock: "Listed" }],
+    commission: false, sample: true },
+  { id: "marvis-ginger-mint", category: "toothpaste", brand: "Marvis", name: "Ginger Mint 75 ml",
+    specs: [{ label: v("Active ingredient", "المكوّن الفعّال"), value: VERIFY }, { label: v("Fluoride (ppm)", "الفلورايد (جزء في المليون)"), value: VERIFY }],
+    offers: [{ store: "Ounass Kuwait", priceKWD: 4, url: "https://kuwait.ounass.com/shop-marvis-ginger-mint-toothpaste-75ml-for-unisex-214394838_242.html", verifiedAt: d, stock: "Listed" }],
+    commission: false, sample: true },
+  { id: "marvis-osmanthus", category: "toothpaste", brand: "Marvis", name: "Garden Collection Dreamy Osmanthus 75 ml",
+    specs: [{ label: v("Active ingredient", "المكوّن الفعّال"), value: v("Fluoride + xylitol (per listing)", "فلورايد + زيليتول (حسب القائمة)") }, { label: v("Fluoride (ppm)", "الفلورايد (جزء في المليون)"), value: VERIFY }],
+    offers: [{ store: "Moon Kuwait", priceKWD: null, url: "https://moonkuwait.com/en/products/marvis-toothpaste-garden-collection-dreamy-osmanthus-75ml", verifiedAt: d, stock: "Listed" }],
+    commission: false, sample: true },
   { id: "oralb-io2", category: "electric-brushes", brand: "Oral-B", name: "iO2", heads: "oralb-io",
     specs: [{ ...motion, value: v("Oscillating-rotating (round head)", "دائرية متذبذبة (رأس دائري)") }, { ...sensor, value: VERIFY }, { label: v("Modes", "الأوضاع"), value: v("3 (per listing)", "٣ (حسب القائمة)") }],
     offers: [{ store: "Lulu Hypermarket KW", priceKWD: 23.99, url: "https://gcc.luluhypermarket.com/en-kw/oral-b-io2-rechargeable-electric-toothbrush-ios2-1d9-0/p/2566639/", verifiedAt: d, stock: "Listed" }],
