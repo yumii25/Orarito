@@ -13,7 +13,8 @@ Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthet
 
 ## Team
 - Lead editor EN + AR (rhythm, voice, final word on copy): agent `orarito-creative-editor` (hired at her request 25 Nov). House rhythm rules: `docs/voice-and-rhythm.md` (DRAFT until her yes).
-- Arabic copy: agent `orarito-arabic-copywriter` (repo `.claude/agents/`, hired at her request 25 Nov). Every Arabic line on Orarito passes it before she sees it. Website Arabic = simplified MSA; her Instagram `arabic-editor` rules do NOT apply to Orarito.
+- Arabic copywriter + creative writer: agent `orarito-arabic-copywriter`, upgraded 25 Nov when she hired the role "in this conversation" (works live in the chat; owns the idea, then the words).
+- (earlier note) Arabic copy: agent `orarito-arabic-copywriter` (repo `.claude/agents/`, hired at her request 25 Nov). Every Arabic line on Orarito passes it before she sees it. Website Arabic = simplified MSA; her Instagram `arabic-editor` rules do NOT apply to Orarito.
 - Hero intro: she REJECTED «روتين بشرتك فيه خمس خطوات… / وفمك؟ خطوة واحدة؟» (does not deliver "oral care as skincare"). Copywriter's recommendation waiting her yes: «تنظيف. توازن. ترطيب. حماية.» / «…هذه المرة، لفمكِ.» (EN "Cleanse. Balance. Hydrate. Protect." / "…this time, for your mouth."). Mouthloob = inspiration of the idea only, never its wording. Creative editor: keep it unchanged.
 - «رفّي» rejected by her. Editor proposes the nav family EN "Home · My routine · My tools · My guide · My health" / AR «الرئيسية · روتيني · أدواتي · دليلي · صحتي»; SHE CHOSE the 5th label "My oral health" → AR «صحة فمي» (editor), H1 same; fits one line at 360px (mock docs/proposals/nav-*.png); full set waits her yes. Also proposed (waits): CTA → "Start tonight's step" «ابدئي خطوة الليلة» + "Day 1 of 21"; Dyson card shorter, no unsourced "six years"; "every age" line shorter. Her promise line untouched (kasra inconsistency in بشرتك/بلغتك flagged).
 
