@@ -4,7 +4,7 @@ import { LOCALES, type Locale } from "@/lib/config";
 import { t } from "@/lib/i18n";
 import { categories, products } from "@/content/guide";
 import { categoryImage } from "@/content/images";
-import { Photo } from "@/components/bits";
+import { Photo, Sample, Num } from "@/components/bits";
 import { Offers } from "@/components/Offers";
 
 export function generateStaticParams() {
@@ -17,6 +17,8 @@ export default async function CategoryPage({ params }: { params: Promise<{ local
   if (!c) notFound();
   const en = locale === "en";
   const list = products.filter((p) => p.category === c.slug);
+  const compare = list.slice(0, 3);
+  const rows = [...new Set(compare.flatMap((p) => p.specs.map((s) => s.label.en)))];
 
   return (
     <div className="mx-auto max-w-5xl px-6 pt-10 grid gap-10">
@@ -33,8 +35,27 @@ export default async function CategoryPage({ params }: { params: Promise<{ local
         <div className="h-80 panel overflow-hidden">{categoryImage[c.slug] && <Photo image={categoryImage[c.slug]} locale={locale} />}</div>
       </section>
 
-      {/* Side-by-side product comparison removed (founder, 25 Nov 2026: no product comparisons; the goal is educational). */}
-      {list.length > 0 && <aside className="bg-palesage panel p-5 text-[15px]">{en ? "Dentist's note: technique matters more than the tool." : "ملاحظة الطبيبة: التقنية أهم من الأداة."}</aside>}
+      {compare.length >= 2 && (
+        <section className="grid gap-4" aria-labelledby="cmp">
+          <div className="flex flex-wrap items-center gap-3"><h2 id="cmp" className="font-display text-[30px]">{en ? "Side by side" : "جنبًا إلى جنب"}</h2><Sample locale={locale} /></div>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-[560px] text-[15px] border-collapse">
+              <thead><tr><th className="text-start p-3" />{compare.map((p) => <th key={p.id} className="text-start p-3 font-display text-[20px] font-normal"><Link href={`/${locale}/guide/product/${p.id}`} className="underline">{p.brand} {p.name}</Link></th>)}</tr></thead>
+              <tbody>
+                {rows.map((r, i) => (
+                  <tr key={r} className="border-t hairline">
+                    <th scope="row" className="text-start p-3 font-normal"><span className="flex gap-2 items-start"><Num n={i + 1} />{t(compare.flatMap((p) => p.specs).find((s) => s.label.en === r)!.label, locale)}</span></th>
+                    {compare.map((p) => { const s = p.specs.find((x) => x.label.en === r); return <td key={p.id} className="p-3 align-top">{s ? t(s.value, locale) : "—"}</td>; })}
+                  </tr>
+                ))}
+                {/* Price row removed (founder, 25 Nov 2026: no price comparison; other comparisons stay). */}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-[15px]"><span className="text-olive">{en ? "May suit you more if… " : "قد يناسبكِ أكثر إذا… "}</span>{en ? "[DENTIST TO WRITE: neutral, needs-based guidance for each option]" : "[تكتبه الطبيبة: إرشاد محايد حسب الاحتياج لكل خيار]"}</p>
+          <aside className="bg-palesage panel p-5 text-[15px]">{en ? "Dentist's note: technique matters more than the tool." : "ملاحظة الطبيبة: التقنية أهم من الأداة."}</aside>
+        </section>
+      )}
 
       <section className="grid gap-6">
         <h2 className="font-display text-[30px]">{en ? "Where to find them in Kuwait" : "أين تجدينها في الكويت"}</h2>
