@@ -1,6 +1,6 @@
 # Orarito — project memory for Claude Code
 
-Read this first, then `docs/02-decisions-log.md` (decisions log from the MIMO strategist session; where it conflicts with this file, this file wins: conflicts listed at its top), `docs/FULL-HANDOFF.md` (EVERYTHING from the first chat: timeline, casting per section, missing images, open questions), `docs/image-prompts-used.md` (all 22 prompts verbatim), then `docs/01-website-build-prompt.md` (the full brief, the source of truth) and `README.md` (what is built / not built). Where FULL-HANDOFF and this file differ, this file is newer (it holds the 25 Nov cloud-session decisions).
+Read this first, then `docs/parts/` (11 separate parts from MIMO, saved verbatim; later overrides listed in docs/parts/00-README.md), `docs/02-decisions-log.md` (decisions log from the MIMO strategist session; where it conflicts with this file, this file wins: conflicts listed at its top), `docs/FULL-HANDOFF.md` (EVERYTHING from the first chat: timeline, casting per section, missing images, open questions), `docs/image-prompts-used.md` (all 22 prompts verbatim), then `docs/01-website-build-prompt.md` (the full brief, the source of truth) and `README.md` (what is built / not built). Where FULL-HANDOFF and this file differ, this file is newer (it holds the 25 Nov cloud-session decisions).
 Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthetic dentist, Kuwait) in a previous Claude chat (24–25 Nov 2026).
 
 ## How to work with the founder
