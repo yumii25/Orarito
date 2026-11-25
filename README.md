@@ -51,7 +51,7 @@ All copy lives in `src/content/*.ts` as `{ en, ar }` pairs: `steps.ts`, `article
 No Temporary images · no [PLACEHOLDER]/[CITATION NEEDED]/[VERIFY] · legal pages out of draft · no stale availability · no sample products. See `/en/admin`.
 
 ## Kuwait legal review needed
-Use of brand names/images and promotional content · commissions/affiliate disclosure · health-content advertising rules and rules for licensed practitioners promoting products · social-media advertiser licensing · personal-data protection (health data, consent) · email/WhatsApp consent · 18+ sign-up.
+Marketing lines/terms taken from Mouthloob (founder decision 25 Nov) · Use of brand names/images and promotional content · commissions/affiliate disclosure · health-content advertising rules and rules for licensed practitioners promoting products · social-media advertiser licensing · personal-data protection (health data, consent) · email/WhatsApp consent · 18+ sign-up.
 
 ## Open decisions
 Domain (orarito.com is taken) · how the founder's name appears · confirmed stores/affiliate programmes · photography: shoot vs AI.

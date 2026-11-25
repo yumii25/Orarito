@@ -99,8 +99,12 @@ ELEVATE (where we differ):
 - They are marketers with one product and few cited sources; we are dentist-led, cite
   evidence, and compare across brands independently.
 - They sell one product; we help her do the step tonight with what she already has.
-DO NOT TAKE: their name, copy, visuals, "first" claims, unsupported claims, or their
-suggestive/innuendo humour (not suitable for Kuwait/GCC or this brand).
+TAKING THEIR LANGUAGE (founder's decision, 25 Nov 2026, replaces the old "DO NOT TAKE" rule):
+the founder may take Mouthloob's strong marketing lines and terms (e.g. "oral" phrasing such as
+"Old Oral", "skincare for your mouth") and bring them to the Arab world. She decides which ones,
+case by case. Still NOT taken: their name/logo and visuals, unsupported health claims, and their
+suggestive/innuendo humour (not suitable for Kuwait/GCC or this brand). Before launch, put the
+borrowed lines on the Kuwait legal-review list (possible trademark/copyright on coined terms).
 
 # 2. NON-NEGOTIABLE PRINCIPLES
 
