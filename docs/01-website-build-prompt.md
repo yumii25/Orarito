@@ -1,3 +1,5 @@
+> **READ FIRST (25 Nov 2026):** `BRAND-SOURCE.md` (project root) is the main brand source and wins over this brief. The founder's later decisions are applied below; where an older line survives, BRAND-SOURCE.md and CLAUDE.md win.
+
 # ROLE
 You are a senior full-stack engineer and product designer with deep experience in premium
 wellness/beauty sites, bilingual English/Arabic products (full RTL support), and health-content
@@ -15,7 +17,7 @@ are image placeholders: the caption describes the intended photo.
 
 # 1. WHAT WE ARE BUILDING (AND WHY)
 
-Orarito is an independent, dentist-led oral-care platform. Launch market: Kuwait, then
+Orarito is a dentist-led oral-care platform (never called "independent", founder 25 Nov). Launch market: Kuwait, then
 Saudi Arabia and the GCC. English and Arabic have the same importance (founder, 25 Nov 2026); English is the default homepage for now; a full Arabic version
 is available, and the English homepage carries an Arabic touch (see §3.1). Audience: women aged roughly 22–40 who
 already understand and invest in skincare.
@@ -26,7 +28,7 @@ explained by a dentist, in your language."
 
 The problem we solve is NOT missing information. It is the gap between knowing and doing:
 1. No meaning: the step isn't connected to anything she cares about (beauty, life stages,
-   keeping her teeth and comfortable eating as she ages = our practical definition of longevity).
+   keeping her teeth and comfortable eating as she ages = our practical definition of longevity; founder 25 Nov: eating is NOT mentioned in the intro).
 2. No skill: she doesn't know how to do it correctly.
 3. No signal: gum disease is often silent, so nothing pushes her.
 
@@ -78,7 +80,7 @@ step and does it tonight. Buying any product is NOT the goal.
   minded, wants trustworthy information).
 - Markets: Kuwait (KWD) → Saudi Arabia (SAR) → rest of GCC → Egypt. Build for multi-country
   and multi-currency from day one, launch with Kuwait only.
-- Founder presence: independent brand, not a personal brand. No founder photos; founder appears
+- Founder presence: the brand is not a personal brand (never described as "independent", founder 25 Nov). No founder photos; founder appears
   as a written credential. Faces are not required for trust: credentials, methodology page,
   hands + voice-over demos, review dates.
 
@@ -138,8 +140,9 @@ AR: الرئيسية · روتيني · رفّي · الدليل · فمي وص�
 ## 3.1 Home — the "reveal"
 Structure (see concept screen 1):
 1. Full-bleed hero image (spa-like, see §5 imagery) with a serif headline on it. The hero uses
-   a reveal: it first reads like a skincare/spa site ("Your skincare routine has five steps…")
-   and then reveals the subject ("…and your mouth? One?"). Then the promise line.
+   a reveal. [25 Nov: the founder REJECTED the wording "Your skincare routine has five steps… /
+   …and your mouth? One?"; the hero wording is OPEN, candidates in docs/proposals/copy-proposals-25nov.md.
+   Her own concept screen uses her promise as the headline.] Then the promise line.
    Primary CTA: "Start tonight's step" / "ابدئي بخطوة الليلة". Secondary: "My routine in two
    minutes" / "روتيني في دقيقتين".
    Arabic touch on the English homepage: a short, elegant Arabic line (e.g. the promise in Arabic)
@@ -217,7 +220,7 @@ Each routine step links to its "Show me how" page.
 Saving: email magic link only (no password). Users can return to and edit their routine.
 Questions, logic and copy editable in the admin.
 
-## 3.4 «رفّي» My shelf — the RETURN service (test this hypothesis)
+## 3.4 My shelf («رفّي» rejected by the founder 25 Nov; proposed: Your Ritual Shelf / «أدواتي») — the RETURN service (test this hypothesis)
 - She saves her tools (by choosing brand/model from a list, or by name/photo for manual review).
 - For a saved electric brush: compatible replacement heads, where each is available in Kuwait,
   local price, "last checked" date, and when to replace (general guidance: every 3–4 months or
@@ -391,7 +394,7 @@ without a reliable source). Debunking such claims is welcome content.
 
 ## 3.7 Trust & legal pages
 About us · من نحن (required page, linked in header menu and footer):
-- Who we are: Orarito, an independent, dentist-led oral-care platform from Kuwait.
+- Who we are: Orarito, an oral-care platform led by a dentist, shaped by her vision (founder 25 Nov: never "independent", never "from Kuwait" / "a dentist in Kuwait").
 - Why we exist (the founder's story, written in the platform's voice): a dentist saw a real
   gap — people and her own patients keep asking the same questions about their mouth and
   can't find clear, trustworthy answers in their language — so she built a place that gives
@@ -611,7 +614,7 @@ promotional content, commissions/affiliate disclosure, health-content advertisin
 personal-data protection, email/WhatsApp consent.
 
 # 9. CONTENT AT LAUNCH
-Write DRAFT content (status Draft) in English (primary) and Arabic (simple, clear Modern Standard Arabic)
+Write DRAFT content (status Draft) in English and Arabic (SAME importance, founder 25 Nov), (simple, clear Modern Standard Arabic)
 following §2: home, 4–5 step pages, routine quiz (5 questions) and result logic, 3–5 library
 articles with [CITATION NEEDED] where sources are pending, sample products clearly marked
 "sample" with placeholders, methodology and legal page drafts. Tone: a knowledgeable, luxurious dentist (SAMA-like):
@@ -663,7 +666,7 @@ calm, confident, refined, warm. Avoid: miracle, cure, guaranteed, "best", fear-m
   small audience; no Arabic oral-routine app was found.
 - International: oral "skinification" is a real trend (dentist-founded brands, microbiome
   launches), and industry press notes consumer excitement is moving faster than the evidence.
-  Our gap: the Arabic, dentist-led, independent reference that helps her act tonight.
+  Our gap: the Arabic, dentist-led reference that helps her act tonight.
 
 # 13. OPEN DECISIONS (leave configurable; do not decide on your own)
 - Domain for Orarito (orarito.com is taken by an unknown owner).

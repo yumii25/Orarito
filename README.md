@@ -1,6 +1,6 @@
 # Orarito — MVP prototype
 
-Independent, dentist-led oral-care platform. English default (`/en`), full Arabic with RTL (`/ar`).
+Dentist-led oral-care platform (oral skincare + longevity). Main brand source: `BRAND-SOURCE.md`. English default (`/en`), full Arabic with RTL (`/ar`).
 Next.js (App Router) + TypeScript + Tailwind. Supabase schema in `supabase/schema.sql`.
 
 ## What is built (this version)

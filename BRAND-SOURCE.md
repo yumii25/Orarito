@@ -42,7 +42,7 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder 
 ## 2. Promise, vision, belief
 - **Core promise (north star):**
   - "Understand your mouth the way you understand your skin: one correct step you can do tonight, explained by a dentist, in your language."
-  - «اعرفي فمكِ كما تعرفين بشرتكِ: خطوة واحدة صحيحة تطبّقينها الليلة، بشرح طبيبة أسنان، وبلغتكِ.»
+  - «اعرفي فمكِ كما تعرفين بشرتك: خطوة واحدة صحيحة تطبّقينها الليلة، بشرح طبيبة أسنان، وبلغتك.» (her exact text as live on the site; the missing kasra on بشرتك/بلغتك is flagged, OPEN: she decides)
 - **Her lines, kept verbatim:**
   - "Oral health is the gate to your longevity and immunity."
   - "periodontal disease is silent disease".
@@ -180,7 +180,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
   - divider #E6E3D3;
   - white.
   - Text on olive uses linen #F1EFE4 (AA).
-  - Never her dental-brand palette.
+  - Her dental-brand palette: [HER WORDS] «dont use my color palate» (first session). MIMO part 4 says "no need to avoid the founder's personal palette": conflict, OPEN for her ruling. Until then: SAMA palette only.
 - **Fonts:**
   - Cormorant Garamond (EN headings, numerals);
   - Source Sans 3 (EN body);
@@ -208,7 +208,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
     - over-whitened stock smiles;
     - anything suggestive;
     - AI images shown as real results;
-    - medical before/after only with consent + her OK.
+  - **Condition (not a ban):** medical before/after only with patient consent + her OK.
 - **Product photos:** never copied from brand/store sites; her own standardised shoot or official media kits with permission.
 - **Concept screens (her design canvas):**
   - `docs/concept-screens/` (6 screens + 3 colour directions).
@@ -221,9 +221,10 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
   - Plus Lama (icon only) and About.
 - **Home:**
   - **Hero: OPEN.** Rejected: «روتين بشرتك فيه خمس خطوات… / وفمك؟ خطوة واحدة؟» and riddle-style heroes. Learned from Mouthloob: a clear promise plus the first action in the hero.
-  - Candidates on the table:
+  - Candidates on the table (all 7 with exact text: `docs/proposals/copy-proposals-25nov.md` §B):
     - her promise as the headline (as in her concept);
-    - «دلّلي فمكِ… كما تدلّلين بشرتكِ.» / "Pamper your mouth the way you pamper your skin." + «فمٌ منتعش، مرتاح، ومرطّب… طوال يومكِ.»;
+    - «تنظيف. توازن. ترطيب. حماية.» / «…هذه المرة، لفمكِ.» (the first Arabic copywriter's recommendation; the editor said "keep"; later judged too informative to make her scroll);
+    - «دلّلي فمكِ… كما تدلّلين بشرتكِ.» (the Arabic MARKETING copywriter's pick) / "Pamper your mouth the way you pamper your skin." + «فمٌ منتعش، مرتاح، ومرطّب… طوال يومكِ.»;
     - a 10-second check-in in the hero «وفمكِ… كيف حاله اليوم؟» (dry · heavy · sensitive · gums bleed · fresh) → tonight's step.
   - Then the home story sequence (Mouthloob structure + SAMA voice): OPEN.
 - **The 21-Day Smile Ritual (the engine):**
@@ -257,7 +258,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 - **About:**
   - line 1 (live): «Orarito منصة للعناية بالفم، تقودها طبيبة أسنان، وتنطلق من رؤيتها.»;
   - "Our vision" block and the oral-skincare + longevity line: OPEN.
-- **Founding members + newsletter:** double opt-in.
+- **Founding members** (early access to future services/kit; no checkout; no promised dates or prices) and **newsletter**: two SEPARATE bilingual opt-ins, double opt-in.
 
 ## 8. Product selection (guide data)
 - Add only products with a **real use** (sensitive teeth, sensitive gums, stains, braces…) and **very high ratings**.
@@ -308,7 +309,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
   - admin CRUD + dashboard;
   - Vercel deploy.
 - **Also next:** performance on the ritual/routine/shelf pages; free fine-line illustrations; applying the approved copy.
-- **Images:** 22 AI + her 3. Her close-up is live. Her 2 hijabi photos are registered, placement OPEN.
+- **Images:** 22 AI generated, 1 rejected (smile-closeup-01) → 21 AI in use + her 3. Her close-up is live. Her 2 hijabi photos are registered, placement OPEN.
 - **Credits:** Magnific spent 2,620 (balance ≈12,770 at the time). Never spend without her yes.
 
 ## 12. OPEN decisions (her answers needed)
@@ -317,13 +318,13 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 3. "First" claim.
 4. Arabic register for "one of them" (clear modern vs closer to colloquial).
 5. Concept colour direction chosen.
-6. Hijabi photos placement + 2K versions + origin.
+6. Hijabi photos placement + 2K versions + origin. Proposals on the table: (a) closeup = 21-day ritual page (agreed casting: late-30s hijabi, morning coffee); (b) lounge = About or Founding Members (first chat); (c) closeup = Home "Every age" card (first chat). My earlier "lounge = desktop home hero" is WITHDRAWN (conflicts with the casting).
 7. "Our vision" block; About line with oral skincare + longevity.
 8. Which Mouthloob lines to use.
 9. Rhythm rules (docs/voice-and-rhythm.md).
 10. Domain; display name.
 11. SAMA videos (pending upload).
-12. «Use grafify here» (meaning unknown).
+12. Graphify: a tool recommended for the build agent once the codebase exists (MIMO log + part 10). Not set up yet; ask her if she wants it now.
 13. Stores/affiliates; shoot vs AI.
 
 ## 13. How agents work with her
@@ -344,7 +345,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 
 ## 14. File map (detail and history — this file wins)
 - `CLAUDE.md`: working rules + dated decisions log.
-- `docs/01-website-build-prompt.md`: the full original spec (updated with her 25 Nov changes).
+- `docs/01-website-build-prompt.md`: the full original spec. A banner points here; her 25 Nov changes are applied to the main lines, and older wording may survive in places: THIS file wins.
 - `docs/02-decisions-log.md` + `docs/parts/01–11`: MIMO's records; overrides listed at their tops and in `docs/parts/00-README.md`.
 - `docs/FULL-HANDOFF.md`: the first chat, step by step.
 - `docs/strategy/`:
@@ -357,3 +358,200 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 - `docs/03-video-analyst-prompt.md`: LENS.
 - `docs/voice-and-rhythm.md`: rhythm draft.
 - `docs/proposals/`: previews waiting for her yes.
+
+---
+
+## 15. Details that must not be lost (added after the full audit, 25 Nov)
+Every item below was found in a source file during a line-by-line audit of all project files. The source is in brackets.
+
+### 15.1 Story and voice
+- **The Dyson story = the intended effect [brief §1]:**
+  - "If a company that size cared about that tiny space, how am I caring for it?";
+  - success = she remembers the step and does it tonight;
+  - buying any product is NOT the goal of the content.
+- **Visitor journey [brief §1]:**
+  1. a story that feels like her day;
+  2. why this step matters;
+  3. see how;
+  4. do it tonight with what she has;
+  5. only if needed, choose a tool.
+- **About story [brief §3.7]:** she saw a real gap. People and her own patients keep asking the same questions and can't find clear, trustworthy answers in their language. So she built the place that gives them those answers and helps them act tonight.
+- **Comparison principle (STAYS, even though the word "independent" is banned) [brief §2; CLAUDE.md]:**
+  - no company can pay to change a comparison, ranking or wording;
+  - verifiable differences only;
+  - never "worth it / not worth it";
+  - the decision is hers;
+  - commission never changes order or wording;
+  - commission disclosure on every page with buy links + a full disclosure page.
+- **[HER WORDS], first session:**
+  - «العربية أساسية من بداية التصميم، والتصفّح على الهاتف أولوية» (Arabic designed in from the start, mobile first);
+  - «ما تستخدميش الرقم ده … ارجعي للدراسة الأصلية الأول» (no inflated longevity numbers: go back to the original study first).
+- **Language rules:**
+  - Website Arabic = clear modern/simplified Arabic. Her dental-Instagram `arabic-editor` rules do NOT apply to Orarito [CLAUDE.md].
+  - «ورّيني الطريقة» is her colloquial label choice.
+  - "Delight, not duty" [brief §1].
+- **SAMA craft details [parts/02]:**
+  - let a third voice say the bold line (real participant quotes, press) once they exist;
+  - the philosophy line "A beautiful smile is a cared-for one." is used sparingly.
+- **Mouthloob translated to Orarito [strategy/mouthloob-strategic-analysis]:**
+  - the enemy is a HABIT ("scrub, rinse, done"), never a brand;
+  - one sticky action ("Tonight's step");
+  - anonymous Smile Report Cards instead of testimonials;
+  - library organised by moments (coffee, meetings, GLP-1, braces; Ramadan/fasting to confirm clinically);
+  - founder story pattern: the question → "Nobody had an answer" → why the mouth matters → "Until now" → signature.
+- **Proposed copy (exact text in `docs/proposals/copy-proposals-25nov.md`):**
+  - the 9 transcreated Mouthloob lines (and the rejected ones);
+  - "one of them" example «نحبّ روتين بشرتنا… ونسينا فمنا.»;
+  - About variants incl. «أول منصة…»;
+  - "Our vision" block;
+  - nav family «الرئيسية · روتيني · أدواتي · دليلي · صحة فمي»;
+  - CTA «ابدئي خطوة الليلة» + "Day 1 of 21" (her brief has «ابدئي بخطوة الليلة»);
+  - shorter Dyson card without the unsourced "six years";
+  - "every age" line (contains eating: check against her intro rule).
+- **Lama:**
+  - meaning: the beautiful natural colour of the lips;
+  - the name "SAMA" for the guide was rejected (trademark);
+  - later AI rules: discloses it is AI, never diagnoses or prescribes, answers only from the reviewed library, triage (today / within a week / normal + routine), explains what a dentist said, visit prep, aftercare; may count as a regulated medical device; telehealth licensing for paid "Ask a dentist".
+
+### 15.2 Product details
+- **21-Day Ritual:**
+  - week 1 foundations (technique, timing, toothpaste) · week 2 what the brush misses (floss/interdental, tongue) · week 3 gums and balance (mouthwash, microbiome, trends); interdental is one week inside the ritual;
+  - pre-start safety screen: "pain, swelling or heavy bleeding: see a dentist first";
+  - self-check questions: bleeding never/sometimes/always · tongue coating none/light/visible · morning breath 1–5 · cleanliness 1–5 · optional private plaque-disclosing result;
+  - timeline day 7/14/21 "what some people may notice", never guaranteed;
+  - optional daily email reminder;
+  - Report Card 1080×1920 + 1080×1080, no user photos;
+  - results published only anonymously, with consent, "results vary";
+  - after completion: saved routine, shelf suggestions, founding-members opt-in.
+- **Show me how:**
+  - launch steps: brushing technique · between the teeth · tongue · not rinsing toothpaste (spit, don't rinse) · replacing brush heads;
+  - demo ≈45 s: hands + a styled aesthetic dental model (pearl/frosted) + her voice-over; captions/transcript required;
+  - context bar ("Evening routine · step 2 of 4").
+- **Mouthwash guide (high priority):**
+  - daily (fluoride, CPC, essential oils);
+  - chlorhexidine (short-term on a dentist's advice; staining, taste, timing with toothpaste; exact numbers by her);
+  - sensitivity (potassium nitrate/fluoride);
+  - alcohol-free / dry mouth;
+  - hyaluronic acid.
+  - Decision helper ends with "ask your dentist" for therapeutic cases.
+- **HA:** "the trend that started this project"; featured explainer "what it can and can't do".
+- **Shelf:**
+  - privacy note "tools are stored only to show what fits them; never sold or shared";
+  - availability records carry `last_verified_at`; older than 60 days → flagged in admin and "check price at store" publicly;
+  - buy links go through `/go/[id]` (rel="sponsored nofollow" when a commission exists).
+- **Library:**
+  - candidate sources she must verify (state the population, association language): Japanese cohort ~11,080 adults 65+ (oral health → disability); journal Aging ~5,611 older adults 1992–2009 (night brushing & longevity); ~286 Saudi dentists (52.6% lacked microbiome training);
+  - banned "oral hygiene adds about ten years to your life" (debunking welcome).
+- **Content rules [parts/06]:**
+  - evidence levels Established · Moderate · Still being studied + "not yet settled";
+  - [PLACEHOLDER] / [CITATION NEEDED];
+  - footer disclaimer on every page "Educational content, not a substitute for a dental examination";
+  - chlorhexidine figures approved by her;
+  - comparisons with source and date.
+- **Recommended next free work:** Mass Index panel + Seed labelled illustration on "My oral health".
+- **Marvis:**
+  - ratings not yet recorded (her selection rule needs source/score/count/date);
+  - Ginger Mint and Osmanthus removed from the site, still in the CSV.
+- **Measurement events (all §4) + 2 new:** check-in result, Home scroll depth. The admin dashboard shows prompted vs unprompted returns, D7/D14/D28, and CSV export.
+
+### 15.3 Images (status and rules)
+- **To fix or check:**
+  - poster-brushing-technique: RESHOOT (brush on the chewing surface, not the gum line);
+  - mirror-morning-01: reflection logic;
+  - group-every-age-01: teen braces, hands, all 7 sets of teeth;
+  - teen-braces-01: brackets;
+  - EVERY teeth/gum image needs her anatomical check;
+  - smile-closeup-02 (hers): origin/licence + her anatomical OK;
+  - hijabi photos 1672×941 and 1536×1024 (original in docs/references/), ask for 2K+;
+  - all 2K originals come from her Magnific project (the CDN is blocked from the cloud).
+- **Image models:**
+  - GPT 2.6 Medium for people and tool still lifes; Nano Banana 2.1 for step posters;
+  - prices: GPT 2.6 Medium 2K = 135, High = 175; Magnific One 2K = 180; Nano Banana 2K = 65 (1K = 50);
+  - GPT 2.6 has no 4:5 (snaps to 3:4);
+  - spent 270 (tests) + 2,350 (20 images) = 2,620.
+- **Casting per section (agreed) [FULL-HANDOFF §2.8]:**
+  - Home hero: woman early 30s, no hijab, laughing, SAMA interior;
+  - tonight's story: floss strand + shadow still life;
+  - braces chip and hub: teen 15, long curly hair, braces;
+  - Show me how: hands only + pearl dental model;
+  - 21-day: late-30s hijabi with morning coffee (HER photo) + 40s at the mirror;
+  - My routine: early 30s profile, brush held like a serum;
+  - shelf/guide: tools only, like serums on stone;
+  - longevity: 60s silver hair; "keep your teeth": 70s in hijab, confident and warm;
+  - GLP-1: 40s, ribbed glass of water, about dry mouth, never body or weight;
+  - science articles: fine-line illustrations;
+  - About + Home closing: group "Every age. One ritual." (mission: longevity and unity);
+  - group gaze rule: the teen and the 60s woman look into the camera, the others at each other mid-laugh.
+- **Photographer prompt system:**
+  - MASTER block + teeth block (VITA A1–A2 warm ivory, incisal translucency, perikymata, laterals smaller, saliva sheen, scalloped coral-pink gingiva with papillae, no veneer look) [FULL-HANDOFF §4];
+  - the clinic/tools/disease ban in that block is SUPERSEDED (see §6).
+- **Close-up lesson:**
+  - she said "Don't generate, I will do it";
+  - my earlier prompts changed the references too much: follow reference style exactly;
+  - the 3 swaps (A1 teeth, modest neckline, cream background) stay optional lines only.
+- **Missing images [FULL-HANDOFF §5]:**
+  - fine-line illustrations: 5 braces problems + 5 article science + 5 step technique + 4 difference pages (free, SVG);
+  - photos needing her yes and credits: 5 ingredient macros, life moments (meeting, bed), hands (SURI), spa still life + floss-shadow still life, up to 5 close smile crops, morning/evening hero versions, braces routine posters + ortho tools, the brushing-poster reshoot;
+  - not AI: her standardised product shoot and the ≈45 s demo videos.
+- **Ideas not built (ask first):** time-of-day hero (morning counter / evening lamp); SAMA marbled sage texture.
+- **Offered, not done:**
+  - a free product-photography brief;
+  - a media-kit email to Oral-B, Philips, TePe, Curaprox (+ Kuwait agents);
+  - Magnific licensed stock.
+- **Concept colour directions:** Pearl & Glass · Mineral Atlas · The Evening Edit (which one she chose: OPEN).
+
+### 15.4 Market, strategy, legal, build
+- **Kuwait research findings:**
+  - Dyson CameraJet sold in UAE/KSA only (Dh1,949): keep the story, no buy link;
+  - HA only Gengigel (Al Sultan 5.500 KWD, sold out; its listing says "clinically proven to heal", a claim Orarito avoids);
+  - chlorhexidine 0.2% sold OTC;
+  - nano-HA and Biotene only via Tilga/Desertcart (US plugs);
+  - FLAG rows: Blink Sonicare 9.900, Tilga Waterpik 12.000, Cosmetis CHX 2.550, Desertcart Polident 1.570, Curaprox aligner foam priced in USD;
+  - big price gaps between stores → a "where to buy" feature idea;
+  - `guide.ts` holds SAMPLE products;
+  - Amazon has no Associates programme for Kuwait; Boutiqaat affiliate terms unconfirmed.
+- **More players [parts/07]:**
+  - Tooth Booth (Riyadh);
+  - Dr. Nour (gums & heart, 231K);
+  - Nyden (Egypt);
+  - flourishwithshahlaa / "Naqi" app;
+  - Longevium Dubai and The Longevity Suite Riyadh (the mouth is not in their programmes);
+  - Sephora Kuwait / Namshi selling oral products;
+  - oral "skinification" brands (Arame, ROSE CODE, ToothScience, SuperMouth, Hismile HA5, parodontax HA, Boka/Gallinée/Viome).
+- **Strategy:**
+  - 5th validation target: ≥5 users ask "where to buy / does it fit mine" unprompted;
+  - scale signals: organic sharing, requests for products not sold in Kuwait, dentists asking to use the content;
+  - plain-format test first (WhatsApp + simple page + phone video);
+  - revenue is not the MVP goal; affiliate weak at first; pharmacies weak unless interviews show pain;
+  - multi-country and multi-currency from day one, launch in KWD only.
+- **Legal (lawyer):**
+  - email/WhatsApp consent;
+  - 18+ sign-up;
+  - health data: consent, minimisation, deletion on request, Kuwait/KSA data laws;
+  - temporary internet images only in a private prototype;
+  - SAMA name/logo never imitated;
+  - the Vercel free plan is non-commercial.
+- **Launch checklist:**
+  - no Temporary images;
+  - no [PLACEHOLDER]/[CITATION NEEDED]/[VERIFY];
+  - legal pages out of draft;
+  - no stale availability;
+  - no sample products.
+- **Build/performance:**
+  - Lighthouse mobile: A11y 96–100, Best practices 100, SEO 66–69 (intended in Prototype Mode), Performance 86–95 (69–73 on ritual/routine/shelf), LCP 2.8–4.0 s against a target under 2.5 s;
+  - still open: a full /ar visual pass and a keyboard pass;
+  - still to build: analytics provider, stale-data queue, CSV export, user data export/delete, PROTOTYPE_PASSWORD.
+- **Links:**
+  - static preview https://claude.ai/artifact/YRSj9U7ssHn4Z8fzejXXFK;
+  - concept canvas https://claude.ai/artifact/68CMKQfWyFoxh7JZfiqtew;
+  - research sheet https://claude.ai/artifact/35oMMnpZuX95xz9Uq4X15m.
+- **Domain:** orarito.com registered Feb 2026 by an unknown owner; never hard-code a domain.
+
+### 15.5 More OPEN questions (add to §12)
+14. Which missing photos (§15.3) to generate: count and credits.
+15. Start the free fine-line illustrations?
+16. Product-photo brief and media-kit email to brands?
+17. Time-of-day hero and marbled sage texture?
+18. Kuwait legal items (list in §10 and §15.4).
+19. Her dental-brand palette conflict (§6).
+20. The kasra in her promise line (§2).
