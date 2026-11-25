@@ -21,3 +21,13 @@ Visual system seen: cream + periwinkle blue, heavy condensed caps sans for headl
 3. Only then give the answer: oral care designed like skincare, explained ingredient by ingredient.
 Each section raises the question the next one answers.
 Note: Mouthloob itself claims "THE FIRST MOUTHWASH DESIGNED LIKE SKINCARE" (a product claim).
+
+## Second recording (11 s, continues below section 7)
+| # | Section | What it does | Exact wording seen |
+|---|---|---|---|
+| 8 | 5th callout | ingredient logic | "PH-BALANCED + XYLITOL — When your pH is off, everything feels off. Xylitol keeps your microbiome balanced and your breath actually fresh — without the fake-mint blast." |
+| 9 | Comparison table on a macro lips photo | 3 columns (Mouth Loob · Traditional mouthwash · Alcohol-free brands) × 3 rows (Feel · Formula · Freshness) | "MOUTH LOOB VS. OLD ORAL" / Feel: "Hydrated + comfortable" vs "Burns + strips" vs "Less harsh" / Formula: "HA-powered + pH-balanced" vs "Sterilize + mask" vs "Alcohol-free" / Freshness: "Fresh + wet for hours" vs "Mint blast, doesn't last" vs "Freshness fades quickly" |
+| 10 | Formats + moments list | names real moments as "___ mouth" | "FRESH MOUTH, WHEREVER YOU ARE." / "…for coffee mouth, workout mouth, airplane mouth, meeting mouth, GLP-1 mouth, SSRI mouth, menopause mouth, and every other dry-mouth moment…" |
+| 11 | Sachet photo + marquee | claims ticker | "SUPPORTS ORAL MICROBIOME • HYALURONIC…" |
+| 12 | Testimonials | social proof | "PEOPLE ARE ALREADY GETTING MOUTHY" / a customer quote with a treatment claim (NOT allowed for Orarito: no testimonials as results) |
+Still not seen: their hero (top of page) and footer.
