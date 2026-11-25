@@ -116,6 +116,13 @@ If she gave wording rules in the first chat that are in none of these files, the
 - Reference roles: SAMA = main (luxury Vogue-like feeling, visuals, writing style, marketing idea); Mouthloob = idea origin + explanation structure.
 - Scope: not narrowed to one niche (she rejected "interdental only").
 
+### 4.3c Her own words from the first session (docs/strategy/founder-words-first-session.md)
+- Founding idea: turn oral health from boring into something "in", like a skincare product; mouthwash as a beauty product riding the trend; it began as a "glow up series for smile".
+- Her line, verbatim: "Oral health is the gate to your longevity and immunity." · "periodontal disease is silent disease".
+- Beauty first because people are put off by how teeth look; and every line must deliver a real benefit that solves a real problem.
+- The "finally" feeling: present the ordinary as a service nobody else offers, without ever saying "only".
+- Arabic considered from the start of design; mobile first.
+
 ### 4.4 Fixed wording and labels already in her brief
 - **Home:**
   - CTA "Start tonight's step" / «ابدئي بخطوة الليلة»;

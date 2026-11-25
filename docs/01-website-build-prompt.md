@@ -460,7 +460,7 @@ Scale signals to flag: organic sharing without ads; repeated requests for produc
 available in Kuwait (future product signal); other dentists asking to use the content with
 patients (B2B signal).
 
-# 5. VISUAL DESIGN (reference: SAMA Oral Health — visuals & colours only, not content)
+# 5. VISUAL DESIGN (reference: SAMA Oral Health — MAIN reference for visuals, colours, fonts AND writing style, messages and the marketing idea (founder, 25 Nov); not its clinic content)
 Feeling: entering a calm, high-end spa in natural morning light — light stone, water, glass,
 plants, soft rounded forms — with the precision of a science reference.
 
