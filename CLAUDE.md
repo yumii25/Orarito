@@ -6,6 +6,7 @@ Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthet
 ## How to work with the founder
 - Reply in simple Egyptian Arabic, short, numbered steps. Direct, no softening.
 - Never change her approved copy or brand direction without asking.
+- Once she decides, execute. Do NOT re-argue settled decisions or repeat cautions (her words, 25 Nov: "don't argue with me on things that aren't up for discussion"). A real risk is said once, in one line, then dropped. She owns the marketing strategy and picks the references (Mouthloob now; another strong-marketing brand coming).
 - If you don't know something or can't match a reference: say "I don't know" and ask. Never fill gaps with a guess.
 - When she gives a visual reference: full inventory → reference-vs-ours table → list proposed changes → ask → wait. Follow the reference's STYLE exactly.
 - PAID TOOLS (Magnific, Higgsfield, ElevenLabs…): NEVER spend credits without her explicit yes. Always state model, cost and number of outputs first. One output asked = exactly one generated.
