@@ -80,8 +80,8 @@ step and does it tonight. Buying any product is NOT the goal.
   minded, wants trustworthy information).
 - Markets: Kuwait (KWD) → Saudi Arabia (SAR) → rest of GCC → Egypt. Build for multi-country
   and multi-currency from day one, launch with Kuwait only.
-- Founder presence: the brand is not a personal brand (never described as "independent", founder 25 Nov). No founder photos; founder appears
-  as a written credential. Faces are not required for trust: credentials, methodology page,
+- Founder presence: the brand is not a personal brand (never described as "independent", founder 25 Nov). No founder photos at launch; founder appears
+  as a written credential (her words: she may appear sometimes later, not prominently at first). Faces are not required for trust: credentials, methodology page,
   hands + voice-over demos, review dates.
 
 ## Inspiration: the Mouthloob vision (US brand, used as the idea's origin)
@@ -136,6 +136,7 @@ borrowed lines on the Kuwait legal-review list (possible trademark/copyright on 
 Bottom navigation on mobile (5 icons, inline stroke SVG, labels in the active language):
 EN: Home · My routine · My shelf · Guide · Mouth & health
 AR: الرئيسية · روتيني · رفّي · الدليل · فمي وصحتي
+[25 Nov: «رفّي» rejected; 5th label = "My oral health" / «صحة فمي» (her choice); full nav set OPEN, see BRAND-SOURCE.md §7]
 
 ## 3.1 Home — the "reveal"
 Structure (see concept screen 1):
@@ -151,7 +152,7 @@ Structure (see concept screen 1):
    Dyson / interdental story and the hyaluronic-acid-in-oral-care story.
 3. "عندكِ سؤال؟" chips by concern: bleeding gums, sensitivity, bad breath, stains, dry mouth,
    braces/aligners → library articles.
-4. "رفّي" teaser: save your tools once; we tell you the compatible replacement and where to
+4. Shelf teaser («رفّي» rejected 25 Nov; name OPEN): save your tools once; we tell you the compatible replacement and where to
    find it in Kuwait.
 5. One dark section (deep olive) "فمي وصحتي": what research shows vs what is not settled,
    3 article links with evidence level.

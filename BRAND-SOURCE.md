@@ -264,7 +264,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 - Add only products with a **real use** (sensitive teeth, sensitive gums, stains, braces…) and **very high ratings**.
 - Record the rating source, score, number of reviews and date, or write [VERIFY].
 - Flavour-only variants are not added.
-- **Marvis:** Sensitive Gums Gentle Mint + Whitening Mint added. Fluoride ppm [VERIFY]. Sensitive Gums is for gums, not tooth sensitivity [VERIFY].
+- **Marvis:** Sensitive Gums Gentle Mint + Whitening Mint added. Fluoride ppm [VERIFY] (sources say 1000–1450). Sensitive Gums is for gums, not tooth sensitivity: no potassium nitrate listed, per dental reviews (dentalreviewed.com, myprivatedentist.com) — [VERIFY] on the tube; recorded in `src/content/guide.ts` ("Sensitive TEETH?" spec).
 - Kuwait research CSV (98 rows): `docs/kuwait-market-research-2026-11-25.csv`. Flagged prices to verify. Next pass: Boutiqaat, Sephora ME, Namshi, Noon.
 
 ## 9. Strategy
@@ -318,7 +318,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 3. "First" claim.
 4. Arabic register for "one of them" (clear modern vs closer to colloquial).
 5. Concept colour direction chosen.
-6. Hijabi photos placement + 2K versions + origin. Proposals on the table: (a) closeup = 21-day ritual page (agreed casting: late-30s hijabi, morning coffee); (b) lounge = About or Founding Members (first chat); (c) closeup = Home "Every age" card (first chat). My earlier "lounge = desktop home hero" is WITHDRAWN (conflicts with the casting).
+6. Hijabi photos placement + 2K versions + origin. Proposals on the table: (a) closeup = 21-day ritual page (agreed casting: late-30s hijabi, morning coffee); (b) lounge = About or Founding Members (first chat); (c) closeup = Home "Every age" card (first chat); (d) closeup = About page (my proposal, mock `docs/proposals/about-hijabi-spa.png`). My earlier "lounge = desktop home hero" is WITHDRAWN (conflicts with the casting).
 7. "Our vision" block; About line with oral skincare + longevity.
 8. Which Mouthloob lines to use.
 9. Rhythm rules (docs/voice-and-rhythm.md).
@@ -326,6 +326,13 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 11. SAMA videos (pending upload).
 12. Graphify: a tool recommended for the build agent once the codebase exists (MIMO log + part 10). Not set up yet; ask her if she wants it now.
 13. Stores/affiliates; shoot vs AI.
+14. Which missing photos (§15.3) to generate: count and credits.
+15. Start the free fine-line illustrations?
+16. Product-photo brief and media-kit email to brands?
+17. Time-of-day hero and marbled sage texture?
+18. Kuwait legal items (§10 and §15.4).
+19. Her dental-brand palette conflict (§6).
+20. The kasra in her promise line (§2).
 
 ## 13. How agents work with her
 - **Replies:**
@@ -338,7 +345,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 - **Paid tools:** NEVER spend credits without her explicit yes (model, cost, count first).
 - **Image prompts with people:** a photographer's brief in her XML order.
 - **References:** full inventory → reference-vs-ours table → proposals → her yes.
-- **Team agents** (`.claude/agents/`):
+- **Team agents** (repo ROOT `/.claude/agents/`, i.e. `Yummi-brand-/.claude/agents/`, not inside orarito-website/):
   - orarito-creative-editor (lead, EN+AR rhythm);
   - orarito-arabic-marketing-copywriter (transcreation, logic check);
   - orarito-arabic-copywriter (idea + words).
@@ -547,7 +554,7 @@ Every item below was found in a source file during a line-by-line audit of all p
   - research sheet https://claude.ai/artifact/35oMMnpZuX95xz9Uq4X15m.
 - **Domain:** orarito.com registered Feb 2026 by an unknown owner; never hard-code a domain.
 
-### 15.5 More OPEN questions (add to §12)
+### 15.5 More OPEN questions (now merged into §12 as items 14–20)
 14. Which missing photos (§15.3) to generate: count and credits.
 15. Start the free fine-line illustrations?
 16. Product-photo brief and media-kit email to brands?
