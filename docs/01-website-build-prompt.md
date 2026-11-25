@@ -414,6 +414,10 @@ Footer and key-page sign-up, bilingual, double opt-in. A separate "founding memb
 for early access to future services/kit (no checkout, no promises of dates or prices).
 
 ## Later (do NOT build now; keep the data model and architecture ready for them)
+- ORARITO STORE (founder's decision, 25 Nov 2026): later, every product on the site will be listed and
+  SOLD through Orarito itself (not only linked out). Keep products, stock and offers modelled so a
+  checkout can be added. Needs before launch: Kuwait commercial registration / e-commerce licence,
+  a clear "sold by Orarito" label wherever a sold product is compared or recommended, and legal review.
 - Lama's AI features (the MVP has the icon only), AI oral-care guide named "Lama · لمى" (confirmed; in classical Arabic "lama" describes the
   beautiful natural colour of the lips). Keep the name in one config value (GUIDE_NAME).
   Tone: close to people, calm luxury; same persona as the platform (a knowledgeable, refined,
@@ -423,7 +427,7 @@ for early access to future services/kit (no checkout, no promises of dates or pr
   aftercare companion. Regulatory check needed (AI that diagnoses may be a medical device).
 - Paid "Ask a dentist" (two-layer model: free AI first line, paid written answer from a real
   dentist; possible membership, as SAMA offers memberships). Needs telehealth/licensing check.
-- Smile Ritual Kit: curated sets by routine with lettered contents (a, b, c, d), inspired by
+- Smile Ritual Kit (now part of the Orarito Store direction above): curated sets by routine with lettered contents (a, b, c, d), inspired by
   KÖPPEN's sets; waitlist first, sale only after commercial registration.
 - B2B: clinics (an Arabic home-care routine dentists give patients after cleaning, braces,
   implants), longevity clinics (oral module partnerships), brands/retailers ("Partner with us"
