@@ -35,18 +35,27 @@ const motion = { label: v("Head motion", "حركة الرأس") };
 const sensor = { label: v("Pressure sensor", "حسّاس الضغط") };
 
 export const products: Product[] = [
-  // Marvis toothpaste (founder: a key brand, 25 Nov). Facts only from the Kuwait research listings; fluoride ppm not yet verified.
+  // Marvis (founder, 25 Nov: a key brand; add only variants with a real use, not flavour-only ones).
+  // Sources: Kuwait research CSV + web listings checked 2026-11-25 (Pinoy Hyper, Moon Kuwait, Spinneys, Superdrug).
+  // Fluoride ppm: listings and reviews conflict (1000–1450 ppm) → [VERIFY] on the tube. Ratings not yet recorded.
+  { id: "marvis-sensitive-gums", category: "toothpaste", brand: "Marvis", name: "Sensitive Gums Gentle Mint 75 ml",
+    specs: [
+      { label: v("Purpose", "الغرض"), value: v("Sensitive gums (per brand listings)", "اللثة الحساسة (حسب قوائم العلامة)") },
+      { label: v("Key ingredients", "المكوّنات الأساسية"), value: v("Fluoride + hyaluronic acid (per listings) [VERIFY on the tube]", "فلورايد + حمض الهيالورونيك (حسب القوائم) [للتحقق من العبوة]") },
+      { label: v("Fluoride (ppm)", "الفلورايد (جزء في المليون)"), value: VERIFY },
+      { label: v("Sensitive TEETH?", "للأسنان الحساسة؟"), value: v("No desensitising agent such as potassium nitrate is listed: it is for gums, not tooth sensitivity [VERIFY]", "لا يُذكر فيه مكوّن مضاد لحساسية الأسنان مثل نترات البوتاسيوم: هو للثة، لا لحساسية الأسنان [للتحقق]") },
+    ],
+    offers: [
+      { store: "Pinoy Hyper", priceKWD: 2.49, url: "https://pinoyhyper.com/products/marvis-toothpaste-sensitive-gums-gentle-mint-75ml", verifiedAt: d, stock: "Listed (search result)" },
+      { store: "Moon Kuwait", priceKWD: null, url: "https://moonkuwait.com/en/products/marvis-toothpaste-sensitive-gums-gentle-mint-75ml", verifiedAt: d, stock: "Listed (search result)" },
+    ], commission: false, sample: true },
   { id: "marvis-whitening-mint", category: "toothpaste", brand: "Marvis", name: "Whitening Mint 85 ml",
-    specs: [{ label: v("Active ingredient", "المكوّن الفعّال"), value: VERIFY }, { label: v("Fluoride (ppm)", "الفلورايد (جزء في المليون)"), value: VERIFY }],
+    specs: [
+      { label: v("Purpose", "الغرض"), value: v("Surface stains (per brand listings)", "البقع السطحية (حسب قوائم العلامة)") },
+      { label: v("Key ingredients", "المكوّنات الأساسية"), value: v("Silica abrasives + fluoride + xylitol (per listings) [VERIFY]", "مواد تلميع سيليكا + فلورايد + زيليتول (حسب القوائم) [للتحقق]") },
+      { label: v("Fluoride (ppm)", "الفلورايد (جزء في المليون)"), value: VERIFY },
+    ],
     offers: [{ store: "Pinoy Hyper", priceKWD: 2.49, url: "https://pinoyhyper.com/products/marvis-toothpaste-brightening-mint-85ml", verifiedAt: d, stock: "Listed" }],
-    commission: false, sample: true },
-  { id: "marvis-ginger-mint", category: "toothpaste", brand: "Marvis", name: "Ginger Mint 75 ml",
-    specs: [{ label: v("Active ingredient", "المكوّن الفعّال"), value: VERIFY }, { label: v("Fluoride (ppm)", "الفلورايد (جزء في المليون)"), value: VERIFY }],
-    offers: [{ store: "Ounass Kuwait", priceKWD: 4, url: "https://kuwait.ounass.com/shop-marvis-ginger-mint-toothpaste-75ml-for-unisex-214394838_242.html", verifiedAt: d, stock: "Listed" }],
-    commission: false, sample: true },
-  { id: "marvis-osmanthus", category: "toothpaste", brand: "Marvis", name: "Garden Collection Dreamy Osmanthus 75 ml",
-    specs: [{ label: v("Active ingredient", "المكوّن الفعّال"), value: v("Fluoride + xylitol (per listing)", "فلورايد + زيليتول (حسب القائمة)") }, { label: v("Fluoride (ppm)", "الفلورايد (جزء في المليون)"), value: VERIFY }],
-    offers: [{ store: "Moon Kuwait", priceKWD: null, url: "https://moonkuwait.com/en/products/marvis-toothpaste-garden-collection-dreamy-osmanthus-75ml", verifiedAt: d, stock: "Listed" }],
     commission: false, sample: true },
   { id: "oralb-io2", category: "electric-brushes", brand: "Oral-B", name: "iO2", heads: "oralb-io",
     specs: [{ ...motion, value: v("Oscillating-rotating (round head)", "دائرية متذبذبة (رأس دائري)") }, { ...sensor, value: VERIFY }, { label: v("Modes", "الأوضاع"), value: v("3 (per listing)", "٣ (حسب القائمة)") }],
