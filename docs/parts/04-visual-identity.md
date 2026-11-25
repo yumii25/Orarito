@@ -17,11 +17,13 @@ English headings: Cormorant Garamond · English body: Source Sans 3 (SAMA's font
 - By type: spaces = SAMA · hands & routine = SURI · tools/products = KÖPPEN · ingredients = Susanne Kaufmann macro textures · science = Seed (scene → one labelled illustration).
 - One shared light across all images (soft natural morning light).
 - Never: dental chairs, instruments, retractors, X-rays, disease photos (bleeding, plaque, decay), medical before/after, stock over-white smiles, tongue-out, anything suggestive. Problems are shown as fine-line illustrations in brand colours.
+  > **[OVERRIDDEN by the founder, 25 Nov 2026]** A dental clinic IS shown (SAMA-style, re-engineered) wherever the copy talks about a check-up, an exam or seeing the dentist; oral-care tools and dental instruments ARE shown; teeth, gums and disease photos ARE shown where the content explains them. Still never: over-whitened stock smiles, anything suggestive, AI images shown as real results.
 - Standardised review photography: same background, light and scale per category.
 
 ## Image sources
 Own shoot (one professional shoot recommended); AI (Magnific) for mood with a shared style base and negative list, every AI image with teeth checked by the dentist, never shown as results; free-licence stock (Unsplash/Pexels) with source recorded; product images only own or with brand permission; never copied from Google. Every image has image_source: Temporary/Owned/Licensed.
 Magnific style base: "editorial beauty photography, soft diffused morning light, cream, linen and sage tones, minimal composition, generous negative space, real skin texture, shallow depth of field, calm and refined mood". Negative: dental clinic, instruments, retractors, x-ray, braces close-up, over-whitened teeth, bleeding, plaque, decay, extra/merged teeth, deformed gums, suggestive, text, logos, watermarks.
+  > **[OVERRIDDEN by the founder, 25 Nov 2026]** A dental clinic IS shown (SAMA-style, re-engineered) wherever the copy talks about a check-up, an exam or seeing the dentist; oral-care tools and dental instruments ARE shown; teeth, gums and disease photos ARE shown where the content explains them. Still never: over-whitened stock smiles, anything suggestive, AI images shown as real results.
 
 ## Mood, clues and reveal
 - Reveal on the hero: reads like a skincare/spa site ("Your skincare has five steps…") then reveals the subject ("…and your mouth?").

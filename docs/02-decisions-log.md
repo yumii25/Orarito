@@ -39,6 +39,7 @@ If anything here conflicts with older chat messages, THIS FILE wins.
 - SAMA colours: cream #FEFCF4, linen #F1EFE4, khaki-sage #D2CEAB, sage #8B9974 (shapes only), deep olive #5F6B4B, ink #2A231B, muted #6B6058.
 - SAMA fonts: Cormorant Garamond (EN headings), Source Sans 3 (EN body); Arabic: Markazi Text (headings), IBM Plex Sans Arabic (body).
 - Imagery: "Mouth, but beautiful". Smiles are core. Women from the region, mostly without hijab with some hijabi women, all ages up to elderly women (confident, elegant). Natural teeth. No clinical or disease photos; problems shown as fine-line illustrations.
+  > **[OVERRIDDEN by the founder, 25 Nov 2026]** A dental clinic IS shown (SAMA-style, re-engineered) wherever the copy talks about a check-up, an exam or seeing the dentist; oral-care tools and dental instruments ARE shown; teeth, gums and disease photos ARE shown where the content explains them. Still never: over-whitened stock smiles, anything suggestive, AI images shown as real results.
 - Image sources: own shoot, AI (Magnific, dentist-checked), free-licence stock (Unsplash/Pexels), brand images only with permission. Never copied from Google.
 
 ## Product (MVP)
