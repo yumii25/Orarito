@@ -33,15 +33,15 @@ Built only from the founder's brief (`docs/01-website-build-prompt.md`), `FULL-H
 ## 3. Brand formula and personality
 - **Formula:** DESIRABLE (a beautiful ritual) + EASY (small, clear steps) + VISIBLE (she sees her own progress).
 - **Values:** scientific honesty · simplicity · beauty from health.
-- **Personality:** a knowledgeable, luxurious dentist, calm, confident, refined and warm (SAMA-like). Not a "friend".
+- **Personality:** a knowledgeable, luxurious dentist, calm, confident, refined and warm, AND close to the audience, one of them (her update, 25 Nov; replaces "not a friend").
 - **Audience:** women about 22–40 who already invest in skincare; core 28–40.
 - **Founder presence:** the brand is the face. She appears as a written credential, never a portrait.
 - **How she is described:** "a dentist" plus her vision. Never "a dentist in Kuwait", never "independent".
 
 ## 4. Verbal identity
 - **Languages:**
-  - English is primary: elegant, clear, expert, never cold.
-  - Arabic is equal in care: original marketing Arabic (transcreation, never translation), clear modern Arabic for the GCC, feminine address, and every line logical and connected.
+  - English and Arabic have the SAME importance (her decision, 25 Nov): each written natively, with equal care.
+  - Arabic: original marketing Arabic (transcreation, never translation), clear modern Arabic for the GCC, feminine address, and every line logical and connected.
   - The name is always "Orarito" in Latin letters.
 - **Skincare vocabulary applied to the mouth:** routine, ritual, step, layer, ingredient, balance; «دلّلي، طقس، انتعاش، راحة».
 - **Sensation before medicine:** "dry, heavy, not fresh" comes before "gingivitis".

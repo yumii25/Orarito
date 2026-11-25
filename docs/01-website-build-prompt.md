@@ -16,7 +16,7 @@ are image placeholders: the caption describes the intended photo.
 # 1. WHAT WE ARE BUILDING (AND WHY)
 
 Orarito is an independent, dentist-led oral-care platform. Launch market: Kuwait, then
-Saudi Arabia and the GCC. English is the main language (default homepage); a full Arabic version
+Saudi Arabia and the GCC. English and Arabic have the same importance (founder, 25 Nov 2026); English is the default homepage for now; a full Arabic version
 is available, and the English homepage carries an Arabic touch (see §3.1). Audience: women aged roughly 22–40 who
 already understand and invest in skincare.
 
@@ -68,7 +68,7 @@ step and does it tonight. Buying any product is NOT the goal.
   calm, confident, refined and warm, and close to the audience, ONE OF THEM (founder, 25 Nov 2026): speaks like a woman who shares her routine, her coffee and her questions, and happens to know the mouth as a dentist; warm and familiar, never preachy, still accurate. Her story: she saw a real gap — people and
   her own patients keep asking the same questions and can't find clear, trustworthy answers —
   so she built this place to give them the information they always ask for.
-- Voice (confirmed): English is primary — elegant, clear, expert but never cold. Arabic is
+- Voice (confirmed; updated 25 Nov: English and Arabic have the SAME importance, each written natively) — English: elegant, clear, expert but never cold. Arabic is
   simple and clear (simplified Modern Standard Arabic) on the website (clear across GCC and Egypt);
   natural, warm colloquial Arabic only in videos/voice-overs. Elegant, natural English.
   Use: routine, ritual, balance, healthy gums, step, "the evidence says".
