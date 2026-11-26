@@ -49,7 +49,7 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder 
 14. (26 Nov, via MIMO; confirmed again by her in the cloud session: Doctor Saliva's links of mouth bacteria to Alzheimer's and cancer «مهمين جدا، ندخلهم معانا»; press quotes as proof = fine, LATER) Fear/concern-based messages are ALLOWED (replaces the old "never fear-mongering" rule). Every medical link still carries a source and association language ("linked to").
    Consolidated record: `docs/REFERENCES-SYNTHESIS.md` (first in docs/INDEX.md).
 15. **HER OWN VOICE RULES (26 Nov):** `docs/voice-founder-rules-26nov.md` (dictated by her, combining SAMA + Doctor Saliva) WINS over every earlier voice draft (incl. docs/voice-and-rhythm.md and §4 below). Key: give every ordinary thing a signature name and present it as a NEW service (like SAMA's "Gateway to Health Visit"), so she feels she is learning it for the first time; open with curiosity, a question or a correction; two-sentence headlines; every piece ends with what she does now; "you" more than "us"; no exclamation marks; calm emojis only.
-16. **"FIRST" / "ONLY" CLAIMS ALLOWED (her decision, 26 Nov, cloud session)** [HER WORDS] «ده اللي أنا عايزاه أصلًا، إن أنا أكون متميزة… أول واحدة في الشرق الأوسط تتكلم عن الموضوع ده… نصيغها بطريقة لذيذة ما يبقاش عليها ضغط… بس لازم ندّي الإحساس ده». Basis: our research found no Arabic oral-routine app/platform (BRAND-SOURCE §9, parts/07). Phrase it smartly and defensibly (e.g. tied to "Arabic", "oral skincare", "in the Arab world", with the research date), never a bare "the best". Stays on the lawyer list.
+16. **"FIRST" / "ONLY" / "BEST" CLAIMS ALLOWED (best added later the same day, her words «أفضل معانا… إحنا الأفضل، الأول، الأقرب ليكِ، الguide ليكِ»; the goal: every line PULLS her into the platform) (her decision, 26 Nov, cloud session)** [HER WORDS] «ده اللي أنا عايزاه أصلًا، إن أنا أكون متميزة… أول واحدة في الشرق الأوسط تتكلم عن الموضوع ده… نصيغها بطريقة لذيذة ما يبقاش عليها ضغط… بس لازم ندّي الإحساس ده». Basis: our research found no Arabic oral-routine app/platform (BRAND-SOURCE §9, parts/07). Phrase it smartly and defensibly (e.g. tied to "Arabic", "oral skincare", "in the Arab world", with the research date), never a bare "the best". Stays on the lawyer list.
 
 ## 0b. New research added 26 Nov (from her desktop sessions; read before copy, design or motion work)
 - `docs/research/sama/SAMA-full-analysis.md` — full SAMA analysis (6 phone recordings + live desktop site: Home, About, Membership, Invisalign, Veneers, Blog, Contact). This CLOSES the "SAMA video analysis pending" item.
@@ -169,7 +169,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 - **Health facts:** association language ("linked to"); separate established from not yet settled.
 - **Use:** ritual, routine, step, layer, ingredient, balance, healthy gums, "the evidence says", finally; دلال/دلّلي، انتعاش، راحة، طقس.
 - **Never:**
-  - miracle, cure, permanent fix, guaranteed, best ("first"/"only" now ALLOWED, §0 item 16);
+  - miracle, cure, permanent fix, guaranteed ("first"/"only"/"best" now ALLOWED, §0 item 16);
   - innuendo, exclamation marks (fear/concern messages are now ALLOWED, see §0 item 14);
   - "adds years to your life" (debunking it is welcome).
   - "First" / "only": DECIDED 26 Nov, allowed, phrased smartly (§0 item 16).

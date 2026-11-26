@@ -11,6 +11,8 @@ Source of truth if anything here disagrees: `BRAND-SOURCE.md`.
 ---
 
 ## PART A — VOICE (v2, rewritten 26 Nov from HER rules: `docs/voice-founder-rules-26nov.md`, which wins)
+**Marketing goal (her words, 26 Nov):** «إحنا الأفضل، الأول، الأقرب ليكِ، الguide ليكِ… كلامنا وطريقتنا نشدّها لجوّه المنصة». Every line gives her something useful AND pulls her further in.
+
 **Core idea (her words):** the reader must feel «دي حاجة أول مرة أعرفها»: something new, made for her. We are not selling; we are creating something that did not exist. «نخلي من الحبة قبة»: elevate ordinary care into something special, always truthful.
 **What "calm" means (her correction, 26 Nov):** calm = a luxurious SEQUENCE, like SAMA (one idea leads to the next, refined), NOT passive or soft. On top of it we need ACTION and real marketing energy from Doctor Saliva and Mouth Loob. Tone also changes by context: everyday care and beauty = refined; important health messages (warning signs, when to see a dentist, concern links) = firm, clear, serious. No line is labelled "wrong" in this guide.
 Examples below are illustrations of the RULE in English only; final EN and AR wording is written in stage 05 by `orarito-arabic-marketing-copywriter` + `orarito-creative-editor`.
@@ -36,7 +38,18 @@ Examples below are illustrations of the RULE in English only; final EN and AR wo
 | 12 | Short, repeated commands for actions | "Bring your floss. Check the gum line. Start tonight." |
 | 13 | Smart names for things (same as rule 4) | "Your Ritual Shelf" |
 | 14 | Talk about HER ("you") more than about us; every message feels written for her | "Your gums, your routine, your 21 days." |
-| 15 | Claim the FIRST, smartly (her decision 26 Nov): every platform we studied says "the first / the only"; Orarito does too, in a light, defensible way tied to what our research found (no Arabic oral-routine platform), never a bare "the best" | "The first Arabic ritual for your mouth." · "Oral skincare, finally in Arabic." (wording final in stage 05; on the lawyer list) |
+| 15 | Claim the FIRST / ONLY / BEST, smartly (her decision 26 Nov): every platform we studied says "the first / the only"; Orarito does too, in a light, defensible way tied to what our research found (no Arabic oral-routine platform), never a bare "the best" | "The first Arabic ritual for your mouth." · "Oral skincare, finally in Arabic." (wording final in stage 05; on the lawyer list) |
+### From Mouth Loob (added 26 Nov at her request: "you took nothing from Mouth Loob")
+| # | Rule | Example |
+|---|---|---|
+| 16 | Create a new CATEGORY: oral skincare, as a ritual guided by a dentist | "Oral skincare. Guided by a dentist." |
+| 17 | Name an enemy, and the enemy is a HABIT, never a brand | "Scrub, rinse, done. That's the habit we're ending." |
+| 18 | Borrow trust from skincare: enter through an ingredient or idea she already trusts on her face | "You trust hyaluronic acid on your skin. Here's what it does in your mouth." |
+| 19 | Sensation before information | "How does your mouth feel right now?" |
+| 20 | Moments from her day instead of instructions | after coffee · before a meeting · on weight-loss injections · with braces |
+| 21 | The scroll engine: every section opens a question, the next one closes it, and pulls her one step deeper into the platform | Home: feeling → why → tonight's step → the quiz |
+| 22 | The outcome as a feeling in the hero, with ONE action repeated through the page | the action: "Start tonight's step" (wording stage 05) |
+| 23 | (SAMA, her words earlier) The fact first, then why it matters to you | "Your brush misses the space between your teeth. That's where gum trouble usually starts." |
 
 ### Who writes
 A senior marketing copywriter: smart word choice, sounds like it invents rather than sells, EN and AR written natively. Agents `orarito-arabic-marketing-copywriter` and `orarito-creative-editor` follow her rules file.
