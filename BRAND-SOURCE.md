@@ -16,6 +16,17 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder 
 - To change anything: change it HERE first (with the date and her words), then in the detail files.
 - Marks used: **[HER WORDS]** = quoted from the founder · **OPEN** = waiting for her decision · **[VERIFY]** = fact not yet confirmed.
 
+
+## 0. Refinements of 26 Nov (her answers in the MIMO session, relayed by that session; recorded here, confirm with her if anything looks off)
+1. "Independent" removed everywhere (confirmed). Plain "a dentist" has no impact: the description should work like SAMA's press line idea (a dentist who cares about your long life), written in Orarito's OWN words, never copied. Final line: OPEN (she is choosing from options).
+2. Voice = one blend that sounds like HER: close to the audience + SAMA's voice + Mouthloob's "oral skin care" tone and direction.
+3. English and Arabic: equal importance (confirmed). A professional Arabic MARKETING copywriter who uses words as a strong marketing tool is VERY important: `orarito-arabic-marketing-copywriter` owns all Arabic copy.
+4. Mouthloob lines may be used ONLY inside Orarito's overall context, adapted, never pasted as-is.
+5. Clinic, tools and disease imagery allowed ONLY within the site's theme and style (SAMA reference).
+6. Hero "five steps" reveal: MIMO reports she did not understand that question there. In THIS session (25 Nov) she rejected the line in her own words: "I don't agree with the intro sentence it's not delevering the idea of oral skin care". Status kept: rejected wording, hero OPEN.
+7. No price comparison: confirmed.
+8. Menopause stays Later: confirmed.
+
 ---
 
 ## 1. What Orarito is
