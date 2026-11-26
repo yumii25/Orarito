@@ -12,29 +12,30 @@ Source of truth if anything here disagrees: `BRAND-SOURCE.md`.
 
 ## PART A — VOICE (v2, rewritten 26 Nov from HER rules: `docs/voice-founder-rules-26nov.md`, which wins)
 **Core idea (her words):** the reader must feel «دي حاجة أول مرة أعرفها»: something new, made for her. We are not selling; we are creating something that did not exist. «نخلي من الحبة قبة»: elevate ordinary care into something special, always truthful.
+**Tone by context (her rule, 26 Nov):** not everything is calm. Everyday care, beauty, routine = calm. Important health messages (warning signs, when to see a dentist, concern links like Alzheimer's or diabetes) = firm, clear, serious. We do not label lines as "wrong" in this guide; each rule shows how it sounds in context.
 Examples below are illustrations of the RULE in English only; final EN and AR wording is written in stage 05 by `orarito-arabic-marketing-copywriter` + `orarito-creative-editor`.
 
 ### From SAMA
-| # | Rule | Right | Wrong |
-|---|---|---|---|
-| 1 | Short, simple sentences; a doctor who explains, never sells | "Bleeding when you brush isn't a reason to stop. It's a reason to reach the gum line, gently." | "Upgrade to the gum-care brush everyone is switching to today." |
-| 2 | Open with a QUESTION or a CORRECTION of a common mistake | "Rinsing after you brush? You may be washing the fluoride away." | "Welcome to our toothpaste guide." |
-| 3 | Calm contrast: the usual vs ours | "A usual routine: brush, rinse, done. · The Orarito Ritual: the right step, in the right order." | "Other apps get it wrong. We don't." |
-| 4 | MOST IMPORTANT: an ordinary thing gets a signature name and is presented as a NEW SERVICE | "The Space Between" · "Your Smile Profile" · "The 21-Day Smile Ritual" · "The Oral Index" · "The Edit" · "Lama" | "Flossing section" · "Quiz" · "Articles" |
-| 5 | Soft close, no pressure | "Tonight's step is waiting, whenever you're ready." | "Start now. Don't miss out." |
-| 6 | Magazine feeling in OUR words; tie to longevity and trends, but EXPLAIN trends, never follow them | "Hyaluronic acid moved from your serum to your mouth. What it can do, and what it can't." | "The viral HA mouthwash everyone is buying." |
-| 7 | No "!" at all; few calm emoji (social only) | "Your evening step is ready." | "Your new favourite ritual!!! 🔥🔥" |
+| # | Rule | Example |
+|---|---|---|
+| 1 | Short, simple sentences; a doctor who explains, never sells | "Bleeding when you brush isn't a reason to stop. It's a reason to reach the gum line, gently." |
+| 2 | Open with a QUESTION or a CORRECTION of a common mistake | "Rinsing after you brush? You may be washing the fluoride away." |
+| 3 | Calm contrast: the usual vs ours | "A usual routine: brush, rinse, done. · The Orarito Ritual: the right step, in the right order." |
+| 4 | MOST IMPORTANT: an ordinary thing gets a signature name and is presented as a NEW SERVICE | "The Space Between" · "Your Smile Profile" · "The 21-Day Smile Ritual" · "The Oral Index" · "The Edit" · "Lama" |
+| 5 | The close fits the context (her correction 26 Nov): calm for everyday care and beauty, FIRM for important health matters. Firm = clear and serious, never selling pressure | calm: "Tonight's step is waiting, whenever you're ready." · firm: "Bleeding that doesn't stop after two weeks of gentle care needs a dentist. Book the visit." |
+| 6 | Magazine feeling in OUR words; tie to longevity and trends, but EXPLAIN trends, never follow them | "Hyaluronic acid moved from your serum to your mouth. What it can do, and what it can't." |
+| 7 | No "!" at all; few calm emoji (social only) | "Your evening step is ready." |
 
 ### From Doctor Saliva (on top of SAMA)
-| # | Rule | Right | Wrong |
-|---|---|---|---|
-| 8 | Close and direct; humour very light | "Honestly? Most of us skip this step. Here is the two-minute version." | "LOL your gums are crying 😂" |
-| 9 | CURIOSITY in every headline and opening | "The one space your toothbrush never reaches." | "Tips for flossing." |
-| 10 | Headline = two short sentences that work together + SAMA's one italic key word | "Your brush cleans most of it. The *rest* is tonight's step." | one long headline that explains everything |
-| 11 | Every piece ends with the EXECUTION: what she does now | "Tonight: clean the space between the two teeth you always skip." | an article that ends on "talk to your dentist" only |
-| 12 | Short, repeated commands for actions | "Bring your floss. Check the gum line. Start tonight." | "It may be beneficial to consider adding floss to your routine." |
-| 13 | Smart names for things (same as rule 4) | "Your Ritual Shelf" | "My products list" |
-| 14 | Talk about HER ("you") more than about us; every message feels written for her | "Your gums, your routine, your 21 days." | "Orarito is proud to present an innovative platform." |
+| # | Rule | Example |
+|---|---|---|
+| 8 | Close and direct; humour very light | "Honestly? Most of us skip this step. Here is the two-minute version." |
+| 9 | CURIOSITY in every headline and opening | "The one space your toothbrush never reaches." |
+| 10 | Headline = two short sentences that work together + SAMA's one italic key word | "Your brush cleans most of it. The *rest* is tonight's step." |
+| 11 | Every piece ends with the EXECUTION: what she does now | "Tonight: clean the space between the two teeth you always skip." |
+| 12 | Short, repeated commands for actions | "Bring your floss. Check the gum line. Start tonight." |
+| 13 | Smart names for things (same as rule 4) | "Your Ritual Shelf" |
+| 14 | Talk about HER ("you") more than about us; every message feels written for her | "Your gums, your routine, your 21 days." |
 
 ### Who writes
 A senior marketing copywriter: smart word choice, sounds like it invents rather than sells, EN and AR written natively. Agents `orarito-arabic-marketing-copywriter` and `orarito-creative-editor` follow her rules file.
