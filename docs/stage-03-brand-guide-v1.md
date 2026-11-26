@@ -31,7 +31,7 @@ Examples below are illustrations of the RULE in English only; final EN and AR wo
 | 8 | Close and direct; humour very light | "Honestly? Most of us skip this step. Here is the two-minute version." | "LOL your gums are crying 😂" |
 | 9 | CURIOSITY in every headline and opening | "The one space your toothbrush never reaches." | "Tips for flossing." |
 | 10 | Headline = two short sentences that work together + SAMA's one italic key word | "Your brush cleans most of it. The *rest* is tonight's step." | one long headline that explains everything |
-| 11 | Every piece ends with the EXECUTION: what she does now | "Tonight: floss before you brush, not after." | an article that ends on "talk to your dentist" only |
+| 11 | Every piece ends with the EXECUTION: what she does now | "Tonight: clean the space between the two teeth you always skip." | an article that ends on "talk to your dentist" only |
 | 12 | Short, repeated commands for actions | "Bring your floss. Check the gum line. Start tonight." | "It may be beneficial to consider adding floss to your routine." |
 | 13 | Smart names for things (same as rule 4) | "Your Ritual Shelf" | "My products list" |
 | 14 | Talk about HER ("you") more than about us; every message feels written for her | "Your gums, your routine, your 21 days." | "Orarito is proud to present an innovative platform." |
