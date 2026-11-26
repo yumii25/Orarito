@@ -26,3 +26,10 @@ Her words: «يقدروا يسألوا اسئلة طبية كانوا عايزي
 - **Name options** (from orarito-arabic-marketing-copywriter; final in stage 05): A «أسئلة المرآة» / The Mirror Questions (recommended) · B «بصوت خافت» / Quietly Asked · C «سؤالكِ المؤجّل» / The Question You Kept.
 - **Copy for A (draft):** «كلنا نسأل المرآة ما لا نسأله لطبيب الأسنان.» / «هنا تسألينه بلا اسم، وتجيبكِ طبيبة أسنان.» · button «اسألي بلا اسم» · privacy «بلا اسم وبلا تسجيل دخول. يصلنا سؤالكِ وحده.»
 - **Notes:** the privacy line is true only if the form stores no IP or email (build must match); answers are medical, so she writes or approves each one; for the demo: 6–8 questions with her answers, the form can be a working mock.
+
+## 15. Her idea (26 Nov): an illustration of METALLIC TASTE and an unpleasant feeling in the mouth — PARKED for stage 06/07
+Her words: "The idea of metallic taste and unpleasant feeling in our mouth illustration idea".
+- Fits voice rule 19 (sensation before information, Mouth Loob) and the 10-second check-in.
+- Proposal (free, fine-line SVG in the SAMA palette, no gross imagery): a "sensation map": a calm fine-line face profile with small numbered marks on the mouth (KÖPPEN style): 1 metallic taste · 2 dry · 3 heavy · 4 sensitive · 5 fresh. Each mark opens what it may mean + tonight's step. Adds "metallic taste" to the check-in choices.
+- Alternative: a single elegant still: a silver spoon resting on a fine-line tongue (metal taste, instantly understood).
+- The causes text is medical: she writes or approves it (no cause is stated here).
