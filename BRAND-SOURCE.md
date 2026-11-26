@@ -44,6 +44,8 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder 
 - `docs/research/sama/SAMA-instagram-analysis.md` — @sama.oralhealth (profile + 12 reels).
 - `docs/research/sama/SAMA-dr-jas-positioning-voice.md` — Dr. Jas's positioning and voice (basis for the 26 Nov "SAMA is distant, be one of them" decision).
 - `docs/research/desktop-comparison/orarito-research-report-ar.md` — Orarito research report + PROPOSED site structure (status: for review before any development), with `coverage-log-ar.md` and `mouthloob-vs-yesstyle-comparison-ar.md` (YesStyle routine guide as a second reference).
+- Added 26 Nov by MIMO (commit 6fb57d4): `docs/references/mouthloob-ar/` (Arabic Mouth Loob analysis: navigation + "Oral Care as a Daily Ritual"); `docs/research/odontyn/` (founder-story analysis: TAKE the order origin-in-the-chair → pattern seen → journey → her own words → credentials lightly; ADD emotion; LEAVE corporate wording); `docs/research/doctorsaliva/` (first look; deep scan running); `docs/research/_tools/`; `docs/proposals/mimo-parked-proposals-26nov.md` (hero/About drafts parked for stage 05); `docs/logs/` (MIMO decisions log as history, cost-log, image-log, changelog); `docs/qa/pre-publish-checklist.md`. `docs/02-decisions-log.md` is now marked SUPERSEDED by this file.
+- **Competitor added: Odontyn (Kuwait)** — Kuwait office (Salmiya), Arabic site, "OFFICIAL ORAL CARE PARTNERS — The brands your dentist actually recommends" with paid category exclusivity (GUM, Curaprox, Ultramed). Overlaps with our product guide in Kuwait; ours stays routine-led and disclosed.
 These are research, not decisions: anything they recommend is a proposal until she approves it here.
 
 ---
@@ -312,7 +314,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
   - unprompted return in weeks 2–4 ≥30% (<15% = rethink);
   - shelf saves ≥40%;
   - shares that bring a user ≥20%.
-- **Competitors and gaps:** Arta Medical, Dr. Arwa, ROZE, Naqi app, Dr. Fajer, longevity clinics (`docs/parts/07-market-research.md`). No Arabic oral-routine app exists; Arabic oral-longevity content is led by non-dentists.
+- **Competitors and gaps:** Odontyn (Kuwait, paid "official partners" per category), Arta Medical, Dr. Arwa, ROZE, Naqi app, Dr. Fajer, longevity clinics (`docs/parts/07-market-research.md`). No Arabic oral-routine app exists; Arabic oral-longevity content is led by non-dentists.
 
 ## 10. Legal (Kuwait lawyer before launch)
 - Brand names OK; no logos implying partnership.
