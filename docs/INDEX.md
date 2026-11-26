@@ -6,6 +6,7 @@ Updated 26 Nov 2026. Read in this order, then open the rest only when the task n
 |---|---|
 | `../CLAUDE.md` | How to work with the founder, the STAGE-ORDER RULE, the current stage, the build status |
 | `../BRAND-SOURCE.md` | The single source of truth for all decisions. It wins over every other file |
+| `REFERENCES-SYNTHESIS.md` | READ BEFORE PROPOSING ANYTHING: what we take from each study + the REJECTED list (never propose again) |
 | `method/organizer-prompt.md` | The founder's organiser prompt + STANDING REMINDERS (after stage 03 is approved: Playbook + Template) |
 | `method/method-instructions-dentral-guide.md` | The working method (cycle per stage, numbered stages, versions kept, observed/inferred/proposed labels, cost log, QA) |
 
