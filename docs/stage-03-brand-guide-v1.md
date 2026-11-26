@@ -21,7 +21,7 @@ Source of truth if anything here disagrees: `BRAND-SOURCE.md`.
 ### A2. Voice (fixed) vs tone (changes by moment)  [I, Mailchimp idea from her method file]
 | Moment | Tone | Example already in the files |
 |---|---|---|
-| Home, About (desire) | calm, warm, "finally" | "Your skincare has a ritual. Now, so does your smile." |
+| Home, About (desire) | calm, warm, "finally" | "A beautiful smile is a cared-for one." (the "your skincare has… / your mouth?" family is REJECTED, see REFERENCES-SYNTHESIS) |
 | Show me how, 21-day (doing) | short, clear, encouraging | "Start tonight's step" · «ابدئي خطوة الليلة» (proposed CTA) |
 | The Oral Index (medical) | measured, evidence first | "What research shows, and what isn't settled yet" |
 | The Edit, Shelf (choosing) | neutral, factual, the decision is hers | no "worth it / not worth it" |

@@ -1,90 +1,70 @@
-# Orarito · Stage 04 · Site structure v1 (from the research already done) — WAITS HER YES
-26 Nov 2026. No new research: built from
-- `research/desktop-comparison/orarito-research-report-ar.md` (§C sitemap, §D home, §E the 7 page templates; Vogue, YesStyle, Allure, Paula's Choice, Cleveland Clinic, SAMA),
-- `research/doctorsaliva/doctorsaliva-report-ar.md` (top 10 ideas),
-- `references/mouthloob-ar/` (navigation),
-- and what is already built in the code.
-Labels: [O] observed / decided · [R] from the research · [P] proposed. Nav LABELS are OPEN (she rejected the editor's set); below are the SECTIONS only.
+# Orarito · Stage 04 · Site structure v1 — every part with its SOURCE and WHY — WAITS HER YES
+26 Nov 2026. No new research. Every row names the reference it was inspired by, the file where that study is, and why it fits Orarito.
+Checked against `REFERENCES-SYNTHESIS.md` (rejected list) and `BRAND-SOURCE.md`. Nav LABELS are OPEN (she rejected the editor's set); below are sections only.
+Files: DC = `research/desktop-comparison/orarito-research-report-ar.md` · DS = `research/doctorsaliva/doctorsaliva-report-ar.md` · ML = `references/mouthloob-ar/` + `strategy/mouthloob-strategic-analysis-25nov.md` · SAMA = `research/sama/` · BS = `BRAND-SOURCE.md`.
+Legend: ✅ built · 🆕 new.
 
-## 1. Main sections (bottom bar on mobile, 5)  [R §C]
-| # | Section | Why she enters it [R] | Built? |
+## 1. The 5 main sections (bottom bar on mobile)
+| Section | Inspired by | File | Why for Orarito |
 |---|---|---|---|
-| 1 | Home | tonight's step + "what's bothering you?" | yes |
-| 2 | Routine | the quiz, its result, the steps | yes |
-| 3 | Shelf | what she owns and what to replace | yes |
-| 4 | Guide (The Edit) | products, ingredients, comparisons | yes |
-| 5 | Oral health (The Oral Index) | symptoms, conditions, the body | yes (articles only) |
-Top of the screen [R]: **Search** (new) · language EN / AR.
+| Bottom bar of 5, nothing else fixed on top | DC §C–D (SAMA and Paula's Choice pop-ups covered the content) | DC §D | one fixed bar on a phone; nothing covers the reading |
+| Home ✅ | ML (one clear goal per screen) + SAMA (calm luxury page) | ML nav §4; SAMA | the brand feeling + ONE action |
+| Routine ✅ | YesStyle routine guide (morning/evening, step by step) | DC B2 | her real problem is "knowing vs doing" (BS §2) |
+| Shelf ✅ | her own brief (MVP system) | BS §7 | repeat visits + "where to buy in Kuwait" |
+| Guide · The Edit ✅ | Allure (product judgement) + Paula's Choice (ingredients) | DC B3, B4 | the commerce bridge, honest by design |
+| Oral health · The Oral Index ✅ | Cleveland Clinic (symptom → care) | DC B5 | medical trust; "silent → visible" |
+| Search 🆕 (top) | Paula's Choice (search in AR, EN and misspellings) + DS (their search failed on "bleeding gums") | DC B4; DS sitemap | people type symptoms, not medical words |
 
-## 2. The tree
-```
-Home
-├─ Hero: promise + 2 doors [R]: "Find my routine" (quiz) · "I have a problem in my mouth" (symptoms)
-├─ Tonight's step → Show me how
-├─ What's bothering you? chips → symptom page   (chips built; symptom pages NEW)
-├─ Your routine in 5 questions → quiz
-├─ Shelf preview
-├─ Science vs trend (the one olive section) → article
-├─ Before you buy: one comparison → compare page
-├─ Who writes and reviews → methodology
-├─ Every age. One ritual. + Founding members / newsletter
-└─ Footer
+## 2. Home, top to bottom
+| Block | Inspired by | File | Why |
+|---|---|---|---|
+| Hero: promise + 2 doors ("find my routine" · "I have a problem in my mouth") 🆕 | DC research (two entries) + ML (start from skincare + a sensation) | DC §C, §D; ML | two kinds of visitors: curious vs worried. Hero WORDS stay OPEN (stage 05); the rejected "skincare has steps… your mouth?" family is NOT used |
+| Tonight's step → Show me how ✅ | ML's gap (no usage steps) + Kuwait research (demos beat talk) | ML; parts/07 | Orarito's core: one step tonight |
+| "What's bothering you?" chips ✅ → symptom pages 🆕 | Cleveland Clinic | DC B5 | the worried visitor needs a door from the first screen |
+| Your routine in 5 questions ✅ | Paula's Choice quiz (result WITH the reason, a no-buy step first) | DC B4 | personal, and no hard selling |
+| Shelf preview ✅ | her brief | BS §7 | brings her back |
+| Science vs trend, the ONE olive section ✅ | SAMA (one dark section) + Seed (dark science) | SAMA; BS §5 | the honest-evidence promise |
+| Before you buy: one comparison ✅ | Allure | DC B3 | shows the guide is fair (no price row, her rule) |
+| Who writes and reviews 🆕 | Cleveland Clinic + SAMA ("Medically reviewed · Updated") | DC B5; SAMA | trust without the founder's face (BS §0 item 10) |
+| Every age. One ritual. + Founding members ✅ | ML (waitlist as the only goal before launch) | ML nav §4 | the investor sees a waiting list being built |
 
-Routine
-├─ Your Smile Profile (quiz) → Your result
-├─ The Morning Ritual · The Evening Ritual
-│   └─ Show me how (5 steps; The Space Between is one of them)
-└─ The 21-Day Smile Ritual
+## 3. Routine
+| Page | Inspired by | File | Why |
+|---|---|---|---|
+| Your Smile Profile → result ✅ | Paula's Choice (2-question quiz → result + reason) | DC B4 | the reason builds trust |
+| Morning / Evening Ritual ✅ | YesStyle (morning/evening table; each step: why, how, time, Essential/Optional) | DC B2 | short answer first |
+| Show me how, 5 steps ✅ | YesStyle (steps) + ML's gap + Kuwait "show, don't talk" | DC B2; ML; BS §4 | EASY + VISIBLE |
+| The 21-Day Smile Ritual ✅ | ML's daily-ritual idea + her brief | ML 03b; BS §7 | the retention engine |
+| Urgency level in the quiz and daily check-in 🆕 | Doctor Saliva | DS top 10 #2 | a safe answer when it's a real problem |
 
-Shelf
-└─ Your Ritual Shelf (what fits, where in Kuwait, replacement dates)
+## 4. Guide · The Edit
+| Page | Inspired by | File | Why |
+|---|---|---|---|
+| 12 tool categories → product pages ✅ | Allure ("suits you if / you don't need it if", "when simpler is enough") | DC B3 | the decision is hers (BS §15.1) |
+| 4 "what's the difference?" pages ✅ | Allure + SkinSort (side by side) | DC B3; BS §5 | verifiable differences only |
+| Ingredient library (5) ✅ | Paula's Choice (by ingredient OR by problem) | DC B4 | HA is "the trend that started this project" |
+| Mouthwash guide + helper, HA explainer ✅ | her brief (priority) | BS §15.2 | the top question in her clinic |
+| How we review & compare ✅ | Allure (methodology page) | DC B3 | fairness made visible |
+| "Why we chose it" + disclosure above every buy button | Allure + Doctor Saliva | DC B3; DS | affiliate honesty |
 
-Guide · The Edit
-├─ Tools: 12 categories → product pages (17 SAMPLE products)
-├─ Comparisons: 4 "what's the difference?" pages
-├─ Ingredient library: 5 (fluoride, nano-HA, HA, xylitol, CPC)
-├─ Mouthwash guide + helper · HA explainer
-└─ How we review & compare
+## 5. Oral health · The Oral Index
+| Page | Inspired by | File | Why |
+|---|---|---|---|
+| 4 symptom pages 🆕 (bleeding gums, sensitive teeth, bad breath, dry mouth): answer → warning signs + how soon to see a dentist → tonight → prevention → causes → evidence, NO products | Cleveland Clinic | DC B5, §E template 7 | medical pages never sell |
+| Mouth & body articles ✅ (GLP-1, diabetes, microbiome) | Vogue (news into a bigger idea) + Cleveland Clinic ("linked to" language) | DC B1, B5 | timely topics, honest wording |
+| "Known vs not settled" box at the top of every article | Doctor Saliva | DS top 10 #3 | her value: scientific honesty |
+| Braces & aligners ✅ | her specialty + DS (mother & daughter idea) | BS §7; DS #9 | a second audience |
+| Healthy ageing ✅ | her longevity belief | BS §2 | "keep your teeth as you age" |
+| Visit sheet (questions to save for the dentist) 🆕 | Doctor Saliva | DS top 10 #1 | Later, unless she wants it now |
 
-Oral health · The Oral Index
-├─ Symptoms [R, NEW]: bleeding gums · sensitive teeth · bad breath · dry mouth
-│     each: answer → warning signs + how soon to see a dentist → tonight → prevention → causes → evidence. NO products.
-├─ Mouth & body: GLP-1 · gums & diabetes · microbiome   (built)
-├─ Braces & aligners (built)
-└─ Healthy ageing: keep your teeth as you age (built)
+## 6. Footer
+| Page | Inspired by | File | Why |
+|---|---|---|---|
+| About ✅ (story order: origin in the clinic → pattern → journey → her words → credentials lightly) | Odontyn + DS ("why this matters to me", About only) | research/odontyn/; DS | emotion, without founder-as-face |
+| Medical review 🆕 · Sources & updates 🆕 | Cleveland Clinic + DC trust pages | DC §C, decisions #6 | the investor and the reader see who checks |
+| Affiliate disclosure ✅ · legal pages ✅ | her brief + Kuwait legal list | BS §10 | required before launch |
 
-Footer
-├─ About · Contact
-├─ Medical review: who reviews, how [R, NEW]
-├─ How we review & compare (built)
-├─ Affiliate disclosure (built) · Sources & updates [R, NEW]
-└─ Privacy · Terms · Medical disclaimer · Cookies (built)
-```
-
-## 3. The 7 page templates  [R §E]
-1. Article: question → short answer → in your day → evidence → not settled → when to see a dentist.
-2. Routine guide: morning/evening summary → essential vs optional → why, how, time → mistakes.
-3. Quiz result: priority → why (from your answers) → morning → evening → replace the head; warning if symptoms need a dentist.
-4. Product: "suits you if / you don't need it if" → when the simpler option is enough → limits → store + date.
-5. Comparison: 2 questions → table of differences (no price row [O]) → "may suit you more if…".
-6. Ingredient: 2-line summary → for which problem → evidence level → how to use → cautions.
-7. Symptom: answer → warning signs + urgency → tonight → prevention → causes → evidence. No products.
-
-## 4. Doctor Saliva ideas that fit this structure  [R, top-10 list]
-- "Known vs not settled" box on top of every article (template 1 already has it).
-- Urgency level inside the quiz and the daily check-in.
-- Visible privacy line under every tool ("your data stays on your device" for the prototype).
-- Visit sheet: from a symptom page to saved questions for the dentist (proposed, Later unless she says now).
-
-## 5. What changes vs what is built  [P]
-| Change | Size | For the 2-day demo? |
-|---|---|---|
-| Home hero gets the 2 doors | small (hero copy is stage 05) | yes |
-| 4 symptom pages (template 7) | new pages; medical text needs her review | recommend 1 (bleeding gums) with the "under medical review" label, the other 3 after the demo |
-| Search | new feature | no (after the demo) |
-| Medical review + Sources & updates pages | 2 short pages | yes (trust for the investor) |
-| "Known vs not settled" box + privacy line | small | yes |
-| Everything else | already built | polish only |
-
-## 6. One conflict, said once  [O vs R]
-The research suggested postponing the full Shelf and the full 21-day ritual. Both are already built, and the 21-day ritual is the retention engine in the demo, so they stay.
+## 7. For the 2-day demo  [P]
+- Build now: the 2 hero doors, "Who writes and reviews", Medical review + Sources pages, the "known vs not settled" box, 1 symptom page (bleeding gums) with "Prototype · content under medical review".
+- After the demo: the other 3 symptom pages, Search, the visit sheet, urgency in the quiz.
+- One conflict, said once: the research (DC decisions #8) suggested postponing the full Shelf and the 21-day ritual. Both are already built, and the 21-day ritual is the engine in the demo, so they stay.
