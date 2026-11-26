@@ -10,67 +10,40 @@ Source of truth if anything here disagrees: `BRAND-SOURCE.md`.
 
 ---
 
-## PART A — VOICE
+## PART A — VOICE (v2, rewritten 26 Nov from HER rules: `docs/voice-founder-rules-26nov.md`, which wins)
+**Core idea (her words):** the reader must feel «دي حاجة أول مرة أعرفها»: something new, made for her. We are not selling; we are creating something that did not exist. «نخلي من الحبة قبة»: elevate ordinary care into something special, always truthful.
+Examples below are illustrations of the RULE in English only; final EN and AR wording is written in stage 05 by `orarito-arabic-marketing-copywriter` + `orarito-creative-editor`.
 
-### A1. Who speaks
-- [O] **"We"**: women who already care for their skin and now care for their mouth. One of them, never above them (her words: «سما كانت بعيدة عنهم، انا عايزاها تبقى كأني واحدة منهم»).
-- [O] The dentist's knowledge comes AFTER the shared moment. Trust is written, not shown as a face: "Written and reviewed by a dentist" · "Medically reviewed · Updated [date]".
-- [O] Not founder-centred: no portraits, no talking heads, no credentials up front (parked for her personal brand).
-- [O] Describe her as "a dentist" + her vision. Never "independent", never "a dentist in Kuwait".
+### From SAMA
+| # | Rule | Right | Wrong |
+|---|---|---|---|
+| 1 | Short, simple sentences; a doctor who explains, never sells | "Bleeding when you brush isn't a reason to stop. It's a reason to reach the gum line, gently." | "Upgrade to the gum-care brush everyone is switching to today." |
+| 2 | Open with a QUESTION or a CORRECTION of a common mistake | "Rinsing after you brush? You may be washing the fluoride away." | "Welcome to our toothpaste guide." |
+| 3 | Calm contrast: the usual vs ours | "A usual routine: brush, rinse, done. · The Orarito Ritual: the right step, in the right order." | "Other apps get it wrong. We don't." |
+| 4 | MOST IMPORTANT: an ordinary thing gets a signature name and is presented as a NEW SERVICE | "The Space Between" · "Your Smile Profile" · "The 21-Day Smile Ritual" · "The Oral Index" · "The Edit" · "Lama" | "Flossing section" · "Quiz" · "Articles" |
+| 5 | Soft close, no pressure | "Tonight's step is waiting, whenever you're ready." | "Start now. Don't miss out." |
+| 6 | Magazine feeling in OUR words; tie to longevity and trends, but EXPLAIN trends, never follow them | "Hyaluronic acid moved from your serum to your mouth. What it can do, and what it can't." | "The viral HA mouthwash everyone is buying." |
+| 7 | No "!" at all; few calm emoji (social only) | "Your evening step is ready." | "Your new favourite ritual!!! 🔥🔥" |
 
-### A2. Voice (fixed) vs tone (changes by moment)  [I, Mailchimp idea from her method file]
-| Moment | Tone | Example already in the files |
-|---|---|---|
-| Home, About (desire) | calm, warm, "finally" | "A beautiful smile is a cared-for one." (the "your skincare has… / your mouth?" family is REJECTED, see REFERENCES-SYNTHESIS) |
-| Show me how, 21-day (doing) | short, clear, encouraging | "Start tonight's step" · «ابدئي خطوة الليلة» (proposed CTA) |
-| The Oral Index (medical) | measured, evidence first | "What research shows, and what isn't settled yet" |
-| The Edit, Shelf (choosing) | neutral, factual, the decision is hers | no "worth it / not worth it" |
-| Forms, errors | plain, kind, one line | — |
+### From Doctor Saliva (on top of SAMA)
+| # | Rule | Right | Wrong |
+|---|---|---|---|
+| 8 | Close and direct; humour very light | "Honestly? Most of us skip this step. Here is the two-minute version." | "LOL your gums are crying 😂" |
+| 9 | CURIOSITY in every headline and opening | "The one space your toothbrush never reaches." | "Tips for flossing." |
+| 10 | Headline = two short sentences that work together + SAMA's one italic key word | "Your brush cleans most of it. The *rest* is tonight's step." | one long headline that explains everything |
+| 11 | Every piece ends with the EXECUTION: what she does now | "Tonight: floss before you brush, not after." | an article that ends on "talk to your dentist" only |
+| 12 | Short, repeated commands for actions | "Bring your floss. Check the gum line. Start tonight." | "It may be beneficial to consider adding floss to your routine." |
+| 13 | Smart names for things (same as rule 4) | "Your Ritual Shelf" | "My products list" |
+| 14 | Talk about HER ("you") more than about us; every message feels written for her | "Your gums, your routine, your 21 days." | "Orarito is proud to present an innovative platform." |
 
-### A3. How we speak — HER PICKS (26 Nov, cloud session, numbers from the SAMA + Doctor Saliva list)
-**The most important (her words):**
-- **(5) Rename the ordinary into a signature service.** Everything we show must feel like something the reader is learning for the FIRST time, like SAMA's "Gateway to Health Visit" (her words: «نخلي من الحبة قبة»). This is what separates a strong marketer; the copywriter must be strong.
-- **(14) "So what do you actually do?"** Every explanation ends in the EXECUTION: the step she does.
-- **(17) Talk to HER, not about us.** "you" far more than "we/I": she must feel the message is for her.
-- **(11) Curiosity** ("nobody told you").
-**Also taken:**
-- From SAMA: (1) the fact first, then why it matters to you · (2) short, simple sentences, a doctor explaining, not selling · (3) captions open with a question or a common mistake corrected · (4) a calm contrast, the usual vs ours · (6) a soft close, no pressure · (7) the magazine feel in OUR own words (not "chic"): longevity + current trends, explained simply and scientifically, so people understand instead of following trends · (8) no "!", few calm emoji.
-- From Doctor Saliva: (9) close and direct, added on top of SAMA; humour very light only · (12) two short parallel lines as a title, blended with SAMA's headline style · (15) short repeated commands ("bring…", "ask about…") · (16) a smart name for things (same idea as 5).
-- (20) Concern links (mouth ↔ Alzheimer's, heart, cancer, diabetes) are IN, each with a source and "linked to", followed by "what do you actually do?". (19) Press quotes as proof: LATER.
-**Not picked (not mentioned by her):** (10) a joke in the title, (13) known vs not settled as a voice trait (stays as a page box, stage 04), (18) the sentence-length stat.
-- From Mouthloob [O]: the story order problem → feeling → tonight's step → comparison → life moments → proof → founder note → invitation.
+### Who writes
+A senior marketing copywriter: smart word choice, sounds like it invents rather than sells, EN and AR written natively. Agents `orarito-arabic-marketing-copywriter` and `orarito-creative-editor` follow her rules file.
 
-### A4. Writing rules (one rule + right / wrong)
-| Rule | Right | Wrong |
-|---|---|---|
-| [O] One idea per line, headline ≤ 8 words EN | Every age. One ritual. · كل الأعمار. طقس واحد. | a headline that explains everything |
-| [O] Sensation before medicine | "Does your mouth feel dry by noon?" | "Xerostomia affects…" as an opener |
-| [O] Every Arabic line logical (the subject can do the verb) | — | «لا يرتاح يومكِ» · «يثق به فمكِ» (rejected) |
-| [O] Arabic = transcreation, never literal | owned by `orarito-arabic-marketing-copywriter` | word-for-word Mouthloob (rejected "very wrong") |
-| [O] Feminine «كِ» consistent; no diacritic-dependent words | — | «رفّي» (rejected) |
-| [O] No "!" ; no miracle, cure, guaranteed, best, only | "linked to", "the evidence says" | "adds years to your life", «طول العمر» |
-| [O] Marketing benefit words allowed | fresh, hydrated, comfortable | medical claims (treats, heals, prevents) without evidence |
-| [O] Buttons: verb + object, ≤ 4 words | Start tonight's step | Click here to begin your journey |
-| [O] Section titles = statements; questions only for concern prompts | — | — |
-| [O] Never mention competitors; no price comparison | — | a "lowest price" row |
-| [O] EN and AR equal; same beat, free words | — | AR as a translation of EN |
-
-### A5. Signature names  [O EN · Arabic OPEN]
-The Morning / Evening Ritual · The Space Between · Your Smile Profile · The 21-Day Smile Ritual · Your Ritual Shelf · The Oral Index · The Edit · Lama, your personal guide.
-- [P] Arabic names: transcreated by the Arabic marketing copywriter in stage 05, then her yes.
-
-### A6. Nav  [P — the editor's set, with her own 5th label] — REJECTED by her 26 Nov («no»); new nav OPEN
-EN: Home · My routine · My tools · My guide · My oral health
-AR: الرئيسية · روتيني · أدواتي · دليلي · صحة فمي
-(mock: `docs/proposals/nav-*.png`; fits one line at 360 px). Plus Lama icon and About.
-
-### A7. Arabic register  [P]
-Website = clear modern Arabic in a close "we" voice (no dialect on pages); colloquial only in videos and voice-overs. ([O] her label «ورّيني الطريقة» stays as she chose it.)
-
-### A8. Before any line goes live (4 questions)  [I]
-1. Would one of us say this to a friend? 2. Is it logical in Arabic, not a translation? 3. Is every health line hedged and true? 4. Does it lead to ONE step tonight?
-
----
+### Still true (BRAND-SOURCE / REFERENCES-SYNTHESIS)
+- "We" voice, one of them; the brand is the face, not the founder; "a dentist" + her vision (never "independent", never "a dentist in Kuwait").
+- Fear / concern messages allowed (mouth ↔ Alzheimer's, heart, cancer, diabetes), always with a source and "linked to", then rule 11.
+- Lines may be borrowed from references (legal-review list). EN = AR in importance. Every Arabic line logical (rejected: «لا يرتاح يومكِ», «يثق به فمكِ»); no «رفّي»; the "your skincare has steps… your mouth?" hero family stays rejected.
+- Signature names in Arabic, the nav labels and the Arabic register: OPEN, stage 05.
 
 ## PART B — VISUAL
 
