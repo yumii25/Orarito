@@ -1,0 +1,107 @@
+{
+ "accountEl": [
+  {
+   "tag": "svg",
+   "aria": null,
+   "href": null,
+   "cls": "[object SVGAnimatedString]"
+  },
+  {
+   "tag": "SPAN",
+   "aria": null,
+   "href": null,
+   "cls": ""
+  },
+  {
+   "tag": "SHOPIFY-ACCOUNT",
+   "aria": null,
+   "href": null,
+   "cls": ""
+  },
+  {
+   "tag": "DIV",
+   "aria": null,
+   "href": null,
+   "cls": "account-button header-actions__action color-custom"
+  },
+  {
+   "tag": "HEADER-ACTIONS",
+   "aria": null,
+   "href": null,
+   "cls": ""
+  }
+ ],
+ "accountAfterUrl": "https://www.mouthloob.com/products/mouth-loob-minty",
+ "accountDialog": [],
+ "desktop-homeControls": [
+  {
+   "tag": "A",
+   "text": "Skip to content",
+   "aria": null,
+   "href": "#MainContent",
+   "pos": "absolute"
+  },
+  {
+   "tag": "BUTTON",
+   "text": "I WANT EARLY ACCESS",
+   "aria": null,
+   "href": null,
+   "pos": "static"
+  }
+ ],
+ "desktop-waitlistText": [
+  {
+   "tag": "P",
+   "y": 43,
+   "h": 24,
+   "visible": true,
+   "stickyOrFixed": ""
+  },
+  {
+   "tag": "STRONG",
+   "y": 41,
+   "h": 28,
+   "visible": true,
+   "stickyOrFixed": ""
+  },
+  {
+   "tag": "P",
+   "y": 4462,
+   "h": 50,
+   "visible": true,
+   "stickyOrFixed": ""
+  }
+ ],
+ "mobile-homeControls": [
+  {
+   "tag": "SUMMARY",
+   "text": "JOIN THE WAITLIST",
+   "aria": null,
+   "href": null,
+   "pos": "static"
+  }
+ ],
+ "mobile-waitlistText": [
+  {
+   "tag": "P",
+   "y": 0,
+   "h": 0,
+   "visible": false,
+   "stickyOrFixed": ""
+  },
+  {
+   "tag": "STRONG",
+   "y": 0,
+   "h": 0,
+   "visible": false,
+   "stickyOrFixed": ""
+  },
+  {
+   "tag": "P",
+   "y": 5302,
+   "h": 90,
+   "visible": true,
+   "stickyOrFixed": ""
+  }
+ ]
+}

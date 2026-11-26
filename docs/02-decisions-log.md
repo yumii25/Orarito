@@ -1,3 +1,5 @@
+> **SUPERSEDED (26 Nov 2026):** `orarito-website/BRAND-SOURCE.md` is the single source of decisions. This file is kept as history only (versions are never deleted). Do not add decisions here.
+
 <!-- Received 25 Nov 2026 from the session «وكيل بناء المواقع» (MIMO) at the founder's request; saved verbatim below this note.
 CONFLICTS with the founder's NEWER decisions in the cloud session of 25 Nov (orarito-website/CLAUDE.md, "Decisions taken"). Where they conflict, CLAUDE.md wins because it is later and comes from her directly:
 - "Independent brand… from Kuwait" → she ordered: never «مستقلة», never "a dentist in Kuwait".

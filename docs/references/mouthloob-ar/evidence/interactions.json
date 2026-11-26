@@ -1,0 +1,280 @@
+{
+ "desktop-headerVisible": [
+  {
+   "tag": "A",
+   "aria": null,
+   "text": "",
+   "href": "/",
+   "x": 40,
+   "y": 11,
+   "w": 193
+  },
+  {
+   "tag": "BUTTON",
+   "aria": "Search",
+   "text": "",
+   "href": null,
+   "x": 1270,
+   "y": 11,
+   "w": 44
+  },
+  {
+   "tag": "BUTTON",
+   "aria": "Cart",
+   "text": "",
+   "href": null,
+   "x": 1356,
+   "y": 11,
+   "w": 44
+  }
+ ],
+ "desktop-menu": "not visible",
+ "desktop-search": {
+  "urlBefore": "https://www.mouthloob.com/products/mouth-loob-minty",
+  "urlAfter": "https://www.mouthloob.com/products/mouth-loob-minty",
+  "opened": [
+   {
+    "tag": "DIALOG",
+    "cls": "search-modal__content dialog-modal",
+    "links": [
+     {
+      "t": "Search",
+      "aria": null,
+      "href": null
+     },
+     {
+      "t": "",
+      "aria": null,
+      "href": null
+     },
+     {
+      "t": "",
+      "aria": "Close dialog",
+      "href": null
+     },
+     {
+      "t": "Clear",
+      "aria": null,
+      "href": null
+     },
+     {
+      "t": "The Minty Moist Bundle",
+      "aria": null,
+      "href": "/products/mouth-loob-minty?_pos=1&_sid=c043be0cf&_ss=r"
+     },
+     {
+      "t": "Hydrating Mouthwash",
+      "aria": null,
+      "href": "/products/mouth-loob-1"
+     },
+     {
+      "t": "Mouth Loob On-the-go",
+      "aria": null,
+      "href": "/products/mouth-loob"
+     },
+     {
+      "t": "The Minty Moist Bundle",
+      "aria": null,
+      "href": "/products/mouth-loob-minty"
+     }
+    ]
+   }
+  ]
+ },
+ "desktop-cart": {
+  "urlBefore": "https://www.mouthloob.com/products/mouth-loob-minty",
+  "urlAfter": "https://www.mouthloob.com/products/mouth-loob-minty",
+  "opened": [
+   {
+    "tag": "DIALOG",
+    "cls": "theme-drawer__dialog color-custom-drawer",
+    "links": [
+     {
+      "t": "",
+      "aria": "Close",
+      "href": null
+     },
+     {
+      "t": "Log in",
+      "aria": null,
+      "href": "https://www.mouthloob.com/customer_authentication/redirect?locale=en&region_country=US"
+     },
+     {
+      "t": "Continue shopping",
+      "aria": null,
+      "href": "/collections/all"
+     }
+    ]
+   }
+  ]
+ },
+ "desktop-account": "not visible",
+ "mobile-headerVisible": [
+  {
+   "tag": "SUMMARY",
+   "aria": "Menu",
+   "text": "",
+   "href": null,
+   "x": 0,
+   "y": 7,
+   "w": 46
+  },
+  {
+   "tag": "BUTTON",
+   "aria": "Search",
+   "text": "",
+   "href": null,
+   "x": 44,
+   "y": 8,
+   "w": 44
+  },
+  {
+   "tag": "A",
+   "aria": null,
+   "text": "",
+   "href": "/",
+   "x": 88,
+   "y": 0,
+   "w": 212
+  },
+  {
+   "tag": "BUTTON",
+   "aria": "Cart",
+   "text": "",
+   "href": null,
+   "x": 344,
+   "y": 8,
+   "w": 44
+  }
+ ],
+ "mobile-menu": {
+  "urlBefore": "https://www.mouthloob.com/products/mouth-loob-minty",
+  "urlAfter": "https://www.mouthloob.com/products/mouth-loob-minty",
+  "opened": [
+   {
+    "tag": "DETAILS",
+    "cls": "menu-drawer-container menu-open",
+    "links": [
+     {
+      "t": "",
+      "aria": "Close",
+      "href": null
+     }
+    ]
+   },
+   {
+    "tag": "DIV",
+    "cls": "\n        menu-drawer\n        \n          color-cust",
+    "links": [
+     {
+      "t": "",
+      "aria": "Close",
+      "href": null
+     }
+    ]
+   }
+  ]
+ },
+ "mobile-search": {
+  "urlBefore": "https://www.mouthloob.com/products/mouth-loob-minty",
+  "urlAfter": "https://www.mouthloob.com/products/mouth-loob-minty",
+  "opened": [
+   {
+    "tag": "DIV",
+    "cls": "menu-drawer color-custom-AS2RpOENCV2UyQyt1c__heade",
+    "links": [
+     {
+      "t": "",
+      "aria": "Close",
+      "href": null
+     }
+    ]
+   },
+   {
+    "tag": "DIALOG",
+    "cls": "search-modal__content dialog-modal",
+    "links": [
+     {
+      "t": "Search",
+      "aria": null,
+      "href": null
+     },
+     {
+      "t": "",
+      "aria": null,
+      "href": null
+     },
+     {
+      "t": "",
+      "aria": "Close dialog",
+      "href": null
+     },
+     {
+      "t": "Clear",
+      "aria": null,
+      "href": null
+     },
+     {
+      "t": "The Minty Moist Bundle",
+      "aria": null,
+      "href": "/products/mouth-loob-minty?_pos=1&_sid=c043be0cf&_ss=r"
+     },
+     {
+      "t": "Hydrating Mouthwash",
+      "aria": null,
+      "href": "/products/mouth-loob-1"
+     },
+     {
+      "t": "Mouth Loob On-the-go",
+      "aria": null,
+      "href": "/products/mouth-loob"
+     },
+     {
+      "t": "The Minty Moist Bundle",
+      "aria": null,
+      "href": "/products/mouth-loob-minty"
+     }
+    ]
+   }
+  ]
+ },
+ "mobile-cart": {
+  "urlBefore": "https://www.mouthloob.com/products/mouth-loob-minty",
+  "urlAfter": "https://www.mouthloob.com/products/mouth-loob-minty",
+  "opened": [
+   {
+    "tag": "DIV",
+    "cls": "menu-drawer color-custom-AS2RpOENCV2UyQyt1c__heade",
+    "links": [
+     {
+      "t": "",
+      "aria": "Close",
+      "href": null
+     }
+    ]
+   },
+   {
+    "tag": "DIALOG",
+    "cls": "theme-drawer__dialog color-custom-drawer",
+    "links": [
+     {
+      "t": "",
+      "aria": "Close",
+      "href": null
+     },
+     {
+      "t": "Log in",
+      "aria": null,
+      "href": "https://www.mouthloob.com/customer_authentication/redirect?locale=en&region_country=US"
+     },
+     {
+      "t": "Continue shopping",
+      "aria": null,
+      "href": "/collections/all"
+     }
+    ]
+   }
+  ]
+ },
+ "mobile-account": "not visible"
+}
