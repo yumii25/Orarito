@@ -1,0 +1,55 @@
+# Orarito — index of every document (for any new session or agent)
+Updated 26 Nov 2026. Read in this order, then open the rest only when the task needs it.
+
+## 1. Always read first
+| File | What it is |
+|---|---|
+| `../CLAUDE.md` | How to work with the founder, the STAGE-ORDER RULE, the current stage, the build status |
+| `../BRAND-SOURCE.md` | The single source of truth for all decisions. It wins over every other file |
+| `method/method-instructions-dentral-guide.md` | The working method (cycle per stage, numbered stages, versions kept, observed/inferred/proposed labels, cost log, QA) |
+
+## 2. Brief and brand (stages 00, 03)
+| File | What it is |
+|---|---|
+| `01-website-build-prompt.md` | The full brief (older than BRAND-SOURCE; where they differ, BRAND-SOURCE wins) |
+| `parts/00…11` | The brief split into 11 parts; overrides listed in `parts/00-README.md` |
+| `strategy/founder-words-first-session.md` | The founder's own words |
+| `strategy/orarito-identity-summary-25nov.md` | Identity summary |
+| `voice-and-rhythm.md` | House rhythm rules (DRAFT) |
+| `FULL-HANDOFF.md` | Everything from the first chat |
+| `02-decisions-log.md` | SUPERSEDED, history only |
+
+## 3. Research and references (stages 01, 02, CLOSED)
+| File | What it is |
+|---|---|
+| `research/desktop-comparison/orarito-research-report-ar.md` | Vogue, YesStyle, Allure, Paula's Choice, Cleveland Clinic, SAMA, Mouth Loob, the proposed site map, page templates |
+| `research/desktop-comparison/mouthloob-vs-yesstyle-comparison-ar.md` | Mouth Loob vs YesStyle |
+| `research/sama/` (4 files) | SAMA: full analysis, the doctor's positioning and voice, Instagram, motion |
+| `research/doctorsaliva/doctorsaliva-report-ar.md` | Doctor Saliva deep study, gap table, top 10 ideas |
+| `research/doctorsaliva/mimo-first-look/` | First look at Doctor Saliva + Arab-world adaptation |
+| `research/odontyn/` | Odontyn founder story + competitor note |
+| `references/mouthloob-ar/` | Mouth Loob navigation + "Oral Care as a Daily Ritual" (Arabic) |
+| `references/mouthloob-inventory-25nov.md`, `strategy/mouthloob-strategic-analysis-25nov.md` | Mouth Loob inventory and strategy |
+| `references/overview-all-references-mimo.md` | One role per reference |
+| `kuwait-market-research-2026-11-25.csv` | Kuwait products and prices (first pass) |
+| `research/_tools/` | Research prompts (Doctor Saliva deep scan; heritage and systemic, NOT run yet) |
+| `03-video-analyst-prompt.md` | LENS video-analysis prompt |
+Every report has a coverage log and an `evidence/` folder; all 271 local links were checked on 26 Nov (0 broken).
+
+## 4. Parked ideas and proposals (wait for their stage)
+| File | Stage |
+|---|---|
+| `proposals/mimo-parked-proposals-26nov.md` | Hero and "Our story" drafts, stage 05 |
+| `proposals/copy-proposals-25nov.md` | Copy proposals, stage 05 |
+| `proposals/founder-ideas-26nov-heritage-and-systemic.md` | Oils/herbs/heritage + conditions in the mouth, stage 04 decides |
+
+## 5. Design, images, QA, logs
+| File | What it is |
+|---|---|
+| `concept-screens/` | 6 concept screens + 3 colour directions (v1) |
+| `image-prompts-used.md`, `../src/content/images.ts` | Image prompts and image registry |
+| `qa/pre-publish-checklist.md` | Checklist before anything is published |
+| `logs/` | MIMO session log (history), cost log, image log, changelog |
+
+## Rule
+If a file is not listed here, add it here in the same commit.
