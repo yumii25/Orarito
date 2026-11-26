@@ -44,6 +44,7 @@ Every report has a coverage log and an `evidence/` folder; all 271 local links w
 |---|---|
 | `proposals/mimo-parked-proposals-26nov.md` | Hero and "Our story" drafts, stage 05 |
 | `proposals/copy-proposals-25nov.md` | Copy proposals, stage 05 |
+| `proposals/investor-demo-notes-26nov.md` | Investor demo: demo path, business one-pager/slides, medical label, AI-image honesty, demo script, stages 04/05/07 + day 2 |
 | `proposals/founder-ideas-26nov-heritage-and-systemic.md` | Oils/herbs/heritage + conditions in the mouth, stage 04 decides |
 
 ## 5. Design, images, QA, logs
