@@ -383,6 +383,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
   - orarito-arabic-copywriter (idea + words).
 
 ## 14. File map (detail and history — this file wins)
+- `docs/INDEX.md`: map of EVERY document with a reading order (kept by MIMO; add any new file there). `docs/method/method-instructions-dentral-guide.md`: her working method.
 - `CLAUDE.md`: working rules + dated decisions log.
 - `docs/01-website-build-prompt.md`: the full original spec. A banner points here; her 25 Nov changes are applied to the main lines, and older wording may survive in places: THIS file wins.
 - `docs/02-decisions-log.md` + `docs/parts/01–11`: MIMO's records; overrides listed at their tops and in `docs/parts/00-README.md`.
