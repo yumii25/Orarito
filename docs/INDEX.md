@@ -19,6 +19,9 @@ Updated 26 Nov 2026. Read in this order, then open the rest only when the task n
 | `voice-and-rhythm.md` | House rhythm rules (DRAFT) |
 | `FULL-HANDOFF.md` | Everything from the first chat |
 | `02-decisions-log.md` | SUPERSEDED, history only |
+| `stage-03-brand-guide-v1.md` | Stage 03 brand guide v1 (voice + visual), 26 Nov, WAITS her yes |
+| `stage-04-investor-demo-path-v1.md` | Stage 04 investor demo path + business one-pager outline, 26 Nov, WAITS her yes |
+| `stage-07-image-list-v1.md` | 22 images keep/redo/new with credit costs, 26 Nov, nothing generated |
 
 ## 3. Research and references (stages 01, 02, CLOSED)
 | File | What it is |

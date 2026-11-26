@@ -18,6 +18,7 @@ Her words: «لازم نمشي بالترتيب مهما كنا فين. لازم
      - Day 2: 06–08 (apply guide, copy and images to all pages; deploy with password) → 09 QA (she is the last step) → a 5-minute demo script.
      - Unreviewed medical pages carry "Prototype · content under medical review". AI images never shown as real results.
      - Build sessions WAIT for the approved 03/04 guide before restyling pages.
+- 26 Nov (later): stage 03 guide v1, stage 04 demo path v1 and the image list written (docs/stage-0*-v1.md). WAITING her approval; nothing on the site changed, no credits spent.
 - REMINDER (founder, 26 Nov): as soon as she approves stage 03 (Brand guide), remind her to (1) write a one-page PLAYBOOK of lessons (what cost time and how to avoid it), and (2) create a TEMPLATE repo/structure for future projects. Details: docs/method/organizer-prompt.md.
 
 ## How to work with the founder
