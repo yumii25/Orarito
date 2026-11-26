@@ -44,6 +44,10 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder 
    - Supersedes "luxurious dentist, NOT a friend" everywhere. Hero line and doctor description still OPEN.
 10. App, not a clinic ad (26 Nov, relayed by MIMO): SAMA advertises a clinic; Orarito is an app/platform, so take ONLY what fits an app. Orarito is NOT built around the founder as its face: the voice is "WE" (one of them), not a founder-centred "I" (this refines item 9). SAMA's founder-as-face elements (doctor portraits, talking-head reels, credentials up front, press about the doctor) are PARKED for her personal brand (Yumna brand / Instagram), to discuss later. Trust in Orarito comes from "Written and reviewed by a dentist" and "Medically reviewed · Updated [date]".
 11. (26 Nov, via MIMO) «تنظيف. توازن. ترطيب. حماية.» / «…هذه المرة، لفمكِ.» ("Cleanse. Balance. Hydrate. Protect. / …this time, for your mouth.") is NOT the hero. It may be used inside the site (not the first screen); stage 05 decides where. Hero stays OPEN, parked for stage 05.
+12. (26 Nov, via MIMO) The five-steps line («روتين بشرتك فيه خمس خطوات… / وفمك؟ خطوة واحدة؟») and similar lines, and "Cleanse. Balance. Hydrate. Protect.", are NOT the hero/headline but MAY be used inside the site; stage 05 decides where.
+13. (26 Nov, via MIMO) Lines may be taken from ANY reference, not only Mouthloob. Borrowed lines go on the legal-review list before public launch.
+14. (26 Nov, via MIMO) Fear/concern-based messages are ALLOWED (replaces the old "never fear-mongering" rule). Every medical link still carries a source and association language ("linked to").
+   Consolidated record: `docs/REFERENCES-SYNTHESIS.md` (first in docs/INDEX.md).
 
 
 ## 0b. New research added 26 Nov (from her desktop sessions; read before copy, design or motion work)
