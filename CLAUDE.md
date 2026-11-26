@@ -3,6 +3,13 @@
 **MAIN BRAND SOURCE: read `BRAND-SOURCE.md` FIRST — it merges everything and wins over every other file; update it first when anything changes.** Then this file, then `docs/parts/` (11 separate parts from MIMO, saved verbatim; later overrides listed in docs/parts/00-README.md), `docs/02-decisions-log.md` (decisions log from the MIMO strategist session; where it conflicts with this file, this file wins: conflicts listed at its top), `docs/FULL-HANDOFF.md` (EVERYTHING from the first chat: timeline, casting per section, missing images, open questions), `docs/image-prompts-used.md` (all 22 prompts verbatim), then `docs/01-website-build-prompt.md` (the full brief, the source of truth) and `README.md` (what is built / not built). Where FULL-HANDOFF and this file differ, this file is newer (it holds the 25 Nov cloud-session decisions).
 Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthetic dentist, Kuwait) in a previous Claude chat (24–25 Nov 2026).
 
+## Stage order (founder rule, 26 Nov) — every session, cloud and desktop
+Her words: «لازم نمشي بالترتيب مهما كنا فين. لازم توقفيني لو طلعنا بالترتيب.»
+- Stages: 00 Brief → 01 Research → 02 References → 03 Brand guide (voice + visual) → 04 Strategy → 05 Content → 06 Design → 07 Images → 08 Build → 09 QA.
+- Each stage: inputs → plan → founder approval → execute → review. The next stage starts only after she approves the current one.
+- If she or any agent asks for work from a later stage: STOP, say which stage we are in and what is still open, park the request in `docs/proposals/`. Do it only if she explicitly says to skip.
+- Current stage (26 Nov): 02 References CLOSED (SAMA, Mouth Loob, desktop research, Odontyn). NEXT: 03 Brand guide, voice v1. Hero/About copy parked for 05.
+
 ## How to work with the founder
 - Reply in simple Egyptian Arabic, short, numbered steps. Direct, no softening.
 - Never change her approved copy or brand direction without asking.

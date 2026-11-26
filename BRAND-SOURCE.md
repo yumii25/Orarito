@@ -17,6 +17,8 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder 
 - Marks used: **[HER WORDS]** = quoted from the founder · **OPEN** = waiting for her decision · **[VERIFY]** = fact not yet confirmed.
 
 
+> **STAGE ORDER (founder rule, 26 Nov):** 00 Brief → 01 Research → 02 References → 03 Brand guide → 04 Strategy → 05 Content → 06 Design → 07 Images → 08 Build → 09 QA. Stop and park any later-stage request. Now: 02 References closed; NEXT 03 Brand guide (voice v1); hero/About copy parked for 05. Full rule: CLAUDE.md.
+
 ## 0. Refinements of 26 Nov (her answers in the MIMO session, relayed by that session; recorded here, confirm with her if anything looks off)
 1. "Independent" removed everywhere (confirmed). Plain "a dentist" has no impact: the description should work like SAMA's press line idea (a dentist who cares about your long life), written in Orarito's OWN words, never copied. Final line: OPEN (she is choosing from options).
 2. Voice = one blend that sounds like HER: close to the audience + SAMA's voice + Mouthloob's "oral skin care" tone and direction.
