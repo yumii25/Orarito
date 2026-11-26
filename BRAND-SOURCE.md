@@ -46,7 +46,7 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder 
 11. (26 Nov, via MIMO) «تنظيف. توازن. ترطيب. حماية.» / «…هذه المرة، لفمكِ.» ("Cleanse. Balance. Hydrate. Protect. / …this time, for your mouth.") is NOT the hero. It may be used inside the site (not the first screen); stage 05 decides where. Hero stays OPEN, parked for stage 05.
 12. (26 Nov, via MIMO) The five-steps line («روتين بشرتك فيه خمس خطوات… / وفمك؟ خطوة واحدة؟») and similar lines, and "Cleanse. Balance. Hydrate. Protect.", are NOT the hero/headline but MAY be used inside the site; stage 05 decides where.
 13. (26 Nov, via MIMO) Lines may be taken from ANY reference, not only Mouthloob. Borrowed lines go on the legal-review list before public launch.
-14. (26 Nov, via MIMO) Fear/concern-based messages are ALLOWED (replaces the old "never fear-mongering" rule). Every medical link still carries a source and association language ("linked to").
+14. (26 Nov, via MIMO; confirmed again by her in the cloud session: Doctor Saliva's links of mouth bacteria to Alzheimer's and cancer «مهمين جدا، ندخلهم معانا»; press quotes as proof = fine, LATER) Fear/concern-based messages are ALLOWED (replaces the old "never fear-mongering" rule). Every medical link still carries a source and association language ("linked to").
    Consolidated record: `docs/REFERENCES-SYNTHESIS.md` (first in docs/INDEX.md).
 
 
@@ -169,7 +169,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 - **Use:** ritual, routine, step, layer, ingredient, balance, healthy gums, "the evidence says", finally; دلال/دلّلي، انتعاش، راحة، طقس.
 - **Never:**
   - miracle, cure, permanent fix, guaranteed, best, only;
-  - fear-mongering, innuendo, exclamation marks;
+  - innuendo, exclamation marks (fear/concern messages are now ALLOWED, see §0 item 14);
   - "adds years to your life" (debunking it is welcome).
   - "First": **OPEN** (she says she researched it; decision pending).
 - **Simplicity:** one idea per screen, short answer first, depth one level down.
