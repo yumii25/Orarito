@@ -17,3 +17,12 @@ Judged against 3 goals: (A) the investor sees a business, (B) the validation tar
 | 11 | Named newsletter (theirs: "Just Spit") | Doctor Saliva service cards | the newsletter gets a signature name (stage 05) | C | tiny | demo |
 | 12 | Content for dentists (clinician curriculum) | Doctor Saliva §14 | not a page now: a line in the investor one-pager (B2B path) | A | none | one-pager |
 | 13 | Life-stage guides: preparing for pregnancy · mother and daughter (braces) | Doctor Saliva gap table | 2 short guides | B | medium + her medical review | after demo |
+
+## 14. Her idea (26 Nov): the questions people never dare to ask — PROPOSAL
+Her words: «يقدروا يسألوا اسئلة طبية كانوا عايزين يسألوها ومعرفوش… بيتحرجوا يسألوها… دي الاجابات».
+- **Where:** a block on Home + its own page inside "Oral health" + a link from every symptom page.
+- **How it works:** (1) a library of real questions, each written as people say it → 2-line answer → "what you do tonight" → when to see a dentist → reviewed by a dentist; (2) an anonymous "ask" form (no name, no login) → she answers → it joins the library.
+- **Why (strategy):** pulls her in and brings her back (new answers); gives us REAL data on what the Arab world is too embarrassed to ask (for content, Lama and the investor); the first step towards the paid "Ask a dentist" (BRAND-SOURCE §9).
+- **Name options** (from orarito-arabic-marketing-copywriter; final in stage 05): A «أسئلة المرآة» / The Mirror Questions (recommended) · B «بصوت خافت» / Quietly Asked · C «سؤالكِ المؤجّل» / The Question You Kept.
+- **Copy for A (draft):** «كلنا نسأل المرآة ما لا نسأله لطبيب الأسنان.» / «هنا تسألينه بلا اسم، وتجيبكِ طبيبة أسنان.» · button «اسألي بلا اسم» · privacy «بلا اسم وبلا تسجيل دخول. يصلنا سؤالكِ وحده.»
+- **Notes:** the privacy line is true only if the form stores no IP or email (build must match); answers are medical, so she writes or approves each one; for the demo: 6–8 questions with her answers, the form can be a working mock.
