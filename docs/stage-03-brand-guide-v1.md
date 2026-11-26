@@ -30,6 +30,7 @@ Source of truth if anything here disagrees: `BRAND-SOURCE.md`.
 ### A3. TAKE from SAMA / LEAVE from SAMA  [O]
 - TAKE: calm, short sentences, fact first, one italic key word, no "!", soft close; rename the ordinary into signature rituals; "finally" as a feeling; calm contrast "A usual routine · The Orarito Ritual".
 - LEAVE: third person, clinic-to-patient stance, prestige first.
+- From Doctor Saliva [O, REFERENCES-SYNTHESIS; she likes this way, 26 Nov]: peer-warm dentist lines ("You're not imagining it." style): short lines → the honest limit → "what can you actually do?". Leave: fear links, test selling.
 - From Mouthloob [O]: the story order problem → feeling → tonight's step → comparison → life moments → proof → founder note → invitation; the enemy is a HABIT ("scrub, rinse, done"), never a brand. Borrowed lines only adapted, and listed for legal review.
 
 ### A4. Writing rules (one rule + right / wrong)
