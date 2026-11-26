@@ -12,7 +12,7 @@ Source of truth if anything here disagrees: `BRAND-SOURCE.md`.
 
 ## PART A — VOICE (v2, rewritten 26 Nov from HER rules: `docs/voice-founder-rules-26nov.md`, which wins)
 **Core idea (her words):** the reader must feel «دي حاجة أول مرة أعرفها»: something new, made for her. We are not selling; we are creating something that did not exist. «نخلي من الحبة قبة»: elevate ordinary care into something special, always truthful.
-**Tone by context (her rule, 26 Nov):** not everything is calm. Everyday care, beauty, routine = calm. Important health messages (warning signs, when to see a dentist, concern links like Alzheimer's or diabetes) = firm, clear, serious. We do not label lines as "wrong" in this guide; each rule shows how it sounds in context.
+**What "calm" means (her correction, 26 Nov):** calm = a luxurious SEQUENCE, like SAMA (one idea leads to the next, refined), NOT passive or soft. On top of it we need ACTION and real marketing energy from Doctor Saliva and Mouth Loob. Tone also changes by context: everyday care and beauty = refined; important health messages (warning signs, when to see a dentist, concern links) = firm, clear, serious. No line is labelled "wrong" in this guide.
 Examples below are illustrations of the RULE in English only; final EN and AR wording is written in stage 05 by `orarito-arabic-marketing-copywriter` + `orarito-creative-editor`.
 
 ### From SAMA
