@@ -48,7 +48,7 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder 
 13. (26 Nov, via MIMO) Lines may be taken from ANY reference, not only Mouthloob. Borrowed lines go on the legal-review list before public launch.
 14. (26 Nov, via MIMO; confirmed again by her in the cloud session: Doctor Saliva's links of mouth bacteria to Alzheimer's and cancer «مهمين جدا، ندخلهم معانا»; press quotes as proof = fine, LATER) Fear/concern-based messages are ALLOWED (replaces the old "never fear-mongering" rule). Every medical link still carries a source and association language ("linked to").
    Consolidated record: `docs/REFERENCES-SYNTHESIS.md` (first in docs/INDEX.md).
-
+15. **HER OWN VOICE RULES (26 Nov):** `docs/voice-founder-rules-26nov.md` (dictated by her, combining SAMA + Doctor Saliva) WINS over every earlier voice draft (incl. docs/voice-and-rhythm.md and §4 below). Key: give every ordinary thing a signature name and present it as a NEW service (like SAMA's "Gateway to Health Visit"), so she feels she is learning it for the first time; open with curiosity, a question or a correction; two-sentence headlines; every piece ends with what she does now; "you" more than "us"; no exclamation marks; calm emojis only.
 
 ## 0b. New research added 26 Nov (from her desktop sessions; read before copy, design or motion work)
 - `docs/research/sama/SAMA-full-analysis.md` — full SAMA analysis (6 phone recordings + live desktop site: Home, About, Membership, Invisalign, Veneers, Blog, Contact). This CLOSES the "SAMA video analysis pending" item.
