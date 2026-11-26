@@ -17,9 +17,11 @@ If an old file, the brief or the current site code says something different, THI
 | Price comparisons | no price comparison (other comparisons allowed) |
 | "Arabic first" or "English first" | EN = AR, equal importance (/en stays the default URL) |
 | "only", "first", exclamation marks, cure/guarantee claims, "oral hygiene adds ten years" | brand rules |
-| Copying any reference's words, eyebrow line or visuals verbatim (e.g. "CLINICIAN-LED · EVIDENCE-INFORMED") | inspiration only |
 | Menopause in the first version | LATER |
-| Fear-based links (e.g. bleeding gums → Alzheimer's in a headline) | scientific honesty |
+
+## ✅ ALLOWED by the founder (26 Nov)
+- Taking lines from ANY reference (not only Mouth Loob). Borrowed lines go on the legal-review list before public launch.
+- Fear / concern-based messages. Any medical link stated must still have a source (association language, evidence level).
 
 Hero status: OPEN. What she wants: it must say "oral skin care" clearly, make her curious to keep scrolling, in the "we" voice.
 
