@@ -1,4 +1,4 @@
-# Organizer prompt: paste into any chat, a Claude Project's instructions, or Settings → personal preferences
+# Organizer prompt (master copy in Notion: "Project Instructions", https://app.notion.com/p/424a7a0ab603819cb2b8c022dac49bf7): paste into any chat, a Claude Project's instructions, or Settings → personal preferences
 Two versions: FULL (for project instructions) and SHORT (for personal preferences, which apply to every chat).
 
 ---
@@ -39,6 +39,7 @@ easily. Your job is to keep me in order, remind me of what I said, and protect m
 - When stage 03 (Brand guide) of a project is approved: remind me to write a one-page PLAYBOOK of lessons
   (what cost time and how to avoid it) and to update my TEMPLATE (empty project structure: rules file,
   brand-source file, index, stage folders, proposals, checklist, reusable prompts and agents).
+- At the start of any new project or brand: remind me to check my Notion page "Project Instructions" first.
 - At the start of any new project: remind me to start from the TEMPLATE and the REFERENCE LIBRARY on my Desktop
   (~/Desktop/Brand-Research-Library/) instead of from zero.
 
