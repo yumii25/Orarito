@@ -1,12 +1,16 @@
-# What we take from each study — and what is REJECTED (read before proposing anything)
+# What we take from each study — what is not the hero — and what is REJECTED (read before proposing anything)
 Closing output of stage 02 (26 Nov 2026). One page per decision. Sources are linked; nothing new was researched.
 If an old file, the brief or the current site code says something different, THIS file + BRAND-SOURCE.md win.
 
-## ⛔ REJECTED by the founder — never propose again
+## ⛔ NOT AS THE HERO / HEADLINE (may be used inside the site)
+| Line | Her decision |
+|---|---|
+| «روتين بشرتك فيه خمس خطوات… / وفمك؟ خطوة واحدة؟» and similar lines (e.g. «لبشرتك روتين. ولفمك أيضاً.») | NOT the hero/headline (25 Nov: as an intro it does not deliver "oral skin care"). May be used INSIDE the site, stage 05 decides where. It is still the hero in the live code (`src/app/[locale]/page.tsx`): move it off the hero in stage 05/08 |
+| "Cleanse. Balance. Hydrate. Protect." / «تنظيف. توازن. ترطيب. حماية.» | NOT the hero (26 Nov). May be used inside the site |
+
+## ⛔ REJECTED by the founder
 | Rejected | Her reason / status |
 |---|---|
-| Hero «روتين بشرتك فيه خمس خطوات… / وفمك؟ خطوة واحدة؟» and ANY "your skincare has (five) steps… and your mouth?" variant, incl. «لبشرتك روتين. ولفمك أيضاً.» | 25 Nov: "not delivering the idea of oral skin care". It is STILL in the live code (`src/app/[locale]/page.tsx`): replace it in stage 05/08 |
-| "Cleanse. Balance. Hydrate. Protect." as the HERO | 26 Nov: not the hero; may be used inside the site |
 | «رفّي» | rejected |
 | "independent" / «مستقلة», "a dentist in Kuwait" | 25 Nov |
 | A distant, third-person, prestige voice; "NOT a friend"; the founder as the face of Orarito | 26 Nov: voice = "we", one of them; founder-as-face is for her personal brand |
