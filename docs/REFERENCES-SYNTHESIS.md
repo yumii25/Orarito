@@ -16,7 +16,7 @@ If an old file, the brief or the current site code says something different, THI
 | A distant, third-person, prestige voice; "NOT a friend"; the founder as the face of Orarito | 26 Nov: voice = "we", one of them; founder-as-face is for her personal brand |
 | Price comparisons | no price comparison (other comparisons allowed) |
 | "Arabic first" or "English first" | EN = AR, equal importance (/en stays the default URL) |
-| "only", "first", exclamation marks, cure/guarantee claims, "oral hygiene adds ten years" | brand rules |
+| exclamation marks, cure/guarantee claims, "oral hygiene adds ten years" ("first"/"only" REMOVED from this list 26 Nov: now allowed, BRAND-SOURCE §0 item 16) | brand rules |
 | Menopause in the first version | LATER |
 
 ## ✅ ALLOWED by the founder (26 Nov)

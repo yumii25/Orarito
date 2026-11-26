@@ -36,6 +36,7 @@ Examples below are illustrations of the RULE in English only; final EN and AR wo
 | 12 | Short, repeated commands for actions | "Bring your floss. Check the gum line. Start tonight." |
 | 13 | Smart names for things (same as rule 4) | "Your Ritual Shelf" |
 | 14 | Talk about HER ("you") more than about us; every message feels written for her | "Your gums, your routine, your 21 days." |
+| 15 | Claim the FIRST, smartly (her decision 26 Nov): every platform we studied says "the first / the only"; Orarito does too, in a light, defensible way tied to what our research found (no Arabic oral-routine platform), never a bare "the best" | "The first Arabic ritual for your mouth." · "Oral skincare, finally in Arabic." (wording final in stage 05; on the lawyer list) |
 
 ### Who writes
 A senior marketing copywriter: smart word choice, sounds like it invents rather than sells, EN and AR written natively. Agents `orarito-arabic-marketing-copywriter` and `orarito-creative-editor` follow her rules file.
