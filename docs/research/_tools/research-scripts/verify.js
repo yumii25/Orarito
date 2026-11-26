@@ -1,5 +1,5 @@
 async (page) => {
-  const base='C:/Users/544700/Downloads/orarito website/research-2026-11-26/evidence/';
+  const base='<LIBRARY_PATH>/evidence/';
   const w=t=>page.waitForTimeout(t); const out={};
   await page.setViewportSize({width:390,height:844});
   const L={

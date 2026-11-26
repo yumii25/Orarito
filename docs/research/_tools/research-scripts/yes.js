@@ -1,5 +1,5 @@
 async (page) => {
-  const base='C:/Users/544700/Downloads/orarito website/research-2026-11-26/evidence/shots/';
+  const base='<LIBRARY_PATH>/evidence/shots/';
   const w=t=>page.waitForTimeout(t); const out={};
   await page.setViewportSize({width:390,height:844});
   await page.goto('https://www.yesstyle.com/blog/2026-10-22/how-to-build-your-korean-perfect-skin-care-routine/',{waitUntil:'domcontentloaded'}); await w(4000);

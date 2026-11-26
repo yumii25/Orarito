@@ -1,5 +1,5 @@
 async (page) => {
-  const base='C:/Users/544700/Downloads/orarito website/research-2026-11-26/evidence/';
+  const base='<LIBRARY_PATH>/evidence/';
   const w=t=>page.waitForTimeout(t); const out={}; const store=[];
   const grab=async(n,u,vp='390',scroll=30)=>{try{await page.setViewportSize(vp==='390'?{width:390,height:844}:{width:1440,height:900});
     const r=u?await page.goto(u,{waitUntil:'domcontentloaded',timeout:30000}):null; await w(3500);

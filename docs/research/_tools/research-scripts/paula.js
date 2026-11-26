@@ -1,5 +1,5 @@
 async (page) => {
-  const base='C:/Users/544700/Downloads/orarito website/research-2026-11-26/evidence/shots/';
+  const base='<LIBRARY_PATH>/evidence/shots/';
   const D='https://www.paulaschoice.com/ingredient-dictionary'; const out={};
   const kill=async()=>{await page.addStyleTag({content:'[id*="attentive" i],iframe[title*="Sign" i],.ui-dialog,.ui-widget-overlay,[class*="modal" i][class*="open" i]{display:none!important}'}).catch(()=>{})};
   const read=async()=>page.evaluate(()=>{const b=document.body.innerText.replace(/\n+/g,'\n');const i=b.indexOf('Search Ingredients');return {url:location.href,txt:b.slice(i<0?0:i,(i<0?0:i)+1100),links:[...new Set([...document.querySelectorAll('a[href*="/ingredient-dictionary/ingredient-"]')].map(a=>a.getAttribute('href').split('/').pop().split('.html')[0]))].slice(0,14)}});

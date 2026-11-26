@@ -1,5 +1,5 @@
 async (page) => {
-  const base='C:/Users/544700/Downloads/orarito website/research-2026-11-26/evidence/';
+  const base='<LIBRARY_PATH>/evidence/';
   await page.setViewportSize({width:390,height:844});
   const sites={
    vogue:['https://www.vogue.com/beauty',['button:has-text("Menu")','button[aria-label*="Menu" i]']],

@@ -1,5 +1,5 @@
 async (page) => {
-  const base='C:/Users/544700/Downloads/orarito website/research-2026-11-26/evidence/';
+  const base='<LIBRARY_PATH>/evidence/';
   const urls={
     'vogue-dyson':'https://www.vogue.com/article/what-dysons-first-toothbrush-says-about-oral-cares-beauty-era',
     'vogue-beauty':'https://www.vogue.com/beauty',

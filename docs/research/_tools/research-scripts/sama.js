@@ -1,5 +1,5 @@
 async (page) => {
-  const base='C:/Users/544700/Downloads/orarito website/research-2026-11-26/evidence/';
+  const base='<LIBRARY_PATH>/evidence/';
   const w=t=>page.waitForTimeout(t); const out={};
   const P={home:'',about:'about-sama/',membership:'membership-plans/',invisalign:'invisalign/',veneers:'dental-veneers/',perio:'periodontal-treatments/',precision:'precision-diagnostics/',laser:'laser-dentistry/',facial:'facial-aesthetics/',insurance:'insurance-and-financing/',blog:'blog/',post:'blog/why-healthy-gums-matter/',contact:'contact-us/'};
   const store=[];
