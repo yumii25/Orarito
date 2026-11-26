@@ -23,7 +23,7 @@ Legend: ✅ built · 🆕 new.
 | "What's bothering you?" chips ✅ → symptom pages 🆕 | Cleveland Clinic | DC B5 | the worried visitor needs a door from the first screen |
 | Your routine in 5 questions ✅ | Paula's Choice quiz (result WITH the reason, a no-buy step first) | DC B4 | personal, and no hard selling |
 | Shelf preview ✅ | her brief | BS §7 | brings her back |
-| Science vs trend, the ONE olive section ✅ | SAMA (one dark section) + Seed (dark science) | SAMA; BS §5 | the honest-evidence promise |
+| Science vs trend, the ONE olive section ✅ (her OK 26 Nov: a window to 3 questions on conditions/life situations; wording parked for stage 05) | SAMA (one dark section) + Seed (dark science) | SAMA; BS §5 | the honest-evidence promise |
 | Before you buy: one comparison ✅ | Allure | DC B3 | shows the guide is fair (no price row, her rule) |
 | Who writes and reviews 🆕 | Cleveland Clinic + SAMA ("Medically reviewed · Updated") | DC B5; SAMA | trust without the founder's face (BS §0 item 10) |
 | Every age. One ritual. + Founding members ✅ | ML (waitlist as the only goal before launch) | ML nav §4 | the investor sees a waiting list being built |
