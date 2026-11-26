@@ -26,6 +26,12 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder 
 6. Hero "five steps" reveal: MIMO reports she did not understand that question there. In THIS session (25 Nov) she rejected the line in her own words: "I don't agree with the intro sentence it's not delevering the idea of oral skin care". Status kept: rejected wording, hero OPEN.
 7. No price comparison: confirmed.
 8. Menopause stays Later: confirmed.
+9. Voice clarified (26 Nov, relayed by MIMO; her words: «سما كانت بعيدة عنهم، انا عايزاها تبقى كأني واحدة منهم»):
+   - SAMA's voice is distant (third person "Dr. Jas designs…", clinic talking down to the patient, prestige first).
+   - TAKE from SAMA: calm tone, short sentences, fact first, one italic key word, no exclamation marks, soft close.
+   - LEAVE from SAMA: third-person distance, clinic-to-patient stance, prestige-first tone.
+   - Orarito speaks in the FIRST person: "I", or "we" as women who already care for their skin; shared daily moments and honest confessions as a peer, THEN the dentist's knowledge.
+   - Supersedes "luxurious dentist, NOT a friend" everywhere. Hero line and doctor description still OPEN.
 
 ---
 
