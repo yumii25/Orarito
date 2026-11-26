@@ -33,6 +33,15 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder 
    - Orarito speaks in the FIRST person: "I", or "we" as women who already care for their skin; shared daily moments and honest confessions as a peer, THEN the dentist's knowledge.
    - Supersedes "luxurious dentist, NOT a friend" everywhere. Hero line and doctor description still OPEN.
 
+
+## 0b. New research added 26 Nov (from her desktop sessions; read before copy, design or motion work)
+- `docs/research/sama/SAMA-full-analysis.md` — full SAMA analysis (6 phone recordings + live desktop site: Home, About, Membership, Invisalign, Veneers, Blog, Contact). This CLOSES the "SAMA video analysis pending" item.
+- `docs/research/sama/SAMA-motion-instructions.md` — SAMA motion measured from the live site (e.g. the "curtain wipe": fixed-background photo banners the page scrolls over).
+- `docs/research/sama/SAMA-instagram-analysis.md` — @sama.oralhealth (profile + 12 reels).
+- `docs/research/sama/SAMA-dr-jas-positioning-voice.md` — Dr. Jas's positioning and voice (basis for the 26 Nov "SAMA is distant, be one of them" decision).
+- `docs/research/desktop-comparison/orarito-research-report-ar.md` — Orarito research report + PROPOSED site structure (status: for review before any development), with `coverage-log-ar.md` and `mouthloob-vs-yesstyle-comparison-ar.md` (YesStyle routine guide as a second reference).
+These are research, not decisions: anything they recommend is a proposal until she approves it here.
+
 ---
 
 ## 1. What Orarito is
@@ -340,7 +349,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 8. Which Mouthloob lines to use.
 9. Rhythm rules (docs/voice-and-rhythm.md).
 10. Domain; display name.
-11. SAMA videos (pending upload).
+11. SAMA analysis: DONE 26 Nov (docs/research/sama/); decide what to apply.
 12. Graphify: a tool recommended for the build agent once the codebase exists (MIMO log + part 10). Not set up yet; ask her if she wants it now.
 13. Stores/affiliates; shoot vs AI.
 14. Which missing photos (§15.3) to generate: count and credits.
