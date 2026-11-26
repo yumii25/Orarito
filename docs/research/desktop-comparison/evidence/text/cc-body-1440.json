@@ -1,0 +1,747 @@
+{
+ "title": "How Oral Health Affects Overall Health",
+ "H": 11952,
+ "heads": [
+  "H1@497 How Your Oral Health Affects Your Overall Health",
+  "H2@1723 Why oral health matters",
+  "H3@2261 What can happen if you have poor oral health?",
+  "H3@4537 What affects your oral health?",
+  "H2@6445 How to practice good oral hygiene",
+  "H2@7531 What if you’re afraid of going to the dentist?",
+  "H2@8116 Better health starts here",
+  "H2@8805 Related Articles",
+  "H3@9084 What Different Types of Bad Breath Smells Can Mean",
+  "H3@9110 Why Does Your Breath Smell Fruity?",
+  "H3@9084 Wake Up Fresh: How To Stop Morning Breath",
+  "H3@9084 Canker Sores vs. Cold Sores: Know the Difference",
+  "H3@9574 How ‘Magic Mouthwash’ Can Help Relieve Painful Mouth Sores",
+  "H3@9574 Common Cold Sore Triggers Explained",
+  "H3@9574 Is Oil Pulling Good for You?",
+  "H3@9574 Cold Sore? Here’s How To Get Rid of It Fast",
+  "H2@9886 Trending Topics",
+  "H3@10227 What Is Japanese Walking, and Is It Good for You?",
+  "H3@10227 Feed a Cold, Starve a Fever: Is It Fact or Fiction?",
+  "H3@10227 Why Does My Tongue Hurt? Causes and Solutions",
+  "H2@10462 Health Categories To Explore",
+  "H3@11064 Other Popular Categories"
+ ],
+ "links": [
+  [
+   "Abu Dhabi",
+   "https://www.clevelandclinicabudhabi.ae/"
+  ],
+  [
+   "Canada",
+   "https://my.clevelandclinic.org/canada"
+  ],
+  [
+   "Florida",
+   "https://my.clevelandclinic.org/florida"
+  ],
+  [
+   "London",
+   "https://clevelandcliniclondon.uk/"
+  ],
+  [
+   "Nevada",
+   "https://my.clevelandclinic.org/locations/nevada"
+  ],
+  [
+   "Ohio",
+   "https://my.clevelandclinic.org/"
+  ],
+  [
+   "Health Essentials",
+   "https://health.clevelandclinic.org/"
+  ],
+  [
+   "Health Library",
+   "https://my.clevelandclinic.org/health"
+  ],
+  [
+   "Find a Provider",
+   "https://my.clevelandclinic.org/providers"
+  ],
+  [
+   "Make an Appointment",
+   "https://my.clevelandclinic.org/patients/information/access"
+  ],
+  [
+   "News",
+   "https://newsroom.clevelandclinic.org/"
+  ],
+  [
+   "Careers",
+   "https://jobs.clevelandclinic.org/"
+  ],
+  [
+   "Contact Us",
+   "https://health.clevelandclinic.org/contact-us"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/"
+  ],
+  [
+   "Health Conditions",
+   "https://health.clevelandclinic.org/health-conditions"
+  ],
+  [
+   "Oral Health",
+   "https://health.clevelandclinic.org/health-conditions/oral-health"
+  ],
+  [
+   "",
+   "mailto:?subject=Cleveland%20Clinic%20-%20How%20Your%20Oral%20Health%20Affects%20Your%20Overall%20Health&body=https://health.clevelandclinic.org/oral-health-body-connection"
+  ],
+  [
+   "Policy",
+   "https://health.clevelandclinic.org/advertising"
+  ],
+  [
+   "Oral health",
+   "https://my.clevelandclinic.org/health/diseases/16914-oral-hygiene"
+  ],
+  [
+   "other health concerns",
+   "https://health.clevelandclinic.org/why-am-i-always-sick"
+  ],
+  [
+   "Gingivitis",
+   "https://my.clevelandclinic.org/health/diseases/10950-gingivitis-and-periodontal-disease-gum-disease"
+  ],
+  [
+   "Periodontal disease",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease"
+  ],
+  [
+   "Tooth decay",
+   "https://my.clevelandclinic.org/health/diseases/10946-cavities"
+  ],
+  [
+   "“cardiovascular disease”",
+   "https://my.clevelandclinic.org/health/diseases/21493-cardiovascular-disease"
+  ],
+  [
+   "coronary artery disease",
+   "https://my.clevelandclinic.org/health/diseases/24129-heart-disease"
+  ],
+  [
+   "atherosclerosis",
+   "https://my.clevelandclinic.org/health/diseases/16753-atherosclerosis-arterial-disease"
+  ],
+  [
+   "Studies show",
+   "https://www.ahajournals.org/doi/full/10.1161/STROKEAHA.117.018990"
+  ],
+  [
+   "strokes",
+   "https://my.clevelandclinic.org/health/diseases/5601-stroke"
+  ],
+  [
+   "endocarditis",
+   "https://my.clevelandclinic.org/health/diseases/16957-endocarditis"
+  ],
+  [
+   "Fetal growth restriction",
+   "https://my.clevelandclinic.org/health/diseases/24017-intrauterine-growth-restriction"
+  ],
+  [
+   "Gestational diabetes",
+   "https://my.clevelandclinic.org/health/diseases/9012-gestational-diabetes"
+  ],
+  [
+   "Low birth weight",
+   "https://my.clevelandclinic.org/health/diseases/24980-low-birth-weight"
+  ],
+  [
+   "Miscarriage",
+   "https://my.clevelandclinic.org/health/diseases/9688-miscarriage"
+  ],
+  [
+   "Stillbirth",
+   "https://my.clevelandclinic.org/health/diseases/9685-stillbirth"
+  ],
+  [
+   "Preeclampsia",
+   "https://my.clevelandclinic.org/health/diseases/17952-preeclampsia"
+  ],
+  [
+   "cavities",
+   "https://my.clevelandclinic.org/health/diseases/10946-cavities"
+  ],
+  [
+   "pneumonia",
+   "https://my.clevelandclinic.org/health/diseases/4471-pneumonia"
+  ],
+  [
+   "Untreated cavities",
+   "https://health.clevelandclinic.org/how-to-prevent-cavities-in-children"
+  ],
+  [
+   "Cellulitis",
+   "https://my.clevelandclinic.org/health/diseases/15071-cellulitis"
+  ],
+  [
+   "Gum disease",
+   "https://my.clevelandclinic.org/health/diseases/10950-gingivitis-and-periodontal-disease-gum-disease"
+  ],
+  [
+   "diabetes",
+   "https://my.clevelandclinic.org/health/diseases/7104-diabetes-mellitus-an-overview"
+  ],
+  [
+   "Osteoporosis",
+   "https://my.clevelandclinic.org/health/diseases/4443-osteoporosis"
+  ],
+  [
+   "studies suggest",
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5654540/"
+  ],
+  [
+   "fluoridated toothpaste",
+   "https://health.clevelandclinic.org/how-to-brush-your-teeth/"
+  ],
+  [
+   "brushing for two whole minutes",
+   "https://health.clevelandclinic.org/how-often-to-brush-your-teeth/"
+  ],
+  [
+   "if you’re not sure you’re flossing right",
+   "https://health.clevelandclinic.org/how-to-floss-your-teeth/"
+  ],
+  [
+   "appointment with a periodontist",
+   "https://my.clevelandclinic.org/health/articles/23461-periodontics-periodontist"
+  ],
+  [
+   "managing conditions like diabetes and osteoporosis",
+   "https://health.clevelandclinic.org/are-there-any-telltale-signs-that-youre-not-getting-enough-calcium/"
+  ],
+  [
+   "eat nutritious foods",
+   "https://health.clevelandclinic.org/10-expert-tips-grocery-shopping-budget/"
+  ],
+  [
+   "a ton of ways",
+   "https://health.clevelandclinic.org/nervous-about-going-to-the-dentist-try-these-tips-to-ease-dental-anxiety/"
+  ],
+  [
+   "“Keeping Your Mouth Healthy.”",
+   "https://my.clevelandclinic.org/podcasts/health-essentials/keeping-your-mouth-healthy-with-dr-sasha-ross"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/"
+  ],
+  [
+   "Example email",
+   "https://assets.clevelandclinic.org/transform/2ff943a2-abb1-4a1c-8ede-f8848703e789/HealthEssentials-SampleEmail-2026"
+  ],
+  [
+   "Sign up",
+   "https://my.clevelandclinic.org/health-essentials-sign-up"
+  ],
+  [
+   "Sign up",
+   "https://my.clevelandclinic.org/health-essentials-sign-up"
+  ],
+  [
+   "Example email",
+   "https://assets.clevelandclinic.org/transform/2ff943a2-abb1-4a1c-8ede-f8848703e789/HealthEssentials-SampleEmail-2026"
+  ],
+  [
+   "",
+   "mailto:?subject=Cleveland%20Clinic%20-%20How%20Your%20Oral%20Health%20Affects%20Your%20Overall%20Health&body=https://health.clevelandclinic.org/oral-health-body-connection"
+  ],
+  [
+   "editorial process",
+   "https://my.clevelandclinic.org/about/website/editorial-policy"
+  ],
+  [
+   "Policy",
+   "https://health.clevelandclinic.org/advertising"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/types-of-bad-breath-smells"
+  ],
+  [
+   "Oral Health",
+   "https://health.clevelandclinic.org/health-conditions/oral-health"
+  ],
+  [
+   "What Different Types of Bad Breath Smells Can Mean",
+   "https://health.clevelandclinic.org/types-of-bad-breath-smells"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/fruity-breath"
+  ],
+  [
+   "Diabetes & Endocrinology",
+   "https://health.clevelandclinic.org/health-conditions/diabetes-endocrinology"
+  ],
+  [
+   "Why Does Your Breath Smell Fruity?",
+   "https://health.clevelandclinic.org/fruity-breath"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/morning-breath"
+  ],
+  [
+   "Wellness",
+   "https://health.clevelandclinic.org/living-healthy/wellness"
+  ],
+  [
+   "Wake Up Fresh: How To Stop Morning Breath",
+   "https://health.clevelandclinic.org/morning-breath"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/contagious-canker-sore-cold-sore"
+  ],
+  [
+   "Oral Health",
+   "https://health.clevelandclinic.org/health-conditions/oral-health"
+  ],
+  [
+   "Canker Sores vs. Cold Sores: Know the Difference",
+   "https://health.clevelandclinic.org/contagious-canker-sore-cold-sore"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/what-is-magic-mouthwash"
+  ],
+  [
+   "Oral Health",
+   "https://health.clevelandclinic.org/health-conditions/oral-health"
+  ],
+  [
+   "How ‘Magic Mouthwash’ Can Help Relieve Painful Mouth Sores",
+   "https://health.clevelandclinic.org/what-is-magic-mouthwash"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/what-triggers-cold-sores"
+  ],
+  [
+   "Primary Care",
+   "https://health.clevelandclinic.org/living-healthy/primary-care"
+  ],
+  [
+   "Common Cold Sore Triggers Explained",
+   "https://health.clevelandclinic.org/what-triggers-cold-sores"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/is-oil-pulling-your-best-choice-for-dental-health"
+  ],
+  [
+   "Oral Health",
+   "https://health.clevelandclinic.org/health-conditions/oral-health"
+  ],
+  [
+   "Is Oil Pulling Good for You?",
+   "https://health.clevelandclinic.org/is-oil-pulling-your-best-choice-for-dental-health"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/heres-how-you-can-get-rid-of-a-cold-sore-fast"
+  ],
+  [
+   "Primary Care",
+   "https://health.clevelandclinic.org/living-healthy/primary-care"
+  ],
+  [
+   "Cold Sore? Here’s How To Get Rid of It Fast",
+   "https://health.clevelandclinic.org/heres-how-you-can-get-rid-of-a-cold-sore-fast"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/japanese-walking"
+  ],
+  [
+   "Exercise & Fitness",
+   "https://health.clevelandclinic.org/diet-food-fitness/exercise-fitness"
+  ],
+  [
+   "What Is Japanese Walking, and Is It Good for You?",
+   "https://health.clevelandclinic.org/japanese-walking"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/feed-a-cold-starve-a-fever"
+  ],
+  [
+   "Cold, Flu & Respiratory Illnesses",
+   "https://health.clevelandclinic.org/health-conditions/cold-flu-respiratory-illnesses"
+  ],
+  [
+   "Feed a Cold, Starve a Fever: Is It Fact or Fiction?",
+   "https://health.clevelandclinic.org/feed-a-cold-starve-a-fever"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/why-does-my-tongue-hurt"
+  ],
+  [
+   "Oral Health",
+   "https://health.clevelandclinic.org/health-conditions/oral-health"
+  ],
+  [
+   "Why Does My Tongue Hurt? Causes and Solutions",
+   "https://health.clevelandclinic.org/why-does-my-tongue-hurt"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/health-conditions/brain-nervous-system"
+  ],
+  [
+   "Brain & Nervous System",
+   "https://health.clevelandclinic.org/health-conditions/brain-nervous-system"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/living-healthy/childrens-health"
+  ],
+  [
+   "Children’s Health",
+   "https://health.clevelandclinic.org/living-healthy/childrens-health"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/diet-food-fitness/exercise-fitness"
+  ],
+  [
+   "Exercise & Fitness",
+   "https://health.clevelandclinic.org/diet-food-fitness/exercise-fitness"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/health-conditions/heart-health"
+  ],
+  [
+   "Heart Health",
+   "https://health.clevelandclinic.org/health-conditions/heart-health"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/living-healthy/mens-health"
+  ],
+  [
+   "Men’s Health",
+   "https://health.clevelandclinic.org/living-healthy/mens-health"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/health-conditions/mental-health"
+  ],
+  [
+   "Mental Health",
+   "https://health.clevelandclinic.org/health-conditions/mental-health"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/diet-food-fitness/nutrition"
+  ],
+  [
+   "Nutrition",
+   "https://health.clevelandclinic.org/diet-food-fitness/nutrition"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/health-conditions/orthopaedics"
+  ],
+  [
+   "Orthopaedics",
+   "https://health.clevelandclinic.org/health-conditions/orthopaedics"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/living-healthy/primary-care"
+  ],
+  [
+   "Primary Care",
+   "https://health.clevelandclinic.org/living-healthy/primary-care"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/health-conditions/skin-care-beauty"
+  ],
+  [
+   "Skin Care & Beauty",
+   "https://health.clevelandclinic.org/health-conditions/skin-care-beauty"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/living-healthy/wellness"
+  ],
+  [
+   "Wellness",
+   "https://health.clevelandclinic.org/living-healthy/wellness"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/living-healthy/womens-health"
+  ],
+  [
+   "Women’s Health",
+   "https://health.clevelandclinic.org/living-healthy/womens-health"
+  ],
+  [
+   "Aging Well",
+   "https://health.clevelandclinic.org/living-healthy/aging-well"
+  ],
+  [
+   "Allergies",
+   "https://health.clevelandclinic.org/health-conditions/allergies"
+  ],
+  [
+   "Cancer Care & Prevention",
+   "https://health.clevelandclinic.org/health-conditions/cancer-care-prevention"
+  ],
+  [
+   "Chronic Pain",
+   "https://health.clevelandclinic.org/health-conditions/chronic-pain"
+  ],
+  [
+   "Cold, Flu & Respiratory Illnesses",
+   "https://health.clevelandclinic.org/health-conditions/cold-flu-respiratory-illnesses"
+  ],
+  [
+   "Diabetes & Endocrinology",
+   "https://health.clevelandclinic.org/health-conditions/diabetes-endocrinology"
+  ],
+  [
+   "Digestive",
+   "https://health.clevelandclinic.org/health-conditions/digestive-health"
+  ],
+  [
+   "Ear, Nose & Throat",
+   "https://health.clevelandclinic.org/health-conditions/ear-nose-throat"
+  ],
+  [
+   "Eye Care",
+   "https://health.clevelandclinic.org/health-conditions/eye-care"
+  ],
+  [
+   "Infectious Disease",
+   "https://health.clevelandclinic.org/health-conditions/infectious-disease"
+  ],
+  [
+   "Lung",
+   "https://health.clevelandclinic.org/health-conditions/lung-health"
+  ],
+  [
+   "Oral Health",
+   "https://health.clevelandclinic.org/health-conditions/oral-health"
+  ],
+  [
+   "Parenting",
+   "https://health.clevelandclinic.org/living-healthy/parenting-category"
+  ],
+  [
+   "Pregnancy & Childbirth",
+   "https://health.clevelandclinic.org/living-healthy/pregnancy-childbirth"
+  ],
+  [
+   "Recipes",
+   "https://health.clevelandclinic.org/diet-food-fitness/recipes"
+  ],
+  [
+   "Rheumatology & Immunology",
+   "https://health.clevelandclinic.org/health-conditions/rheumatology-immunology"
+  ],
+  [
+   "Senior Health",
+   "https://health.clevelandclinic.org/living-healthy/senior-health"
+  ],
+  [
+   "Sex & Relationships",
+   "https://health.clevelandclinic.org/living-healthy/sex-relationships"
+  ],
+  [
+   "Sleep",
+   "https://health.clevelandclinic.org/living-healthy/sleep"
+  ],
+  [
+   "Urinary & Kidney Health",
+   "https://health.clevelandclinic.org/health-conditions/urinary-kidney-health"
+  ],
+  [
+   "Weight Loss",
+   "https://health.clevelandclinic.org/diet-food-fitness/weight-loss"
+  ],
+  [
+   "",
+   "https://www.facebook.com/ClevelandClinic"
+  ],
+  [
+   "",
+   "https://x.com/clevelandclinic"
+  ],
+  [
+   "",
+   "https://www.youtube.com/user/clevelandclinic"
+  ],
+  [
+   "",
+   "https://www.instagram.com/clevelandclinic/"
+  ],
+  [
+   "",
+   "https://www.linkedin.com/company/cleveland-clinic"
+  ],
+  [
+   "",
+   "https://www.pinterest.com/clevelandclinic/"
+  ],
+  [
+   "",
+   "https://www.snapchat.com/add/clevelandclinic"
+  ],
+  [
+   "Home",
+   "https://my.clevelandclinic.org/"
+  ],
+  [
+   "About Cleveland Clinic",
+   "https://my.clevelandclinic.org/about"
+  ],
+  [
+   "Careers at Cleveland Clinic",
+   "https://jobs.clevelandclinic.org/"
+  ],
+  [
+   "Giving",
+   "https://my.clevelandclinic.org/giving"
+  ],
+  [
+   "Community Outreach",
+   "https://my.clevelandclinic.org/about/community/government-relations"
+  ],
+  [
+   "Research & Innovations",
+   "https://my.clevelandclinic.org/research"
+  ],
+  [
+   "Health Library",
+   "https://my.clevelandclinic.org/health"
+  ],
+  [
+   "Free Health eNewsletters",
+   "https://my.clevelandclinic.org/health-essentials-newsletter?utm_medium=email&utm_source=jotform&utm_campaign=he&utm_content=signuppage"
+  ],
+  [
+   "Resources for Medical Professionals",
+   "https://my.clevelandclinic.org/professionals"
+  ],
+  [
+   "Media Relations",
+   "https://newsroom.clevelandclinic.org/"
+  ],
+  [
+   "Send Us Feedback",
+   "https://my.clevelandclinic.org/webmail"
+  ],
+  [
+   "About this Website",
+   "https://my.clevelandclinic.org/about/website"
+  ],
+  [
+   "Advertising Policy",
+   "https://health.clevelandclinic.org/advertising/"
+  ],
+  [
+   "Social Media Policy",
+   "https://my.clevelandclinic.org/about/website/social-media"
+  ],
+  [
+   "Copyright, Reprints & Licensing",
+   "https://my.clevelandclinic.org/about/website/reprints-licensing"
+  ],
+  [
+   "Website Terms of Use",
+   "https://my.clevelandclinic.org/about/website/terms-of-use"
+  ],
+  [
+   "Website Privacy Policy",
+   "https://my.clevelandclinic.org/about/website/privacy-security"
+  ],
+  [
+   "Notice of Privacy Practices",
+   "https://my.clevelandclinic.org/about/website/privacy-practices"
+  ],
+  [
+   "Non-Discrimination and Availability",
+   "https://my.clevelandclinic.org/about/website/non-discrimination-notice"
+  ],
+  [
+   "Mobile Apps",
+   "https://my.clevelandclinic.org/mobile-apps"
+  ],
+  [
+   "Podcasts",
+   "https://my.clevelandclinic.org/podcasts/health-essentials"
+  ],
+  [
+   "800.223.2273",
+   "tel:8002232273"
+  ]
+ ],
+ "body": "Locations:\nAbu Dhabi|Canada|Florida|London|Nevada|Ohio\nHealth Library\nFind a Provider\nMake an Appointment\nNews\nCareers\nContact Us\nSearch\nADVERTISEMENT\nADVERTISEMENT\nOctober 20, 2022/Health Conditions/Oral Health\nHow Your Oral Health Affects Your Overall Health\n\nYour teeth and gums have a huge role to play in other, more systemic health conditions\n\nYou know you’re supposed to brush and floss every day, but you might be surprised to learn that it’s not just about preventing cavities and keeping your smile pearly white. It’s also because keeping your mouth healthy is an important part of your overall health and well-being.\n\nOral health is linked to whole-body health, which means that problems with your teeth and gums can lead to other health concerns like heart disease, stroke and more. Periodontist Sasha Ross, DMD, explains the connection between oral health and the rest of your body, including how you can best practice good dental hygiene.\n\nWhy oral health matters\n\nYou might think of your mouth as separate from the rest of your body, whether because your dentist is different from your doctor, or because your dental insurance isn’t bundled with the rest of your health insurance.\n\n“In reality, though, you should think of your mouth as an extension of the rest of your body,” Dr. Ross says. “By looking in a person’s mouth, I often get a sense of what their overall health is.”\n\nHaving poor oral health can include conditions like:\n\nGingivitis, when bacteria infect your gums. It’s a mild, early form of gum disease.\nPeriodontal disease is a gum infection that leads to inflamed gums and bone loss around teeth.\nTooth decay, like from untreated cavities.\nWhat can happen if you have poor oral health?\n\nBeyond yellowing smiles and bad breath, poor oral health can also contribute to a number of health issues that affect your whole body. Dr. Ross explains some of the most critical among them.\n\nCardiovascular disease\n\nThe umbrella term “cardiovascular disease” refers to a group of disorders related to your heart and your blood vessels. Having poor oral health is associated with forms of cardiovascular disease like:\n\nCoronary artery disease: As the most common type of heart disease, coronary artery disease can lead to heart attack, heart failure and more. It’s the leading cause of death in the United States.\nClogged arteries: Studies show that people with periodontal disease have significantly higher rates of atherosclerosis, when plaque builds up inside the blood vessels that deliver blood and oxygen from your heart to your body.\nStroke: Studies show a strong association between periodontal disease and strokes, specifically strokes related to atherosclerosis.\n\nA caveat, though: “Keep in mind that even though cardiovascular disease and periodontal disease are associated with each other, there’s so far no evidence that one causes the other,” Dr. Ross says.\n\nEndocarditis\n\nIf you have heart disease or other heart-related health issues, you’re at a higher risk of developing endocarditis, an inflammation of the lining of your heart valves (and sometimes the lining of your heart chambers).\n\n“Endocarditis is caused by a bacterial infection that you can contract during procedures like tooth extractions,” Dr. Ross explains. “It doesn’t typically affect healthy hearts, but if you have existing heart issues, it can be fatal.”\n\nPregnancy and birth complications\n\nWhen you’re pregnant, there’s extra reason to take care of your body — including your mouth. In people who are pregnant, poor oral health is associated with:\n\nFetal growth restriction.\nGestational diabetes.\nLow birth weight.\nMiscarriage.\nStillbirth.\nPreeclampsia.\n\n“Again, the thought is that oral bacteria can travel into the bloodstream and cause harm to the fetus,” Dr. Ross warns.\n\nPneumonia\n\nHaving cavities has been linked to developing pneumonia, a lung infection caused by bacteria, viruses or fungi.\n\n“The thinking is that bacteria from the mouth can aspirate into the upper airway and into the lungs, which may be related to causing pneumonia,” Dr. Ross explains. “It also makes it easier for the bacteria that cause respiratory infections to stick in the lungs.”\n\nOther issues\n\nOf course, having a healthy mouth is key to your ability to consume healthy meals. “The act of eating, which is essential for our survival, really depends on having teeth in your mouth and healthy teeth and gums,” Dr. Ross says.\n\nUntreated cavities can lead to poor nutrition and stunted growth and development in children. They can also cause issues like:\n\nCellulitis (a bacterial infection)\nFacial swelling.\nGum disease.\nWhat affects your oral health?\n\nThere are a few factors that contribute to the relationship between oral health and systemic health. Dr. Ross explains some of the links.\n\nCommon risk factors\n\nPeriodontal disease and systemic disorders share a number of common risk factors, including:\n\nA poor diet, especially one high in sugar.\nTobacco use.\nExcessive alcohol use.\nHigh stress.\n\nAll of these things can cause periodontal disease or cavities, and they can also cause systemic health disorders — so it makes sense that if you have one or more of these risk factors, you might have other related health concerns.\n\nGenetics\n\nBlame it on Mom and Dad: “Certain people are just more predisposed to developing periodontal disease and systemic diseases,” Dr. Ross explains.\n\nYour body’s response to bacteria\n\nThis one isn’t genetic, per se, but it is related to your unique and inherent bodily responses.\n\n“Everyone’s body responds to bacteria differently,” Dr. Ross says. “For instance, our bodies mount a huge response to bacteria that can, in some people, cause inflammation and other damage.”\n\nLevels of inflammatory molecules like C-reactive protein are often elevated in people who have both periodontal disease and systemic disease.\n\nCertain medical conditions\n\nJust like poor oral health can contribute to other medical conditions, the reverse is true, too: There are some diseases and disorders that can cause oral health problems.\n\nOne of the big ones is diabetes. “People with poorly controlled diabetes have a much greater risk of developing periodontal disease and of having that periodontal disease progress and be more severe in nature,” Dr. Ross says.\n\nOsteoporosis is also associated with periodontal disease, as studies suggest that the low bone mineral density associated with the condition can affect your jaw. The type of bone loss associated with periodontal disease is called alveolar bone loss, which refers to the part of your jawbone that has tooth sockets.\n\nOther conditions that can affect your oral health include:\n\nAlzheimer’s disease.\nFibromyalgia.\nHIV/AIDS.\nProstate cancer.\nRheumatoid arthritis.\n\n“There are many studies coming out right now that show connections between these conditions and periodontal disease,” Dr. Ross says. “We expect more data soon that continues to show a linkage between them.”\n\nHow to practice good oral hygiene\n\nIf you’re starting to feel a little panicky that you haven’t flossed your teeth yet today (or this week), take a deep breath. There’s plenty you can start doing right now to improve your oral hygiene habits and keep your mouth both happy and healthy.\n\nHere’s what Dr. Ross recommends.\n\nBrush your teeth twice a day. Use a fluoridated toothpaste and make sure you’re brushing for two whole minutes. Dr. Ross recommends using an electric toothbrush.\nFloss once a day. To hit those tough-to-clean crevices, use actual dental floss rather than those little floss picks. And if you’re not sure you’re flossing right, ask your dentist or dental hygienist to walk you through it.\nTry other home tools for oral hygiene. Options like mouthwash and Waterpik® can help you keep your teeth and gums in tip-top shape.\nSee your dentist twice a year. Regular exams, X-rays and cleanings will keep your smile looking great and keep you healthy. “Seeing your dentist more regularly has been shown to decrease your risk for developing a stroke and other conditions,” Dr. Ross says.\nMake an appointment with a periodontist. If you’ve never visited one, now’s the time to start! Dr. Ross recommends making an annual appointment with a periodontist, who can make sure your gums and jaw are healthy (and help you keep them that way).\nManage your other health concerns. Focusing on heart health and managing conditions like diabetes and osteoporosis is critical to keeping your mouth healthy (not to mention the rest of you).\nMaintain a healthy overall lifestyle. What’s good for your body is good for your mouth, too. To keep yourself on a healthy path, try to exercise regularly, eat nutritious foods and avoid activities like smoking and drinking to excess.\n\n“Treating your oral health can impact your overall health, so it’s really important to take care of your teeth and your mouth,” Dr. Ross reiterates.\n\nWhat if you’re afraid of going to the dentist?\n\nLook, the truth is that dentists, periodontists and orthodontists know that you may be scared of visiting them. And they’re skilled in working with nervous patients to try to make the whole experience much less anxiety-inducing.\n\n“There are a ton of ways that we can help you not to be fearful,” Dr. Ross says, “and there is so much benefit to having regular dental care that we really hope you won’t let your nerves keep you away.”\n\nTo learn more on this topic from Dr. Ross, listen to the Health Essentials Podcast episode, “Keeping Your Mouth Healthy.” New episodes of the Health Essentials Podcast publish every Wednesday.\n\nBetter health starts here\n\nSign up for our Health Essentials emails for expert guidance on nutrition, fitness, sleep, skin care and more.\n\nSign up\nExample email\n\nLearn more about our editorial process.\n\nAdvertisement\n\nCleveland Clinic is a non-profit academic medical center. Advertising on our site helps support our mission. We do not endorse non-Cleveland Clinic products or services. Policy\n\nAdvertisement\n\nAdvertisement\n\nAdvertisement\n\nAdvertisement\n\nAdvertisement\n\nRelated Articles\nSeptember 16, 2026/Oral Health\nWhat Different Types of Bad Breath Smells Can Mean\n\nBad breath can smell foul, fruity, sour, fishy or even metallic — the scent may offer clues about what’s causing it\n\nSeptember 16, 2026/Diabetes & Endocrinology\nWhy Does Your Breath Smell Fruity?\n\nFruity-smelling breath can happen when your body burns fat for energy, and in some cases, can signal a medical emergency\n\nFebruary 13, 2026/Wellness\nWake Up Fresh: How To Stop Morning Breath\n\nFor fresher breath in the a.m., practice good oral hygiene, including flossing your teeth and scraping your tongue\n\nDecember 17, 2025/Oral Health\nCanker Sores vs. Cold Sores: Know the Difference\n\nThese common mouth sores are very different — cold sores are caused by a virus and are contagious, but canker sores aren’t\n\nNovember 26, 2025/Oral Health\nHow ‘Magic Mouthwash’ Can Help Relieve Painful Mouth Sores\n\nThis medicated liquid is available by prescription only and is specially formulated for your specific needs\n\nNovember 20, 2025/Primary Care\nCommon Cold Sore Triggers Explained\n\nLots of things can activate the herpes simplex virus, from the common cold and cold weather to cracked skin and cosmetic procedures\n\nOctober 23, 2025/Oral Health\nIs Oil Pulling Good for You?\n\nThis oral health practice doesn’t have proven benefits, and it’s not a substitute for brushing and flossing\n\nJuly 15, 2025/Primary Care\nCold Sore? Here’s How To Get Rid of It Fast\n\nPrescription oral antivirals are your best bet, but OTC creams can help, too\n\nTrending Topics\nExercise & Fitness\nWhat Is Japanese Walking, and Is It Good for You?\n\nThis low-impact activity could boost your cardiorespiratory health\n\nCold, Flu & Respiratory Illnesses\nFeed a Cold, Starve a Fever: Is It Fact or Fiction?\n\nThe advice dates to 1574, but it falls a little short given what we know today\n\nOral Health\nWhy Does My Tongue Hurt? Causes and Solutions\n\nMost tongue pain isn’t too serious, but seek help if it’s severe or lasts longer than a few weeks\n\nHealth Categories To Explore\nBrain & Nervous System\nChildren’s Health\nExercise & Fitness\nHeart Health\nMen’s Health\nMental Health\nNutrition\nOrthopaedics\nPrimary Care\nSkin Care & Beauty\nWellness\nWomen’s Health\nOther Popular Categories\nAging Well\nAllergies\nCancer Care & Prevention\nChronic Pain\nCold, Flu & Respiratory Illnesses\nDiabetes & Endocrinology\nDigestive\nEar, Nose & Throat\nEye Care\nInfectious Disease\nLung\nOral Health\nParenting\nPregnancy & Childbirth\nRecipes\nRheumatology & Immunology\nSenior Health\nSex & Relationships\nSleep\nUrinary & Kidney Health\nWeight Loss\nCleveland Clinic\nHome\nAbout Cleveland Clinic\nCareers at Cleveland Clinic\nGiving\nCommunity Outreach\nResearch & Innovations\nHealth Library\nFree Health eNewsletters\nResources for Medical Professionals\nMedia Relations\nSite Information & Policies\nSend Us Feedback\nAbout this Website\nAdvertising Policy\nSocial Media Policy\nCopyright, Reprints & Licensing\nWebsite Terms of Use\nWebsite Privacy Policy\nNotice of Privacy Practices\nNon-Discrimination and Availability\nResources\nMobile Apps\nPodcasts\n9500 Euclid Avenue, Cleveland, Ohio 44195 | 800.223.2273 | © 2026 Cleveland Clinic. All Rights Reserved.",
+ "art": "Locations:\nAbu Dhabi|Canada|Florida|London|Nevada|Ohio\nHealth Library\nFind a Provider\nMake an Appointment\nNews\nCareers\nContact Us\nSearch\nADVERTISEMENT\nADVERTISEMENT\nOctober 20, 2022/Health Conditions/Oral Health\nHow Your Oral Health Affects Your Overall Health\n\nYour teeth and gums have a huge role to play in other, more systemic health conditions\n\nYou know you’re supposed to brush and floss every day, but you might be surprised to learn that it’s not just about preventing cavities and keeping your smile pearly white. It’s also because keeping your mouth healthy is an important part of your overall health and well-being.\n\nOral health is linked to whole-body health, which means that problems with your teeth and gums can lead to other health concerns like heart disease, stroke and more. Periodontist Sasha Ross, DMD, explains the connection between oral health and the rest of your body, including how you can best practice good dental hygiene.\n\nWhy oral health matters\n\nYou might think of your mouth as separate from the rest of your body, whether because your dentist is different from your doctor, or because your dental insurance isn’t bundled with the rest of your health insurance.\n\n“In reality, though, you should think of your mouth as an extension of the rest of your body,” Dr. Ross says. “By looking in a person’s mouth, I often get a sense of what their overall health is.”\n\nHaving poor oral health can include conditions like:\n\nGingivitis, when bacteria infect your gums. It’s a mild, early form of gum disease.\nPeriodontal disease is a gum infection that leads to inflamed gums and bone loss around teeth.\nTooth decay, like from untreated cavities.\nWhat can happen if you have poor oral health?\n\nBeyond yellowing smiles and bad breath, poor oral health can also contribute to a number of health issues that affect your whole body. Dr. Ross explains some of the most critical among them.\n\nCardiovascular disease\n\nThe umbrella term “cardiovascular disease” refers to a group of disorders related to your heart and your blood vessels. Having poor oral health is associated with forms of cardiovascular disease like:\n\nCoronary artery disease: As the most common type of heart disease, coronary artery disease can lead to heart attack, heart failure and more. It’s the leading cause of death in the United States.\nClogged arteries: Studies show that people with periodontal disease have significantly higher rates of atherosclerosis, when plaque builds up inside the blood vessels that deliver blood and oxygen from your heart to your body.\nStroke: Studies show a strong association between periodontal disease and strokes, specifically strokes related to atherosclerosis.\n\nA caveat, though: “Keep in mind that even though cardiovascular disease and periodontal disease are associated with each other, there’s so far no evidence that one causes the other,” Dr. Ross says.\n\nEndocarditis\n\nIf you have heart disease or other heart-related health issues, you’re at a higher risk of developing endocarditis, an inflammation of the lining of your heart valves (and sometimes the lining of your heart chambers).\n\n“Endocarditis is caused by a bacterial infection that you can contract during procedures like tooth extractions,” Dr. Ross explains. “It doesn’t typically affect healthy hearts, but if you have existing heart issues, it can be fatal.”\n\nPregnancy and birth complications\n\nWhen you’re pregnant, there’s extra reason to take care of your body — including your mouth. In people who are pregnant, poor oral health is associated with:\n\nFetal growth restriction.\nGestational diabetes.\nLow birth weight.\nMiscarriage.\nStillbirth.\nPreeclampsia.\n\n“Again, the thought is that oral bacteria can travel into the bloodstream and cause harm to the fetus,” Dr. Ross warns.\n\nPneumonia\n\nHaving cavities has been linked to developing pneumonia, a lung infection caused by bacteria, viruses or fungi.\n\n“The thinking is that bacteria from the mouth can aspirate into the upper airway and into the lungs, which may be related to causing pneumonia,” Dr. Ross explains. “It also makes it easier for the bacteria that cause respiratory infections to stick in the lungs.”\n\nOther issues\n\nOf course, having a healthy mouth is key to your ability to consume healthy meals. “The act of eating, which is essential for our survival, really depends on having teeth in your mouth and healthy teeth and gums,” Dr. Ross says.\n\nUntreated cavities can lead to poor nutrition and stunted growth and development in children. They can also cause issues like:\n\nCellulitis (a bacterial infection)\nFacial swelling.\nGum disease.\nWhat affects your oral health?\n\nThere are a few factors that contribute to the relationship between oral health and systemic health. Dr. Ross explains some of the links.\n\nCommon risk factors\n\nPeriodontal disease and systemic disorders share a number of common risk factors, including:\n\nA poor diet, especially one high in sugar.\nTobacco use.\nExcessive alcohol use.\nHigh stress.\n\nAll of these things can cause periodontal disease or cavities, and they can also cause systemic health disorders — so it makes sense that if you have one or more of these risk factors, you might have other related health concerns.\n\nGenetics\n\nBlame it on Mom and Dad: “Certain people are just more predisposed to developing periodontal disease and systemic diseases,” Dr. Ross explains.\n\nYour body’s response to bacteria\n\nThis one isn’t genetic, per se, but it is related to your unique and inherent bodily responses.\n\n“Everyone’s body responds to bacteria differently,” Dr. Ross says. “For instance, our bodies mount a huge response to bacteria that can, in some people, cause inflammation and other damage.”\n\nLevels of inflammatory molecules like C-reactive protein are often elevated in people who have both periodontal disease and systemic disease.\n\nCertain medical conditions\n\nJust like poor oral health can contribute to other medical conditions, the reverse is true, too: There are some diseases and disorders that can cause oral health problems.\n\nOne of the big ones is diabetes. “People with poorly controlled diabetes have a much greater risk of developing periodontal disease and of having that periodontal disease progress and be more severe in nature,” Dr. Ross says.\n\nOsteoporosis is also associated with periodontal disease, as studies suggest that the low bone mineral density associated with the condition can affect your jaw. The type of bone loss associated with periodontal disease is called alveolar bone loss, which refers to the part of your jawbone that has tooth sockets.\n\nOther conditions that can affect your oral health include:\n\nAlzheimer’s disease.\nFibromyalgia.\nHIV/AIDS.\nProstate cancer.\nRheumatoid arthritis.\n\n“There are many studies coming out right now that show connections between these conditions and periodontal disease,” Dr. Ross says. “We expect more data soon that continues to show a linkage between them.”\n\nHow to practice good oral hygiene\n\nIf you’re starting to feel a little panicky that you haven’t flossed your teeth yet today (or this week), take a deep breath. There’s plenty you can start doing right now to improve your oral hygiene habits and keep your mouth both happy and healthy.\n\nHere’s what Dr. Ross recommends.\n\nBrush your teeth twice a day. Use a fluoridated toothpaste and make sure you’re brushing for two whole minutes. Dr. Ross recommends using an electric toothbrush.\nFloss once a day. To hit those tough-to-clean crevices, use actual dental floss rather than those little floss picks. And if you’re not sure you’re flossing right, ask your dentist or dental hygienist to walk you through it.\nTry other home tools for oral hygiene. Options like mouthwash and Waterpik® can help you keep your teeth and gums in tip-top shape.\nSee your dentist twice a year. Regular exams, X-rays and cleanings will keep your smile looking great and keep you healthy. “Seeing your dentist more regularly has been shown to decrease your risk for developing a stroke and other conditions,” Dr. Ross says.\nMake an appointment with a periodontist. If you’ve never visited one, now’s the time to start! Dr. Ross recommends making an annual appointment with a periodontist, who can make sure your gums and jaw are healthy (and help you keep them that way).\nManage your other health concerns. Focusing on heart health and managing conditions like diabetes and osteoporosis is critical to keeping your mouth healthy (not to mention the rest of you).\nMaintain a healthy overall lifestyle. What’s good for your body is good for your mouth, too. To keep yourself on a healthy path, try to exercise regularly, eat nutritious foods and avoid activities like smoking and drinking to excess.\n\n“Treating your oral health can impact your overall health, so it’s really important to take care of your teeth and your mouth,” Dr. Ross reiterates.\n\nWhat if you’re afraid of going to the dentist?\n\nLook, the truth is that dentists, periodontists and orthodontists know that you may be scared of visiting them. And they’re skilled in working with nervous patients to try to make the whole experience much less anxiety-inducing.\n\n“There are a ton of ways that we can help you not to be fearful,” Dr. Ross says, “and there is so much benefit to having regular dental care that we really hope you won’t let your nerves keep you away.”\n\nTo learn more on this topic from Dr. Ross, listen to the Health Essentials Podcast episode, “Keeping Your Mouth Healthy.” New episodes of the Health Essentials Podcast publish every Wednesday.\n\nBetter health starts here\n\nSign up for our Health Essentials emails for expert guidance on nutrition, fitness, sleep, skin care and more.\n\nSign up\nExample email\n\nLearn more about our editorial process.\n\nAdvertisement\n\nCleveland Clinic is a non-profit academic medical center. Advertising on our site helps support our mission. We do not endorse non-Cleveland Clinic products or services. Policy\n\nAdvertisement\n\nAdvertisement\n\nAdvertisement\n\nAdvertisement\n\nAdvertisement\n\nRelated Articles\nSeptember 16, 2026/Oral Health\nWhat Different Types of Bad Breath Smells Can Mean\n\nBad breath can smell foul, fruity, sour, fishy or even metallic — the scent may offer clues about what’s causing it\n\nSeptember 16, 2026/Diabetes & Endocrinology\nWhy Does Your Breath Smell Fruity?\n\nFruity-smelling breath can happen when your body burns fat for energy, and in some cases, can signal a medical emergency\n\nFebruary 13, 2026/Wellness\nWake Up Fresh: How To Stop Morning Breath\n\nFor fresher breath in the a.m., practice good oral hygiene, including flossing your teeth and scraping your tongue\n\nDecember 17, 2025/Oral Health\nCanker Sores vs. Cold Sores: Know the Difference\n\nThese common mouth sores are very different — cold sores are caused by a virus and are contagious, but canker sores aren’t\n\nNovember 26, 2025/Oral Health\nHow ‘Magic Mouthwash’ Can Help Relieve Painful Mouth Sores\n\nThis medicated liquid is available by prescription only and is specially formulated for your specific needs\n\nNovember 20, 2025/Primary Care\nCommon Cold Sore Triggers Explained\n\nLots of things can activate the herpes simplex virus, from the common cold and cold weather to cracked skin and cosmetic procedures\n\nOctober 23, 2025/Oral Health\nIs Oil Pulling Good for You?\n\nThis oral health practice doesn’t have proven benefits, and it’s not a substitute for brushing and flossing\n\nJuly 15, 2025/Primary Care\nCold Sore? Here’s How To Get Rid of It Fast\n\nPrescription oral antivirals are your best bet, but OTC creams can help, too\n\nTrending Topics\nExercise & Fitness\nWhat Is Japanese Walking, and Is It Good for You?\n\nThis low-impact activity could boost your cardiorespiratory health\n\nCold, Flu & Respiratory Illnesses\nFeed a Cold, Starve a Fever: Is It Fact or Fiction?\n\nThe advice dates to 1574, but it falls a little short given what we know today\n\nOral Health\nWhy Does My Tongue Hurt? Causes and Solutions\n\nMost tongue pain isn’t too serious, but seek help if it’s severe or lasts longer than a few weeks\n\nHealth Categories To Explore\nBrain & Nervous System\nChildren’s Health\nExercise & Fitness\nHeart Health\nMen’s Health\nMental Health\nNutrition\nOrthopaedics\nPrimary Care\nSkin Care & Beauty\nWellness\nWomen’s Health\nOther Popular Categories\nAging Well\nAllergies\nCancer Care & Prevention\nChronic Pain\nCold, Flu & Respiratory Illnesses\nDiabetes & Endocrinology\nDigestive\nEar, Nose & Throat\nEye Care\nInfectious Disease\nLung\nOral Health\nParenting\nPregnancy & Childbirth\nRecipes\nRheumatology & Immunology\nSenior Health\nSex & Relationships\nSleep\nUrinary & Kidney Health\nWeight Loss\nCleveland Clinic\nHome\nAbout Cleveland Clinic\nCareers at Cleveland Clinic\nGiving\nCommunity Outreach\nResearch & Innovations\nHealth Library\nFree Health eNewsletters\nResources for Medical Professionals\nMedia Relations\nSite Information & Policies\nSend Us Feedback\nAbout this Website\nAdvertising Policy\nSocial Media Policy\nCopyright, Reprints & Licensing\nWebsite Terms of Use\nWebsite Privacy Policy\nNotice of Privacy Practices\nNon-Discrimination and Availability\nResources\nMobile Apps\nPodcasts\n9500 Euclid Avenue, Cleveland, Ohio 44195 | 800.223.2273 | © 2026 Cleveland Clinic. All Rights Reserved.",
+ "type": {
+  "h1": [
+   "Roboto, \"Roboto Fallback\", sans-serif",
+   "48px",
+   "900",
+   "52px",
+   "rgb(54, 54, 54)"
+  ],
+  "h2": [
+   "Roboto, \"Roboto Fallback\", sans-serif",
+   "40px",
+   "700",
+   "44px",
+   "rgb(54, 54, 54)"
+  ],
+  "p": [
+   "Roboto, \"Roboto Fallback\", sans-serif",
+   "19px",
+   "400",
+   "34px",
+   "rgb(85, 85, 85)"
+  ]
+ },
+ "sticky": [
+  "DIV.sticky top-0 h783 Advertisement Cleveland Clinic is a non-profit academic medi",
+  "DIV.sticky top-0 h716 Advertisement",
+  "DIV.sticky top-0 h714 Advertisement",
+  "DIV.sticky top-0 h366 Advertisement",
+  "DIV.sticky top-0 h366 Advertisement"
+ ],
+ "embeds": {
+  "video": 0,
+  "iframe": 17,
+  "details": 1
+ }
+}

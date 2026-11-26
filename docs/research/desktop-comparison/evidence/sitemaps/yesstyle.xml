@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://www.yesstyle.com/brand_sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.yesstyle.com/en-categories-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.yesstyle.com/homepage_sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.yesstyle.com/de-clp-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.yesstyle.com/en-clp-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.yesstyle.com/fr-clp-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.yesstyle.com/es-clp-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.yesstyle.com/it-clp-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.yesstyle.com/nl-clp-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.yesstyle.com/zh_TW-clp-sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://www.yesstyle.com/zh_CN-clp-sitemap.xml</loc>
+  </sitemap>
+</sitemapindex>

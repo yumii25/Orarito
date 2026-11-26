@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <sitemap>
+      <loc>https://health.clevelandclinic.org/site.xml</loc>
+      <lastmod>2026-11-25T23:42:52.141Z</lastmod>
+    </sitemap>
+    <sitemap>
+      <loc>https://health.clevelandclinic.org/post.xml</loc>
+      <lastmod>2026-11-25T23:42:52.141Z</lastmod>
+    </sitemap>
+    <sitemap>
+      <loc>https://health.clevelandclinic.org/page.xml</loc>
+      <lastmod>2026-11-25T23:42:52.141Z</lastmod>
+    </sitemap>
+  </sitemapindex>

@@ -1,0 +1,668 @@
+{
+ "title": "Periodontal Disease (Gum Disease): Causes, Symptoms & Treatment",
+ "H": 13949,
+ "heads": [
+  "H1@417 Periodontal Disease (Gum Disease)",
+  "H2@904 Overview",
+  "H3@980 What is periodontal disease?",
+  "H2@1592 Symptoms and Causes",
+  "H3@1668 What are the symptoms of periodontal disease?",
+  "H3@3593 What causes periodontal disease?",
+  "H3@4547 What are the complications of periodontal disease?",
+  "H2@4859 Diagnosis and Tests",
+  "H3@4935 How do dentists diagnose periodontal disease?",
+  "H2@5433 Management and Treatment",
+  "H3@5509 Is periodontal disease curable?",
+  "H3@5933 How is periodontal disease treated?",
+  "H2@8591 Outlook / Prognosis",
+  "H3@8667 What’s the outlook for people with periodontal disease?",
+  "H2@8983 Prevention",
+  "H3@9059 Can I prevent periodontal disease?",
+  "H2@9633 Living With",
+  "H3@9709 When should I see a dentist?",
+  "H3@9897 What questions should I ask my periodontist?",
+  "H2@10337 Additional Common Questions",
+  "H3@10413 What does gum disease look like?",
+  "H3@10601 How long can you keep your teeth with periodontal disease?",
+  "H3@10809 A note from Cleveland Clinic",
+  "H2@11284 Better health starts here",
+  "H3@11545 Experts You Can Trust",
+  "H3@11690 References",
+  "H3@0 Experts You Can Trust",
+  "H3@0 References",
+  "H3@12123 Care at Cleveland Clinic",
+  "H3@13306 Subscribe to Cleveland Clinic Health Essentials",
+  "H3@12889 Actions",
+  "H3@12889 About Cleveland Clinic",
+  "H3@0 Subscribe to Cleveland Clinic Health Essentials"
+ ],
+ "links": [
+  [
+   "Abu Dhabi",
+   "https://www.clevelandclinicabudhabi.ae/en"
+  ],
+  [
+   "Canada",
+   "https://my.clevelandclinic.org/canada"
+  ],
+  [
+   "Florida",
+   "https://my.clevelandclinic.org/florida"
+  ],
+  [
+   "London",
+   "https://clevelandcliniclondon.uk/"
+  ],
+  [
+   "Nevada",
+   "https://my.clevelandclinic.org/locations/nevada"
+  ],
+  [
+   "Ohio",
+   "https://my.clevelandclinic.org/"
+  ],
+  [
+   "800.223.2273",
+   "tel:8002232273"
+  ],
+  [
+   "MyChart",
+   "https://my.clevelandclinic.org/online-services/mychart"
+  ],
+  [
+   "Medical Professionals",
+   "https://my.clevelandclinic.org/professionals"
+  ],
+  [
+   "Careers",
+   "https://jobs.clevelandclinic.org/"
+  ],
+  [
+   "Donate Now",
+   "https://give.ccf.org/give/187824#!/donation/checkout"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/"
+  ],
+  [
+   "Find a Provider",
+   "https://my.clevelandclinic.org/providers"
+  ],
+  [
+   "Locations and Directions",
+   "https://my.clevelandclinic.org/locations"
+  ],
+  [
+   "Find a Provider",
+   "https://my.clevelandclinic.org/providers"
+  ],
+  [
+   "Locations and Directions",
+   "https://my.clevelandclinic.org/locations"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/search"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/search"
+  ],
+  [
+   "Appointments",
+   "https://my.clevelandclinic.org/patients/information/access"
+  ],
+  [
+   "Home",
+   "https://my.clevelandclinic.org/"
+  ],
+  [
+   "Health Library",
+   "https://my.clevelandclinic.org/health"
+  ],
+  [
+   "Diseases & Conditions",
+   "https://my.clevelandclinic.org/health/diseases"
+  ],
+  [
+   "Policy",
+   "https://health.clevelandclinic.org/advertising"
+  ],
+  [
+   "Periodontal Disease Treatment",
+   "https://my.clevelandclinic.org/services/periodontal-disease-treatment"
+  ],
+  [
+   "Find a Doctor and Specialists",
+   "https://my.clevelandclinic.org/services/periodontal-disease-treatment#featured-provider-panel"
+  ],
+  [
+   "Make an Appointment",
+   "https://my.clevelandclinic.org/webappointment"
+  ],
+  [
+   "Overview",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#overview"
+  ],
+  [
+   "Symptoms and Causes",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#symptoms-and-causes"
+  ],
+  [
+   "Diagnosis and Tests",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#diagnosis-and-tests"
+  ],
+  [
+   "Management and Treatment",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#management-and-treatment"
+  ],
+  [
+   "Outlook / Prognosis",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#outlook-prognosis"
+  ],
+  [
+   "Prevention",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#prevention"
+  ],
+  [
+   "Living With",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#living-with"
+  ],
+  [
+   "Additional Common Questions",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#additional-common-questions"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#overview"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#symptoms-and-causes"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#diagnosis-and-tests"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#management-and-treatment"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#outlook-prognosis"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#prevention"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#living-with"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease#additional-common-questions"
+  ],
+  [
+   "inflammation",
+   "https://my.clevelandclinic.org/health/symptoms/21660-inflammation"
+  ],
+  [
+   "teeth",
+   "https://my.clevelandclinic.org/health/body/24655-teeth"
+  ],
+  [
+   "Policy",
+   "https://health.clevelandclinic.org/advertising"
+  ],
+  [
+   "halitosis",
+   "https://my.clevelandclinic.org/health/symptoms/17771-bad-breath-halitosis"
+  ],
+  [
+   "Gum recession",
+   "https://my.clevelandclinic.org/health/diseases/22753-gum-recession"
+  ],
+  [
+   "gums",
+   "https://my.clevelandclinic.org/health/body/24972-gums"
+  ],
+  [
+   "bleeding gums",
+   "https://my.clevelandclinic.org/health/symptoms/24908-bleeding-gums"
+  ],
+  [
+   "Gingivitis",
+   "https://my.clevelandclinic.org/health/diseases/10950-gingivitis-and-periodontal-disease-gum-disease"
+  ],
+  [
+   "periodontitis",
+   "https://my.clevelandclinic.org/health/diseases/16620-periodontitis"
+  ],
+  [
+   "bacteria",
+   "https://my.clevelandclinic.org/health/articles/24494-bacteria"
+  ],
+  [
+   "ligaments",
+   "https://my.clevelandclinic.org/health/body/21604-ligament"
+  ],
+  [
+   "dental plaque",
+   "https://my.clevelandclinic.org/health/diseases/10953-plaque"
+  ],
+  [
+   "immune system",
+   "https://my.clevelandclinic.org/health/articles/21196-immune-system"
+  ],
+  [
+   "Smoking",
+   "https://my.clevelandclinic.org/health/articles/17488-smoking"
+  ],
+  [
+   "oral hygiene",
+   "https://my.clevelandclinic.org/health/diseases/16914-oral-hygiene"
+  ],
+  [
+   "Diabetes",
+   "https://my.clevelandclinic.org/health/diseases/7104-diabetes"
+  ],
+  [
+   "Autoimmune diseases",
+   "https://my.clevelandclinic.org/health/diseases/21624-autoimmune-diseases"
+  ],
+  [
+   "lupus",
+   "https://my.clevelandclinic.org/health/diseases/4875-lupus"
+  ],
+  [
+   "scleroderma",
+   "https://my.clevelandclinic.org/health/diseases/8979-scleroderma-an-overview"
+  ],
+  [
+   "Crohn’s disease",
+   "https://my.clevelandclinic.org/health/diseases/9357-crohns-disease"
+  ],
+  [
+   "puberty",
+   "https://my.clevelandclinic.org/health/articles/22192-puberty"
+  ],
+  [
+   "pregnancy",
+   "https://my.clevelandclinic.org/health/diseases/22484-pregnancy-gingivitis"
+  ],
+  [
+   "menopause",
+   "https://my.clevelandclinic.org/health/diseases/21841-menopause"
+  ],
+  [
+   "Stress",
+   "https://my.clevelandclinic.org/health/articles/11874-stress"
+  ],
+  [
+   "Heart disease",
+   "https://my.clevelandclinic.org/health/diseases/24129-heart-disease"
+  ],
+  [
+   "stroke",
+   "https://my.clevelandclinic.org/health/diseases/5601-stroke"
+  ],
+  [
+   "dentist",
+   "https://my.clevelandclinic.org/health/articles/24448-dentist"
+  ],
+  [
+   "periodontist",
+   "https://my.clevelandclinic.org/health/articles/23461-periodontics-periodontist"
+  ],
+  [
+   "dental X-rays",
+   "https://my.clevelandclinic.org/health/articles/11199-dental-x-rays"
+  ],
+  [
+   "cure",
+   "https://my.clevelandclinic.org/health/articles/24434-cure"
+  ],
+  [
+   "Scaling and root planing",
+   "https://my.clevelandclinic.org/health/treatments/23983-tooth-scaling-and-root-planing"
+  ],
+  [
+   "dental cleaning",
+   "https://my.clevelandclinic.org/health/treatments/11187-dental-check-up"
+  ],
+  [
+   "osseous surgery",
+   "https://my.clevelandclinic.org/health/treatments/24886-osseous-surgery"
+  ],
+  [
+   "dental bone graft",
+   "https://my.clevelandclinic.org/health/treatments/21727-dental-bone-graft"
+  ],
+  [
+   "gum graft surgery",
+   "https://my.clevelandclinic.org/health/treatments/23504-gum-graft-surgery"
+  ],
+  [
+   "mouth",
+   "https://my.clevelandclinic.org/health/body/21765-mouth"
+  ],
+  [
+   "Periodontal Disease Treatment",
+   "https://my.clevelandclinic.org/services/periodontal-disease-treatment"
+  ],
+  [
+   "Find a Doctor and Specialists",
+   "https://my.clevelandclinic.org/services/periodontal-disease-treatment#featured-provider-panel"
+  ],
+  [
+   "Make an Appointment",
+   "https://my.clevelandclinic.org/webappointment"
+  ],
+  [
+   "swollen gums",
+   "https://my.clevelandclinic.org/health/diseases/24907-swollen-gums"
+  ],
+  [
+   "sedation dentistry",
+   "https://my.clevelandclinic.org/health/treatments/22275-sedation-dentistry"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/"
+  ],
+  [
+   "",
+   "https://my.clevelandclinic.org/"
+  ],
+  [
+   "",
+   "https://health.clevelandclinic.org/"
+  ],
+  [
+   "Example email",
+   "https://assets.clevelandclinic.org/transform/2ff943a2-abb1-4a1c-8ede-f8848703e789/HealthEssentials-SampleEmail-2026"
+  ],
+  [
+   "Sign up",
+   "https://my.clevelandclinic.org/health-essentials-sign-up"
+  ],
+  [
+   "Sign up",
+   "https://my.clevelandclinic.org/health-essentials-sign-up"
+  ],
+  [
+   "Example email",
+   "https://assets.clevelandclinic.org/transform/2ff943a2-abb1-4a1c-8ede-f8848703e789/HealthEssentials-SampleEmail-2026"
+  ],
+  [
+   "Health Library",
+   "https://my.clevelandclinic.org/health/about"
+  ],
+  [
+   "editorial process",
+   "https://my.clevelandclinic.org/about/website/editorial-policy"
+  ],
+  [
+   "",
+   "mailto:?subject=Cleveland%20Clinic%20-%20Periodontal%20Disease%20(Gum%20Disease)&body=https://my.clevelandclinic.org/health/diseases/21482-gum-periodontal-disease"
+  ],
+  [
+   "Periodontal Disease Treatment",
+   "https://my.clevelandclinic.org/services/periodontal-disease-treatment"
+  ],
+  [
+   "Find a Doctor and Specialists",
+   "https://my.clevelandclinic.org/services/periodontal-disease-treatment#featured-provider-panel"
+  ],
+  [
+   "Make an Appointment",
+   "https://my.clevelandclinic.org/webappointment"
+  ],
+  [
+   "216.444.8500",
+   "tel:2164448500"
+  ],
+  [
+   "APPOINTMENTS & LOCATIONS",
+   "https://my.clevelandclinic.org/departments/head-neck/appointments-locations"
+  ],
+  [
+   "REQUEST AN APPOINTMENT",
+   "https://my.clevelandclinic.org/webappointment/what-to-expect"
+  ],
+  [
+   "Find a Provider Need a primary care doctor or a specialist? Our Find a",
+   "https://my.clevelandclinic.org/providers"
+  ],
+  [
+   "Locations Find any of our 300+ locations.",
+   "https://my.clevelandclinic.org/locations"
+  ],
+  [
+   "Appointments Get the in-person or virtual care you need.",
+   "https://my.clevelandclinic.org/patients/information/access"
+  ],
+  [
+   "Sign Up Today",
+   "https://my.clevelandclinic.org/health-essentials-newsletter?utm_medium=email&utm_source=jotform&utm_campaign=he&utm_content=signuppage"
+  ],
+  [
+   "Appointments & Access",
+   "https://my.clevelandclinic.org/pediatrics/appointments"
+  ],
+  [
+   "Accepted Insurance",
+   "https://my.clevelandclinic.org/patients/accepted-insurance"
+  ],
+  [
+   "Events Calendar",
+   "https://events.clevelandclinic.org/"
+  ],
+  [
+   "Financial Assistance",
+   "https://my.clevelandclinic.org/patients/billing-finance/financial-assistance"
+  ],
+  [
+   "Give to Cleveland Clinic",
+   "https://my.clevelandclinic.org/giving"
+  ],
+  [
+   "Pay Your Bill Online",
+   "https://my.clevelandclinic.org/patients/billing-finance/payment-options"
+  ],
+  [
+   "Price Transparency",
+   "https://my.clevelandclinic.org/patients/billing-finance/comprehensive-hospital-charges"
+  ],
+  [
+   "Refer a Patient",
+   "https://my.clevelandclinic.org/pediatrics/medical-professionals/referrals"
+  ],
+  [
+   "Phone Directory",
+   "https://my.clevelandclinic.org/about/contact/phone-directory"
+  ],
+  [
+   "Virtual Second Opinions",
+   "https://my.clevelandclinic.org/online-services/virtual-second-opinions"
+  ],
+  [
+   "Virtual Visits",
+   "https://my.clevelandclinic.org/online-services/virtual-visits"
+  ],
+  [
+   "100 Years of Cleveland Clinic",
+   "https://my.clevelandclinic.org/about/history"
+  ],
+  [
+   "About Us",
+   "https://my.clevelandclinic.org/about"
+  ],
+  [
+   "Locations",
+   "https://my.clevelandclinic.org/locations"
+  ],
+  [
+   "Quality & Patient Safety",
+   "https://my.clevelandclinic.org/departments/patient-experience/depts/quality-patient-safety"
+  ],
+  [
+   "Patient Experience",
+   "https://my.clevelandclinic.org/departments/patient-experience/depts/office-patient-experience"
+  ],
+  [
+   "Research & Innovations",
+   "https://my.clevelandclinic.org/research"
+  ],
+  [
+   "Community Commitment",
+   "https://my.clevelandclinic.org/about/community"
+  ],
+  [
+   "Careers",
+   "https://jobs.clevelandclinic.org/"
+  ],
+  [
+   "For Employees",
+   "https://my.clevelandclinic.org/about/for-employees"
+  ],
+  [
+   "Resources for Medical Professionals",
+   "https://my.clevelandclinic.org/professionals"
+  ],
+  [
+   "Sign Up Today",
+   "https://my.clevelandclinic.org/health-essentials-newsletter?utm_medium=email&utm_source=jotform&utm_campaign=he&utm_content=signuppage"
+  ],
+  [
+   "",
+   "https://www.facebook.com/ClevelandClinic"
+  ],
+  [
+   "",
+   "https://twitter.com/clevelandclinic"
+  ],
+  [
+   "",
+   "https://www.youtube.com/user/clevelandclinic"
+  ],
+  [
+   "",
+   "https://www.instagram.com/clevelandclinic/"
+  ],
+  [
+   "",
+   "https://www.linkedin.com/company/cleveland-clinic"
+  ],
+  [
+   "Consult QD",
+   "https://consultqd.clevelandclinic.org/"
+  ],
+  [
+   "Health Essentials",
+   "https://health.clevelandclinic.org/"
+  ],
+  [
+   "Newsroom",
+   "https://newsroom.clevelandclinic.org/"
+  ],
+  [
+   "Podcasts",
+   "https://my.clevelandclinic.org/podcasts"
+  ],
+  [
+   "MyClevelandClinic",
+   "https://my.clevelandclinic.org/mobile-apps/myclevelandclinic"
+  ],
+  [
+   "MyChart",
+   "https://my.clevelandclinic.org/online-services/mychart"
+  ],
+  [
+   "Send Us Feedback",
+   "https://my.clevelandclinic.org/webmail"
+  ],
+  [
+   "About This Website",
+   "https://my.clevelandclinic.org/about/website"
+  ],
+  [
+   "Advertising Policy",
+   "https://health.clevelandclinic.org/advertising"
+  ],
+  [
+   "Social Media Policy",
+   "https://my.clevelandclinic.org/about/website/social-media"
+  ],
+  [
+   "Copyright, Reprint & Licensing",
+   "https://my.clevelandclinic.org/about/website/reprints-licensing"
+  ],
+  [
+   "Website Terms of Use",
+   "https://my.clevelandclinic.org/about/website/terms-of-use"
+  ],
+  [
+   "SMS Terms of Use",
+   "https://my.clevelandclinic.org/about/website/sms-terms-of-use"
+  ],
+  [
+   "Privacy Policy",
+   "https://my.clevelandclinic.org/about/website/privacy-security"
+  ],
+  [
+   "Notice of Privacy Practices",
+   "https://my.clevelandclinic.org/about/website/privacy-practices"
+  ],
+  [
+   "Non-Discrimination and Availability",
+   "https://my.clevelandclinic.org/about/website/non-discrimination-notice"
+  ],
+  [
+   "Call: 800.223.2273",
+   "tel:8002232273"
+  ]
+ ],
+ "body": "Locations:\nAbu Dhabi|Canada|Florida|London|Nevada|Ohio\n800.223.2273|MyChart|Medical Professionals|Careers|Donate Now\nFind a Provider\nLocations and Directions\nServices\nPatients and Visitors\nHealth Library\nAppointments\nHome/Health Library/Diseases & Conditions/Periodontal Disease (Gum Disease)\nADVERTISEMENT\nADVERTISEMENT\nPeriodontal Disease (Gum Disease)\nMedically Reviewed.\nLast updated on 04/10/2023.\n\nPeriodontal disease is inflammation and infection of your gums and the bone that supports your teeth. It can be a result of poor hygiene, but some people are more prone to this type of infection. Symptoms may include bad breath, loose teeth and bleeding, swollen gums. There are many treatments available, depending on the severity of disease.\n\nADVERTISEMENT\n\nCleveland Clinic is a non-profit academic medical center. Advertising on our site helps support our mission. We do not endorse non-Cleveland Clinic products or services. Policy\n\nCare at Cleveland Clinic\nPeriodontal Disease Treatment\nFind a Doctor and Specialists\nMake an Appointment\n\nADVERTISEMENT\n\nADVERTISEMENT\n\nADVERTISEMENT\n\nADVERTISEMENT\n\nContents\nOverview\nSymptoms and Causes\nDiagnosis and Tests\nManagement and Treatment\nOutlook / Prognosis\nPrevention\nLiving With\nAdditional Common Questions\nOverview\nAs periodontal disease progresses, you lose more bone and tissue around your teeth. This can lead to many complications, including gum recession and tooth loss.\nWhat is periodontal disease?\n\nPeriodontal disease — also called gum disease — refers to inflammation and infection of the tissues that support your teeth. Poor oral hygiene can result in gum disease. But some people are more prone to this condition than others are, even with proper brushing and flossing.\n\nHow common is periodontal disease?\n\nAlmost half of all adults in the United States have some form of gum disease. It’s the leading cause of tooth loss.\n\nSymptoms and Causes\nWhat are the symptoms of periodontal disease?\n\nPeriodontal disease symptoms may include:\n\nReddish or purplish gums.\nBleeding.\nSoreness.\nBad breath (halitosis).\nUnpleasant taste.\nPain when chewing.\nGum recession (gums that pull away from your teeth).\nLoose teeth.\nA change in the way your teeth fit together.\n- Gingivitis is an\ninflammation of the gingiva,\n00:04 / 02:55\nPress TAB to open volume controlUse the arrows to control the volume\nLearn what causes gum disease, the symptoms and how to treat it.\nPeriodontal disease stages\n\nHealthy gums are firm to the touch. They don’t bleed or swell. But periodontal disease can cause discolored (reddish or purplish), swollen, bleeding gums. Left untreated, gum disease can cause destruction of your underlying jawbone, leading to possible tooth loss.\n\nThe breakdown of tissues around your teeth happens gradually. In fact, most people don’t experience pain with gum disease — especially during the early stages. So, it’s important to know the warning signs.\n\nThere are four stages of gum disease:\n\nGingivitis. This is the earliest stage of gum disease. It starts with red, puffy gums that may bleed when you brush or floss. At this stage, there’s no bone loss. As a result, gingivitis is totally reversible with proper treatment.\nMild periodontitis. The bacteria have seeped beneath your gums, affecting the supporting bone. Your gums may pull away from your teeth, creating pockets around them. Plaque and bacteria like to hide in these pockets, where your toothbrush and floss can’t reach.\nModerate periodontitis. Left untreated, bacteria begin to erode the ligaments, soft tissues and bone that hold your teeth in place. You may notice bad breath and pus (infection) around your gum line. Some people develop pain at this stage.\nAdvanced periodontitis. As periodontal disease worsens, bone loss continues. This can cause your teeth to become loose and eventually fall out.\n\nWhen treated early enough, gum disease is reversible. But if you’ve already lost bone around your teeth due to infection, the disease is too advanced to reverse. However, you can manage it with proper treatment and consistent, diligent oral hygiene.\n\nWhat causes periodontal disease?\n\nBuildup of dental plaque is the No. 1 cause of periodontal disease. Plaque contains many different kinds of bacteria that can potentially infect your gums. That’s why you’re more likely to get gum disease if you have poor oral hygiene. In some people, genes play a role in gum disease by changing the way their immune system responds to bacteria.\n\nGum disease risk factors\n\nA risk factor is something that increases your chance of getting a disease or condition. Possible periodontal disease risk factors include:\n\nSmoking or other tobacco use.\nPoor oral hygiene.\nDiabetes.\nAutoimmune diseases, including lupus, scleroderma and Crohn’s disease.\nHormonal changes, particularly during puberty, pregnancy and menopause.\nStress.\nGenetics (you’re more likely to get gum disease if your parents, grandparents or siblings have it).\nHeart disease.\nIs periodontal disease contagious?\n\nThe bacteria that cause gum disease can pass from person to person. While you can’t catch gum disease through brief casual contact, repeated and long-term contact through saliva (such as kissing) may increase your risk for periodontal disease.\n\nWhat are the complications of periodontal disease?\n\nUnless you get treatment, gum disease continues to worsen, wreaking havoc on your oral health. It leads to a vicious cycle of infection that can end in tooth loss.\n\nResearch has also proven that gum disease has a direct impact on your overall health and well-being. There’s a link between gum disease and other health issues like heart disease, stroke and diabetes.\n\nDiagnosis and Tests\nHow do dentists diagnose periodontal disease?\n\nA dentist can tell you if you have gum disease during a routine examination. They’ll look for plaque buildup on your teeth and ask you about your symptoms. They may refer you to a periodontist (gum specialist) for further evaluation and treatment.\n\nA dentist or periodontist will measure the pockets around your teeth using an instrument called a periodontal probe. This tells them how much bone you’ve lost around your teeth. The deeper the pockets, the more severe the gum disease you have. Your periodontist will check your bite, how loose your teeth are and how much your gums are pulling away from your teeth (receding).\n\nAdditionally, they’ll take dental X-rays. These images show the areas of bone loss in detail. They can also look at older X-rays to see how your bone has changed over time.\n\nManagement and Treatment\nIs periodontal disease curable?\n\nGum disease isn’t curable, but it’s manageable with appropriate treatment. You can’t cure it because once you lose structural support around your teeth, you don’t usually get all of it back. However, periodontal treatment can reduce infection and rebuild your bone and tissue to some degree.\n\nAnother factor is genetics. There are many different types of oral bacteria. Some people are simply more prone to having the kind that causes gum disease.\n\nOne stage of gum disease is totally reversible — gingivitis (very early periodontal disease). If you detect gingivitis early enough, you can reverse it with regular dental cleaning and diligent oral hygiene.\n\nHow is periodontal disease treated?\n\nThere are several periodontal treatments available. The one that’s right for you depends on the severity of your condition and a number of other factors, including:\n\nYour health.\nWhether you smoke.\nWhat treatments you’ve had in the past.\n\nDental cleaning and improved oral hygiene\n\nPeople who have very early periodontal disease (gingivitis) may be able to reverse the condition with routine dental cleaning and improved oral hygiene. Because there’s no bone loss yet, this conservative approach gets rid of harmful oral bacteria before the disease has a chance to progress.\n\nProper oral hygiene includes brushing two to three times a day, flossing daily and visiting your dentist for regular exams and cleanings.\n\nScaling and root planing\n\nScaling and root planing is similar to routine dental cleaning. But it cleans deeper beneath your gums, removing plaque and bacteria where your toothbrush and floss can’t reach. Periodontists recommend this treatment for people with mild gum disease.\n\nDuring this procedure, a dental hygienist cleans (scales) the plaque from your teeth and then smooths out (planes) your root surfaces to keep bacteria from reattaching. The procedure is usually done in at least two visits using local anesthesia.\n\nPocket reduction surgery\n\nPeople with moderate to advanced gum disease may need pocket reduction surgery (also called osseous surgery). The goal is to remove plaque and tartar that are so deep under the gums that your hygienist can’t reach it. During this procedure, a periodontist makes an incision (cut) in your gums and creates a flap. This allows them to temporarily move your gums back from your teeth roots.\n\nNext, they’ll clean the plaque, tartar and bacteria from your teeth roots and smooth out any rough areas. Once complete, they’ll reposition your gums and close the incision with stitches.\n\nOftentimes, periodontists combine pocket reduction surgery with other regenerative procedures, such as bone grafting, gum grafting or guided tissue regeneration.\n\nLANAP (Laser-assisted new attachment procedure)\n\nSome periodontists also offer pocket reduction with LANAP. This procedure treats periodontitis using a handheld laser. The laser targets diseased gum tissue while leaving healthy tissue intact.\n\nLANAP is a less-invasive alternative to traditional pocket reduction surgery. But results are mixed.\n\nBone grafting\n\nYour periodontist may use a dental bone graft to replace bone that you’ve lost to gum disease. Once they clean the infection out, they’ll place bone grafting material into the areas where the bone has eroded. This material acts as scaffolding or a space-holder, giving your body time to regenerate its own bone over time.\n\nGum grafting\n\nIf you’ve lost gum tissue to periodontal disease, your dentist may recommend gum graft surgery, also called tissue grafting. This procedure covers exposed teeth roots and adds thickness to your gum line.\n\nDuring this procedure, a periodontist will add tissue to the areas of gum recession. This tissue may come from the roof of your mouth, or your provider may purchase it from a licensed bone and tissue bank.\n\nGuided tissue regeneration (GTR)\n\nUsually, periodontists use guided tissue regeneration in combination with a bone graft. GTR helps repair periodontal defects (areas of broken-down bone) and prevents soft tissue from growing into these areas.\n\nDuring GTR, a periodontist places an artificial membrane between your gums and the newly placed bone grafting material. Soft tissue regenerates faster than bone, so the membrane keeps that space open so new bone can grow there instead of soft tissue.\n\nPlatelet-rich fibrin (PRF) and platelet-rich plasma (PRP)\n\nPlatelet-rich fibrin (PRF) and platelet-rich plasma (PRP) contain growth factors that speed up healing and tissue regeneration. A periodontist can get PRF and PRP from a small sample of your blood. They’ll spin the sample in a centrifuge (a lab machine that spins rapidly, using centrifugal force) to separate plasma from your red blood cells. Then they’ll place the platelet-rich plasma or fibrin at the surgical site.\n\nIn addition to boosting healing, this type of therapy can also shorten recovery times and reduce post-surgical pain. And because it comes from your own blood, it’s completely safe.\n\nOutlook / Prognosis\nWhat’s the outlook for people with periodontal disease?\n\nPeriodontal disease isn’t life-threatening. But it can lead to other health conditions that may require treatment, especially if the infection spreads to other areas of your body.\n\nGum disease isn’t curable. But it’s manageable with proper treatment. If you have gum disease, early detection and treatment can help you better manage your oral health.\n\nPrevention\nCan I prevent periodontal disease?\n\nYes, in most cases, you can prevent gum disease with consistent and proper oral hygiene. Some people are more prone to gum disease due to genetics or other health conditions. In these instances, you may need more frequent cleanings with your dental hygienist.\n\nHow can I lower my risk for periodontal disease?\n\nTo reduce your risk for gum disease:\n\nBrush your teeth two to three times every day.\nFloss between your teeth daily.\nUse an antibacterial mouthwash.\nAvoid smoking and other tobacco use.\nVisit your dentist for regular cleanings and exams.\nLiving With\nWhen should I see a dentist?\n\nIf you develop bleeding, tender or swollen gums, you should see a dentist as soon as possible. Early detection is key. If you need more than a routine dental cleaning, your dentist will refer you to a periodontist for treatment.\n\nWhat questions should I ask my periodontist?\n\nIf you have gum disease, here are a few questions you may want to ask your periodontist:\n\nWhat stage gum disease do I have?\nWill I need surgical or nonsurgical treatment?\nDo you offer sedation dentistry options?\nHow long will recovery take?\nWhen can I go back to work or school?\nHow often do I need dental cleanings?\nAdditional Common Questions\nWhat does gum disease look like?\n\nEarly signs of gum disease include swollen, tender and reddish or purplish gums. You may see a buildup of plaque on your teeth. As the disease worsens, you may notice loose teeth and pus along your gum line.\n\nHow long can you keep your teeth with periodontal disease?\n\nIt depends on the severity of your condition. There’s no hard and fast rule, because everyone is different. In general, the sooner you treat gum disease, the less likely you are to lose teeth.\n\nA note from Cleveland Clinic\n\nPeriodontal disease is usually painless, especially in the early stages. It’s important to know the warning signs so you can get appropriate treatment before the disease worsens. Left untreated, gum disease can take a toll on your oral and overall health. The infection can spread to other areas of your mouth and other parts of your body, increasing your risk for several health conditions, including heart disease, stroke and diabetes.\n\nIf you have swollen, tender or bleeding gums, tell your dentist. They can help you get rid of infection and get back on track to healthy teeth and gums.\n\nBetter health starts here\n\nSign up for our Health Essentials emails for expert guidance on nutrition, fitness, sleep, skin care and more.\n\nSign up\nExample email\nExperts You Can Trust\nMedically Reviewed.\nLast updated on 04/10/2023.\n\nLearn more about the Health Library and our editorial process.\n\nReferences\n\nCleveland Clinic’s health articles are based on evidence-backed information and review by medical professionals to ensure accuracy, reliability and up-to-date clinical standards.\n\nView Sources\nCare at Cleveland Clinic\n\nAt Cleveland Clinic, we have expert knowledge when it comes to slowing and reversing gum disease. We’ll craft a treatment plan that focuses on you and your needs.\n\nPeriodontal Disease Treatment\nFind a Doctor and Specialists\nMake an Appointment\nADVERTISEMENT\nADVERTISEMENT\nAppointments\n216.444.8500\nAPPOINTMENTS & LOCATIONS\nREQUEST AN APPOINTMENT\n\nFind a Provider\n\nNeed a primary care doctor or a specialist? Our Find a Provider tool makes it easy to search Cleveland Clinic’s trusted network.\n\nLocations\n\nFind any of our 300+ locations.\n\nAppointments\n\nGet the in-person or virtual care you need.\n\nSubscribe to Cleveland Clinic Health Essentials\nSign Up Today\nActions\nAppointments & Access\nAccepted Insurance\nEvents Calendar\nFinancial Assistance\nGive to Cleveland Clinic\nPay Your Bill Online\nPrice Transparency\nRefer a Patient\nPhone Directory\nVirtual Second Opinions\nVirtual Visits\nAbout Cleveland Clinic\n100 Years of Cleveland Clinic\nAbout Us\nLocations\nQuality & Patient Safety\nPatient Experience\nResearch & Innovations\nCommunity Commitment\nCareers\nFor Employees\nResources for Medical Professionals\n\nFollow Cleveland Clinic\n\nBlog, News & Apps\n\nConsult QD\nHealth Essentials\nNewsroom\nPodcasts\nMyClevelandClinic\nMyChart\n\nSite Information & Policies\n\nSend Us Feedback\nAbout This Website\nAdvertising Policy\nSocial Media Policy\nCopyright, Reprint & Licensing\nWebsite Terms of Use\nSMS Terms of Use\nPrivacy Policy\nNotice of Privacy Practices\nNon-Discrimination and Availability\nCall: 800.223.2273 | 9500 Euclid Avenue, Cleveland, Ohio 44195 | © 2026 Cleveland Clinic. All Rights Reserved.",
+ "art": "Locations:\nAbu Dhabi|Canada|Florida|London|Nevada|Ohio\n800.223.2273|MyChart|Medical Professionals|Careers|Donate Now\nFind a Provider\nLocations and Directions\nServices\nPatients and Visitors\nHealth Library\nAppointments\nHome/Health Library/Diseases & Conditions/Periodontal Disease (Gum Disease)\nADVERTISEMENT\nADVERTISEMENT\nPeriodontal Disease (Gum Disease)\nMedically Reviewed.\nLast updated on 04/10/2023.\n\nPeriodontal disease is inflammation and infection of your gums and the bone that supports your teeth. It can be a result of poor hygiene, but some people are more prone to this type of infection. Symptoms may include bad breath, loose teeth and bleeding, swollen gums. There are many treatments available, depending on the severity of disease.\n\nADVERTISEMENT\n\nCleveland Clinic is a non-profit academic medical center. Advertising on our site helps support our mission. We do not endorse non-Cleveland Clinic products or services. Policy\n\nCare at Cleveland Clinic\nPeriodontal Disease Treatment\nFind a Doctor and Specialists\nMake an Appointment\n\nADVERTISEMENT\n\nADVERTISEMENT\n\nADVERTISEMENT\n\nADVERTISEMENT\n\nContents\nOverview\nSymptoms and Causes\nDiagnosis and Tests\nManagement and Treatment\nOutlook / Prognosis\nPrevention\nLiving With\nAdditional Common Questions\nOverview\nAs periodontal disease progresses, you lose more bone and tissue around your teeth. This can lead to many complications, including gum recession and tooth loss.\nWhat is periodontal disease?\n\nPeriodontal disease — also called gum disease — refers to inflammation and infection of the tissues that support your teeth. Poor oral hygiene can result in gum disease. But some people are more prone to this condition than others are, even with proper brushing and flossing.\n\nHow common is periodontal disease?\n\nAlmost half of all adults in the United States have some form of gum disease. It’s the leading cause of tooth loss.\n\nSymptoms and Causes\nWhat are the symptoms of periodontal disease?\n\nPeriodontal disease symptoms may include:\n\nReddish or purplish gums.\nBleeding.\nSoreness.\nBad breath (halitosis).\nUnpleasant taste.\nPain when chewing.\nGum recession (gums that pull away from your teeth).\nLoose teeth.\nA change in the way your teeth fit together.\n- Gingivitis is an\ninflammation of the gingiva,\n00:04 / 02:55\nPress TAB to open volume controlUse the arrows to control the volume\nLearn what causes gum disease, the symptoms and how to treat it.\nPeriodontal disease stages\n\nHealthy gums are firm to the touch. They don’t bleed or swell. But periodontal disease can cause discolored (reddish or purplish), swollen, bleeding gums. Left untreated, gum disease can cause destruction of your underlying jawbone, leading to possible tooth loss.\n\nThe breakdown of tissues around your teeth happens gradually. In fact, most people don’t experience pain with gum disease — especially during the early stages. So, it’s important to know the warning signs.\n\nThere are four stages of gum disease:\n\nGingivitis. This is the earliest stage of gum disease. It starts with red, puffy gums that may bleed when you brush or floss. At this stage, there’s no bone loss. As a result, gingivitis is totally reversible with proper treatment.\nMild periodontitis. The bacteria have seeped beneath your gums, affecting the supporting bone. Your gums may pull away from your teeth, creating pockets around them. Plaque and bacteria like to hide in these pockets, where your toothbrush and floss can’t reach.\nModerate periodontitis. Left untreated, bacteria begin to erode the ligaments, soft tissues and bone that hold your teeth in place. You may notice bad breath and pus (infection) around your gum line. Some people develop pain at this stage.\nAdvanced periodontitis. As periodontal disease worsens, bone loss continues. This can cause your teeth to become loose and eventually fall out.\n\nWhen treated early enough, gum disease is reversible. But if you’ve already lost bone around your teeth due to infection, the disease is too advanced to reverse. However, you can manage it with proper treatment and consistent, diligent oral hygiene.\n\nWhat causes periodontal disease?\n\nBuildup of dental plaque is the No. 1 cause of periodontal disease. Plaque contains many different kinds of bacteria that can potentially infect your gums. That’s why you’re more likely to get gum disease if you have poor oral hygiene. In some people, genes play a role in gum disease by changing the way their immune system responds to bacteria.\n\nGum disease risk factors\n\nA risk factor is something that increases your chance of getting a disease or condition. Possible periodontal disease risk factors include:\n\nSmoking or other tobacco use.\nPoor oral hygiene.\nDiabetes.\nAutoimmune diseases, including lupus, scleroderma and Crohn’s disease.\nHormonal changes, particularly during puberty, pregnancy and menopause.\nStress.\nGenetics (you’re more likely to get gum disease if your parents, grandparents or siblings have it).\nHeart disease.\nIs periodontal disease contagious?\n\nThe bacteria that cause gum disease can pass from person to person. While you can’t catch gum disease through brief casual contact, repeated and long-term contact through saliva (such as kissing) may increase your risk for periodontal disease.\n\nWhat are the complications of periodontal disease?\n\nUnless you get treatment, gum disease continues to worsen, wreaking havoc on your oral health. It leads to a vicious cycle of infection that can end in tooth loss.\n\nResearch has also proven that gum disease has a direct impact on your overall health and well-being. There’s a link between gum disease and other health issues like heart disease, stroke and diabetes.\n\nDiagnosis and Tests\nHow do dentists diagnose periodontal disease?\n\nA dentist can tell you if you have gum disease during a routine examination. They’ll look for plaque buildup on your teeth and ask you about your symptoms. They may refer you to a periodontist (gum specialist) for further evaluation and treatment.\n\nA dentist or periodontist will measure the pockets around your teeth using an instrument called a periodontal probe. This tells them how much bone you’ve lost around your teeth. The deeper the pockets, the more severe the gum disease you have. Your periodontist will check your bite, how loose your teeth are and how much your gums are pulling away from your teeth (receding).\n\nAdditionally, they’ll take dental X-rays. These images show the areas of bone loss in detail. They can also look at older X-rays to see how your bone has changed over time.\n\nManagement and Treatment\nIs periodontal disease curable?\n\nGum disease isn’t curable, but it’s manageable with appropriate treatment. You can’t cure it because once you lose structural support around your teeth, you don’t usually get all of it back. However, periodontal treatment can reduce infection and rebuild your bone and tissue to some degree.\n\nAnother factor is genetics. There are many different types of oral bacteria. Some people are simply more prone to having the kind that causes gum disease.\n\nOne stage of gum disease is totally reversible — gingivitis (very early periodontal disease). If you detect gingivitis early enough, you can reverse it with regular dental cleaning and diligent oral hygiene.\n\nHow is periodontal disease treated?\n\nThere are several periodontal treatments available. The one that’s right for you depends on the severity of your condition and a number of other factors, including:\n\nYour health.\nWhether you smoke.\nWhat treatments you’ve had in the past.\n\nDental cleaning and improved oral hygiene\n\nPeople who have very early periodontal disease (gingivitis) may be able to reverse the condition with routine dental cleaning and improved oral hygiene. Because there’s no bone loss yet, this conservative approach gets rid of harmful oral bacteria before the disease has a chance to progress.\n\nProper oral hygiene includes brushing two to three times a day, flossing daily and visiting your dentist for regular exams and cleanings.\n\nScaling and root planing\n\nScaling and root planing is similar to routine dental cleaning. But it cleans deeper beneath your gums, removing plaque and bacteria where your toothbrush and floss can’t reach. Periodontists recommend this treatment for people with mild gum disease.\n\nDuring this procedure, a dental hygienist cleans (scales) the plaque from your teeth and then smooths out (planes) your root surfaces to keep bacteria from reattaching. The procedure is usually done in at least two visits using local anesthesia.\n\nPocket reduction surgery\n\nPeople with moderate to advanced gum disease may need pocket reduction surgery (also called osseous surgery). The goal is to remove plaque and tartar that are so deep under the gums that your hygienist can’t reach it. During this procedure, a periodontist makes an incision (cut) in your gums and creates a flap. This allows them to temporarily move your gums back from your teeth roots.\n\nNext, they’ll clean the plaque, tartar and bacteria from your teeth roots and smooth out any rough areas. Once complete, they’ll reposition your gums and close the incision with stitches.\n\nOftentimes, periodontists combine pocket reduction surgery with other regenerative procedures, such as bone grafting, gum grafting or guided tissue regeneration.\n\nLANAP (Laser-assisted new attachment procedure)\n\nSome periodontists also offer pocket reduction with LANAP. This procedure treats periodontitis using a handheld laser. The laser targets diseased gum tissue while leaving healthy tissue intact.\n\nLANAP is a less-invasive alternative to traditional pocket reduction surgery. But results are mixed.\n\nBone grafting\n\nYour periodontist may use a dental bone graft to replace bone that you’ve lost to gum disease. Once they clean the infection out, they’ll place bone grafting material into the areas where the bone has eroded. This material acts as scaffolding or a space-holder, giving your body time to regenerate its own bone over time.\n\nGum grafting\n\nIf you’ve lost gum tissue to periodontal disease, your dentist may recommend gum graft surgery, also called tissue grafting. This procedure covers exposed teeth roots and adds thickness to your gum line.\n\nDuring this procedure, a periodontist will add tissue to the areas of gum recession. This tissue may come from the roof of your mouth, or your provider may purchase it from a licensed bone and tissue bank.\n\nGuided tissue regeneration (GTR)\n\nUsually, periodontists use guided tissue regeneration in combination with a bone graft. GTR helps repair periodontal defects (areas of broken-down bone) and prevents soft tissue from growing into these areas.\n\nDuring GTR, a periodontist places an artificial membrane between your gums and the newly placed bone grafting material. Soft tissue regenerates faster than bone, so the membrane keeps that space open so new bone can grow there instead of soft tissue.\n\nPlatelet-rich fibrin (PRF) and platelet-rich plasma (PRP)\n\nPlatelet-rich fibrin (PRF) and platelet-rich plasma (PRP) contain growth factors that speed up healing and tissue regeneration. A periodontist can get PRF and PRP from a small sample of your blood. They’ll spin the sample in a centrifuge (a lab machine that spins rapidly, using centrifugal force) to separate plasma from your red blood cells. Then they’ll place the platelet-rich plasma or fibrin at the surgical site.\n\nIn addition to boosting healing, this type of therapy can also shorten recovery times and reduce post-surgical pain. And because it comes from your own blood, it’s completely safe.\n\nOutlook / Prognosis\nWhat’s the outlook for people with periodontal disease?\n\nPeriodontal disease isn’t life-threatening. But it can lead to other health conditions that may require treatment, especially if the infection spreads to other areas of your body.\n\nGum disease isn’t curable. But it’s manageable with proper treatment. If you have gum disease, early detection and treatment can help you better manage your oral health.\n\nPrevention\nCan I prevent periodontal disease?\n\nYes, in most cases, you can prevent gum disease with consistent and proper oral hygiene. Some people are more prone to gum disease due to genetics or other health conditions. In these instances, you may need more frequent cleanings with your dental hygienist.\n\nHow can I lower my risk for periodontal disease?\n\nTo reduce your risk for gum disease:\n\nBrush your teeth two to three times every day.\nFloss between your teeth daily.\nUse an antibacterial mouthwash.\nAvoid smoking and other tobacco use.\nVisit your dentist for regular cleanings and exams.\nLiving With\nWhen should I see a dentist?\n\nIf you develop bleeding, tender or swollen gums, you should see a dentist as soon as possible. Early detection is key. If you need more than a routine dental cleaning, your dentist will refer you to a periodontist for treatment.\n\nWhat questions should I ask my periodontist?\n\nIf you have gum disease, here are a few questions you may want to ask your periodontist:\n\nWhat stage gum disease do I have?\nWill I need surgical or nonsurgical treatment?\nDo you offer sedation dentistry options?\nHow long will recovery take?\nWhen can I go back to work or school?\nHow often do I need dental cleanings?\nAdditional Common Questions\nWhat does gum disease look like?\n\nEarly signs of gum disease include swollen, tender and reddish or purplish gums. You may see a buildup of plaque on your teeth. As the disease worsens, you may notice loose teeth and pus along your gum line.\n\nHow long can you keep your teeth with periodontal disease?\n\nIt depends on the severity of your condition. There’s no hard and fast rule, because everyone is different. In general, the sooner you treat gum disease, the less likely you are to lose teeth.\n\nA note from Cleveland Clinic\n\nPeriodontal disease is usually painless, especially in the early stages. It’s important to know the warning signs so you can get appropriate treatment before the disease worsens. Left untreated, gum disease can take a toll on your oral and overall health. The infection can spread to other areas of your mouth and other parts of your body, increasing your risk for several health conditions, including heart disease, stroke and diabetes.\n\nIf you have swollen, tender or bleeding gums, tell your dentist. They can help you get rid of infection and get back on track to healthy teeth and gums.\n\nBetter health starts here\n\nSign up for our Health Essentials emails for expert guidance on nutrition, fitness, sleep, skin care and more.\n\nSign up\nExample email\nExperts You Can Trust\nMedically Reviewed.\nLast updated on 04/10/2023.\n\nLearn more about the Health Library and our editorial process.\n\nReferences\n\nCleveland Clinic’s health articles are based on evidence-backed information and review by medical professionals to ensure accuracy, reliability and up-to-date clinical standards.\n\nView Sources\nCare at Cleveland Clinic\n\nAt Cleveland Clinic, we have expert knowledge when it comes to slowing and reversing gum disease. We’ll craft a treatment plan that focuses on you and your needs.\n\nPeriodontal Disease Treatment\nFind a Doctor and Specialists\nMake an Appointment\nADVERTISEMENT\nADVERTISEMENT\nAppointments\n216.444.8500\nAPPOINTMENTS & LOCATIONS\nREQUEST AN APPOINTMENT\n\nFind a Provider\n\nNeed a primary care doctor or a specialist? Our Find a Provider tool makes it easy to search Cleveland Clinic’s trusted network.\n\nLocations\n\nFind any of our 300+ locations.\n\nAppointments\n\nGet the in-person or virtual care you need.\n\nSubscribe to Cleveland Clinic Health Essentials\nSign Up Today\nActions\nAppointments & Access\nAccepted Insurance\nEvents Calendar\nFinancial Assistance\nGive to Cleveland Clinic\nPay Your Bill Online\nPrice Transparency\nRefer a Patient\nPhone Directory\nVirtual Second Opinions\nVirtual Visits\nAbout Cleveland Clinic\n100 Years of Cleveland Clinic\nAbout Us\nLocations\nQuality & Patient Safety\nPatient Experience\nResearch & Innovations\nCommunity Commitment\nCareers\nFor Employees\nResources for Medical Professionals\n\nFollow Cleveland Clinic\n\nBlog, News & Apps\n\nConsult QD\nHealth Essentials\nNewsroom\nPodcasts\nMyClevelandClinic\nMyChart\n\nSite Information & Policies\n\nSend Us Feedback\nAbout This Website\nAdvertising Policy\nSocial Media Policy\nCopyright, Reprint & Licensing\nWebsite Terms of Use\nSMS Terms of Use\nPrivacy Policy\nNotice of Privacy Practices\nNon-Discrimination and Availability\nCall: 800.223.2273 | 9500 Euclid Avenue, Cleveland, Ohio 44195 | © 2026 Cleveland Clinic. All Rights Reserved.",
+ "type": {
+  "h1": [
+   "Roboto, \"Roboto Fallback\", sans-serif",
+   "48px",
+   "900",
+   "52px",
+   "rgb(54, 54, 54)"
+  ],
+  "h2": [
+   "Roboto, \"Roboto Fallback\", sans-serif",
+   "40px",
+   "700",
+   "44px",
+   "rgb(54, 54, 54)"
+  ],
+  "p": [
+   "Roboto, \"Roboto Fallback\", sans-serif",
+   "19px",
+   "400",
+   "34px",
+   "rgb(85, 85, 85)"
+  ]
+ },
+ "sticky": [
+  "DIV.sticky pt-rem16px mb-rem32px h1050 ADVERTISEMENT Cleveland Clinic is a non-profit academic medi",
+  "DIV.sticky pt-rem16px mb-rem32px h700 ADVERTISEMENT",
+  "DIV.sticky pt-rem16px mb-rem32px h700 ADVERTISEMENT",
+  "DIV.sticky pt-rem16px mb-rem32px h700 ADVERTISEMENT",
+  "DIV.sticky pt-rem16px mb-rem32px h700 ADVERTISEMENT",
+  "DIV.hidden bp900:block w-[100vw] fixed top-0 left- h98 ",
+  "DIV.playkit-floating-container playkit-floating-ac h225 - Gingivitis is an inflammation of the gingiva, 00:04 / 02:5"
+ ],
+ "embeds": {
+  "video": 3,
+  "iframe": 17,
+  "details": 5
+ }
+}
