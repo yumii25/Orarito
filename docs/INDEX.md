@@ -33,7 +33,9 @@ Updated 26 Nov 2026. Read in this order, then open the rest only when the task n
 | `references/mouthloob-inventory-25nov.md`, `strategy/mouthloob-strategic-analysis-25nov.md` | Mouth Loob inventory and strategy |
 | `references/overview-all-references-mimo.md` | One role per reference |
 | `kuwait-market-research-2026-11-25.csv` | Kuwait products and prices (first pass) |
-| `research/_tools/` | Research prompts (Doctor Saliva deep scan; heritage and systemic, NOT run yet) |
+| `research/_tools/` | Research prompts (Doctor Saliva deep scan; heritage and systemic, NOT run yet) and research scripts |
+| `research/_tools/Brand-analysis-prompt.md` | Reusable prompt to analyse any brand (design, motion, voice, marketing, social) |
+| `research/_tools/research-scripts/` (10 files) | Scripts used for the desktop-comparison research: 8 Playwright `.js` (page capture) and `sheet.py`, `show.py`. Kept as run; the `.js` files hold the founder's laptop folder path, so change it before reuse |
 | `03-video-analyst-prompt.md` | LENS video-analysis prompt |
 Every report has a coverage log and an `evidence/` folder; all 271 local links were checked on 26 Nov (0 broken).
 
