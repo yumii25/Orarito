@@ -40,6 +40,8 @@ Prices = Magnific credits as recorded 25 Nov (GPT 2.6 Medium 2K = 135 · High = 
 | N3 | Floss strand + shadow still life ("tonight's story", Home) | GPT 2.6 Medium 2K, 1 output | 135 | optional |
 | N4 | Evening life moment (lamp / before bed) for The Evening Ritual | GPT 2.6 Medium 2K, 1 output | 135 | optional |
 
+## Her answer 26 Nov: NO to the 65-credit brushing-poster redo. No spend. Free fix for #17 = OPEN (proposal: a free fine-line drawing of the correct brush angle in its place).
+
 ## Spend options
 - **Minimum (my recommendation):** #17 only = **65 credits**, 1 output. Everything else free.
 - If her checks fail on #2 and #4: + 270.

@@ -51,7 +51,7 @@ Source of truth if anything here disagrees: `BRAND-SOURCE.md`.
 The Morning / Evening Ritual · The Space Between · Your Smile Profile · The 21-Day Smile Ritual · Your Ritual Shelf · The Oral Index · The Edit · Lama, your personal guide.
 - [P] Arabic names: transcreated by the Arabic marketing copywriter in stage 05, then her yes.
 
-### A6. Nav  [P — the editor's set, with her own 5th label]
+### A6. Nav  [P — the editor's set, with her own 5th label] — REJECTED by her 26 Nov («no»); new nav OPEN
 EN: Home · My routine · My tools · My guide · My oral health
 AR: الرئيسية · روتيني · أدواتي · دليلي · صحة فمي
 (mock: `docs/proposals/nav-*.png`; fits one line at 360 px). Plus Lama icon and About.
