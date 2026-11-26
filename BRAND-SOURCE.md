@@ -35,6 +35,7 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder 
    - Orarito speaks in the FIRST person: "I", or "we" as women who already care for their skin; shared daily moments and honest confessions as a peer, THEN the dentist's knowledge.
    - Supersedes "luxurious dentist, NOT a friend" everywhere. Hero line and doctor description still OPEN.
 10. App, not a clinic ad (26 Nov, relayed by MIMO): SAMA advertises a clinic; Orarito is an app/platform, so take ONLY what fits an app. Orarito is NOT built around the founder as its face: the voice is "WE" (one of them), not a founder-centred "I" (this refines item 9). SAMA's founder-as-face elements (doctor portraits, talking-head reels, credentials up front, press about the doctor) are PARKED for her personal brand (Yumna brand / Instagram), to discuss later. Trust in Orarito comes from "Written and reviewed by a dentist" and "Medically reviewed · Updated [date]".
+11. (26 Nov, via MIMO) «تنظيف. توازن. ترطيب. حماية.» / «…هذه المرة، لفمكِ.» ("Cleanse. Balance. Hydrate. Protect. / …this time, for your mouth.") is NOT the hero. It may be used inside the site (not the first screen); stage 05 decides where. Hero stays OPEN, parked for stage 05.
 
 
 ## 0b. New research added 26 Nov (from her desktop sessions; read before copy, design or motion work)
