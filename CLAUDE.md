@@ -11,6 +11,13 @@ Her words: «لازم نمشي بالترتيب مهما كنا فين. لازم
 - Each stage: inputs → plan → founder approval → execute → review. The next stage starts only after she approves the current one.
 - If she or any agent asks for work from a later stage: STOP, say which stage we are in and what is still open, park the request in `docs/proposals/`. Do it only if she explicitly says to skip.
 - Current stage (26 Nov): 02 References CLOSED (SAMA, Mouth Loob, desktop research, Odontyn, Doctor Saliva deep study in docs/research/doctorsaliva/). NEXT: 03 Brand guide, voice v1. Hero/About copy parked for 05.
+- **26 Nov — TWO DECISIONS (her, via MIMO):**
+  1. **RESEARCH IS FROZEN.** No new references or research. A site she likes = one line in `docs/proposals/`, no analysis. The heritage/systemic research prompt is NOT run unless stage 04 puts those sections in scope.
+  2. **NEW GOAL: in 2 days, a complete polished prototype for her INVESTOR** (not a small MVP: every page already built is finished to the brand), on Vercel behind a password, no domain yet.
+     - Day 1: 03 + 04 in a new MIMO session (voice + visual guide v1, the investor demo path, image keep/redo/new list with costs) → 07 images (no generation without her yes and the price) → 05 content (Arabic marketing copywriter + editor).
+     - Day 2: 06–08 (apply guide, copy and images to all pages; deploy with password) → 09 QA (she is the last step) → a 5-minute demo script.
+     - Unreviewed medical pages carry "Prototype · content under medical review". AI images never shown as real results.
+     - Build sessions WAIT for the approved 03/04 guide before restyling pages.
 - REMINDER (founder, 26 Nov): as soon as she approves stage 03 (Brand guide), remind her to (1) write a one-page PLAYBOOK of lessons (what cost time and how to avoid it), and (2) create a TEMPLATE repo/structure for future projects. Details: docs/method/organizer-prompt.md.
 
 ## How to work with the founder

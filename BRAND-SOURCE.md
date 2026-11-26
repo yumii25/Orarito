@@ -19,6 +19,14 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder 
 
 > **STAGE ORDER (founder rule, 26 Nov):** 00 Brief → 01 Research → 02 References → 03 Brand guide → 04 Strategy → 05 Content → 06 Design → 07 Images → 08 Build → 09 QA. Stop and park any later-stage request. Now: 02 References closed; NEXT 03 Brand guide (voice v1); hero/About copy parked for 05. Full rule: CLAUDE.md.
 
+**26 Nov — TWO DECISIONS (her, via MIMO):**
+1. **RESEARCH IS FROZEN.** No new references or research. A site she likes = one line in `docs/proposals/`, no analysis. The heritage/systemic research prompt is NOT run unless stage 04 puts those sections in scope.
+2. **NEW GOAL: in 2 days, a complete polished prototype for her INVESTOR** (not a small MVP: every page already built is finished to the brand), on Vercel behind a password, no domain yet.
+   - Day 1: 03 + 04 in a new MIMO session (voice + visual guide v1, the investor demo path, image keep/redo/new list with costs) → 07 images (no generation without her yes and the price) → 05 content (Arabic marketing copywriter + editor).
+   - Day 2: 06–08 (apply guide, copy and images to all pages; deploy with password) → 09 QA (she is the last step) → a 5-minute demo script.
+   - Unreviewed medical pages carry "Prototype · content under medical review". AI images never shown as real results.
+   - Build sessions WAIT for the approved 03/04 guide before restyling pages.
+
 ## 0. Refinements of 26 Nov (her answers in the MIMO session, relayed by that session; recorded here, confirm with her if anything looks off)
 1. "Independent" removed everywhere (confirmed). Plain "a dentist" has no impact: the description should work like SAMA's press line idea (a dentist who cares about your long life), written in Orarito's OWN words, never copied. Final line: OPEN (she is choosing from options).
 2. Voice = one blend that sounds like HER: close to the audience + SAMA's voice + Mouthloob's "oral skin care" tone and direction.
