@@ -11,6 +11,7 @@ Her words: «لازم نمشي بالترتيب مهما كنا فين. لازم
 - Each stage: inputs → plan → founder approval → execute → review. The next stage starts only after she approves the current one.
 - If she or any agent asks for work from a later stage: STOP, say which stage we are in and what is still open, park the request in `docs/proposals/`. Do it only if she explicitly says to skip.
 - Current stage (26 Nov): 02 References CLOSED (SAMA, Mouth Loob, desktop research, Odontyn, Doctor Saliva deep study in docs/research/doctorsaliva/). NEXT: 03 Brand guide, voice v1. Hero/About copy parked for 05.
+- REMINDER (founder, 26 Nov): as soon as she approves stage 03 (Brand guide), remind her to (1) write a one-page PLAYBOOK of lessons (what cost time and how to avoid it), and (2) create a TEMPLATE repo/structure for future projects. Details: docs/method/organizer-prompt.md.
 
 ## How to work with the founder
 - Reply in simple Egyptian Arabic, short, numbered steps. Direct, no softening.
