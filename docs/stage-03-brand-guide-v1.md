@@ -27,11 +27,18 @@ Source of truth if anything here disagrees: `BRAND-SOURCE.md`.
 | The Edit, Shelf (choosing) | neutral, factual, the decision is hers | no "worth it / not worth it" |
 | Forms, errors | plain, kind, one line | — |
 
-### A3. TAKE from SAMA / LEAVE from SAMA  [O]
-- TAKE: calm, short sentences, fact first, one italic key word, no "!", soft close; rename the ordinary into signature rituals; "finally" as a feeling; calm contrast "A usual routine · The Orarito Ritual".
-- LEAVE: third person, clinic-to-patient stance, prestige first.
-- From Doctor Saliva [O, REFERENCES-SYNTHESIS; she likes this way, 26 Nov]: peer-warm dentist lines ("You're not imagining it." style): short lines → the honest limit → "what can you actually do?". Leave: fear links, test selling.
-- From Mouthloob [O]: the story order problem → feeling → tonight's step → comparison → life moments → proof → founder note → invitation; the enemy is a HABIT ("scrub, rinse, done"), never a brand. Borrowed lines only adapted, and listed for legal review.
+### A3. How we speak — HER PICKS (26 Nov, cloud session, numbers from the SAMA + Doctor Saliva list)
+**The most important (her words):**
+- **(5) Rename the ordinary into a signature service.** Everything we show must feel like something the reader is learning for the FIRST time, like SAMA's "Gateway to Health Visit" (her words: «نخلي من الحبة قبة»). This is what separates a strong marketer; the copywriter must be strong.
+- **(14) "So what do you actually do?"** Every explanation ends in the EXECUTION: the step she does.
+- **(17) Talk to HER, not about us.** "you" far more than "we/I": she must feel the message is for her.
+- **(11) Curiosity** ("nobody told you").
+**Also taken:**
+- From SAMA: (1) the fact first, then why it matters to you · (2) short, simple sentences, a doctor explaining, not selling · (3) captions open with a question or a common mistake corrected · (4) a calm contrast, the usual vs ours · (6) a soft close, no pressure · (7) the magazine feel in OUR own words (not "chic"): longevity + current trends, explained simply and scientifically, so people understand instead of following trends · (8) no "!", few calm emoji.
+- From Doctor Saliva: (9) close and direct, added on top of SAMA; humour very light only · (12) two short parallel lines as a title, blended with SAMA's headline style · (15) short repeated commands ("bring…", "ask about…") · (16) a smart name for things (same idea as 5).
+- (20) Concern links (mouth ↔ Alzheimer's, heart, cancer, diabetes) are IN, each with a source and "linked to", followed by "what do you actually do?". (19) Press quotes as proof: LATER.
+**Not picked (not mentioned by her):** (10) a joke in the title, (13) known vs not settled as a voice trait (stays as a page box, stage 04), (18) the sentence-length stat.
+- From Mouthloob [O]: the story order problem → feeling → tonight's step → comparison → life moments → proof → founder note → invitation.
 
 ### A4. Writing rules (one rule + right / wrong)
 | Rule | Right | Wrong |
