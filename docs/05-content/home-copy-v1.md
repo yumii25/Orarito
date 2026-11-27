@@ -45,3 +45,8 @@ EN: The first Arabic platform for oral skincare, [descriptor]. · AR: أول م�
 - EN: Everything your oral health needs, in one place. Built for longevity, cared for like *skincare*.
 - AR: منصة متكاملة لكل ما تحتاجه صحة فمكِ: بمنطق الصحة التي تدوم، وبعناية تشبه السكين كير.
 («طول العمر» stays banned; "longevity" in Arabic = «الصحة التي تدوم».)
+
+## v2 · ARABIC WRITTEN NATIVELY by orarito-arabic-marketing-copywriter (27 Nov; her rule: the lead writer never writes Arabic, it reads like literal translation). English rewritten FROM the Arabic.
+1. Hero: «سكين كير… *لفمكِ*. الروتين الذي فاتنا جميعًا.» / "Skincare, for your *mouth*. The routine we all missed." · Promise: «كل ما يحتاجه فمكِ، في مكان واحد. نعتني به كما نعتني ببشرتنا… لنكبر ونحن بخير.» / "Everything your mouth needs, in one place. Cared for like skin, so we age well." · Tiny line: «بإشراف طبيبة أسنان تؤمن أن صحتكِ مع السنين تبدأ من فمكِ» / "Guided by a dentist who believes how well you age starts in your mouth." · Button «ابدئي خطوة الليلة».
+2. Tonight's step: «خطوة الليلة · ٣ دقائق» · «نظّفتِ أسنانكِ؟ *ليس تمامًا*.» / "Brushed your teeth? *Not quite.*" · «بين كل سنّين مساحة لا تصلها شعيرات الفرشاة. الليلة، قبل أن تنامي، امنحيها خيطًا أو فرشاة صغيرة.» · «ورّيني الطريقة».
+3. Sensation map: «فمكِ اليوم… كيف حاله؟» · «مشاكل اللثة تبدأ بصمت. *وعلاماتها* تظهر قبل الألم.» / "Gum trouble starts quietly. Its *signs* come before the pain." · «اختاري ما تشعرين به الآن، ونقول لكِ ماذا قد يعني… وماذا تفعلين الليلة.» · labels: لثتي تنزف مع الفرشاة · فمي جاف · طعم معدني · فمي غير منتعش · أسناني حساسة · أقلق من رائحة فمي · فمي منتعش.
