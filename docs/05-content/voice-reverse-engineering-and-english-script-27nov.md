@@ -54,7 +54,7 @@ Every line names the device it mirrors. Medical lines follow the evidence check 
 **1 · Hero** (her pick 27 Nov: Vogue-voice option A with her twist)
 - Tiny caps: ORAL SKINCARE · LONGEVITY
 - Headline: **The new beauty ritual is happening in your *mouth*.** *(Vogue: a trend announced, she learns it first)*
-- Promise: Oral skincare, guided by a dentist who sees your smile as part of your longevity. One step tonight, for a smile that stays with you for years. *(alt: "…who sees oral health as part of longevity.")*
+- Promise: Oral skincare, guided by a dentist who sees your smile at the heart of your longevity. One step tonight, for a smile that stays with you for years. *(alt: "…who sees oral health as part of longevity.")*
 - Tiny caps: THE AESTHETIC AND WELLNESS DUO *(her line, as the brand signature)*
 - Button: Start tonight's step
 
