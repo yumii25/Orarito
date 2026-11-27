@@ -51,11 +51,11 @@ Labels: [Seen] = their exact words from our research · [Read] = my analysis.
 ## PART 3 · ORARITO HOME PAGE: ENGLISH SCRIPT — APPROVED by her 27 Nov («I agree the English ones») · master copy; Arabic comes from the prompt in Part 4
 Every line names the device it mirrors. Medical lines follow the evidence check (association language, mouth-only promises).
 
-**1 · Hero**
+**1 · Hero** (her pick 27 Nov: Vogue-voice option A with her twist)
 - Tiny caps: ORAL SKINCARE · LONGEVITY
-- Headline: **The aesthetic and wellness *duo*.** *(her line)*
-- Promise: Oral skincare for the smile you have today, and the one you'll have at *seventy*. *(30 → 70, SAMA)*
-- Tiny caps: CREATED BY A DENTIST WHO BELIEVES LONGEVITY STARTS IN THE MOUTH *(dentist + descriptor)*
+- Headline: **The new beauty ritual is happening in your *mouth*.** *(Vogue: a trend announced, she learns it first)*
+- Promise: Oral skincare, guided by a dentist who sees your smile as part of your longevity. One step tonight, for a smile that stays with you for years. *(alt: "…who sees oral health as part of longevity.")*
+- Tiny caps: THE AESTHETIC AND WELLNESS DUO *(her line, as the brand signature)*
 - Button: Start tonight's step
 
 **2 · Seen**
