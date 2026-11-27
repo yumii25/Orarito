@@ -6,7 +6,7 @@ Status: ✅ in v2 · ⚠️ was agreed but MISSING from my 4-tab proposal · �
 ## Tab 1 · Home
 | Element | Inspired by (file) | Name from | Status |
 |---|---|---|---|
-| Hero: promise + first action | ML hero lesson (ML §10) | her promise line (BS §2) | ✅ (words: stage 05) |
+| Hero = SAMA style (her correction 27 Nov: «الهيرو يبقى عامل زي سما», NOT Mouth Loob): full photo (calm silent video on desktop, still on mobile), centred serif headline on the photo, a one-line promise under it, one pill button | SAMA (SAMA-full-analysis §4.2, §7; BS §15 visual reference) | words: stage 05 | ✅ |
 | 2 doors: "find my routine" · "I have a problem" | DC §C–D | working label | ✅ |
 | Tonight's step | ML gap "no how-to" (ML §6) | brief | ✅ |
 | "What's bothering you?" chips | Skincare.com browse by concern (BS §5) + Cleveland Clinic (DC B5) | working label | ✅ |
