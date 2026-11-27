@@ -42,3 +42,7 @@ Her words: "The idea of metallic taste and unpleasant feeling in our mouth illus
 - "Prototype · content under medical review" label: NO. Instead, like Doctor Saliva's footer note: a short educational-use clarification on every medical page + footer ("Educational content, not a substitute for a dental examination", BRAND-SOURCE §15.2); final wording stage 05.
 - Vercel access: later.
 - 27 Nov: she sent a brown skincare-clinic Instagram grid as the colour reference (docs/proposals/ref-brown-skincare-grid-27nov.jpg); mock with our photos: docs/proposals/palette-mocha-27nov.png. Waits her yes.
+
+## Round 3 names (27 Nov, orarito-arabic-marketing-copywriter; all earlier names rejected by her)
+Tools section (+ nav tab): 1 Tool Age «عمر أدواتكِ» / tab «عمر أدواتي» (pick) · 2 In Use «قيد الاستخدام» · 3 The Tool Check-up «فحص أدواتكِ» / «فحص أدواتي» · 4 Ritual Backstage «كواليس طقسكِ» / «الكواليس» · 5 The Ritual Bag «حقيبة طقسكِ» / «حقيبتي».
+Anonymous questions: 1 The Midnight Questions «أسئلة منتصف الليل» (pick) · 2 No Chair, No Name «بلا كرسي، بلا اسم» · 3 Spit It Out «قوليها بلا مقدمات» · 4 We All Wonder «كلنا نتساءل» · 5 The Blush List «أسئلة بلا خجل».
