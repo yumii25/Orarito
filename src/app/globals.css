@@ -26,7 +26,9 @@
 
 html { background: var(--color-cream); }
 body {
-  background: var(--color-cream);
+  /* Linen "oat milk" wallpaper texture on the cream areas (her reference 27 Nov). Made in code: scripts/make-linen-texture.py. Mean colour stays cream #FEFCF4. */
+  background: var(--color-cream) url("/img/texture-linen-cream.jpg") repeat;
+  background-size: 256px 256px; /* 1 tile pixel = 1 device pixel on 2x phones: fine threads like her swatch */
   color: var(--color-ink);
   font-family: var(--font-body-en);
   font-weight: 400;
