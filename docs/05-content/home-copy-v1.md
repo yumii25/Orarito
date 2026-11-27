@@ -3,9 +3,9 @@
 
 ## 1. Hero (SAMA layout) — DECIDED by the writer, waits her yes
 - EN headline: **Oral *skincare*. The routine nobody told us about.**
-- EN promise: The first oral-care routine in Arabic, guided by a dentist.
+- EN promise: ~~The first oral-care routine in Arabic, guided by a dentist.~~ REJECTED by her 27 Nov (illogical "Arabic routine"; plain "a dentist"). New options in chat (v2).
 - AR headline: **سكين كير *الفم*. الروتين الذي لم يخبرنا به أحد.**
-- AR promise: أول روتين عربي للعناية بالفم، بإشراف طبيبة أسنان.
+- AR promise: ~~أول روتين عربي للعناية بالفم، بإشراف طبيبة أسنان.~~ REJECTED.
 - Button: Start tonight's step · ابدئي خطوة الليلة
 - Design note: Arabic has no true italic: the key word «الفم» is set in the pop sage #8B9974 instead.
 - Why this one: it names the new category in the first two words, the "nobody told us" line is the curiosity and the "we" voice, and the promise claims "first" in a defensible way (no Arabic oral-routine platform found). "First" → lawyer list.
@@ -18,3 +18,11 @@
 - AR body: جزء من كل سن لا تصل إليه شعيرات الفرشاة. الليلة: خيط واحد أو فرشاة صغيرة، قبل النوم.
 - Button: Show me how · ورّيني الطريقة
 - Why: fact first (SAMA), two-line headline (Doctor Saliva), ends with what she does tonight; no number used (no source needed).
+
+## 1b. Hero promise v2 (after her rejection) — waits her pick
+Dentist descriptor options (SAMA / Doctor Saliva style, her own vision words):
+- A: EN "with a dentist who sees your mouth as the gateway to how well you age" · AR «مع طبيبة أسنان ترى في فمكِ بوابة لصحتكِ كلما كبرتِ»
+- B: EN "with the dentist who brought skincare thinking to the mouth" · AR «مع طبيبة الأسنان التي نقلت فكر السكين كير إلى الفم»
+- C: EN "with a dentist who cares how your smile ages" · AR «مع طبيبة أسنان تهتم بابتسامتكِ وأنتِ تكبرين»
+Full promise (first claim made logical: a PLATFORM can be Arabic, a routine cannot):
+EN: The first Arabic platform for oral skincare, [descriptor]. · AR: أول منصة عربية للعناية بالفم بمنطق السكين كير، [الوصف].
