@@ -113,7 +113,7 @@ Every line names the device it mirrors. Medical lines follow the evidence check 
 **13 · My storyline** (near the end, like SAMA blocks 9–10)
 - Eyebrow: MY STORYLINE
 - Title: I wanted oral care to feel like something *in*, like skincare. *(her own words)*
-- Story: [her moment, her team, her signature: placeholders, she writes them]
+- Story: Before I was a dentist, I was a woman with a skincare shelf, a morning routine, and a mouth I never gave a second thought. Then I saw the same questions in my chair, again and again, with no clear answers in our language. Orarito is the routine I wished existed: for you, for her, for us.
 
 **14 · Closing**
 - Headline: One small step tonight. A vision we complete *together.*
