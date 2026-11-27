@@ -82,7 +82,8 @@ Every line names the device it mirrors. Medical lines follow the evidence check 
 - Line: Two minutes, every night, that are only yours.
 
 **7 · Longevity**
-- Headline: Your routine at thirty. Your smile at *seventy.* *(SAMA)*
+- Headline: Your smile *belongs* at the heart of your longevity. *(her pick B1, 27 Nov: L'Oréal "Beauty at the heart of longevity" with a twist: a belief, not a medical claim)*
+- Subtitle: Your routine at thirty. Your smile at seventy. *(SAMA 30 → 70, moved down at her request)*
 - Line: Gum health is linked to how well we age. So we care for the mouth the way we care for our skin: daily, gently, for the long run.
 - Tiny caps: LONGEVITY STARTS TONIGHT
 
