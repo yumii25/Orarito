@@ -24,6 +24,7 @@ Updated 26 Nov 2026. Read in this order, then open the rest only when the task n
 | `stage-03-brand-guide-v1.md` | Stage 03 brand guide v1 (voice + visual), 26 Nov, WAITS her yes |
 | `stage-04-investor-demo-path-v1.md` | Stage 04 investor demo path + business one-pager outline, 26 Nov, WAITS her yes |
 | `stage-04-site-structure-v1.md` | Stage 04 site structure from the existing research (sections, tree, 7 templates, changes), 26 Nov, WAITS her yes |
+| `stage-04-site-map-v2-audit.md` | Site map v2: every element with its source, name source, missing items and research gaps, 27 Nov, WAITS her yes |
 | `stage-07-image-list-v1.md` | 22 images keep/redo/new with credit costs, 26 Nov, nothing generated |
 
 ## 3. Research and references (stages 01, 02, CLOSED)
