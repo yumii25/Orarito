@@ -1,6 +1,6 @@
 # The founder's own raw lines and ideas (27 Nov 2026) — to be USED by the Arabic creative director. Her words win.
 1. "The aesthetic and wellness duo" — a line of hers (positioning: where aesthetics and wellness meet).
-2. "My story line" — goes in About ("who am I"), as the CLOSING line («لما اجي اقفل»). [to confirm: is the story line = "The aesthetic and wellness duo"?]
+2. "My storyline" = the LABEL above the title of the section that introduces who she is (like SAMA "Meet Dr. Jas", Doctor Saliva "Meet the Founder"). Clarified by her 27 Nov. Note: this brings a "who I am" section back (BRAND-SOURCE §0 item 10 had parked founder-as-face); her new decision wins.
 3. "Time for yourself" — a line to use.
 4. A PROTOCOL of our own, named after the project: «اورا ريتشوال بروتوكول» (Ora / Orarito Ritual Protocol) — "this is what we follow".
 5. The message is always FOR ALL OF US: "for you, for her, for us".
