@@ -68,3 +68,12 @@ Legend: ✅ built · 🆕 new.
 - Build now: the 2 hero doors, "Who writes and reviews", Medical review + Sources pages, the "known vs not settled" box, 1 symptom page (bleeding gums) with "Prototype · content under medical review".
 - After the demo: the other 3 symptom pages, Search, the visit sheet, urgency in the quiz.
 - One conflict, said once: the research (DC decisions #8) suggested postponing the full Shelf and the 21-day ritual. Both are already built, and the 21-day ritual is the engine in the demo, so they stay.
+
+## 8. v2 NAVIGATION (27 Nov) — expert decision after her brief: "smooth, simple, easy to reach, nobody feels lost; you are the app expert"
+**4 tabs only** (bottom bar on mobile) + Lama icon later:
+1. **الرئيسية / Home** — always shows tonight's step.
+2. **الروتين / The Oral Ritual «روتين فمكِ»** — THE HEART (her "most important section"). Morning | Evening → Step 1…6 (brushing, The Space Between, tongue, mouthwash, spit-don't-rinse, replace the head). Each step page: why → show me how → YOUR TOOL for this step (what you have, which head fits, where in Kuwait, when to replace) → "I did it tonight". Your Smile Profile (quiz) personalises it; The 21-Day Smile Ritual lives inside it. The old separate Shelf is MERGED here (tools inside their step) — source: YesStyle (product after the step, "back to your step").
+3. **الدليل / The Edit** — products, comparisons, ingredients.
+4. **صحة فمي / The Oral Index** — symptoms, topics, moments, «اهمسي بسؤالكِ» (Whisper It).
+**Rules so nobody gets lost:** max 2 levels deep · a context bar on every step ("Evening · Step 2 of 6") · ONE main button per screen · every product card has "back to your step" · one template per page type · the same 4 tabs on every page.
+Name: section «روتين فمكِ» / The Oral Ritual, tab «الروتين» (copywriter top pick; tab avoids two tabs ending in «فمي»). Other options: «روتين Orarito» / The Orarito Ritual · «روتين الخطوات الست» · «روتين الصباح والمساء» · «روتينكِ خطوة بخطوة». Waits her yes.
