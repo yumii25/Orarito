@@ -65,6 +65,7 @@ A senior marketing copywriter: smart word choice, sounds like it invents rather 
 ### B1. Feeling  [O]
 A calm high-end spa in morning light with the mind of a science lab; like opening a luxury magazine.
 
+### B2 (UPDATED 27 Nov, her decision). Main = earthy brown #5E4234 · 2nd accent serum brown #72533F · POP = SAMA sage #8B9974 (small touches only) · cream #FEFCF4 · linen #F1EFE4 · ink #2A231B. The table below is the old SAMA-only version (history).
 ### B2. Colour  [O built · palette ruling OPEN]
 | Token | Hex | Use |
 |---|---|---|

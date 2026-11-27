@@ -213,6 +213,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 
 ## 6. Visual identity
 - **Feeling:** a calm high-end spa in morning light with the mind of a science lab; like opening a luxury magazine.
+- **COLOUR DIRECTION 27 Nov (her decision, cloud session): MAIN = earthy brown** sampled from her reference (brown skincare-clinic grid: the "Anti-aging" tile and the serum/cream swirl tile, `docs/proposals/ref-brown-skincare-grid-27nov.jpg`): earthy brown #5E4234 (buttons, the one dark section; linen text 7.9:1), serum brown #72533F (2nd accent). **SAMA sage-olive #8B9974 stays as a POP only** (evidence tags, progress, small icons): "same vibe, not identical" [her words: «We can keep the green of Dr. Sama, but not the main»]. Cream, linen, ink unchanged. No photo needs redoing (photos are warm neutrals; the sage in 3 tool photos now echoes the pop). Mock: `docs/proposals/palette-earthy-sage-pop-27nov.png`. Final token check in stage 06.
 - **Colours (SAMA):**
   - cream #FEFCF4;
   - linen #F1EFE4;
