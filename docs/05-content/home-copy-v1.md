@@ -26,3 +26,17 @@ Dentist descriptor options (SAMA / Doctor Saliva style, her own vision words):
 - C: EN "with a dentist who cares how your smile ages" · AR «مع طبيبة أسنان تهتم بابتسامتكِ وأنتِ تكبرين»
 Full promise (first claim made logical: a PLATFORM can be Arabic, a routine cannot):
 EN: The first Arabic platform for oral skincare, [descriptor]. · AR: أول منصة عربية للعناية بالفم بمنطق السكين كير، [الوصف].
+
+## 1c. Her decision 27 Nov + writer's call
+- Option C («مع طبيبة أسنان تهتم بابتسامتكِ وأنتِ تكبرين» / "with a dentist who cares how your smile ages") = she likes it, NOT as the big title: it becomes a line inside a later slide (the "Every age" section), SAMA-style (many lines, different slides).
+- Hero (writer's call, SAMA headline + tiny line): headline as above · promise: "The first Arabic platform for oral skincare." / «أول منصة عربية للعناية بالفم بمنطق السكين كير.» · tiny caps line under it: GUIDED BY A DENTIST WHO SEES YOUR MOUTH AS THE GATEWAY TO HOW WELL YOU AGE / «بإشراف طبيبة أسنان ترى في فمكِ بوابة لصحتكِ كلما كبرتِ» (option A) · button unchanged.
+
+## 3. Sensation map ("what's bothering you?") — DRAFT, waits her yes
+- Eyebrow: HOW DOES YOUR MOUTH FEEL TODAY? · فمكِ اليوم، كيف تشعرين به؟
+- EN headline: **The signs come before the pain. Learn to *read* them.**
+- AR headline: **علامات فمكِ تسبق الألم. *تعلّمي* قراءتها.**
+- EN body: Tap what you notice today. We'll tell you what it may mean, and what to do tonight.
+- AR body: اختاري ما تلاحظينه اليوم، ونخبركِ بما قد يعنيه، وبما تفعلينه الليلة.
+- Marks on the fine-line face (EN · AR): Bleeding when I brush · نزيف عند التفريش · Dry mouth · جفاف الفم · A metallic taste · طعم معدني · Heavy, not fresh · فم ثقيل وغير منتعش · Sensitive teeth · حساسية الأسنان · Bad breath · رائحة الفم · Fresh · منتعش
+- Each mark opens the matching signs page (medical text from the evidence writer, after her review).
+- Why: her "silent disease" idea (signs before pain), curiosity, sensation first (Mouth Loob), action tonight.
