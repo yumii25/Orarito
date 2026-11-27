@@ -34,6 +34,7 @@ Updated 26 Nov 2026. Read in this order, then open the rest only when the task n
 | `05-content/voice-reverse-engineering-and-english-script-27nov.md` | Brief + reverse engineering of L'Oréal / SAMA / Doctor Saliva voice, the English Home script, and the Arabic prompt for ChatGPT |
 | `stage-07-sama-visual-reverse-engineering-27nov.md` | SAMA photos, video and motion reverse engineered → our photos usable / missing / videos to generate |
 | `07-images/hero-video-prompt-v1-27nov.md` | Detailed prompt for the desktop hero video (6 shots, SAMA-style hard cuts, our characters) |
+| `07-images/hero-video-prompt-v2-3x5s-27nov.md` | Hero video v2: 3 clips × 5 s, world bible + identity lock + chaining (same world as our photos) |
 | `stage-07-image-list-v1.md` | 22 images keep/redo/new with credit costs, 26 Nov, nothing generated |
 
 ## 3. Research and references (stages 01, 02, CLOSED)
