@@ -26,7 +26,7 @@ export function Shelf({ locale }: { locale: Locale }) {
   return (
     <div className="mx-auto max-w-3xl px-6 pt-10 grid gap-10">
       <div className="grid gap-3">
-        <h1 className="font-display text-[40px] leading-tight">{en ? "My shelf" : "رفّي"}</h1>
+        <h1 className="font-display text-[40px] leading-tight">{en ? "My tools" : "My tools"}</h1>
         <p className="text-[17px] text-muted leading-relaxed">{en ? "Save your tools once. We'll show you what fits them in Kuwait, and when to replace." : "احفظي أدواتكِ مرة واحدة، ونريكِ ما يناسبها في الكويت ومتى تغيّرينها."}</p>
       </div>
 

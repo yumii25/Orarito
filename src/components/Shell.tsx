@@ -20,7 +20,8 @@ export function Header({ locale }: { locale: Locale }) {
   const swapped = path.replace(/^\/(en|ar)/, `/${other(locale)}`);
   const [open, setOpen] = useState(false);
   const links: [string, { en: string; ar: string }][] = [
-    ["ritual", { en: "21-day ritual", ar: "طقس الـ٢١ يومًا" }],
+    ["ritual", { en: "21-day ritual", ar: "روتين الـ٢١ يومًا" }],
+    ["shelf", { en: "My tools", ar: "My tools" }],
     ["show-me-how", { en: "Show me how", ar: "ورّيني الطريقة" }],
     ["braces", { en: "Braces & aligners", ar: "التقويم والشفافات" }],
     ["p/about", { en: "About us", ar: "من نحن" }],
@@ -42,7 +43,7 @@ export function Header({ locale }: { locale: Locale }) {
         {/* Temporary wordmark: name in Cormorant Garamond, Latin letters on both sites (brief §1). */}
         <Link href={`/${locale}`} className="font-numeral text-[26px] tracking-wide" lang="en">{BRAND_NAME}</Link>
         <nav className="hidden md:flex gap-6 text-[15px]" aria-label={t(ui.nav.main, locale)}>
-          {(["routine", "shelf", "guide", "health"] as const).map((k) => (
+          {(["routine", "guide", "health"] as const).map((k) => (
             <Link key={k} href={`/${locale}/${k}`} className="hover:text-olive">{t(ui.nav[k], locale)}</Link>
           ))}
         </nav>
@@ -68,9 +69,9 @@ export function Header({ locale }: { locale: Locale }) {
 
 export function BottomNav({ locale }: { locale: Locale }) {
   const path = usePathname() || "";
-  const items = [["home", ""], ["routine", "routine"], ["shelf", "shelf"], ["guide", "guide"], ["health", "health"]] as const;
+  const items = [["home", ""], ["routine", "routine"], ["guide", "guide"], ["health", "health"]] as const;
   return (
-    <nav aria-label={t(ui.nav.main, locale)} className="md:hidden fixed bottom-0 inset-x-0 z-30 grid grid-cols-5 bg-cream/95 backdrop-blur border-t hairline pt-2 pb-[max(14px,env(safe-area-inset-bottom))]">
+    <nav aria-label={t(ui.nav.main, locale)} className="md:hidden fixed bottom-0 inset-x-0 z-30 grid grid-cols-4 bg-cream/95 backdrop-blur border-t hairline pt-2 pb-[max(14px,env(safe-area-inset-bottom))]">
       {items.map(([k, seg]) => {
         const href = `/${locale}${seg ? "/" + seg : ""}`;
         const active = seg ? path.startsWith(href) : path === href || path === href + "/";

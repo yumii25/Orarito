@@ -6,13 +6,15 @@
   --color-linen: #F1EFE4;
   --color-khaki: #D2CEAB;
   --color-sage: #8B9974;      /* decoration only, never small text */
-  --color-olive: #5F6B4B;     /* dark sections, buttons, accent text */
-  --color-olive-dark: #4A5638;
+  --color-olive: #6B4E37;     /* MAIN = bronze mocha (her pick 27 Nov): dark section, buttons, accent text */
+  --color-olive-dark: #5E4234; /* pressed/hover brown */
+  --color-sagegreen: #969D7D; /* SAMA supporting green */
+  --color-samaolive: #606A4D; /* SAMA olive, supporting (approx.) */
   --color-ink: #2A231B;
   --color-muted: #6B6058;
   --color-palesage: #E3E6D6;
   --color-divider: #E6E3D3;
-  --color-on-olive-muted: #F1EFE4; /* linen: 4.9:1 on olive (AA for small text) */
+  --color-on-olive-muted: #F1EFE4; /* linen: 6.6:1 on mocha (AA) */
 
   --font-serif-en: var(--font-cormorant), Georgia, serif;
   --font-serif-ar: var(--font-markazi), var(--font-cormorant), serif;

@@ -9,10 +9,10 @@ export const other = (locale: Locale): Locale => (locale === "en" ? "ar" : "en")
 export const ui = {
   nav: {
     home: { en: "Home", ar: "الرئيسية" },
-    routine: { en: "My routine", ar: "روتيني" },
-    shelf: { en: "My shelf", ar: "رفّي" },
-    guide: { en: "Guide", ar: "الدليل" },
-    health: { en: "Mouth & health", ar: "فمي وصحتي" },
+    routine: { en: "Ritual", ar: "الروتين" },
+    shelf: { en: "My tools", ar: "My tools" },
+    guide: { en: "Boutique", ar: "Boutique" },
+    health: { en: "Oral Lab", ar: "Oral Lab" },
     main: { en: "Main navigation", ar: "التنقل الرئيسي" },
     menu: { en: "Menu", ar: "القائمة" },
   },

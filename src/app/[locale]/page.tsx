@@ -90,10 +90,10 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       <section className="mx-auto max-w-5xl px-4 pt-14">
         <Link href={L("shelf")} className="grid md:grid-cols-[1fr_280px] bg-palesage panel overflow-hidden hover:brightness-[.98]">
           <div className="p-7 grid gap-3 content-center">
-            <span className="text-[12px] text-olive-dark">{en ? "My shelf" : "رفّي"}</span>
+            <span className="text-[12px] text-olive-dark">{en ? "My tools" : "My tools"}</span>
             <H2>{en ? "Save your tools once" : "احفظي أدواتكِ مرة واحدة"}</H2>
             <p className="leading-relaxed">{en ? "We'll tell you which replacement head fits your brush, where to find it in Kuwait, and when to change it." : "نخبركِ بالرأس المتوافق مع فرشاتكِ، وأين تجدينه في الكويت، ومتى تغيّرينه."}</p>
-            <span className="flex items-center gap-2 text-[15px]">{en ? "Open my shelf" : "افتحي رفّي"} <Arrow locale={locale} /></span>
+            <span className="flex items-center gap-2 text-[15px]">{en ? "Open my tools" : "My tools"} <Arrow locale={locale} /></span>
           </div>
           <div className="h-56 md:h-auto"><Photo image={img.tHeads} locale={locale} /></div>
         </Link>
