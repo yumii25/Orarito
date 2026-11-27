@@ -56,3 +56,18 @@ Photo style [Seen]: warm soft natural light, beige + green; a calm real woman pe
 | Wide banners | sink/vanity still life · clinic room · evening lamp | 2–3 | ~135 each, to recheck |
 | Her founder photo/video | real, not AI | — | her own |
 Total photos if all: 3–4 × ~135 ≈ 405–540 credits + the hero video (unknown).
+
+## E. Her correction (27 Nov) + what Doctor Saliva and Mouth Loob add
+- NO clinic photo in the Oral Lab. A clinic photo is used ONLY in the "when you need to see a dentist" blocks. SAMA is a clinic; our concept is a platform, so for these parts our visual references are Doctor Saliva and Mouth Loob, softened for the Arab world (Mouth Loob's lips/tongue focus is too bold).
+| From | What they use [Seen in our studies] | Orarito version (softened) | Status |
+|---|---|---|---|
+| Mouth Loob | product on the bathroom sink, "counter-worthy" | morning vanity still life (metal brush + serums) | prompt to write (also the Longevity banner) |
+| Mouth Loob | two women laughing in a bathroom, one with a tool at her mouth | two friends at a vanity, modest clothes, one holding a floss pick, laughing ("for you, for her") | NEW photo |
+| Mouth Loob | at home + on the go ("wherever you are") | a small linen pouch in a handbag: travel brush, floss, lip balm ("after coffee · before a meeting") | NEW photo |
+| Mouth Loob | speech-bubble ingredient callouts | numbered fine-line annotations (code, free) | build |
+| Mouth Loob | handwritten signature under the founder story | her signature under My storyline (with the doctor's-hands image) | her signature needed |
+| Mouth Loob | marquee ticker | a calm ticker of moments: after coffee · before a meeting · before bed · on GLP-1 · with braces (code, free) | build |
+| Doctor Saliva | a microscopic image | Oral Lab banner: a soft macro/abstract "microbiome" visual in our palette (science-lab mind), instead of a clinic | NEW image |
+| Doctor Saliva | a pregnant woman, family in soft light | pregnancy guide image: an expecting woman, calm, modest, window light | NEW photo |
+| Doctor Saliva | line icons | fine-line icons for the sensation map (code, free) | build |
+LEAVE: tongue and lips macros, humour, testimonials as results, bright pink/fuchsia.
