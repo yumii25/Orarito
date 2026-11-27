@@ -40,3 +40,8 @@ EN: The first Arabic platform for oral skincare, [descriptor]. · AR: أول م�
 - Marks on the fine-line face (EN · AR): Bleeding when I brush · نزيف عند التفريش · Dry mouth · جفاف الفم · A metallic taste · طعم معدني · Heavy, not fresh · فم ثقيل وغير منتعش · Sensitive teeth · حساسية الأسنان · Bad breath · رائحة الفم · Fresh · منتعش
 - Each mark opens the matching signs page (medical text from the evidence writer, after her review).
 - Why: her "silent disease" idea (signs before pain), curiosity, sensation first (Mouth Loob), action tonight.
+
+## 1d. Hero promise v3 (her direction 27 Nov): NOT «منصة عربية»; "integrated/complete" for everything oral health needs, with the logic of longevity, "how to live long and well", and "as a …" (word she forgot; asked: skincare / lifestyle / beauty routine?)
+- EN: Everything your oral health needs, in one place. Built for longevity, cared for like *skincare*.
+- AR: منصة متكاملة لكل ما تحتاجه صحة فمكِ: بمنطق الصحة التي تدوم، وبعناية تشبه السكين كير.
+(«طول العمر» stays banned; "longevity" in Arabic = «الصحة التي تدوم».)
