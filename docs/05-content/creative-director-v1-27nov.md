@@ -122,3 +122,59 @@ Arabic has no true italic, so the *key word* is set in the sage pop #8B9974.
 - Sayidaty tag «طول العمر»: https://www.sayidaty.net/taxonomy/term/340316
 - Asharq Al-Awsat «طول العمر»: https://aawsat.com/node/5194618
 - Sephora ME Arabic, "The Longevity Serum": https://www.sephora.me/ae-ar/p/the-longevity-serum/P1000208920
+
+---
+---
+
+# v2 · LONGEVITY language built on SAMA's moves (27 Nov 2026)
+Why v2: she asked why v1 did not use SAMA's longevity ideas. Honest answer: v1 hunted for one Arabic NOUN and used SAMA only for layout; it never took SAMA's longevity MOVES (time travel 30 → 70, the health-tracking comparison, the sink, the contrast table, "lifelong wealth"). v2 builds the language from those moves and from her raw lines.
+Read for v2: SAMA-instagram-analysis §1 §2 §5 · SAMA-full-analysis §1 §7 §9 §11 · SAMA-dr-jas-positioning-voice · founder-raw-lines-27nov · BRAND-SOURCE §0.
+**«الديمومة» = REJECTED (her "no", 27 Nov).** I also leave its whole root (تدوم / يدوم) out of v2, so the rejected word does not come back in a different form. The v1 lines that use it (Task 1 pick, hero A/B/C promises, Task 5 map row) are withdrawn.
+Medical limits applied to every line: never more years of life; whole-body links say "linked to" / «مرتبطة» and need a source before publishing; the only thing we promise to prevent is in the mouth. Every borrowed SAMA line goes on the legal-review list.
+
+## 1 · Five Arabic longevity terms (no «الديمومة», no «طول العمر», no «عمر» root)
+| # | Term | Headline use | Idea and marketing job |
+|---|---|---|---|
+| 1 | **«نكبر بخير»** (PICK) | «*نكبر* بخير… والبداية من فمنا.» | Longevity said as a feeling, in the "we" voice: we will grow older anyway, and we want to do it well. It is healthspan exactly (better years, not more years), so it is medically clean. Women already say «نكبر وإحنا بخير», so it is easy to repeat. It works as a section name, an Oral Index tag («نكبر بخير · الأسنان مع السنين») and a sign-off. EN partner: "Age well." |
+| 2 | «عافية السنين» | «جمال اليوم. *عافية* السنين.» | A noun for where a noun is needed (tags, the table column). «عافية» is the warmest Gulf word for health («الله يعطيكِ العافية»). It also pairs with her duo line: beauty today, wellness for the years |
+| 3 | «رصيد العافية» | «كل ليلة تضيفين إلى *رصيدكِ*.» | SAMA's "Oral health = lifelong wealth", rebuilt natively: every night of care is a deposit. It makes the 21-Day Ritual feel like saving rather than a chore. Risk: it sounds financial if overused, so use it on progress and streak screens only |
+| 4 | «عافية تكبر معكِ» | «روتين صغير الليلة… *وعافية* تكبر معكِ.» | Wellness is something that can grow with her (a smile cannot, v1 risk avoided). Good for the routine and protocol pages. It is a phrase, not a noun |
+| 5 | «المدى البعيد» | «نفكّر في فمكِ على *المدى* البعيد.» | Her own raw line 8 ("the long run") turned into the brand's way of thinking. Credible and calm, but plain, so it is body copy and the About vision block, not a headline term |
+
+**Pick: «نكبر بخير».** It is the only option that is a feeling, a promise we can keep (well, not longer), and the "we" voice in two words. «عافية السنين» is its noun partner wherever a noun is needed.
+First-use explainer: «نكبر بخير: لا نعدكِ بسنوات أكثر. نريد لسنواتكِ أن تكون أجمل، وابتسامتكِ معكِ فيها.» · EN "Age well: not more years. Better ones, with your smile still yours."
+
+## 2 · Orarito longevity headlines (Arabic written first from the idea; English written natively, not translated)
+The *key word* = SAMA's one italic word (sage pop #8B9974 in Arabic). Tiny caps line = SAMA's subtitle under the headline.
+
+| # | SAMA move adapted | Arabic | English | Idea and marketing job |
+|---|---|---|---|---|
+| 1 | **"What you do for your mouth at 30 shows up at 70"** + series "Your mouth at 30, 50 and 70" | «روتينكِ في الثلاثين… *ابتسامتكِ* في السبعين.» · tiny line: «فمكِ في الثلاثين، والخمسين، والسبعين» | Your routine at thirty. Your *smile* at seventy. · tiny caps: YOUR MOUTH AT 30, 50 AND 70 | SAMA's time travel, made shorter and about her own routine. Two short sentences she can repeat. The tiny line becomes a three-card series (what changes at each age + tonight's step). Only the mouth is promised |
+| 2 | **"You track your blood pressure, cholesterol and blood sugar. What about your mouth?"** | «تتابعين نومكِ وخطواتكِ ودورتكِ على هاتفكِ. فمكِ أيضًا له *قراءاته*.» · tiny line: «نزيف اللثة، الجفاف، الطعم: علامات نعلّمكِ قراءتها» | Your phone knows your sleep, your steps, your cycle. Your mouth keeps its own *readings*. · tiny caps: SIGNS WORTH TRACKING | SAMA tracks clinic numbers. Our woman tracks wellness on her phone, so the move is adapted to her life. Written as a STATEMENT, not "…and your mouth?", to stay out of the rejected "your skincare has steps… and your mouth?" family. Leads to the sensation map and the Oral Index |
+| 3 | **"Longevity starts at your bathroom sink"** | «العافية التي نريدها في السبعين… تبدأ الليلة أمام *المرآة*.» | The way we want to feel at seventy starts tonight, at the bathroom *sink*. | The sink becomes the place where ageing well is decided, every night. Arabic uses the mirror, not the sink: «المغسلة» means sink in the Gulf but laundry in Egypt, and the mirror is already her beauty place. Ends in tonight (her story rule) |
+| 4 | **"Traditional vs longevity dentistry"** + "Same chair. Very different approach." (contrast table) | Title: «الفرشاة نفسها… *والنظرة* مختلفة.» · tiny line: «روتين لليوم · روتين للسنين» | Title: Same brush. A different *way* of seeing it. · tiny caps: A ROUTINE FOR TODAY · A ROUTINE FOR THE YEARS | SAMA's comparison without naming anyone. Columns: «روتين معتاد · روتين Orarito» / A usual routine · The Orarito Ritual. Rows (AR · EN): Brushing: «فرك سريع» / «زاوية صحيحة عند حافة اللثة» · a quick scrub / the right angle at the gum line. Between teeth: «يُنسى» / «كل ليلة» · skipped / every night. Signs: «ننتظر الألم» / «نقرأ العلامات مبكرًا» · we wait for pain / we read the signs early. The goal: «نظافة لليوم» / «عافية السنين» · clean for today / well for years |
+| 5 | **"Oral health = lifelong wealth"** | «كل ليلة تعتنين فيها بفمكِ… *رصيد* يكبر معكِ.» | Every night you care for your mouth, you're *saving* for the years ahead. | Turns care into saving, not duty. Lives on the 21-Day Ritual progress screen and the Smile Report Card ("night 9 of 21") |
+| 6 | **"When your smile thrives, your whole body thrives"** | «فمكِ ليس منفصلًا عن جسمكِ. صحة لثتكِ *مرتبطة* بصحتكِ كلها.» | Your mouth isn't separate from the rest of you. Healthy gums are *linked* to how well your whole body does. | SAMA's main selling point, written with "linked to" instead of a promise. Needs a source (gum disease and diabetes / heart links) from the evidence writer before publishing **[SOURCE NEEDED]**. Sits with her verbatim line "Oral health is the gate to your longevity and immunity." on My oral health |
+| 7 | **"A new model of oral health where dentistry, aesthetics, wellness and longevity converge"** | «سكين كير لفمكِ… بعين على *السنين* القادمة.» | Oral skincare, made with the *years ahead* in mind. | SAMA's "new model" framing in our category words, without the "where X meets Y" cliché. Works as the About vision opener or the protocol header |
+| 8 | **"Longevity myths, corrected"** + caption opener "A lot of people think bleeding gums are normal. They aren't." | Series title: «أخطاء كبرنا عليها… *ونصحّحها*.» · first card: «"نزيف اللثة شيء عادي"؟ *ليس* عاديًا.» | Series title: Habits we grew up with, *corrected*. · first card: Bleeding gums are normal? They're *not*. | A correction opener (her voice rule 2). The Arabic plays on «كبرنا» (we grew up with them), so it sits inside the «نكبر بخير» family. Bleeding gums as a sign of inflammation is established, but the card still carries its source |
+| 9 | **"The Chic Dentist That Wants You To Live Longer"** (descriptor line) | «بإشراف طبيبة أسنان تريدكِ أن تكبري *بخير*.» | Guided by a dentist who wants you to age *well*. | SAMA's press line with "live longer" replaced by "age well", so there is no promise of years. Gives "a dentist" its descriptor (her §0 item 20 rule) and repeats the pick term |
+| 10 | **"enhance longevity and overall quality of life"** (the explainer) | «لا نعدكِ بسنوات أكثر. نريد لسنواتكِ أن تكون *أجمل*.» | Not more years. *Better* ones. | Says the medical limit out loud and makes it the brand's honesty. Used once, the first time «نكبر بخير» appears (Every age section) |
+
+## 3 · New hero option (SAMA layout, built on her line)
+### D · "The duo, for the years" (PICK, replaces v1 hero A)
+- EN headline: **The aesthetic and wellness *duo*.** (her line, verbatim)
+- EN promise: Oral skincare for the smile you have today, and the one you'll have at seventy. For you, for her, for us.
+- EN tiny caps: GUIDED BY A DENTIST WHO WANTS YOU TO AGE WELL
+- AR headline: **«جمال اليوم. *عافية* السنين.»**
+- AR promise: «سكين كير لفمكِ: روتين يعتني بابتسامتكِ الآن… لنكبر بخير. لكِ، ولها، ولنا.»
+- AR tiny line: «بإشراف طبيبة أسنان تريدكِ أن تكبري بخير»
+- Button: Start tonight's step · «ابدئي خطوة الليلة»
+- Idea: her duo line is the headline. The Arabic says the same duo natively in four words: beauty is today and wellness is the years. The promise names the category (oral skincare) and brings in SAMA's 30 → 70 move ("the one you'll have at seventy"). Marketing job: stop her (short, two-part, easy to repeat), pull her into the platform (the button gives tonight's step), and own longevity with «نكبر بخير» from the first screen. No years promised; only the smile is the subject.
+- Alternative D2 (if she wants SAMA's move as the headline): EN "Your routine at thirty. Your *smile* at seventy." · AR «روتينكِ في الثلاثين… *ابتسامتكِ* في السبعين.», with her duo line moved to the tiny caps: THE AESTHETIC AND WELLNESS DUO · «ثنائي الجمال والعافية».
+
+## Legal-review list (borrowed from SAMA, adapted)
+Headlines 1–10 above are each adapted from a SAMA line, as named in column 2.
+
+## Open questions for her (one at a time)
+1. «نكبر بخير» as Orarito's longevity phrase: yes or no?
+2. Hero D or D2?
