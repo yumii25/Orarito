@@ -48,7 +48,7 @@ Labels: [Seen] = their exact words from our research · [Read] = my analysis.
 
 ---
 
-## PART 3 · ORARITO HOME PAGE: ENGLISH SCRIPT (master copy; Arabic comes from the prompt in Part 4)
+## PART 3 · ORARITO HOME PAGE: ENGLISH SCRIPT — APPROVED by her 27 Nov («I agree the English ones») · master copy; Arabic comes from the prompt in Part 4
 Every line names the device it mirrors. Medical lines follow the evidence check (association language, mouth-only promises).
 
 **1 · Hero**
