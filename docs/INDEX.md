@@ -32,6 +32,7 @@ Updated 26 Nov 2026. Read in this order, then open the rest only when the task n
 | `research/arabic-platforms-naming-27nov.md` | How Arabic platforms name oral routines and medical Q&A |
 | `05-content/founder-raw-lines-27nov.md` | HER raw lines and ideas (duo, story line, Time for yourself, Ritual Protocol, for you/her/us, body changes, mouth-first signs, long run) |
 | `05-content/voice-reverse-engineering-and-english-script-27nov.md` | Brief + reverse engineering of L'Oréal / SAMA / Doctor Saliva voice, the English Home script, and the Arabic prompt for ChatGPT |
+| `stage-07-sama-visual-reverse-engineering-27nov.md` | SAMA photos, video and motion reverse engineered → our photos usable / missing / videos to generate |
 | `stage-07-image-list-v1.md` | 22 images keep/redo/new with credit costs, 26 Nov, nothing generated |
 
 ## 3. Research and references (stages 01, 02, CLOSED)
