@@ -104,4 +104,4 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 /* Keyboard focus on the hero button: cream ring (the default mocha ring is invisible on the dark photo). */
 .btn-sama:focus-visible { outline: 2px solid var(--color-cream); outline-offset: 4px; }
 /* LAMA written like the SAMA wordmark (her order 27 Nov): all capitals, wide letter spacing, thin serif. */
-.lama-mark { font-family: var(--font-serif-en); font-weight: 400; text-transform: uppercase; letter-spacing: .3em; margin-inline-end: -.3em; font-size: 1.15em; }
+.lama-mark { font-family: var(--font-serif-en); font-weight: 400; text-transform: uppercase; letter-spacing: .3em; margin-inline-end: -.3em; font-size: 1.1em; }

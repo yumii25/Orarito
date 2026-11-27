@@ -117,10 +117,10 @@ export function LamaButton({ locale }: { locale: Locale }) {
     <>
       <button
         onClick={() => { setOpen(true); track("lama_icon_tapped"); }}
-        className="fixed z-40 end-4 bottom-24 md:bottom-8 flex items-center gap-2 rounded-full bg-olive text-cream ps-3 pe-4 min-h-12 shadow-lg"
+        className="fixed z-40 end-3 bottom-20 md:bottom-5 flex items-center gap-1.5 rounded-full bg-olive text-cream ps-2 pe-3 min-h-9 shadow-md"
       >
-        <span aria-hidden="true" className="w-7 h-7 rounded-full bg-cream/15 flex items-center justify-center font-ar-display text-base">ل</span>
-        <span className="text-sm flex items-baseline gap-2">{locale === "en" ? <>Ask <span className="lama-mark">{name}</span></> : `اسألي ${name}`}</span>
+        <span aria-hidden="true" className="w-6 h-6 rounded-full bg-cream/15 flex items-center justify-center font-ar-display text-[13px]">ل</span>
+        <span className="text-[12px] flex items-baseline gap-1.5">{locale === "en" ? <>Ask <span className="lama-mark">{name}</span></> : `اسألي ${name}`}</span>
       </button>
       {open && (
         <div role="dialog" aria-modal="true" aria-labelledby="lama-title" className="fixed inset-0 z-50 bg-ink/40 flex items-end md:items-center justify-center" onClick={() => setOpen(false)}>
