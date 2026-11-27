@@ -9,3 +9,7 @@
 8. Our model is the LONG RUN: start early and know the cause, and we avoid many problems that could have happened later.
 9. LONGEVITY needs one specific Arabic term the brand can own and use everywhere («طول العمر» banned).
 Her instruction: «بقولك الهيدلاينز وانتي هتوظفيها» — these are headlines/messages to be deployed across the site by the creative director.
+
+
+## Placement of "My storyline" (her correction 27 Nov, checked against our studies)
+NOT at the top. SAMA homepage (SAMA-full-analysis §4): the doctor appears at blocks 9–10 of 15 ("Welcome to SAMA", "Meet Dr. Jaskaren Randhawa"), after services, philosophy, comparison and Invisalign. Doctor Saliva homepage (doctorsaliva-report §12): founder quote near the END (before Plus, contact, newsletter). → Orarito Home: the "My storyline" block sits near the end, after "Every age" and before membership / newsletter / closing line; the full story lives on About.
