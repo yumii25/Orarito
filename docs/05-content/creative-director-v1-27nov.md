@@ -269,7 +269,7 @@ Order taken from the reference: name/idea → the gap in her patients AND in her
 ---
 
 # v4 · reference style (27 Nov 2026)
-Her rule, BRAND-SOURCE §0 item 24: write Arabic the way the longevity-clinic reference speaks. Style notes followed (transcript file, end): spoken and warm, simple sentences, English key terms kept inside the Arabic sentence (oral skincare, skincare, longevity, glow up, trend, duo, in), every idea followed by a plain «لأن…», personal («شفت… حسيت…»), «بيكوا ومعاكوا», a vow-like closing in English.
+Her rule, BRAND-SOURCE §0 item 24: write Arabic the way the longevity-clinic reference speaks. Style notes followed (transcript file, end): spoken and warm, simple sentences, English key terms kept inside the Arabic sentence (oral skincare, skincare, longevity, glow up, trend, duo, in, boutique), every idea followed by a plain «لأن…», personal («شفت… حسيت…»), «بيكوا ومعاكوا», a vow-like closing in English.
 Committed fully, not halfway: the reference speaks spoken Egyptian («عايزين، ده، بتوعي، ليا»), so v4 does too. Feminine address is written «كِ» (ليكِ، معاكِ، ابتسامتكِ) so no reader has to guess the gender. Words that need diacritics to be read right are avoided (no «بُق», no «سِنّ» alone).
 v3 lines replaced here: name line, storyline title + story, Home closing, and the hero (v2 hero D). v1–v3 stay as history.
 Kept out: «طقس», «طول العمر», «الديمومة» and its whole root, the «عمر» root (so no «عمرنا ما…»), «منصة عربية», «أول روتين عربي», «رفّي», plain "a dentist", "!", innuendo, the "skincare has steps… and your mouth?" family. «روتين» in Arabic, "Ritual" in English (§0 item 17).
@@ -285,6 +285,7 @@ Layout note: an English word inside an Arabic line is always written with a spac
 - AR promise: **«Oral skincare يعني روتين لفمكِ بتحبيه زي روتين بشرتكِ بالظبط. لأن ابتسامتكِ حلوة النهارده… واحنا عايزينها تفضل بخير معاكِ وانتي بتكبري. ليكِ، وليها، ولينا.»**
 - AR tiny line: **«مكتوب ومتراجع من طبيبة أسنان بتعمل الروتين ده بنفسها»**
 - Button: Start tonight's step · **«يلا نبدأ خطوة الليلة»**
+- "Oral care boutique" is NOT in the hero (her correction 27 Nov: it is the name of the products tab only, see section 5).
 - Idea: her own English word "duo" goes inside the Arabic headline, the way the reference keeps "longevity" and "boutique clinic". Two things she wants (her beauty, her health) get one name she already owns: her smile. Marketing job: it stops her (short, a small surprise in the last word), it is easy to repeat, and it is the same duo as her EN line, so both languages carry one idea. The promise does the reference's move: the category name (Oral skincare), then «يعني», then «لأن». Longevity is said as a feeling («تفضل بخير معاكِ وانتي بتكبري»), never as years. The tiny line gives "a dentist" her descriptor (she does the routine herself = "one of us"). The button says «يلا نبدأ», so she starts WITH us («معاكوا»).
 - Logic check: beauty and health = two things = a duo; a routine can be loved; a smile can stay well; a dentist can write, review and do a routine.
 
@@ -357,7 +358,25 @@ Facts used: only those listed in v3 (her files). Nothing new invented.
 | a | **«خطوة صغيرة الليلة… والباقي بيكوا ومعاكوا هنكمله. ليكِ، وليها، ولينا.»** (PICK) + vow line under it: **Built for the long run.** | **"One small step tonight. The rest, we build together. For you, for her, for us."** + **Built for the long run.** | Ends Home on what she does tonight (story rule), then «بيكوا ومعاكوا» (the reference's together move), then her own sign-off. The short English vow under it closes the page the way the reference closes its talk. It sits right above the button «يلا نبدأ خطوة الليلة», so the line and the action are one move. Home stays "we"; the "I dreamed it" version stays on About |
 | b | «ده حلم بدأ بفكرة… وبيكوا ومعاكوا هيكمل. يلا نبدأ الليلة.» | "It started as an idea. With you, it keeps growing. Let's start tonight." | Links Home to the story on About. Weaker: «حلم» on Home pulls toward the founder, and Home is "we" |
 
+## 5 · "ORAL CARE BOUTIQUE" (her line, 27 Nov; the name of the products tab ONLY)
+Her correction, confirmed "Yes": "Oral care boutique" is NOT Orarito's overall descriptor. It is the name of the section/tab where all the oral-care items are shown and explained, and it replaces "The Edit" / the guide tab (products, comparisons, ingredients). Used there only: not in the hero, not in the name line, not in the footer.
+It mirrors the reference's "boutique clinic": boutique = picked with care and made for each of us, exactly to her needs.
+
+**Tab label**
+- EN: **Oral care boutique**
+- AR (PICK): **«Oral care boutique»**, kept in English inside the Arabic nav, the way the reference keeps "boutique clinic" and the way Orarito stays in Latin letters. One brand name for the tab in both languages, easy to say and to search.
+- AR alternative (for a tight 360px nav, if the full phrase does not fit): **«الـ boutique»**, with "Oral care boutique" in full as the section title on the page itself.
+- Nav note: this replaces the guide label in the nav family proposal («دليلي» / "My guide"). "My tools" «أدواتي» (her own shelf) stays a separate tab. Her call if she wants the full nav reviewed again.
+
+**Section intro (one line, under the title)**
+- AR: **«Oral care boutique… لأن مش كل منتج يناسب كل واحدة فينا. هنا بنختار، بنقارن، وبنشرح كل مكوّن، على قد احتياجاتكِ بالظبط.»**
+- EN: **"Oral care boutique. Because not every product is right for every one of us. So we pick, compare and explain each ingredient, until you find what fits you exactly."**
+- Idea: the reference's own move (the word, then «لأن», then the benefit): "boutique" is explained as choice and fit, not luxury or price. Marketing job: it makes the products tab feel curated for her, not a store, and it tells her what she will do there (compare, understand the ingredient, choose). «كل واحدة فينا» = "one of them" voice. No price, no "best" (the claim rule allows it, but the line does not need it).
+- Logic check: a product can suit or not suit; we can pick, compare and explain; an ingredient can be explained.
+- Legal list: "boutique" phrasing echoes the reference's "boutique clinic"; «على قد احتياجاتكِ بالظبط» is close to the reference's «على قد احتياجاته بالظبط» (common speech, flagged once for the lawyer list).
+
 ## Open questions for her (one at a time)
 1. Hero E or E2?
 2. Storyline title: put «بايخة» back in («من حاجة بايخة ومملة…»), or keep it out?
 3. Button «يلا نبدأ خطوة الليلة» (with us) or «ابدئي خطوة الليلة» (her alone)?
+4. Boutique tab in Arabic: «Oral care boutique» in full, or «الـ boutique» short?
