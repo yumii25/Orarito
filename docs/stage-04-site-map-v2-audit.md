@@ -85,3 +85,11 @@ Status: ✅ in v2 · ⚠️ was agreed but MISSING from my 4-tab proposal · �
 | FAQ of real objections | DS (ADD 9) | after the demo |
 | Ramadan / fasting moment | ML (BS §15.1, to confirm clinically) | her clinical call |
 | Press quotes as proof | SAMA (her: "later") | later |
+
+## Her answers on the gaps (27 Nov)
+- Treatment comparison: "very important" → explained (see chat); waits her pick of scope.
+- Preparing-for-pregnancy guide + mother & daughter (braces): YES (medical text needs her review).
+- Anonymous Report Cards wall + sharing: NOT now.
+- FAQ of real objections: YES.
+- Ramadan / fasting moment: YES, but later (not in the demo).
+- Filter count + saved filter link: asked for an explanation.
