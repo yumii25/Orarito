@@ -5,6 +5,13 @@ Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthet
 
 Map of every document: docs/INDEX.md (add any new file there).
 
+## STATUS 27 Nov 2026 (read first in a new session)
+- 03 brand guide + 04 structure APPROVED (BRAND-SOURCE §0 items 15–30, docs/stage-04-site-map-v2-audit.md). Nav: Home · Ritual · Oral care boutique · Oral Lab.
+- 05: Home ENGLISH script APPROVED (docs/05-content/voice-reverse-engineering-and-english-script-27nov.md). Arabic: ChatGPT prompt given (docs/05-content/CHATGPT-PROMPT-arabic-home-27nov.txt), her Arabic reply pending.
+- 06: colours applied in code (mocha #6B4E37 main, SAMA sage pop), 4-tab bar done.
+- 07: images in progress, she generates in Google Flow; approved files in docs/07-images/generated/. Hero video: 3 clips, prompts in docs/07-images/hero-video-prompt-v3-cinematography-27nov.md (clip 1 start frame = space-room-engraved-sign-v1-flow.jpg).
+- 08 build NEXT: the site already exists (Next.js). Do NOT re-run docs/01-website-build-prompt.md from scratch: it is the original brief; newer decisions (BRAND-SOURCE.md, this file) win. Stage 08 = apply approved copy, images, structure to the existing code.
+
 ## Stage order (founder rule, 26 Nov) — every session, cloud and desktop
 Her words: «لازم نمشي بالترتيب مهما كنا فين. لازم توقفيني لو طلعنا بالترتيب.»
 - Stages: 00 Brief → 01 Research → 02 References → 03 Brand guide (voice + visual) → 04 Strategy → 05 Content → 06 Design → 07 Images → 08 Build → 09 QA.
