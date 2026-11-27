@@ -104,3 +104,6 @@ Status: ✅ in v2 · ⚠️ was agreed but MISSING from my 4-tab proposal · �
 - The 6 dropped items come back in their places: braces hub (in My oral health, linked from the Ritual), orthodontic track in the 21 days, "compare it with what I have" + tool reminders, About, trust pages (who writes and reviews, medical review, sources), Search.
 - Main section name «روتين فمكِ» / The Oral Ritual, tab «الروتين»: APPROVED.
 - Business page: she asked for a clearer explanation.
+
+
+## 27 Nov: tab 3 renamed (her decision): "The Edit" → **Oral care boutique** (all oral-care items shown and illustrated: products, comparisons, ingredients). Arabic label by the creative director.

@@ -7,7 +7,7 @@
 6. Many women feel CHANGES in their body that were not there before. Orarito simplifies, reassures, and leads to simple solutions.
 7. Some symptoms can show in the MOUTH FIRST, even when all tests and blood tests are normal. → scientific section; must be checked against research by the evidence writer (Fable 5.2) before use.
 8. Our model is the LONG RUN: start early and know the cause, and we avoid many problems that could have happened later.
-10. "Oral care boutique" (27 Nov): Orarito's category descriptor, mirroring the reference's "longevity boutique clinic" (boutique = customised to each of us).
+10. "Oral care boutique" (27 Nov, confirmed): the NAME of the tab where all oral-care items are shown and illustrated (replaces "The Edit" / guide: products, comparisons, ingredients). Mirrors the reference's "boutique" = curated, made for each of us.
 9. LONGEVITY needs one specific Arabic term the brand can own and use everywhere («طول العمر» banned).
 Her instruction: «بقولك الهيدلاينز وانتي هتوظفيها» — these are headlines/messages to be deployed across the site by the creative director.
 
