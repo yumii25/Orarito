@@ -25,3 +25,6 @@ Each note is tied to the stage where it is decided or done.
 ## Day 2 (after 09 QA): demo script
 - A 5-minute click-through script: where to start, what to tap, what to say on each page.
 - Prototype on Vercel behind a password; no domain yet.
+
+## PARKED 27 Nov (her decision): the business page/one-pager is LATER, not in the 2-day demo
+Her words: «الbusiness خلّيها بعدين، وسيّفي إن هي بعدين… عشان ما تضيعش مننا». Content stays ready (5 points: problem, market Kuwait → GCC → Egypt, competitors / no Arabic oral-routine platform, money: commissions → our store → clinics → paid "Ask a dentist", what we measure). Format (page inside the site behind a hidden link, or slides): decide when we come back to it.
