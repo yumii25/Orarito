@@ -10,6 +10,8 @@
   --color-olive-dark: #5E4234; /* pressed/hover brown */
   --color-sagegreen: #969D7D; /* SAMA supporting green */
   --color-samaolive: #606A4D; /* SAMA olive, supporting (approx.) */
+  --color-terracotta: #7F4726; /* 2nd accent, small details; text OK (7.2:1 on cream) */
+  --color-sand: #B18D6C; /* surfaces, borders, props only; NEVER text (2.96:1) */
   --color-ink: #2A231B;
   --color-muted: #6B6058;
   --color-palesage: #E3E6D6;
