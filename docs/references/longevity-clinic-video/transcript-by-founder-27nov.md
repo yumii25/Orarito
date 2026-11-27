@@ -10,3 +10,18 @@ The video itself was not received in this session (cannot be heard here); this i
 4. **A team of experts** completes the idea (for Orarito: the dentist + the evidence + later partners).
 5. **"Building it for life. A vision and a mission, together we complete it."** = the closing of a founder story.
 Use: "My storyline" section on About, the name line, and the closing of Home.
+
+## Reverse engineering → applied to Orarito (27 Nov, her request «اعملي له هندسة عكسية وطبقيه على البراند بتاعي»)
+Based on her typed transcript only (the video itself was not received: visuals, pace and music not analysed).
+
+| # | Beat in the reference | What it does (marketing job) | Orarito version | Where on the site | Words by |
+|---|---|---|---|---|---|
+| 1 | Says the NAME first | ownership: the brand is the hero | "Orarito" said first, as a word to remember | Hero + top of My storyline | creative director |
+| 2 | Explains each word of the name as a benefit ("longevity = a better life", "boutique = made for each of us") | turns a name into a promise | oral = the mouth as gateway to how we age well · ritual = care you look forward to, like skincare | Name line (Home, under the hero or before footer) + About | creative director |
+| 3 | The gap seen in patients | expert proof | patients keep asking the same questions with no clear answers in their language (BRAND-SOURCE §15.1) | My storyline, part 1 | creative director (her facts) |
+| 4 | "I felt it in my own life, as a woman before as a doctor" | peer + expert = trust | she cared for her skin like everyone, and saw her mouth treated as a chore → "turn oral health into something 'in', like skincare" (her words) | My storyline, part 2 | creative director, [HER STORY] gaps |
+| 5 | "Then came the idea" | the turning point | the glow-up series for the smile → Orarito | My storyline, part 3 | creative director |
+| 6 | A team of experts completes it | scale + credibility | the dentist + evidence from trusted sources (the evidence writer) + later partners (dermatology, nutrition, hormones: Later) | My storyline + "Who writes and reviews" | creative director + evidence writer |
+| 7 | "A dream I dreamt, with you and for you we walk" | community | "for you, for her, for us" | Closing of My storyline + Home closing | creative director |
+| 8 | "I'm building it for life. A vision and a mission, together we complete it" | long-run commitment | the long run + «نكبر بخير» (pending) | Home closing line + footer | creative director |
+| 9 | Order of the whole talk: name → meaning → gap → personal → idea → team → together → for life | a story, not a list (her story rule) | the template for My storyline AND for the brand video later | About page; later the brand reel | — |
