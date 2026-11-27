@@ -122,9 +122,12 @@ export function Footer({ locale }: { locale: Locale }) {
 
 // Lama · لمى — icon only in the MVP: no AI, a "coming soon" sheet + notify-me (brief §3.1c).
 export function LamaButton({ locale }: { locale: Locale }) {
+  const path = usePathname() || "";
   const [open, setOpen] = useState(false);
   const [sent, setSent] = useState(false);
   const name = GUIDE_NAME[locale];
+  // Her order 27 Nov: Ask LAMA shows on the home page only, removed from every other page.
+  if (!/^\/(en|ar)\/?$/.test(path)) return null;
   return (
     <>
       <button
