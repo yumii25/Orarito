@@ -25,6 +25,9 @@ Updated 26 Nov 2026. Read in this order, then open the rest only when the task n
 | `stage-04-investor-demo-path-v1.md` | Stage 04 investor demo path + business one-pager outline, 26 Nov, WAITS her yes |
 | `stage-04-site-structure-v1.md` | Stage 04 site structure from the existing research (sections, tree, 7 templates, changes), 26 Nov, WAITS her yes |
 | `stage-04-site-map-v2-audit.md` | Site map v2: every element with its source, name source, missing items and research gaps, 27 Nov, WAITS her yes |
+| `content/medical/gum-early-signs-draft-27nov.md` | DRAFT medical page: early signs of gum inflammation (sources found by search, [VERIFY] open), for her clinical review |
+| `content/medical/new-angles-scout-27nov.md` | DRAFT 15 new evidence-backed angles to be first in Arabic, [VERIFY] open |
+| `research/arabic-platforms-naming-27nov.md` | How Arabic platforms name oral routines and medical Q&A |
 | `stage-07-image-list-v1.md` | 22 images keep/redo/new with credit costs, 26 Nov, nothing generated |
 
 ## 3. Research and references (stages 01, 02, CLOSED)
