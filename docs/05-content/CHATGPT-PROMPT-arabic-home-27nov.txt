@@ -3,7 +3,7 @@ You are a senior Arabic marketing copywriter and creative director with 15+ year
 </persona>
 
 <context>
-Brand: Orarito, an oral-care platform led by a dentist: "oral skincare" + longevity. Her positioning line: "The aesthetic and wellness duo." Message: for you, for her, for us. Sections: The Oral Ritual (daily routine), Oral care boutique (products), Longevity (signs, mouth and body, anonymous questions "Whisper It"), My storyline (who the founder is), the Orarito Ritual Protocol.
+Brand: Orarito, an oral-care platform led by a dentist: "oral skincare" + longevity. Her positioning line: "The aesthetic and wellness duo." Message: for you, for her, for us. Sections: The Orarito Ritual (daily routine), Oral care boutique (products), Longevity (signs, mouth and body, anonymous questions "Whisper It"), My storyline (who the founder is), the Orarito Ritual Protocol.
 Voice references: SAMA Oral Health (calm, fact first, one key word, calm contrast "Same chair. Very different approach.", myth corrected, 30 → 70), Doctor Saliva (close, curious, "what can you actually do?", short commands), L'Oréal ("Because you're worth it": worth and pride; "Beauty at the heart of longevity").
 PROBLEMS WE ALREADY HAD (do NOT repeat them):
 1. Literal translation from English: lines sounded translated, not written in Arabic.
@@ -44,7 +44,7 @@ Every line names the device it mirrors. Medical lines follow the evidence check 
 **1 · Hero** (her pick 27 Nov: Vogue-voice option A with her twist)
 - Tiny caps: ORAL SKINCARE · LONGEVITY
 - Headline: **The new beauty ritual is happening in your *mouth*.** *(Vogue: a trend announced, she learns it first)*
-- Promise: Oral skincare, guided by a dentist who sees your smile as the heart of your longevity. One step tonight, for a smile that stays with you for years. *(alt: "…who sees oral health as part of longevity.")*
+- Promise: Oral skincare, guided by a dentist who sees your smile as the heart of your longevity. One step tonight. Years of it to come.
 - Tiny caps: THE AESTHETIC AND WELLNESS DUO *(her line, as the brand signature)*
 - Button: Start tonight's step
 
@@ -55,12 +55,12 @@ Every line names the device it mirrors. Medical lines follow the evidence check 
 
 **3 · The jolt**
 - Headline: Pink in the sink is common. It isn't *normal.* *(myth → correction, SAMA)*
-- Line: Bleeding gums are often the first sign, long before any pain. Tonight, brush the gum line gently, then clean between your teeth.
+- Line: Bleeding gums are often the first sign of gum inflammation, long before any pain. Tonight, brush the gum line gently, then clean between your teeth.
 - Tiny caps: GUM CARE, CORRECTED
 
 **4 · Tonight's step**
 - Headline: Brushed your teeth? *Not quite.* *(jolt + curiosity)*
-- Line: Your brush can't reach the space between your teeth. Tonight, before bed, give it one strand of floss.
+- Line: Your brush can't fully reach the space between your teeth. Tonight, before bed, give it one strand of floss.
 - Button: Show me how
 
 **5 · The contrast**
@@ -72,7 +72,7 @@ Every line names the device it mirrors. Medical lines follow the evidence check 
 - Line: Two minutes, every night, that are only yours.
 
 **7 · Longevity**
-- Headline: Your smile *belongs* at the heart of your longevity. *(her pick B1, 27 Nov: L'Oréal "Beauty at the heart of longevity" with a twist: a belief, not a medical claim)*
+- Headline: Not more years. More years *smiling*. *(L'Oréal health span + calm contrast; audit fix 2)*
 - Subtitle: Your routine at thirty. Your smile at seventy. *(SAMA 30 → 70, moved down at her request)*
 - Line: Gum health is linked to how well we age. So we care for the mouth the way we care for our skin: daily, gently, for the long run.
 - Tiny caps: LONGEVITY STARTS TONIGHT

@@ -1,3 +1,4 @@
+STATUS: fixes 1-5 APPROVED and applied 27 Nov.
 # Audit of the English Home script (27 Nov, after her rule «I want an audit in everything you write»)
 Fixed (her correction): hero promise "at the heart of" → "as the heart of your longevity".
 Found, proposed fixes (wait her yes):
