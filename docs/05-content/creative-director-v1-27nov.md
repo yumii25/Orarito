@@ -178,3 +178,89 @@ Headlines 1–10 above are each adapted from a SAMA line, as named in column 2.
 ## Open questions for her (one at a time)
 1. «نكبر بخير» as Orarito's longevity phrase: yes or no?
 2. Hero D or D2?
+
+---
+---
+
+# v3 · My storyline (27 Nov 2026)
+Built on her NEW KEY REFERENCE: `docs/references/longevity-clinic-video/transcript-by-founder-27nov.md` (a doctor presenting her longevity boutique clinic; 5 moves). I take the MOVES and the ORDER, never the sentences.
+Read for v3: the transcript + its 5 moves · `docs/strategy/founder-words-first-session.md` · BRAND-SOURCE §1 (origin), §0 items 9–23, §15.1 (About story) · `docs/05-content/founder-raw-lines-27nov.md` · v1 and v2 above.
+Facts used, and only these (her files): the idea came from wanting a «glow up series for smile»; her aim was to turn oral health «من حاجه بايخه و ممله لحاجه inn زي skin care»; «الناس كلها بتقرف عامة من شكل اسنانها»; patients keep asking the same questions with no clear, trustworthy answers in their language (brief §3.7); the 4 problems she sees in clinic (wrong brushing, wrong whitening trends, between the teeth neglected, gums not a priority); trust = written and reviewed by her + sources + evidence meter; "for you, for her, for us"; the long run.
+Not in her files, so left as **[HER STORY: …]** placeholders: the personal moment she felt the gap as a woman, any team or partner names, how her title appears (OPEN in orarito-website/CLAUDE.md).
+Words kept out: «طقس», «طول العمر», «الديمومة» and its whole root, «عمر», «منصة عربية», plain "a dentist", "!", the "skincare has steps… and your mouth?" family. «روتين» in Arabic, "Ritual" in English (§0 item 17). Voice: this section is HER first person (her 27 Nov decision on "My storyline"); the rest of the site stays "we".
+«لنكبر بخير» appears once below; it depends on her yes to the v2 term. If she says no, the fallback is in brackets.
+
+## 1 · THE NAME LINE (reference move 1: each part of the name = a benefit)
+Orarito = oral + ritual. Orarito stays in Latin letters, and the two name parts stay in Latin letters too, because the line explains them.
+
+### A · "Care we enjoy" (PICK)
+- AR: **«Orarito. ‏Oral، لأننا نريد ابتسامة جميلة وفمًا بخير. وRitual، لأن العناية التي نستمتع بها… لا نتركها.»**
+- EN: **"Orarito. Oral, because we want a smile that looks good and a mouth that feels good. Ritual, because care we enjoy is care we don't skip."**
+- Idea: the two halves of the name carry her two halves of the brand. "Oral" holds the duo (beauty + wellness) and "Ritual" holds her founding idea (boring → something we enjoy). Marketing job: she learns the name and the promise in one breath, and the last clause («لا نتركها» / "care we don't skip") is the sentence women repeat. It is also the honest reason the 21-Day Ritual exists.
+
+### B · "Part of your beauty"
+- AR: «Orarito: من Oral، لأن فمكِ جزء من جمالكِ وعافيتكِ، لا تفصيلة ننساها. ومن Ritual، لأن الفرق يصنعه روتين صغير نعود إليه كل ليلة.»
+- EN: "Ora, for oral: your mouth is part of how you look and how you feel, not a detail to forget. Rito, for ritual: the difference comes from a small routine you return to every night."
+- Idea: closer to the reference's rhythm (name part → because). Job: places the mouth inside her beauty, then lands on "every night", which leads to tonight's step. Weaker than A: longer, and «لا تفصيلة ننساها» explains more than it moves.
+
+## 2 · MY STORYLINE (About, the "who I am" section)
+Order taken from the reference: name/idea → the gap in her patients AND in her own life → the dream → what completes it → with you and for you → building it for the long run, together.
+
+**Eyebrow:** MY STORYLINE · «حكايتي» (v1 pick, still waiting her yes)
+
+**Title**
+- PICK · AR: **«أردتُ أن تصبح العناية بالفم *جمالًا*… لا واجبًا مملًّا.»** · EN: **"I wanted oral care to feel like *beauty*. Not a chore we rush through."**
+  Idea: her own founding sentence, made into a two-part headline (her voice rule 10) with one key word. Job: the feeling comes before any fact, and every woman who has rushed her brushing sees herself in it.
+- Alternative · AR: «Glow up… *لابتسامتكِ* أيضًا.» · EN: "A glow-up. For the *smile*, too."
+  Idea: the series that started everything. Job: short and trendy, but it says less about her.
+
+**The story · AR (written first)**
+> «اسمها Orarito: فم، وروتين نحبّه.
+> في عيادتي، أرى الأخطاء نفسها كل يوم: فرشاة في غير مكانها، وترند تبييض لا يناسب صاحبته، ومسافات بين الأسنان لا يصلها أحد، ولثة ليست في الحسبان. وأسمع الأسئلة نفسها، ولا تجد صاحبتها إجابة واضحة بلغتها.
+> ولم أرَ هذا عند مريضاتي فقط. شعرتُ به أنا أيضًا، كامرأة قبل أن أكون طبيبة: [HER STORY: the moment she felt this herself, as a woman, before as a dentist].
+> كثيرات منا لا يحببن شكل أسنانهن، فنؤجّل العناية بها.
+> فحلمتُ بشيء بسيط: أن تصبح العناية بالفم شيئًا نحبّه، كما نحبّ روتين بشرتنا. بدأت الفكرة بسلسلة Glow up للابتسامة، وكبرت حتى صارت Orarito.
+> ولكي تكتمل، لا يكفي حلمي وحده. كل إجابة هنا أكتبها وأراجعها بنفسي، ومعها مصدرها ودرجة الدليل عليها. [HER STORY: team members or partners, by role, ONLY if they exist; otherwise delete this bracket]
+> هذا حلم حلمتُه، ومعكِ ولكِ أكمله: لكِ، ولها، ولنا.
+> أبنيه للمدى البعيد، لا لموسم، لنكبر بخير [fallback if «نكبر بخير» is refused: «لسنوات قادمة»]. رؤية ورسالة… نكملها معًا.
+> والبداية الليلة، بخطوة واحدة.»
+>
+> [HER STORY: signature line, her name and her title as she wants them shown]
+
+**The story · EN (written natively, not translated)**
+> "It's called Orarito: the mouth, and a routine we love.
+> In my clinic I see the same mistakes every day. A brush in the wrong place. A whitening trend that doesn't suit the woman trying it. The spaces between teeth nobody reaches. Gums nobody thinks about. And I hear the same questions, from women who can't find a clear answer in their own language.
+> It wasn't only my patients. I felt it too, as a woman before a dentist: [HER STORY: the moment she felt this herself].
+> So many of us don't like how our teeth look, so we put off caring for them.
+> I dreamed of something simple: oral care we actually enjoy, the way we enjoy our skincare. It began as a glow-up series for the smile, and it grew into Orarito.
+> A dream isn't enough on its own. Every answer here is written and reviewed by me, with its source and how strong the evidence is. [HER STORY: team or partners, only if they exist]
+> I dreamed it. I'm building it with you, and for you. For you, for her, for us.
+> I'm building it for the long run, not for a season, so we can age well. A vision and a mission we complete together.
+> And it starts tonight, with one step."
+
+**Button under the story:** Start tonight's step · «ابدئي خطوة الليلة»
+
+**Why it works (idea and marketing job)**
+- Feeling first (the title), then the why (the clinic mistakes she really lists, and the gap in her language), then what she does tonight (the last line and the button). That is her story rule, in order.
+- "As a woman before a dentist" is the reference's strongest move, and it is exactly her "one of them" voice: peer first, expertise second. It only works if the moment is REAL, so it is left for her.
+- The 4 mistakes are concrete and visual, so the gap feels seen, not claimed. Each one also points to a real page (brushing technique, the trends explainer, The Space Between, gums in The Oral Index).
+- The "team" move is answered honestly: for now the evidence is the team (her review, the source, the evidence meter). No experts are invented.
+- "For you, for her, for us" is her line, so the closing belongs to her, not to the reference.
+- Logic check: every subject can do its verb (a woman finds no answer, a dream is not enough, a step starts tonight). Feminine «كِ» throughout, no "!".
+- Note: her title in the signature is OPEN, so "dentist" never appears plain in this section: in the body she is "I" and "my clinic".
+
+## 3 · CLOSING LINE FOR HOME (built on "together we complete it" + "for you, for her, for us")
+| # | AR | EN | Idea and job |
+|---|---|---|---|
+| a | **«خطوة صغيرة الليلة… وحلم نكمله معًا. لكِ، ولها، ولنا.»** (PICK) | **"A small step tonight. A vision we complete together. For you, for her, for us."** | Ends Home the way the story rule wants: on what she does tonight, then the bigger shared vision, then her own sign-off. It sits right above the button «ابدئي خطوة الليلة», so the last line and the action are one move. Home stays in the "we" voice; the "I dreamed it" version stays on About |
+| b | «الحكاية بدأت… والباقي نكمله معًا. لكِ، ولها، ولنا.» | "The story has begun. The rest, we write together. For you, for her, for us." | Links Home to the «حكايتي» section on About and invites her into the story. Weaker as a closing: it has no action in it |
+
+## Placeholders she must fill
+1. [HER STORY] the personal moment she felt the gap as a woman, before as a dentist.
+2. [HER STORY] team or partners (roles, names), only if they exist; otherwise the line is deleted.
+3. [HER STORY] her signature: name and title as she wants them shown.
+
+## Open questions for her (one at a time)
+1. Name line A or B?
+2. Title: "beauty, not a chore" or "Glow up… for your smile too"?
+3. Home closing a or b?
