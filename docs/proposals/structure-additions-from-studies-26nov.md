@@ -50,3 +50,7 @@ Anonymous questions: 1 The Midnight Questions «أسئلة منتصف الليل
 ## Round 4 names (27 Nov, senior Arabic marketing copywriter, after the Arabic-platforms check: docs/research/arabic-platforms-naming-27nov.md). Arabic uses «روتين».
 Tools: 1 «عدّة روتينكِ» / tab «عدّتي» / The Routine Kit (pick; my flag: «عدة» without the shadda can read as "several", a diacritic risk like «رفّي») · 2 «لوازم روتينكِ» / «لوازمي» / The Routine Supplies · 3 «سجلّ روتينكِ» / «سجلّي» / The Ritual Record · 4 «بدائل روتينكِ» / «بدائلي» / The Swap · 5 «خزانة روتينكِ» / «خزانتي» / The Routine Wardrobe (close to rejected «تسريحتكِ»).
 Questions: 1 «سألتنا واحدة منّا» / One of Us Asked (pick) · 2 «عزيزتي الطبيبة» / Dear Dentist · 3 «اهمسي بسؤالكِ» / Whisper It · 4 «اسألي وبس» / Just Ask (a little dialect) · 5 «عيادة الأسئلة» / The Question Clinic.
+
+## Her answers on round 4 (27 Nov)
+- Questions section: **«اهمسي بسؤالكِ» / Whisper It** = HER CHOICE.
+- Tools section: all 5 rejected. Her words: «ده اهم قسم اللي هو هيبين الستبس اللي هنتكلم فيها وكل الستبس بتاعت الاورال كير. المفروض يبقى احلى من كده». She sees this section as the one that shows ALL the oral-care steps, not only the tools she owns: the brief for its name must change (asked her to confirm merging steps + tools into one section).
