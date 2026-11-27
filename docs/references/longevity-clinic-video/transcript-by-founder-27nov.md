@@ -25,3 +25,12 @@ Based on her typed transcript only (the video itself was not received: visuals, 
 | 7 | "A dream I dreamt, with you and for you we walk" | community | "for you, for her, for us" | Closing of My storyline + Home closing | creative director |
 | 8 | "I'm building it for life. A vision and a mission, together we complete it" | long-run commitment | the long run + «نكبر بخير» (pending) | Home closing line + footer | creative director |
 | 9 | Order of the whole talk: name → meaning → gap → personal → idea → team → together → for life | a story, not a list (her story rule) | the template for My storyline AND for the brand video later | About page; later the brand reel | — |
+
+## HOW SHE SAYS IT IN ARABIC — the style to copy (her decision 27 Nov: «تخلي المحرر العربي يعمل زيه»)
+1. Spoken, warm, simple sentences, like talking to a friend ("احنا عايزين نعيش حياة أحسن").
+2. English key terms kept as they are inside the Arabic sentence (longevity, boutique clinic, customized, experts team): no forced translation.
+3. "X … لأن …": every name or idea is followed by a plain reason.
+4. Personal and intimate: "حلم اتخلق من فكرة وضحت ليا لما شفت…", "حسيته في حياتي كست قبل ما أكون كدكتور".
+5. "كل واحد فينا / على قد احتياجاته بالظبط": inclusive and precise.
+6. "بيكوا ومعاكوا": the reader walks WITH her.
+7. A closing in English that sounds like a vow: "I'm building it for life… together we complete it."
