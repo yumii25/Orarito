@@ -9,6 +9,7 @@ Updated 26 Nov 2026. Read in this order, then open the rest only when the task n
 | `voice-founder-rules-26nov.md` | THE FOUNDER'S OWN VOICE RULES (SAMA + Doctor Saliva combined): wins over earlier voice drafts |
 | `REFERENCES-SYNTHESIS.md` | READ BEFORE PROPOSING ANYTHING: what we take from each study + the REJECTED list (never propose again) |
 | `method/organizer-prompt.md` | The founder's organiser prompt + STANDING REMINDERS (after stage 03 is approved: Playbook + Template) |
+| `method/PLAYBOOK-orarito-27nov.md` | One-page PLAYBOOK of lessons (27 Nov); master copy in `/project-template/PLAYBOOK.md` |
 | `method/method-instructions-dentral-guide.md` | The working method (cycle per stage, numbered stages, versions kept, observed/inferred/proposed labels, cost log, QA) |
 
 ## 2. Brief and brand (stages 00, 03)
