@@ -33,3 +33,11 @@ Her words: "The idea of metallic taste and unpleasant feeling in our mouth illus
 - Proposal (free, fine-line SVG in the SAMA palette, no gross imagery): a "sensation map": a calm fine-line face profile with small numbered marks on the mouth (KÖPPEN style): 1 metallic taste · 2 dry · 3 heavy · 4 sensitive · 5 fresh. Each mark opens what it may mean + tonight's step. Adds "metallic taste" to the check-in choices.
 - Alternative: a single elegant still: a silver spoon resting on a fine-line tongue (metal taste, instantly understood).
 - The causes text is medical: she writes or approves it (no cause is stated here).
+
+## Her answers 27 Nov (cloud session)
+- Nav name for the tools section: «رفّي» AND «أدواتي» rejected ("outdated, not like the rituals"). Copywriter options: Your Collection «مجموعتكِ» (copywriter pick) · The Refill «موعد التجديد» · The Essentials «أساسياتكِ» · The Vanity «تسريحتكِ». Waits her pick.
+- Extras 1–9: YES. Sensation map: YES.
+- Anonymous questions: «أسئلة المرآة» rejected ("not following SAMA"). New SAMA-style options: A Off the Record «بيننا فقط» (copywriter pick) · B The Unasked Questions «الأسئلة المؤجلة» · C The Private Consultation «الاستشارة الخاصة». Waits her pick.
+- Brushing photo: NO drawing (all images must keep the same photographic flow). Visual director decision: the brushing step uses a landscape crop of `profile-routine-01` (woman holding the brush, same light, no wrong technique), 0 credits, until a real demo video.
+- "Prototype · content under medical review" label: NO. Instead, like Doctor Saliva's footer note: a short educational-use clarification on every medical page + footer ("Educational content, not a substitute for a dental examination", BRAND-SOURCE §15.2); final wording stage 05.
+- Vercel access: later.
