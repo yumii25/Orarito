@@ -93,3 +93,8 @@ Status: ✅ in v2 · ⚠️ was agreed but MISSING from my 4-tab proposal · �
 - FAQ of real objections: YES.
 - Ramadan / fasting moment: YES, but later (not in the demo).
 - Filter count + saved filter link: asked for an explanation.
+
+## Medical content rule (her decision 27 Nov)
+- ALL medical content is built FROM SCRATCH by a new hire, agent `orarito-evidence-writer` (repo `.claude/agents/`), from trusted evidence-based sources (NICE, NHS, Delivering Better Oral Health, SDCEP, Cochrane, EFP/BSP, ADA, FDI, WHO) + Doctor Saliva ideas; then she reviews it clinically; then the copywriters write the marketing wording.
+- Comparisons are organised by SIGNS and SYMPTOMS (early signs of inflammation, the silent disease), not by tools or treatments. Braces vs aligners is NOT a symptom comparison (her correction).
+- First sample running: docs/content/medical/gum-early-signs-draft-27nov.md.
