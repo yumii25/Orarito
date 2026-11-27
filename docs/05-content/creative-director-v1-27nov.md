@@ -264,3 +264,100 @@ Order taken from the reference: name/idea → the gap in her patients AND in her
 1. Name line A or B?
 2. Title: "beauty, not a chore" or "Glow up… for your smile too"?
 3. Home closing a or b?
+
+---
+---
+
+# v4 · reference style (27 Nov 2026)
+Her rule, BRAND-SOURCE §0 item 24: write Arabic the way the longevity-clinic reference speaks. Style notes followed (transcript file, end): spoken and warm, simple sentences, English key terms kept inside the Arabic sentence (oral skincare, skincare, longevity, glow up, trend, duo, in), every idea followed by a plain «لأن…», personal («شفت… حسيت…»), «بيكوا ومعاكوا», a vow-like closing in English.
+Committed fully, not halfway: the reference speaks spoken Egyptian («عايزين، ده، بتوعي، ليا»), so v4 does too. Feminine address is written «كِ» (ليكِ، معاكِ، ابتسامتكِ) so no reader has to guess the gender. Words that need diacritics to be read right are avoided (no «بُق», no «سِنّ» alone).
+v3 lines replaced here: name line, storyline title + story, Home closing, and the hero (v2 hero D). v1–v3 stay as history.
+Kept out: «طقس», «طول العمر», «الديمومة» and its whole root, the «عمر» root (so no «عمرنا ما…»), «منصة عربية», «أول روتين عربي», «رفّي», plain "a dentist", "!", innuendo, the "skincare has steps… and your mouth?" family. «روتين» in Arabic, "Ritual" in English (§0 item 17).
+Layout note: an English word inside an Arabic line is always written with a space after «و» / «الـ» («و Ritual», «الـ skincare») so the text direction does not break on screen. The build adds the RTL mark where needed.
+«نكبر واحنا بخير» (spoken form of the v2 term «نكبر بخير») still depends on her yes to that term.
+
+## 1 · HOME HERO
+### E · "One duo, called your smile" (PICK, replaces v2 hero D)
+- EN headline: **The aesthetic and wellness *duo*.** (her line, verbatim)
+- EN promise: Oral skincare. Because your smile is where how you look and how you feel meet, and it deserves a routine you actually love. For you, for her, for us.
+- EN tiny caps: WRITTEN BY A DENTIST WHO LIVES THIS ROUTINE TOO
+- AR headline: **«جمالكِ وصحتكِ… *duo* واحد اسمه ابتسامتكِ.»** (key word «duo» in sage)
+- AR promise: **«Oral skincare يعني روتين لفمكِ بتحبيه زي روتين بشرتكِ بالظبط. لأن ابتسامتكِ حلوة النهارده… واحنا عايزينها تفضل بخير معاكِ وانتي بتكبري. ليكِ، وليها، ولينا.»**
+- AR tiny line: **«مكتوب ومتراجع من طبيبة أسنان بتعمل الروتين ده بنفسها»**
+- Button: Start tonight's step · **«يلا نبدأ خطوة الليلة»**
+- Idea: her own English word "duo" goes inside the Arabic headline, the way the reference keeps "longevity" and "boutique clinic". Two things she wants (her beauty, her health) get one name she already owns: her smile. Marketing job: it stops her (short, a small surprise in the last word), it is easy to repeat, and it is the same duo as her EN line, so both languages carry one idea. The promise does the reference's move: the category name (Oral skincare), then «يعني», then «لأن». Longevity is said as a feeling («تفضل بخير معاكِ وانتي بتكبري»), never as years. The tiny line gives "a dentist" her descriptor (she does the routine herself = "one of us"). The button says «يلا نبدأ», so she starts WITH us («معاكوا»).
+- Logic check: beauty and health = two things = a duo; a routine can be loved; a smile can stay well; a dentist can write, review and do a routine.
+
+### E2 · "Oral skincare, because"
+- AR headline: «Oral skincare لابتسامتكِ… لأنها *جمال* وصحة في نفس الوقت.»
+- EN headline: stays her line. EN tiny caps as in E.
+- AR promise: «روتين بسيط لفمكِ بتحبيه زي روتين بشرتكِ، ومعمول عشان نكبر واحنا بخير. ليكِ، وليها، ولينا.»
+- Idea: the reference's pattern in its purest form (name, then «لأن»). Job: says what Orarito is in the first line. Weaker than E: it explains more than it surprises, and the English and Arabic headlines say different things.
+
+## 2 · THE NAME LINE (reference move 1, now in its own voice)
+### A · "The care we love, we keep" (PICK)
+- AR: **«Orarito… Oral لأن احنا عايزين ابتسامة حلوة وفم بخير. و Ritual لأن الروتين اللي بنحبه… مش بنسيبه.»**
+- EN: **"Orarito. Oral, because we want a smile that looks good and a mouth that feels good. Ritual, because the care we love is the care we keep."**
+- Idea: word by word, each half of the name followed by a plain «لأن», exactly the reference's opening. "Oral" holds the duo, "Ritual" holds her founding idea (boring to something we love). Marketing job: she learns the name and the promise in one breath; «مش بنسيبه» is the line women say back to each other. Logic: we want; a routine we love is one we don't drop.
+
+### B · "Not a detail"
+- AR: «Orarito… Oral لأن فمكِ جزء من جمالكِ، مش تفصيلة على الهامش. و Ritual لأن الفرق كله في خطوة صغيرة بنرجعلها كل ليلة.»
+- EN: "Orarito. Oral, because your mouth is part of your beauty, not a detail on the side. Ritual, because the difference is one small step we come back to every night."
+- Idea: places the mouth inside her beauty, then lands on "every night", which leads to tonight's step. Weaker than A: longer, less repeatable.
+
+## 3 · MY STORYLINE (About, the "who I am" section, HER first person)
+Order of the reference kept: name and meaning → the gap in her patients AND in her own life → the idea → what completes it → «بيكوا ومعاكوا» → the vow.
+Facts used: only those listed in v3 (her files). Nothing new invented.
+
+**Eyebrow:** MY STORYLINE · «حكايتي» (still waiting her yes)
+
+**Title**
+- PICK · AR: **«كنت عايزة العناية بالفم تتحول من حاجة مملة… لحاجة *in*، زي الـ skincare.»** · EN: **"I wanted oral care to go from boring to *in*. Like skincare."**
+  Idea: her own founding sentence («من حاجه بايخه و ممله لحاجه inn زي skin care»), almost word for word, with «بايخة» left out so the title stays elegant (her call to put it back). Her words beat any draft. Job: feeling first, and "in" is the word that makes a woman smile and read on. Key word «in» in sage.
+- Alternative · AR: «Glow up… لابتسامتنا *كمان*.» · EN: "A glow-up. For our *smiles*, too."
+  Idea: the series that started everything. Job: short and trendy, says less about her.
+
+**The story · AR (written first)**
+> «اسمها Orarito. Oral لأن الحكاية كلها بتبدأ من الفم، و Ritual لأن الروتين اللي بنحبه هو اللي بنكمّل فيه.
+> الفكرة اتولدت في عيادتي. كل يوم بشوف نفس الأخطاء: فرشاة في غير مكانها، trend تبييض مش مناسب للي بتجربه، مسافات بين الأسنان محدش بيوصلها، ولثة مش في الحسبان أصلًا. وبسمع نفس الأسئلة كل يوم، من ستات مش لاقيين إجابة واضحة بلغتهم.
+> ومش بس عند المريضات بتوعي. أنا كمان حسيت بده في حياتي، كست قبل ما أكون دكتورة: [HER STORY: the moment she felt this herself, as a woman, before as a dentist].
+> وكتير مننا مش بيحبوا شكل سنانهم، فبنأجّل الاهتمام بيها.
+> وساعتها جت الفكرة: إن العناية بالفم تبقى حاجة in زي الـ skincare، حاجة بنستناها مش بنهرب منها. بدأت كـ glow up series للابتسامة… وكبرت لحد ما بقت Orarito.
+> ولأن الحلم لوحده مش كفاية، كل إجابة هنا أنا اللي بكتبها وبراجعها بنفسي، ومعاها مصدرها، وقد إيه الدليل عليها قوي. [HER STORY: team members or partners, by role, ONLY if they exist; otherwise delete this bracket]
+> ده حلم أنا حلمته، وبيكوا ومعاكوا هنكمله. ليكِ، وليها، ولينا.
+> I'm building it for the long run. A vision, a mission, and we finish it together.
+> والبداية؟ الليلة، بخطوة واحدة.»
+>
+> [HER STORY: signature line, her name and her title as she wants them shown]
+
+**The story · EN (written natively in the same spoken tone, not translated)**
+> "It's called Orarito. Oral, because it all starts with the mouth. Ritual, because the routines we love are the ones we keep.
+> The idea was born in my clinic. Every day I see the same mistakes. A brush in the wrong place. A whitening trend that isn't right for the woman trying it. Spaces between the teeth nobody reaches. Gums nobody even thinks about. And every day I hear the same questions, from women who can't find a clear answer in their own language.
+> And it wasn't only my patients. I felt it too, as a woman before I was a doctor: [HER STORY: the moment she felt this herself].
+> So many of us don't love how our teeth look, so we put off caring for them.
+> That's when the idea came: oral care that feels in, like skincare. Something we look forward to, not something we run from. It started as a glow-up series for the smile, and it grew into Orarito.
+> And because a dream isn't enough on its own, every answer here is written and reviewed by me, with its source and how strong the evidence is. [HER STORY: team or partners, only if they exist]
+> I dreamed it. With you and for you, we'll see it through. For you, for her, for us.
+> I'm building it for the long run. A vision, a mission, and we finish it together.
+> And where does it start? Tonight, with one step."
+
+**Button under the story:** Start tonight's step · «يلا نبدأ خطوة الليلة»
+
+**Why it works (idea and marketing job)**
+- Same story rule order as v3 (feeling, the why, tonight), now said the way she speaks, so it sounds like her telling it, not a page.
+- Every idea carries its «لأن» (the name, the dream is not enough on its own), the reference's signature move.
+- «حسيت بده في حياتي، كست قبل ما أكون دكتورة» is the reference's strongest move in her words. It only works if the moment is real, so the bracket stays for her.
+- «بيكوا ومعاكوا هنكمله» + her «ليكِ، وليها، ولينا» = the reader walks with her. The English vow is her own long-run line, not the reference's sentence.
+- "Dentist" never appears plain: in the story she is "I", "my clinic", «دكتورة» inside «كست قبل ما أكون دكتورة».
+- Logic check: an idea can be born in a clinic; a trend can be wrong for someone; a dream can be not enough; a step can start tonight. No "!".
+
+## 4 · HOME CLOSING LINE
+| # | AR | EN | Idea and job |
+|---|---|---|---|
+| a | **«خطوة صغيرة الليلة… والباقي بيكوا ومعاكوا هنكمله. ليكِ، وليها، ولينا.»** (PICK) + vow line under it: **Built for the long run.** | **"One small step tonight. The rest, we build together. For you, for her, for us."** + **Built for the long run.** | Ends Home on what she does tonight (story rule), then «بيكوا ومعاكوا» (the reference's together move), then her own sign-off. The short English vow under it closes the page the way the reference closes its talk. It sits right above the button «يلا نبدأ خطوة الليلة», so the line and the action are one move. Home stays "we"; the "I dreamed it" version stays on About |
+| b | «ده حلم بدأ بفكرة… وبيكوا ومعاكوا هيكمل. يلا نبدأ الليلة.» | "It started as an idea. With you, it keeps growing. Let's start tonight." | Links Home to the story on About. Weaker: «حلم» on Home pulls toward the founder, and Home is "we" |
+
+## Open questions for her (one at a time)
+1. Hero E or E2?
+2. Storyline title: put «بايخة» back in («من حاجة بايخة ومملة…»), or keep it out?
+3. Button «يلا نبدأ خطوة الليلة» (with us) or «ابدئي خطوة الليلة» (her alone)?
