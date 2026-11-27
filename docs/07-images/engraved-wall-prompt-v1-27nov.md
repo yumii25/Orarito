@@ -12,3 +12,7 @@ FOR HER.
 FOR US.
 Same font as the original (thin geometric sans-serif, wide letter spacing), same size, same left alignment, same position on the wall, same slight perspective, same depth of engraving (carved into the stone, darker inside the cuts, soft light on the top edges). The leaf shadows still fall across the letters. Spell every word exactly as written, no extra letters, no other text.
 ```
+
+## Update (27 Nov, her answer)
+- "FOR YOU. FOR HER. FOR US." → NO. "YOUR ROUTINE AT THIRTY…" → replaced: she wants ONE Vogue-style sentence with ritual + longevity + oral skincare.
+- Proposed: "ORAL SKINCARE / IS THE NEW / LONGEVITY RITUAL." · Backup: "THE LONGEVITY RITUAL / NOW BEGINS WITH / ORAL SKINCARE."
