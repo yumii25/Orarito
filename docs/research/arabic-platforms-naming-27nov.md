@@ -1,0 +1,16 @@
+# How Arabic platforms name oral routines and medical Q&A (quick check, 27 Nov 2026)
+Asked by the founder (overrides the research freeze for this one question): «اعملي سيرش على المنصات العربية اللي بتتكلم على الاورال روتين… وشوفي الأسامي بتاعتهم». Web search only (6 searches), pages not opened one by one. Labels: [O] seen in results · [I] my reading.
+
+## What we found
+1. **"Routine" is the everyday Arabic word.** [O] Clinics, health bodies and stores write «روتين العناية بالفم» / «روتين العناية بالأسنان» (e.g. eonaligner.com/ar, prevdent-ksa.com, fdentalcenter.com, miliminternational.com). Sephora Middle East's Arabic promo copy speaks to her: «أضيفي لمسة من الحيوية إلى روتينك».
+2. **«طقوس» belongs to luxury fragrance/skincare houses.** [O] Guerlain Arabic: «مجموعة الطقوس الاستثنائية»; Rituals Cosmetics is described in Arabic press as turning a boring routine into a beauty habit. [I] It reads as a luxury import, not as daily speech, which supports her choice of «روتين».
+3. **No Arabic oral-routine platform was found** [O]: results are generic clinic blogs and stores; no Gulf brand building an oral-care routine. Confirms our earlier finding (no Arabic oral-routine app).
+4. **The biggest Arabic medical Q&A (Altibbi) uses plain names** [O]: «أسئلة واجابات طبية», «اسأل طبيب»; public questions show only gender, age and specialty (no name); its AI assistant has a personal name, "Sina". [I] Functional naming leaves the "signature name" space open for Orarito; a named guide (our Lama) matches what the market already accepts.
+5. **Oral-health campaigns in Arabic are functional** [O]: Haleon's "Healthy Saudi Smile" with Altibbi (Nov 2025), Sensodyne Arabic headlines ("one toothpaste protects your teeth twice", "relief in 60 seconds"). [I] Brands speak product benefits, not a ritual or a feeling: our gap.
+
+## What this means for naming (for the copywriter)
+- Arabic: «روتين / روتينكِ» (her decision), feminine direct address like Sephora ME.
+- Be more crafted than Altibbi's plain labels, but just as instantly understood.
+- Keep a personal name for the guide (Lama), like Altibbi's "Sina".
+
+Sources: [PHCC](https://www.phcc.gov.qa/ar-qa/clinics-and-services/browse-by-category/oral-dental-health/your-oral-health) · [eonaligner](https://eonaligner.com/ar/blogs/steps-take-care-your-teeth) · [Prevdent KSA](https://prevdent-ksa.com/ar/blog/%D9%83%D9%8A%D9%81%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9%20%D8%A8%D8%A7%D9%84%D9%81%D9%85%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86/a-781609333) · [Sephora ME skincare](https://www.sephora.me/qa-ar/shop/العناية-بالبشرة/C303) · [Guerlain Arabic](https://www.guerlain.com/sa/ar-sa/p/%D8%A3%D9%88%D8%B1%D9%83%D9%8A%D8%AF%D9%8A-%D8%A3%D9%85%D8%A8%D8%B1%D9%8A%D8%A7%D9%84-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%B7%D9%82%D9%88%D8%B3-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-P062054.html) · [Sayidaty](https://www.sayidaty.net/node/672681) · [Altibbi Q&A](https://www.altibbi.com/اسئلة-طبية) · [Altibbi × Haleon](https://www.prnewswire.com/ae/news-releases/altibbi-enables-haleons-healthy-saudi-smile-campaign-turning-oral-health-awareness-into-action-302624447.html) · [Sensodyne Cairo OOH](https://insiteooh.com/article/13300-sensodyne-turns-cairos-streets-into-a-lesson-in-double-protection)

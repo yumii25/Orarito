@@ -46,3 +46,7 @@ Her words: "The idea of metallic taste and unpleasant feeling in our mouth illus
 ## Round 3 names (27 Nov, orarito-arabic-marketing-copywriter; all earlier names rejected by her)
 Tools section (+ nav tab): 1 Tool Age «عمر أدواتكِ» / tab «عمر أدواتي» (pick) · 2 In Use «قيد الاستخدام» · 3 The Tool Check-up «فحص أدواتكِ» / «فحص أدواتي» · 4 Ritual Backstage «كواليس طقسكِ» / «الكواليس» · 5 The Ritual Bag «حقيبة طقسكِ» / «حقيبتي».
 Anonymous questions: 1 The Midnight Questions «أسئلة منتصف الليل» (pick) · 2 No Chair, No Name «بلا كرسي، بلا اسم» · 3 Spit It Out «قوليها بلا مقدمات» · 4 We All Wonder «كلنا نتساءل» · 5 The Blush List «أسئلة بلا خجل».
+
+## Round 4 names (27 Nov, senior Arabic marketing copywriter, after the Arabic-platforms check: docs/research/arabic-platforms-naming-27nov.md). Arabic uses «روتين».
+Tools: 1 «عدّة روتينكِ» / tab «عدّتي» / The Routine Kit (pick; my flag: «عدة» without the shadda can read as "several", a diacritic risk like «رفّي») · 2 «لوازم روتينكِ» / «لوازمي» / The Routine Supplies · 3 «سجلّ روتينكِ» / «سجلّي» / The Ritual Record · 4 «بدائل روتينكِ» / «بدائلي» / The Swap · 5 «خزانة روتينكِ» / «خزانتي» / The Routine Wardrobe (close to rejected «تسريحتكِ»).
+Questions: 1 «سألتنا واحدة منّا» / One of Us Asked (pick) · 2 «عزيزتي الطبيبة» / Dear Dentist · 3 «اهمسي بسؤالكِ» / Whisper It · 4 «اسألي وبس» / Just Ask (a little dialect) · 5 «عيادة الأسئلة» / The Question Clinic.
