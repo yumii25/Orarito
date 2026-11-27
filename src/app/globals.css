@@ -81,3 +81,25 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
   .reveal-1, .reveal-2, .reveal-3 { animation: none; }
   * { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* ---- SAMA motion (docs/research/sama/SAMA-motion-instructions.md, measured values) ---- */
+/* Text fade-up §3: opacity 0 -> 1, rises 68 px, 1.25 s ease, once. */
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(68px); } to { opacity: 1; transform: none; } }
+.fx { opacity: 0; transform: translateY(68px); }
+.fx-in { animation: fadeInUp 1.25s ease both; }
+/* Main button §5: olive-style pulse ring every 3.2 s (12 px, fades, ease-out) + shine sweep every 4.5 s (rests 70%). */
+@keyframes samaPulse { 0% { box-shadow: 0 0 0 0 rgba(107,78,55,.45); } 70%, 100% { box-shadow: 0 0 0 12px rgba(107,78,55,0); } }
+@keyframes samaShine { 0%, 70% { left: -60%; } 100% { left: 130%; } }
+.btn-sama { position: relative; overflow: hidden; animation: samaPulse 3.2s ease-out infinite; transition: background-color .28s ease; }
+.btn-sama::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; pointer-events: none;
+  background: linear-gradient(100deg, transparent, rgba(254,252,244,.38), transparent);
+  transform: skewX(-20deg); animation: samaShine 4.5s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fx { opacity: 1; transform: none; }
+  .fx-in { animation: none; }
+  .btn-sama, .btn-sama::after { animation: none; }
+}
+/* Keyboard focus on the hero button: cream ring (the default mocha ring is invisible on the dark photo). */
+.btn-sama:focus-visible { outline: 2px solid var(--color-cream); outline-offset: 4px; }
