@@ -54,3 +54,4 @@ Questions: 1 «سألتنا واحدة منّا» / One of Us Asked (pick) · 2 
 ## Her answers on round 4 (27 Nov)
 - Questions section: **«اهمسي بسؤالكِ» / Whisper It** = HER CHOICE.
 - Tools section: all 5 rejected. Her words: «ده اهم قسم اللي هو هيبين الستبس اللي هنتكلم فيها وكل الستبس بتاعت الاورال كير. المفروض يبقى احلى من كده». She sees this section as the one that shows ALL the oral-care steps, not only the tools she owns: the brief for its name must change (asked her to confirm merging steps + tools into one section).
+- 27 Nov: SÓL longevity boutique clinic lockup (docs/references/sol-longevity/sol-logo-lockup.jpg) → her idea: the Oral care boutique opens with our wordmark, "LONGEVITY" curved above and "ORAL CARE BOUTIQUE" below. Mock: docs/proposals/boutique-lockup-longevity-27nov.png (mock only, wordmark not designed).
