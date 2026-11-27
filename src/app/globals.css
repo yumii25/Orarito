@@ -105,3 +105,17 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 .btn-sama:focus-visible { outline: 2px solid var(--color-cream); outline-offset: 4px; }
 /* LAMA written like the SAMA wordmark (her order 27 Nov): all capitals, wide letter spacing, thin serif. */
 .lama-mark { font-family: var(--font-serif-en); font-weight: 400; text-transform: uppercase; letter-spacing: .3em; margin-inline-end: -.3em; font-size: 1.1em; }
+/* Hero button = SAMA's hero button (their screenshots): a RECTANGLE, small capitals, wide spacing.
+   Mobile: thin cream outline on the photo. Desktop: light fill (SAMA uses khaki; ours is linen, from our palette) with ink text. */
+.btn-hero {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 28px;
+  border: 1px solid var(--color-cream); color: var(--color-cream); background: transparent;
+  font-family: var(--font-body-en); font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  transition: background-color .28s ease, color .28s ease;
+}
+.btn-hero:hover { background: rgba(254,252,244,.12); }
+.btn-hero:focus-visible { outline: 2px solid var(--color-cream); outline-offset: 4px; }
+@media (min-width: 768px) {
+  .btn-hero { background: var(--color-linen); border-color: var(--color-linen); color: var(--color-ink); }
+  .btn-hero:hover { background: var(--color-cream); }
+}

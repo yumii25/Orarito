@@ -7,18 +7,30 @@ import { BRAND_NAME, GUIDE_NAME, PROTOTYPE_MODE, SITE_URL } from "@/lib/config";
 import { ui, t, other } from "@/lib/i18n";
 import { track, hasConsent, setConsent } from "@/lib/track";
 
+// Tab icons approved by the founder 27 Nov (shapes from our hero room): arch · toothbrush + drop · storefront · flask with olive leaf.
 const icons = {
-  home: <path d="M4 11l8-6 8 6v8H4z" />,
-  routine: <><circle cx="12" cy="12" r="8" /><path d="M12 8v4l3 2" /></>,
+  home: <><path d="M4 20.5h16" /><path d="M6.5 20.5V11a5.5 5.5 0 0 1 11 0v9.5" /><path d="M9.5 20.5v-8a2.5 2.5 0 0 1 5 0v8" /></>,
+  routine: <><g transform="rotate(-32 12 12)"><path d="M2.5 14.2h9.5" /><rect x="12" y="12.9" width="8" height="2.6" rx="1.3" /><path d="M13.8 12.9v-2.6M15.9 12.9v-2.6M18 12.9v-2.6" /></g><path d="M17.6 16.2c1.1 1.3 1.7 2.3 1.7 3a1.7 1.7 0 0 1-3.4 0c0-.7.6-1.7 1.7-3z" /></>,
   shelf: <path d="M4 7h16M4 17h16M7 7v10M17 7v10" />,
-  guide: <><circle cx="11" cy="11" r="6" /><path d="M16 16l4 4" /></>,
-  health: <path d="M6 4h9l3 3v13H6z" />,
+  guide: <><path d="M4 9.5h16l-1.5-5h-13z" /><path d="M4 9.5a2 2 0 0 0 4 0 2 2 0 0 0 4 0 2 2 0 0 0 4 0 2 2 0 0 0 4 0" /><path d="M5.5 11.3v9.2h13v-9.2" /><path d="M10 20.5v-4.3a2 2 0 0 1 4 0v4.3" /></>,
+  health: <><path d="M9.5 3.5h5" /><path d="M10.5 3.5v5.2L5.4 17.6a2 2 0 0 0 1.7 2.9h9.8a2 2 0 0 0 1.7-2.9l-5.1-8.9V3.5" /><path d="M12 18.3c-.1-2.4 1.3-4 3.3-4.4.2 2.3-1.1 4-3.3 4.4z" /><path d="M12 18.3c.6-1.2 1.6-2.2 2.6-2.8" /></>,
 };
 
 export function Header({ locale }: { locale: Locale }) {
   const path = usePathname() || `/${locale}`;
   const swapped = path.replace(/^\/(en|ar)/, `/${other(locale)}`);
   const [open, setOpen] = useState(false);
+  // SAMA: on the home page the desktop header sits transparent over the hero photo.
+  // [Don't know] what SAMA does after scrolling; we turn it cream once you scroll so the text stays readable.
+  const isHome = /^\/(en|ar)\/?$/.test(path);
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    if (!isHome) return;
+    const f = () => setScrolled(window.scrollY > 40);
+    f(); window.addEventListener("scroll", f, { passive: true });
+    return () => window.removeEventListener("scroll", f);
+  }, [isHome]);
+  const overHero = isHome && !scrolled && !open;
   const links: [string, { en: string; ar: string }][] = [
     ["ritual", { en: "21-day ritual", ar: "روتين الـ٢١ يومًا" }],
     ["shelf", { en: "My tools", ar: "My tools" }],
@@ -31,7 +43,7 @@ export function Header({ locale }: { locale: Locale }) {
   const enPath = path.replace(/^\/(en|ar)/, "/en"), arPath = path.replace(/^\/(en|ar)/, "/ar");
   const abs = (p: string) => SITE_URL + (p.endsWith("/") ? p : p + "/");
   return (
-    <header className="sticky top-0 z-30 bg-cream/95 backdrop-blur border-b hairline">
+    <header className={`top-0 z-30 transition-colors duration-300 ${isHome ? "sticky md:fixed md:inset-x-0" : "sticky"} ${overHero ? "bg-cream/95 border-b hairline md:border-b-0 md:bg-transparent md:text-cream" : "bg-cream/95 backdrop-blur border-b hairline"}`}>
       <link rel="canonical" href={abs(path)} />
       <link rel="alternate" hrefLang="en" href={abs(enPath)} />
       <link rel="alternate" hrefLang="ar" href={abs(arPath)} />
@@ -43,8 +55,8 @@ export function Header({ locale }: { locale: Locale }) {
         {/* Temporary wordmark: name in Cormorant Garamond, Latin letters on both sites (brief §1). */}
         <Link href={`/${locale}`} className="font-numeral text-[26px] tracking-wide" lang="en">{BRAND_NAME}</Link>
         <nav className="hidden md:flex gap-6 text-[15px]" aria-label={t(ui.nav.main, locale)}>
-          {(["routine", "guide", "health"] as const).map((k) => (
-            <Link key={k} href={`/${locale}/${k}`} className="hover:text-olive">{t(ui.nav[k], locale)}</Link>
+          {(["home", "routine", "guide", "health"] as const).map((k) => (
+            <Link key={k} href={k === "home" ? `/${locale}` : `/${locale}/${k}`} className={overHero ? "hover:opacity-80" : "hover:text-olive"}>{t(ui.nav[k], locale)}</Link>
           ))}
         </nav>
         <div className="flex items-center gap-2">
@@ -77,7 +89,7 @@ export function BottomNav({ locale }: { locale: Locale }) {
         const active = seg ? path.startsWith(href) : path === href || path === href + "/";
         return (
           <Link key={k} href={href} aria-current={active ? "page" : undefined} className={`flex flex-col items-center gap-1 min-h-12 justify-center text-[11px] ${active ? "text-ink" : "text-muted"}`}>
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">{icons[k]}</svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{icons[k]}</svg>
             {t(ui.nav[k], locale)}
           </Link>
         );

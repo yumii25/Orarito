@@ -19,25 +19,26 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
     <>
       {/* SECTION 1 · Hero (approved English script, PART 3). SAMA hero: full-bleed media, centred serif headline, one pill button. */}
       <noscript><style>{".fx{opacity:1;transform:none}"}</style></noscript>
-      <section className="relative isolate overflow-hidden h-[calc(100svh-5.5rem)] min-h-[600px] max-h-[920px] text-cream" aria-labelledby="hero-h">
+      <section className="relative isolate overflow-hidden text-cream h-[480px] md:h-[76vh] md:min-h-[620px] md:max-h-[860px]" aria-labelledby="hero-h">
+        {/* SAMA proportions (their own 390 / 1440 screenshots, 26 Nov): mobile hero ~40% of the screen, desktop ~76% under a transparent header;
+            headline + ONE serif line + ONE rectangular button. Our "ORAL SKINCARE · LONGEVITY" is already engraved on the wall in the photo.
+            Parked for another section (her choice): "THE AESTHETIC AND WELLNESS DUO" and "One step tonight. Years of it to come." */}
         <HeroMedia src={img.heroRoom.src} alt={t(img.heroRoom.alt, locale)} video="/video/hero-room.mp4" />
-        <div className="relative z-10 h-full mx-auto max-w-4xl px-6 flex flex-col items-center justify-end md:justify-center pb-40 md:pb-0 md:pt-[22vh] text-center">
+        <div className="relative z-10 h-full mx-auto max-w-4xl px-6 flex flex-col items-center justify-end pb-12 md:justify-center md:pb-0 md:pt-24 text-center">
           {en ? (
-            <div className="grid justify-items-center gap-5 md:gap-6">
-              <Reveal className="hidden md:block"><p className="text-[12px] tracking-[.24em]">ORAL SKINCARE · LONGEVITY</p></Reveal>
-              <Reveal delay={500}>
-                <h1 id="hero-h" className="font-display text-[40px] sm:text-[48px] md:text-[68px] leading-[1.08] max-w-3xl">
+            <div className="grid justify-items-center gap-4 md:gap-6">
+              <Reveal>
+                <h1 id="hero-h" className="font-display font-medium text-[34px] sm:text-[40px] md:text-[64px] leading-[1.08] max-w-3xl">
                   The new beauty ritual is happening in your <em>mouth</em>.
                 </h1>
               </Reveal>
-              <Reveal delay={650}>
-                <p className="text-[16px] md:text-[18px] leading-relaxed max-w-xl">
-                  Oral skincare, guided by a dentist who sees your smile as the heart of your longevity. One step tonight. Years of it to come.
+              <Reveal delay={150}>
+                <p className="font-display text-[20px] md:text-[30px] leading-snug max-w-2xl">
+                  Oral skincare, guided by a dentist who sees your smile as the heart of your longevity.
                 </p>
               </Reveal>
-              <Reveal delay={800} className="hidden md:block"><p className="text-[12px] tracking-[.24em]">THE AESTHETIC AND WELLNESS DUO</p></Reveal>
-              <Reveal delay={950}>
-                <Link href={L("ritual")} className="btn-primary btn-sama">Start tonight&rsquo;s step</Link>
+              <Reveal delay={300}>
+                <Link href={L("ritual")} className="btn-hero mt-1">Start tonight&rsquo;s step</Link>
               </Reveal>
             </div>
           ) : (

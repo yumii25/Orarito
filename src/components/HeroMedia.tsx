@@ -22,11 +22,11 @@ export function HeroMedia({ src, alt, video }: { src: string; alt: string; video
   }, []);
   return (
     <>
-      <Image src={BASE + src} alt={alt} fill priority sizes="(max-width: 767px) 350vw, 100vw" className="object-cover object-[50%_40%]" />
+      <Image src={BASE + src} alt={alt} fill priority sizes="(max-width: 767px) 350vw, 100vw" className="object-cover object-[50%_30%] md:object-[50%_0%]" />
       {useVideo && (
         <video
           aria-hidden="true"
-          className={`absolute inset-0 h-full w-full object-cover object-[50%_40%] ${playing ? "opacity-100" : "opacity-0"}`}
+          className={`absolute inset-0 h-full w-full object-cover object-[50%_30%] md:object-[50%_0%] ${playing ? "opacity-100" : "opacity-0"}`}
           src={BASE + video}
           poster={BASE + src}
           autoPlay muted loop playsInline preload="auto"
@@ -34,6 +34,7 @@ export function HeroMedia({ src, alt, video }: { src: string; alt: string; video
         />
       )}
       <div aria-hidden="true" className="absolute inset-0" style={{ background: "rgba(42,35,27,.40)" }} />
+      <div aria-hidden="true" className="absolute inset-0 hidden md:block" style={{ background: "linear-gradient(to bottom, rgba(42,35,27,.55), rgba(42,35,27,0) 24%)" }} />
       <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 85% 62% at 50% 64%, rgba(42,35,27,.52), rgba(42,35,27,.18) 80%, rgba(42,35,27,0) 100%)" }} />
     </>
   );
