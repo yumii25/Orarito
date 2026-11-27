@@ -29,6 +29,7 @@ Updated 26 Nov 2026. Read in this order, then open the rest only when the task n
 | `content/medical/gum-early-signs-draft-27nov.md` | DRAFT medical page: early signs of gum inflammation (sources found by search, [VERIFY] open), for her clinical review |
 | `content/medical/new-angles-scout-27nov.md` | DRAFT 15 new evidence-backed angles to be first in Arabic, [VERIFY] open |
 | `research/arabic-platforms-naming-27nov.md` | How Arabic platforms name oral routines and medical Q&A |
+| `05-content/founder-raw-lines-27nov.md` | HER raw lines and ideas (duo, story line, Time for yourself, Ritual Protocol, for you/her/us, body changes, mouth-first signs, long run) |
 | `stage-07-image-list-v1.md` | 22 images keep/redo/new with credit costs, 26 Nov, nothing generated |
 
 ## 3. Research and references (stages 01, 02, CLOSED)
