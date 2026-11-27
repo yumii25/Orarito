@@ -120,12 +120,12 @@ export function LamaButton({ locale }: { locale: Locale }) {
         className="fixed z-40 end-4 bottom-24 md:bottom-8 flex items-center gap-2 rounded-full bg-olive text-cream ps-3 pe-4 min-h-12 shadow-lg"
       >
         <span aria-hidden="true" className="w-7 h-7 rounded-full bg-cream/15 flex items-center justify-center font-ar-display text-base">ل</span>
-        <span className="text-sm">{locale === "en" ? `Ask ${name}` : `اسألي ${name}`}</span>
+        <span className="text-sm flex items-baseline gap-2">{locale === "en" ? <>Ask <span className="lama-mark">{name}</span></> : `اسألي ${name}`}</span>
       </button>
       {open && (
         <div role="dialog" aria-modal="true" aria-labelledby="lama-title" className="fixed inset-0 z-50 bg-ink/40 flex items-end md:items-center justify-center" onClick={() => setOpen(false)}>
           <div className="bg-cream w-full md:max-w-md panel rounded-b-none md:rounded-b-[28px] p-7 grid gap-4" onClick={(e) => e.stopPropagation()}>
-            <h2 id="lama-title" className="font-display text-3xl">{locale === "en" ? `${name} is coming soon` : `${name} قريبًا`}</h2>
+            <h2 id="lama-title" className="font-display text-3xl">{locale === "en" ? <><span className="lama-mark">{name}</span> is coming soon</> : `${name} قريبًا`}</h2>
             <p className="text-muted leading-relaxed">{locale === "en" ? "Your guide for the questions you always ask about your mouth." : "دليلكِ للأسئلة التي تسألينها دائمًا عن فمك."}</p>
             {sent ? (
               <p className="text-olive">{locale === "en" ? "We'll let you know. Check your inbox to confirm." : "سنخبرك. تحققي من بريدك للتأكيد."}</p>

@@ -24,7 +24,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         <div className="relative z-10 h-full mx-auto max-w-4xl px-6 flex flex-col items-center justify-end md:justify-center pb-40 md:pb-0 md:pt-[22vh] text-center">
           {en ? (
             <div className="grid justify-items-center gap-5 md:gap-6">
-              <Reveal><p className="text-[12px] tracking-[.24em]">ORAL SKINCARE · LONGEVITY</p></Reveal>
+              <Reveal className="hidden md:block"><p className="text-[12px] tracking-[.24em]">ORAL SKINCARE · LONGEVITY</p></Reveal>
               <Reveal delay={500}>
                 <h1 id="hero-h" className="font-display text-[40px] sm:text-[48px] md:text-[68px] leading-[1.08] max-w-3xl">
                   The new beauty ritual is happening in your <em>mouth</em>.
@@ -35,7 +35,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                   Oral skincare, guided by a dentist who sees your smile as the heart of your longevity. One step tonight. Years of it to come.
                 </p>
               </Reveal>
-              <Reveal delay={800}><p className="text-[12px] tracking-[.24em]">THE AESTHETIC AND WELLNESS DUO</p></Reveal>
+              <Reveal delay={800} className="hidden md:block"><p className="text-[12px] tracking-[.24em]">THE AESTHETIC AND WELLNESS DUO</p></Reveal>
               <Reveal delay={950}>
                 <Link href={L("ritual")} className="btn-primary btn-sama">Start tonight&rsquo;s step</Link>
               </Reveal>
