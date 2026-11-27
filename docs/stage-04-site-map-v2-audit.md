@@ -98,3 +98,9 @@ Status: ✅ in v2 · ⚠️ was agreed but MISSING from my 4-tab proposal · �
 - ALL medical content is built FROM SCRATCH by a new hire, agent `orarito-evidence-writer` (repo `.claude/agents/`), from trusted evidence-based sources (NICE, NHS, Delivering Better Oral Health, SDCEP, Cochrane, EFP/BSP, ADA, FDI, WHO) + Doctor Saliva ideas; then she reviews it clinically; then the copywriters write the marketing wording.
 - Comparisons are organised by SIGNS and SYMPTOMS (early signs of inflammation, the silent disease), not by tools or treatments. Braces vs aligners is NOT a symptom comparison (her correction).
 - First sample running: docs/content/medical/gum-early-signs-draft-27nov.md.
+
+## Her answers 27 Nov (later)
+- Filter (count before applying + saved link): IN THE DEMO.
+- The 6 dropped items come back in their places: braces hub (in My oral health, linked from the Ritual), orthodontic track in the 21 days, "compare it with what I have" + tool reminders, About, trust pages (who writes and reviews, medical review, sources), Search.
+- Main section name «روتين فمكِ» / The Oral Ritual, tab «الروتين»: APPROVED.
+- Business page: she asked for a clearer explanation.
