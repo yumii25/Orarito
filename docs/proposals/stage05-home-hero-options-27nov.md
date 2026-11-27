@@ -1,0 +1,6 @@
+# Stage 05 · Home hero options (27 Nov) — SAMA layout: photo, centred serif headline (one italic word), one-line promise, one pill button. Waits her pick.
+Writer: orarito-arabic-marketing-copywriter (senior). My fix: «سكن كير» → «سكين كير» (without vowels «سكن» can read as "housing").
+1 (copywriter pick) EN: Oral *skincare*. The routine nobody told us about. / The first oral-care routine in Arabic, guided by a dentist. AR: *سكين كير* الفم. الروتين الذي لم يخبرنا به أحد. / أول روتين عربي للعناية بالفم، بإشراف طبيبة أسنان. Button: Start tonight's step · ابدئي خطوة الليلة
+2 EN: There's *skin* inside your mouth. It deserves a routine of its own. / Oral skincare, guided by a dentist. Your first step is tonight. AR: في فمكِ *بشرة* لا ترينها. وتستحقّ روتينًا خاصًا بها. / سكين كير للفم، بإشراف طبيبة أسنان. وخطوتكِ الأولى الليلة. Button: Find your first step · اكتشفي خطوتكِ الأولى (metaphor needs her clinical OK)
+3 EN: We brush every day. No one taught us to *care*. / Meet oral skincare: the first routine in Arabic, guided by a dentist. AR: ننظّف أسناننا كل يوم. ولم يعلّمنا أحد كيف *نعتني* بها. / تعرّفي على سكين كير الفم: أول روتين عربي بإشراف طبيبة أسنان. Button: Start tonight's step · ابدئي خطوة الليلة
+Every "first" line → lawyer list, tied to the research date.
