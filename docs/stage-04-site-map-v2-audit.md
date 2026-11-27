@@ -107,3 +107,5 @@ Status: ✅ in v2 · ⚠️ was agreed but MISSING from my 4-tab proposal · �
 
 
 ## 27 Nov: tab 3 renamed (her decision): "The Edit" → **Oral care boutique** (all oral-care items shown and illustrated: products, comparisons, ingredients). Arabic label by the creative director.
+
+## 27 Nov: tab 4 = Oral Longevity Lab (tab label "Oral Lab"), her decision.
