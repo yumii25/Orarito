@@ -1,0 +1,20 @@
+# Stage 05 · Home copy v1 (EN + AR, written natively) — part by part, each waits her yes
+27 Nov 2026. At her request («اتصرف كصانع محتوى محترف») the lead content writer (Claude) writes and decides, using her voice rules, the story rule and the brand guide. Every Arabic line logic-checked (the subject can do the verb, consistent «كِ», no diacritic traps).
+
+## 1. Hero (SAMA layout) — DECIDED by the writer, waits her yes
+- EN headline: **Oral *skincare*. The routine nobody told us about.**
+- EN promise: The first oral-care routine in Arabic, guided by a dentist.
+- AR headline: **سكين كير *الفم*. الروتين الذي لم يخبرنا به أحد.**
+- AR promise: أول روتين عربي للعناية بالفم، بإشراف طبيبة أسنان.
+- Button: Start tonight's step · ابدئي خطوة الليلة
+- Design note: Arabic has no true italic: the key word «الفم» is set in the pop sage #8B9974 instead.
+- Why this one: it names the new category in the first two words, the "nobody told us" line is the curiosity and the "we" voice, and the promise claims "first" in a defensible way (no Arabic oral-routine platform found). "First" → lawyer list.
+
+## 2. Tonight's step (The Space Between) — DRAFT, waits her yes
+- Eyebrow: TONIGHT'S STEP · 3 MIN · خطوة الليلة · ٣ دقائق
+- EN headline: **Your brush cleans most of it. The *rest* sits in between.**
+- EN body: Part of every tooth is out of reach for bristles. Tonight: one strand of floss or one small brush, before bed.
+- AR headline: **فرشاتكِ تنظّف معظمها. *والباقي* بين الأسنان.**
+- AR body: جزء من كل سن لا تصل إليه شعيرات الفرشاة. الليلة: خيط واحد أو فرشاة صغيرة، قبل النوم.
+- Button: Show me how · ورّيني الطريقة
+- Why: fact first (SAMA), two-line headline (Doctor Saliva), ends with what she does tonight; no number used (no source needed).
