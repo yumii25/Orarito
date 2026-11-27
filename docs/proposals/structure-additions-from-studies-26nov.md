@@ -41,3 +41,4 @@ Her words: "The idea of metallic taste and unpleasant feeling in our mouth illus
 - Brushing photo: NO drawing (all images must keep the same photographic flow). Visual director decision: the brushing step uses a landscape crop of `profile-routine-01` (woman holding the brush, same light, no wrong technique), 0 credits, until a real demo video.
 - "Prototype · content under medical review" label: NO. Instead, like Doctor Saliva's footer note: a short educational-use clarification on every medical page + footer ("Educational content, not a substitute for a dental examination", BRAND-SOURCE §15.2); final wording stage 05.
 - Vercel access: later.
+- 27 Nov: she sent a brown skincare-clinic Instagram grid as the colour reference (docs/proposals/ref-brown-skincare-grid-27nov.jpg); mock with our photos: docs/proposals/palette-mocha-27nov.png. Waits her yes.
