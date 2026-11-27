@@ -94,8 +94,8 @@ Arabic has no true italic, so the *key word* is set in the sage pop #8B9974.
 ## TASK 5 · MAP: where each of her lines lives
 | Her line | Where | The line |
 |---|---|---|
-| "The aesthetic and wellness duo" | Home hero headline (EN) + footer sign-off + About close if item 2 is confirmed | AR partner «جمال وعافية… في ابتسامة واحدة.» |
-| "My story line" (About closing) | About, the last line of her story. OPEN: is it the duo line? (her question in her file) | I don't know until she confirms |
+| "The aesthetic and wellness duo" | Home hero headline (EN) + footer sign-off | AR partner «جمال وعافية… في ابتسامة واحدة.» |
+| **"My storyline"** (her clarification 27 Nov: the EYEBROW LABEL above the title of the section that introduces who she is, like SAMA's "Meet Dr. Jas" and Doctor Saliva's "Meet the Founder"; not a closing sentence) | About page, the "who I am" section: small caps eyebrow above its title | EN eyebrow: **MY STORYLINE** · AR partner label (PICK): **«حكايتي»**. Alternatives: «قصتي» (plain, less warm) · «من أين بدأت الحكاية» (longer, for a slower layout). Why «حكايتي»: in Gulf and Egyptian speech «حكاية» is a story told to a friend, so it opens the section in the "one of them" voice and fits her story rule (feeling first). Note: founder-as-face stays parked, so this section is text-first (her story, credentials lightly), no portrait unless she decides |
 | "Time for yourself" | Home section 2, Tonight's step (the 3-minute evening moment), and the Evening Ritual header | AR «وقت لنفسكِ. ثلاث دقائق قبل النوم.» · EN "Time for yourself. Three minutes before bed." |
 | "For you, for her, for us" | End of the hero promise · the "Every age" group-photo section · the Smile Report Card share button | AR «لكِ، ولها، ولنا.» |
 | Body changes, we reassure | Home sensation map intro + My oral health page intro | AR «تلاحظين تغيّرات في جسمكِ لم تكن من قبل؟ لستِ وحدكِ. نشرح لكِ ما يحدث ببساطة، ونطمئنكِ، ونبدأ معكِ بخطوة بسيطة.» · EN "Noticing changes in your body that weren't there before? You're not alone. We explain what's happening, simply, and start you on one small step." |
@@ -106,9 +106,9 @@ Arabic has no true italic, so the *key word* is set in the sage pop #8B9974.
 | Earlier lines she allowed inside the site | «تنظيف. توازن. ترطيب. حماية.» → the Ritual Protocol section as its four steps (proposal) | waits her yes |
 
 ## Open questions for her (one at a time)
-1. Is "my story line" the duo line?
-2. Protocol: "Orarito" in full, or "Ora" as the name?
-3. «الديمومة»: yes or no?
+1. Protocol: "Orarito" in full, or "Ora" as the name?
+2. «الديمومة»: yes or no?
+3. «حكايتي» as the Arabic partner of "My storyline": yes or no?
 
 ## Sources
 - Al Khaleej, Longevium clinics (Arabic): https://www.alkhaleej.ae/2026-07-13/الإمارات/أخبار-الدار/لونجفيوم-تطلق-ثلاث-عيادات-في-دبي-لنهج-متطور-للاستدامة-العمرية
