@@ -12,7 +12,7 @@ FOOTAGE (all 1280x720, 24 fps, 8 s, AI-generated, silent):
 2. MIRROR: woman early 40s at a round mirror, over-the-shoulder push-in. 0–2.5 over the shoulder · ~3 s touches her chin · ~4.5 s tucks her hair · 5–7 s soft laugh at her reflection.
 3. EVERY AGE: woman in a linen hijab and woman in her 60s with silver hair on a travertine bench with coffee. 0–2 talking · 2–3.5 laughing, hijab touched · 3.5–4.6 sip · 4.6–5.4 a FAST camera push-in (looks like a jump: do not use at normal speed) · 6–8 the woman in her 60s looks into the lens and smiles (~7.3 s best smile).
 4. BOUTIQUE: the two women at a travertine oral-care boutique counter, engraved wall line "ORAL CARE IS THE NEW SKINCARE. / ORARITO · ORAL CARE BOUTIQUE". 0–2.5 wide low angle · 2.5–5.5 arc to a two-shot (bottle, tortoiseshell toothbrush) · 5.5–7.0 camera rises to the sign (after 7.2 s the sign is cut on the right).
-STILLS (optional inserts): tray with a cream electric toothbrush and "tooth paste" tube · linen pouch with an ORARITO tube and gold tongue scraper · engraved stone wall "ORAL SKINCARE IS THE NEW LONGEVITY RITUAL." (vertical).
+NO STILL IMAGES: use the four videos only. Do not add photos, inserts or Ken-Burns shots of still images.
 </context>
 
 <task>
@@ -20,10 +20,10 @@ Edit ONE Vogue-style campaign film for the Orarito website from this footage: 30
 </task>
 
 <creative_direction>
-- Structure it like a Vogue editorial in short chapters, each opened by a tiny spaced-caps chapter title in the corner (proposal, the founder decides): I. THE LIGHT (room) · II. THE MIRROR · III. THE RITUAL (tray insert) · IV. EVERY AGE · V. THE BOUTIQUE · then the end card.
+- Structure it like a Vogue editorial in short chapters, each opened by a tiny spaced-caps chapter title in the corner (proposal, the founder decides): I. THE LIGHT (room) · II. THE MIRROR · III. EVERY AGE · IV. THE BOUTIQUE · then the end card.
 - Open on the EMPTY ROOM and the light, never on the boutique.
 - The emotional peak is the woman in her 60s smiling into the lens; give her the line "Not more years. More years smiling." placed on the empty wall beside her, never over her face or hair.
-- End on the brand: the boutique sign, then the ORARITO pouch close-up, then the end card.
+- End on the brand: the boutique sign, then the end card.
 - Feel: slow, warm, intimate, luxurious, real. Never busy, never "TV commercial".
 </creative_direction>
 
@@ -39,12 +39,12 @@ Edit ONE Vogue-style campaign film for the Orarito website from this footage: 30
 
 <sound>
 - Music: a minimal, warm, expensive track (solo piano or soft strings with an ambient pad), 60–75 BPM, building gently to the woman's smile and resolving on the end card. Licensed or royalty-free only.
-- Sound design, quiet and real: morning room tone, a soft breeze through the window, distant birds very low, linen rustle at the mirror, the clink of the coffee glass on the bench, a glass bottle set down at the boutique, a soft zip on the pouch.
+- Sound design, quiet and real: morning room tone, a soft breeze through the window, distant birds very low, linen rustle at the mirror, the clink of the coffee glass on the bench, a glass bottle set down at the boutique.
 - No voice-over unless the founder records one. Mix about -14 LUFS for web/social, nothing louder than the music's peak.
 </sound>
 
 <constraints>
-- Use only the footage and stills above; do not generate new people or faces.
+- Use only the four videos above (no still images); do not generate new people or faces.
 - Do not change any face, the engraved text or the products; no new logos or brand names; no text other than the approved lines.
 - Respect modesty: the hijab and clothing stay as filmed.
 - If a shot is not usable at the required quality, leave it out and say why.
