@@ -17,7 +17,7 @@ export default async function StaticPage({ params }: { params: Promise<{ locale:
     <article className="mx-auto max-w-2xl px-6 pt-10 grid gap-6">
       <p className="text-[12px] px-3 py-1 rounded-full bg-palesage text-olive-dark justify-self-start">{locale === "en" ? "Draft" : "مسودة"}</p>
       <h1 className="font-display text-[42px] leading-tight">{t(p.title, locale)}</h1>
-      {slug === "about" && <div className="h-72 panel overflow-hidden"><Photo image={img.group} locale={locale} /></div>}
+      {slug === "about" && <div className="aspect-[1024/579] panel overflow-hidden"><Photo image={img.group} locale={locale} /></div>}
       {p.body.map((b, i) => <p key={i} className="text-[17px] leading-relaxed">{t(b, locale)}</p>)}
     </article>
   );
