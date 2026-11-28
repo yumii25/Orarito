@@ -18,3 +18,51 @@ Shared XML head for every prompt:
 | 8 | Tonight, "close the kitchen three hours before bed" | A calm evening kitchen: a clean travertine counter, a wall clock showing 9 o'clock (hands only, no numbers), a covered dish and a glass of water, a linen towel folded, the kitchen light dimmed and a warm lamp in the next room; 35 mm, wide, peaceful. |
 
 Priority if only three: #1 (the moment), #3 (reflux), #5 (taste).
+
+---
+## Image 1 · FULL PROMPT (her order 28 Nov: very detailed, with one of our models; new look, not the usual reference set)
+Identity reference to upload: public/img/hero-smile-01.jpg (the woman with the loose low bun, laughing on the travertine bench).
+```xml
+<persona>
+You are a senior editorial photographer with 15 years shooting quiet, cinematic night-time health and beauty stories for Vogue and luxury wellness brands in the Gulf. You light with practical lamps and window light only, and you photograph real people, never stock.
+</persona>
+<context>
+Orarito is an oral-care platform guided by a dentist. This photo opens an article about GLP-1 medicines (the weekly weight-loss and diabetes injections) and the mouth. The first moment of the story: it is 3 a.m., she wakes with a dry tongue and a taste she cannot name. Palette: cream #FEFCF4, linen #F1EFE4, travertine, mocha #6B4E37, muted sage #969D7D, soft terracotta #7F4726. The woman is the woman in the attached identity photo.
+</context>
+<task>
+Photograph the woman from the identity photo sitting up in bed at 3 a.m., awake, with a dry mouth.
+</task>
+<shot>
+- She sits up against cream linen pillows, the sheet gathered at her waist, wearing a loose cream linen sleep shirt; her dark hair is half out of its low bun, a few strands across her cheek.
+- One hand rests lightly at the base of her throat; her lips are slightly parted and dry; her other hand is reaching toward a glass of water on the bedside table.
+- Bedside table: honed travertine, a ribbed glass of water half full, a small ceramic dish, a closed linen-bound book; nothing else.
+- Composition: 4:5 portrait, 50 mm lens, f/2, camera at her eye level from the foot-corner of the bed; she sits in the left two-thirds, the glass in the right third; calm empty dark wall above her head.
+- Background: a cream plaster wall with a soft arched niche, almost in darkness.
+</shot>
+<lighting>
+- Cool moonlight-blue light falls from a tall window on the LEFT, across her face, shoulder and the sheet; it catches the rim of the water glass.
+- A very low warm lamp (about 2700 K) glows from the bedside on the RIGHT, giving a faint warm edge to her cheek and the glass.
+- Shadows fall to the RIGHT and down the folds of the sheet; the room stays dark and quiet, no harsh highlights.
+</lighting>
+<eyes>
+- Her eyes are open, a little heavy with sleep, looking down toward the glass, NOT at the camera.
+- Real, natural eyes: soft catchlights from the window, natural lashes, relaxed lids; the expression is quiet puzzlement, not fear or pain.
+</eyes>
+<face_and_skin>
+- Same woman as the identity photo: same face shape, eyebrows, nose, skin tone and dark wavy hair.
+- Real skin texture with visible pores and a faint night shine; no makeup; lips natural, slightly dry; teeth not shown.
+- Hands natural, short clean nails.
+</face_and_skin>
+<constraints>
+- No text, no logos, no brand names, no medicine, no injection pen, no phone screen, nothing clinical or frightening, no blood.
+- Mood: intimate and calm, a real moment many women will recognise.
+- Keep the palette; the only cool tone is the moonlight.
+- If you cannot keep her identity from the identity photo, say so rather than inventing a different face.
+</constraints>
+<output_format>
+One photorealistic image, 4:5 portrait, at least 1600 x 2000 px, editorial quality, fine film grain.
+</output_format>
+<example>
+Think of a still from a quiet European film: a woman awake in the blue hour, a glass of water catching the light, nothing explained, everything felt.
+</example>
+```

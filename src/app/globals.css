@@ -272,5 +272,5 @@ header .fx-in { animation-duration: .8s; }
    the sensitivity chapter opener) · light clay = a warm reading band in the Ritual guides (ink text). */
 .bg-terracotta { background-image: url("/img/texture-terra-deep.jpg"); background-size: cover; background-position: center; }
 .tex-terra-shadow { background: linear-gradient(rgba(58,28,12,.24), rgba(58,28,12,.24)), url("/img/texture-terra-shadow.jpg") center / cover; color: var(--color-cream); --em: #F0D9B5; }
-.tex-terra-clay { background: #C08460 url("/img/texture-terra-clay.jpg") center / cover; color: var(--color-ink); --em: #5A2A12; }
+.tex-terra-clay { background: linear-gradient(rgba(198,140,104,.55), rgba(198,140,104,.55)), url("/img/texture-terra-clay.jpg") center / cover; color: var(--color-ink); --em: #5A2A12; }
 .tex-terra-clay .text-olive { color: var(--color-ink); }
