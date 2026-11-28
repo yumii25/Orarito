@@ -84,3 +84,6 @@ If a file is not listed here, add it here in the same commit.
 - docs/05-content/content-master-part1-references-28nov.md — every reference → agreed content sections + writing devices; content map per tab (28 Nov).
 - docs/05-content/content-master-part2-medical-28nov.md — all medical info in the project by tab: approved / draft for her review / old unreviewed / missing; open clinical questions; gaps (28 Nov).
 - docs/content/medical/routine-01-toothpaste-28nov.md — toothpaste (all types) evidence DRAFT for her clinical review (28 Nov).
+- docs/content/medical/oral-lab-tooth-sensitivity-28nov.md — tooth sensitivity evidence DRAFT (28 Nov).
+- docs/content/medical/routine-05-miswak-28nov.md — miswak evidence DRAFT (28 Nov).
+- docs/content/medical/routine-06-natural-oils-28nov.md — natural oils / oil pulling evidence DRAFT (28 Nov).
