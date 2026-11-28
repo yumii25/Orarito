@@ -465,29 +465,28 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
-      {/* SECTION 14 · Closing (approved English script PART 3), v2 "stronger end" (her order 28 Nov: take SAMA + Doctor Saliva).
-          SAMA: ends on its one dark block with a big light serif line and its pulsing CTA (Book Now: pulse 3.2 s + shine 4.5 s).
-          Doctor Saliva: every piece ends with what you do now (an action, never a summary).
-          → the boutique-wall photo (her pick) runs straight into the ONE dark mocha block: a very large serif line in cream,
-            the key word in khaki italic, the approved caps, and the approved hero action "Start tonight's step" with SAMA's pulse. */}
-      <section aria-labelledby="closing-h">
-        <div className="curtain relative h-[360px] md:h-[560px]" style={{ backgroundImage: `url(${BASE}${img.boothWall.src})`, backgroundPosition: "50% 35%" }} role="img" aria-label={t(img.boothWall.alt, locale)} />
-        <div className="surface-dark px-6 pt-20 pb-24 md:pt-28 md:pb-32 text-center">
+      {/* SECTION 14 · Closing = "Our Philosophy" (her order 28 Nov: same as SAMA's Philosophy block, reverse-engineered).
+          SAMA: full-bleed SPACE photo (no person), dark overlay, centred title + caps echo line + one-sentence belief + one button.
+          Copy = creative-director DRAFT (waits her yes): caps line = her own parked line; paragraph folds in her
+          "the aesthetic and wellness duo"; button = the approved hero action. The earlier closing line
+          "One small step tonight. A vision we complete together." + "BUILT FOR THE LONG RUN" are parked (footer candidate). */}
+      <section aria-labelledby="closing-h" className="curtain relative min-h-[640px] md:min-h-[760px] flex items-center" style={{ backgroundImage: `url(${BASE}${img.emptyRoom.src})`, backgroundPosition: "50% 60%" }}>
+        <div aria-hidden="true" className="absolute inset-0" style={{ background: "rgba(42,35,27,.52)" }} />
+        <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 60% 55% at 50% 50%, rgba(42,35,27,.42), rgba(42,35,27,0) 100%)" }} />
+        <div className="relative z-10 mx-auto max-w-3xl px-6 py-24 text-center text-cream grid gap-6 md:gap-7 justify-items-center">
           {en ? (
-            <div className="mx-auto max-w-5xl grid gap-8 md:gap-10 justify-items-center">
-              <Reveal><p className="caps-label text-khaki">Built for the long run</p></Reveal>
-              <Reveal delay={150}>
-                <h2 id="closing-h" className="font-display text-cream text-[44px] sm:text-[56px] md:text-[96px] leading-[1.02]">
-                  One small step tonight.<br />
-                  <span className="text-khaki">A vision we complete <em>together.</em></span>
-                </h2>
-              </Reveal>
+            <>
+              <Reveal><h2 id="closing-h" className="font-display text-[48px] md:text-[80px] leading-[1.05]">Our Philosophy</h2></Reveal>
+              <Reveal delay={150}><p className="caps-label !text-[15px] md:!text-[18px] text-cream">One step tonight. Years of it to come.</p></Reveal>
               <Reveal delay={300}>
-                <Link href={L("ritual")} className="btn-closing btn-sama">Start tonight&rsquo;s step</Link>
+                <p className="text-[18px] md:text-[21px] leading-relaxed max-w-2xl">
+                  At Orarito, the aesthetic and wellness duo, we combine oral skincare with a longevity-minded approach in one calm space of ritual, boutique and lab, supporting your smile, your wellbeing, and the years ahead.
+                </p>
               </Reveal>
-            </div>
+              <Reveal delay={450}><Link href={L("ritual")} className="btn-closing btn-sama mt-2">Start tonight&rsquo;s step</Link></Reveal>
+            </>
           ) : (
-            <h2 id="closing-h" className="text-[16px] tracking-wide text-cream" lang="en" dir="ltr">Arabic copy pending approval</h2>
+            <h2 id="closing-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
           )}
         </div>
       </section>
