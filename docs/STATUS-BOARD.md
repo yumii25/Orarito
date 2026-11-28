@@ -1,0 +1,40 @@
+# Orarito · STATUS BOARD (the one page to look at) · updated 28 Nov 2026, late
+
+Preview link: https://claude.ai/artifact/KWLaKFbcKwEddHqR2cbvfA
+Rule: nothing moves to "Built" without (1) words approved by her, (2) the editorial director, (3) the visual QA editor.
+
+## 1 · What is on the site now (her approved 19:22 version)
+| Tab | Section | Status |
+|---|---|---|
+| Home | Whole page (hero, carousel of 7 cards, colour table, Whisper) | ✅ Approved · built |
+| Home | Line under the hero → Awareness quiz | 🟡 Temporary, placement waits her |
+| Ritual | Hub with 6 cards | ✅ Built |
+| Ritual | Toothpaste · Brush (Gum-Line Method) · Floss (The Space Between) · Mouthwash & HA · Miswak · Oils | 🟡 Built · words "draft, ready to build", her final yes not recorded |
+| Oral Lab | "Your gums and your body" | ✅ Text approved · built |
+| Oral Lab | GLP-1 article · Sensitivity article | 🟡 Built · waits her yes |
+| Quiz | Awareness quiz (9 questions) | 🟡 Built · waits her yes |
+| Oral boutique | — | ⬜ "Coming soon" |
+
+## 2 · What is still to be written (in this order)
+| # | Section | Status | Next step |
+|---|---|---|---|
+| 1 | Your Smile Profile | 📝 Words v2 written, waits her yes | She reads v2 → yes/changes → build |
+| 2 | The 21-Day Smile Ritual | ⬜ Titles only | Writer drafts words |
+| 3 | Oral boutique: Toothpaste · Between the teeth · Mouthwash | ⬜ Evidence only (core-01..03); long chapters + The Edit taken off the preview, saved | Rewrite in the BENEFIT CARD SHAPE + "Texture Portrait" photos |
+| 4 | Oral Lab: bleeding · bad breath · dry mouth | ⬜ Not written | Evidence writer |
+| 5 | Whisper It page | ⬜ Idea approved, page not written | Writer |
+| 6 | About + Who writes and reviews | ⬜ Not written | Writer |
+| 7 | Legal pages + medical disclaimer | ⬜ Not written | Later in this list |
+| 8 | Arabic for everything | ⬜ After English is final | Arabic creative director |
+
+## 3 · Delayed until after launch
+Membership · newsletter name · articles (diabetes, microbiome, ageing, bleeding gums) · Your mouth by moment · sensation map · tool reminders · Compare with what I have · ingredient library · search · Did we test it · filters · visit sheet · Lama · investor page.
+
+## 4 · Waiting for HER decision
+1. Braces & aligners hub + ortho track in the 21 days: before launch or later?
+2. Merge this branch into main.
+3. Clinical answers listed at the end of core-01..03 (stannous naming, charcoal signs, herbal with fluoride, ppm amounts…).
+4. Photos for the Texture Portrait (prompts ready: docs/07-images/the-edit-texture-portrait-prompts-28nov.md).
+
+## 5 · Tomorrow
+Start with #1 Smile Profile: words first.

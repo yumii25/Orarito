@@ -4,6 +4,7 @@
 Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthetic dentist, Kuwait) in a previous Claude chat (24–25 Nov 2026).
 
 Map of every document: docs/INDEX.md (add any new file there).
+**ONE STATUS PAGE: docs/STATUS-BOARD.md (what is on the site, what is left to write, what is delayed, what waits her). Update it at the end of every session.**
 
 ## STATUS 27 Nov 2026 (read first in a new session)
 - 03 brand guide + 04 structure APPROVED (BRAND-SOURCE §0 items 15–30, docs/stage-04-site-map-v2-audit.md). Nav: Home · Ritual · Oral care boutique · Oral Lab.
