@@ -25,7 +25,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         {/* SAMA proportions (their own 390 / 1440 screenshots, 26 Nov): mobile hero ~40% of the screen, desktop ~76%; header stays cream with texture (her decision 27 Nov);
             headline + ONE serif line + ONE rectangular button. Our "ORAL SKINCARE · LONGEVITY" is already engraved on the wall in the photo.
             Parked for another section (her choice): "THE AESTHETIC AND WELLNESS DUO" and "One step tonight. Years of it to come." */}
-        <HeroMedia src={img.heroRoom.src} alt={t(img.heroRoom.alt, locale)} video="/video/hero-room.mp4" />
+        <HeroMedia src={img.heroRoom.src} alt={t(img.heroRoom.alt, locale)} />
         <div className="relative z-10 h-full mx-auto max-w-4xl px-6 flex flex-col items-center justify-end pb-12 md:justify-center md:pb-0 md:pt-10 text-center">
           {en ? (
             <div className="grid justify-items-center gap-4 md:gap-6">
@@ -104,6 +104,23 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             </Reveal>
           </div>
         )}
+      </section>
+
+      {/* THE CAMPAIGN FILM (her choice 28 Nov: the ONLY video on the site; music rejected, audio track removed).
+          Its own block like SAMA's "Welcome" film (SAMA-full-analysis §4 block 9): poster + play, never a hero background
+          (the film has its own burned-in lines and a "Coming soon" end card). Position on the page: her call. */}
+      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-16 md:pb-24" aria-label="Orarito film">
+        <Reveal>
+          <div className="panel overflow-hidden bg-ink aspect-video shadow-[0_10px_30px_rgba(42,35,27,.12)]">
+            <video
+              className="h-full w-full object-cover"
+              src={`${BASE}/video/orarito-ad-1080p-silent.mp4`}
+              poster={`${BASE}/video/orarito-ad-poster-notext.jpg`}
+              controls playsInline preload="none"
+              aria-label="Orarito film, 19 seconds, no sound"
+            />
+          </div>
+        </Reveal>
       </section>
 
       {/* 5. The one dark section: evidence */}
