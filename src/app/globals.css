@@ -249,3 +249,10 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 @media (min-width: 768px) { .lab-answer { padding: 22px 26px; } }
 /* Her linen-weave texture (texture-linen-cream.jpg) as a band surface, kept linen-coloured. */
 .tex-weave { background-color: var(--color-linen); background-image: url("/img/texture-linen-cream.jpg"); background-size: 512px 512px; background-blend-mode: multiply; }
+/* Her new textures 28 Nov, re-toned to the approved palette (scripts in the session; files in public/img):
+   sand plaster → SAMA sage #969D7D · onyx marble → pale sage #E3E6D6 · linen canvas → SAMA olive #606A4D.
+   Every SAMA-olive and pale-sage surface now carries its texture, never flat. */
+.bg-samaolive { background-image: url("/img/texture-canvas-olive.jpg"); background-size: cover; background-position: center; }
+.bg-palesage { background-image: url("/img/texture-onyx-pale.jpg"); background-size: cover; background-position: center; }
+.tex-sand { background: #969D7D url("/img/texture-sand-sage.jpg") center / cover; color: var(--color-ink); }
+.tex-sand .text-olive, .bg-palesage .text-olive { color: var(--color-ink); }

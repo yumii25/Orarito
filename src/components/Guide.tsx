@@ -17,8 +17,9 @@ export function Rich({ text }: { text: string }) {
 const SURF = [
   "tex-weave text-ink",
   "bg-khaki text-ink",
-  "bg-linen text-ink",
   "bg-palesage text-ink",
+  "tex-sand",
+  "bg-linen text-ink",
 ];
 const CARD = ["bg-cream", "bg-linen", "bg-palesage", "bg-cream"];
 
