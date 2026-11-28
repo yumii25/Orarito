@@ -107,3 +107,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/content/medical/glp1-dry-mouth-reflux-deep-28nov.md — deep evidence: GLP-1 and dry mouth / acid reflux / teeth, 28 Nov.
 - docs/05-content/toothpaste-section-concepts-28nov.md — 3 Vogue concepts for the toothpaste comparison (pick A 'The Shelf'), full copy, 28 Nov.
 - docs/07-images/glp1-chapter-image-list-28nov.md — 8 images for the GLP-1 chapter (one per block), prompts, 28 Nov.
+- docs/05-content/core-01-toothpaste-fluoride-28nov.md — Core 01 Toothpaste & Fluoride: types, kids/adults/high risk, fluoride rinse, white spots, myths, combinations, Kuwait market examples (DRAFT for her clinical review), 28 Nov.
