@@ -256,3 +256,4 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 .bg-palesage { background-image: url("/img/texture-onyx-pale.jpg"); background-size: cover; background-position: center; }
 .tex-sand { background: #969D7D url("/img/texture-sand-sage.jpg") center / cover; color: var(--color-ink); }
 .tex-sand .text-olive, .bg-palesage .text-olive { color: var(--color-ink); }
+.bg-sand { background-image: url("/img/texture-paper-cream.jpg"); background-size: 352px 352px; background-blend-mode: multiply; }

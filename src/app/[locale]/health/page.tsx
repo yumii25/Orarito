@@ -23,6 +23,10 @@ function Bridge({ children }: { children: React.ReactNode }) {
   );
 }
 
+/* Her order 28 Nov: the five body links must POP, each its own strong palette colour + texture (not muted cream cards):
+   blood sugar = sand-sage plaster · heart = terracotta · pregnancy = sand · kidneys = SAMA olive canvas · memory = textured mocha. */
+const POP = ["tex-sand", "bg-terracotta text-cream", "bg-sand text-ink", "bg-samaolive text-cream", "surface-dark tex-dark"];
+
 function NotProven({ id, text }: { id: string; text: string }) {
   return (
     <div className="mt-4 border-t border-current/20">
@@ -179,21 +183,21 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
             ].map((c, i) => (
               <li key={c.k} className={i === 0 ? "md:col-span-2" : ""}>
                 <Reveal delay={150 + (i % 2) * 150} className="h-full">
-                  <article className={`panel h-full p-7 md:p-9 shadow-[0_10px_30px_rgba(42,35,27,.10)] ${i % 2 ? "bg-linen" : "bg-cream"}`}>
-                    <p className="caps-label text-olive">{c.k}</p>
-                    <p className="mt-3 font-display italic text-[19px] md:text-[21px] text-ink/80">&ldquo;{c.q}&rdquo;</p>
+                  <article className={`panel h-full p-7 md:p-9 shadow-[0_14px_36px_rgba(42,35,27,.18)] ${POP[i]}`}>
+                    <p className="caps-label opacity-85">{c.k}</p>
+                    <p className="mt-3 font-display italic text-[19px] md:text-[21px] opacity-85">&ldquo;{c.q}&rdquo;</p>
                     <h3 className="mt-2 font-display text-[28px] md:text-[34px] leading-[1.12]">{c.t1} <em>{c.em}</em></h3>
                     <div className={c.stat ? "mt-4 grid md:grid-cols-[1fr_auto] gap-6 items-start" : "mt-4"}>
                       <p className="text-[16px] md:text-[17px] leading-relaxed font-light">{c.body}</p>
                       {c.stat && (
                         <div className="md:text-right md:max-w-[220px]">
-                          <span className="block font-numeral text-[64px] md:text-[88px] leading-none text-terracotta">{c.stat}</span>
-                          <span className="block text-[13px] leading-snug text-ink/75 mt-1">{c.statLine}</span>
+                          <span className="block font-numeral text-[64px] md:text-[88px] leading-none">{c.stat}</span>
+                          <span className="block text-[13px] leading-snug opacity-80 mt-1">{c.statLine}</span>
                         </div>
                       )}
                     </div>
                     <NotProven id={`np-${i}`} text={c.np} />
-                    <p className="mt-4 text-[12px] text-ink/70">Source: {c.src}</p>
+                    <p className="mt-4 text-[12px] opacity-75">Source: {c.src}</p>
                   </article>
                 </Reveal>
               </li>
