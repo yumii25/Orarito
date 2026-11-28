@@ -7,18 +7,20 @@ import { BRAND_NAME, GUIDE_NAME, PROTOTYPE_MODE, SITE_URL } from "@/lib/config";
 import { ui, t, other } from "@/lib/i18n";
 import { track, hasConsent, setConsent } from "@/lib/track";
 
+// Tab icons approved by the founder 27 Nov (shapes from our hero room): arch · toothbrush + drop · storefront · flask with olive leaf.
 const icons = {
-  home: <path d="M4 11l8-6 8 6v8H4z" />,
-  routine: <><circle cx="12" cy="12" r="8" /><path d="M12 8v4l3 2" /></>,
+  home: <><path d="M4 20.5h16" /><path d="M6.5 20.5V11a5.5 5.5 0 0 1 11 0v9.5" /><path d="M9.5 20.5v-8a2.5 2.5 0 0 1 5 0v8" /></>,
+  routine: <><g transform="rotate(-32 12 12)"><path d="M2.5 14.2h9.5" /><rect x="12" y="12.9" width="8" height="2.6" rx="1.3" /><path d="M13.8 12.9v-2.6M15.9 12.9v-2.6M18 12.9v-2.6" /></g><path d="M17.6 16.2c1.1 1.3 1.7 2.3 1.7 3a1.7 1.7 0 0 1-3.4 0c0-.7.6-1.7 1.7-3z" /></>,
   shelf: <path d="M4 7h16M4 17h16M7 7v10M17 7v10" />,
-  guide: <><circle cx="11" cy="11" r="6" /><path d="M16 16l4 4" /></>,
-  health: <path d="M6 4h9l3 3v13H6z" />,
+  guide: <><path d="M4 9.5h16l-1.5-5h-13z" /><path d="M4 9.5a2 2 0 0 0 4 0 2 2 0 0 0 4 0 2 2 0 0 0 4 0 2 2 0 0 0 4 0" /><path d="M5.5 11.3v9.2h13v-9.2" /><path d="M10 20.5v-4.3a2 2 0 0 1 4 0v4.3" /></>,
+  health: <><path d="M9.5 3.5h5" /><path d="M10.5 3.5v5.2L5.4 17.6a2 2 0 0 0 1.7 2.9h9.8a2 2 0 0 0 1.7-2.9l-5.1-8.9V3.5" /><path d="M12 18.3c-.1-2.4 1.3-4 3.3-4.4.2 2.3-1.1 4-3.3 4.4z" /><path d="M12 18.3c.6-1.2 1.6-2.2 2.6-2.8" /></>,
 };
 
 export function Header({ locale }: { locale: Locale }) {
   const path = usePathname() || `/${locale}`;
   const swapped = path.replace(/^\/(en|ar)/, `/${other(locale)}`);
   const [open, setOpen] = useState(false);
+  // Her decision 27 Nov: the header is CREAM with the paper wallpaper texture (B) on every page, never transparent (keeps the carved ORARITO in the hero free).
   const links: [string, { en: string; ar: string }][] = [
     ["ritual", { en: "21-day ritual", ar: "روتين الـ٢١ يومًا" }],
     ["shelf", { en: "My tools", ar: "My tools" }],
@@ -31,7 +33,7 @@ export function Header({ locale }: { locale: Locale }) {
   const enPath = path.replace(/^\/(en|ar)/, "/en"), arPath = path.replace(/^\/(en|ar)/, "/ar");
   const abs = (p: string) => SITE_URL + (p.endsWith("/") ? p : p + "/");
   return (
-    <header className="sticky top-0 z-30 bg-cream/95 backdrop-blur border-b hairline">
+    <header className="sticky top-0 z-30 header-tex border-b hairline">
       <link rel="canonical" href={abs(path)} />
       <link rel="alternate" hrefLang="en" href={abs(enPath)} />
       <link rel="alternate" hrefLang="ar" href={abs(arPath)} />
@@ -43,8 +45,8 @@ export function Header({ locale }: { locale: Locale }) {
         {/* Temporary wordmark: name in Cormorant Garamond, Latin letters on both sites (brief §1). */}
         <Link href={`/${locale}`} className="font-numeral text-[26px] tracking-wide" lang="en">{BRAND_NAME}</Link>
         <nav className="hidden md:flex gap-6 text-[15px]" aria-label={t(ui.nav.main, locale)}>
-          {(["routine", "guide", "health"] as const).map((k) => (
-            <Link key={k} href={`/${locale}/${k}`} className="hover:text-olive">{t(ui.nav[k], locale)}</Link>
+          {(["home", "routine", "guide", "health"] as const).map((k) => (
+            <Link key={k} href={k === "home" ? `/${locale}` : `/${locale}/${k}`} className="hover:text-olive">{t(ui.nav[k], locale)}</Link>
           ))}
         </nav>
         <div className="flex items-center gap-2">
@@ -77,7 +79,7 @@ export function BottomNav({ locale }: { locale: Locale }) {
         const active = seg ? path.startsWith(href) : path === href || path === href + "/";
         return (
           <Link key={k} href={href} aria-current={active ? "page" : undefined} className={`flex flex-col items-center gap-1 min-h-12 justify-center text-[11px] ${active ? "text-ink" : "text-muted"}`}>
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true">{icons[k]}</svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{icons[k]}</svg>
             {t(ui.nav[k], locale)}
           </Link>
         );
@@ -110,22 +112,25 @@ export function Footer({ locale }: { locale: Locale }) {
 
 // Lama · لمى — icon only in the MVP: no AI, a "coming soon" sheet + notify-me (brief §3.1c).
 export function LamaButton({ locale }: { locale: Locale }) {
+  const path = usePathname() || "";
   const [open, setOpen] = useState(false);
   const [sent, setSent] = useState(false);
   const name = GUIDE_NAME[locale];
+  // Her order 27 Nov: Ask LAMA shows on the home page only, removed from every other page.
+  if (!/^\/(en|ar)\/?$/.test(path)) return null;
   return (
     <>
       <button
         onClick={() => { setOpen(true); track("lama_icon_tapped"); }}
-        className="fixed z-40 end-4 bottom-24 md:bottom-8 flex items-center gap-2 rounded-full bg-olive text-cream ps-3 pe-4 min-h-12 shadow-lg"
+        className="fixed z-40 end-3 bottom-20 md:bottom-5 flex items-center gap-1.5 rounded-full bg-olive text-cream ps-2 pe-3 min-h-9 shadow-md"
       >
-        <span aria-hidden="true" className="w-7 h-7 rounded-full bg-cream/15 flex items-center justify-center font-ar-display text-base">ل</span>
-        <span className="text-sm">{locale === "en" ? `Ask ${name}` : `اسألي ${name}`}</span>
+        <span aria-hidden="true" className="w-6 h-6 rounded-full bg-cream/15 flex items-center justify-center font-ar-display text-[13px]">ل</span>
+        <span className="text-[12px] flex items-baseline gap-1.5">{locale === "en" ? <>Ask <span className="lama-mark">{name}</span></> : `اسألي ${name}`}</span>
       </button>
       {open && (
         <div role="dialog" aria-modal="true" aria-labelledby="lama-title" className="fixed inset-0 z-50 bg-ink/40 flex items-end md:items-center justify-center" onClick={() => setOpen(false)}>
           <div className="bg-cream w-full md:max-w-md panel rounded-b-none md:rounded-b-[28px] p-7 grid gap-4" onClick={(e) => e.stopPropagation()}>
-            <h2 id="lama-title" className="font-display text-3xl">{locale === "en" ? `${name} is coming soon` : `${name} قريبًا`}</h2>
+            <h2 id="lama-title" className="font-display text-3xl">{locale === "en" ? <><span className="lama-mark">{name}</span> is coming soon</> : `${name} قريبًا`}</h2>
             <p className="text-muted leading-relaxed">{locale === "en" ? "Your guide for the questions you always ask about your mouth." : "دليلكِ للأسئلة التي تسألينها دائمًا عن فمك."}</p>
             {sent ? (
               <p className="text-olive">{locale === "en" ? "We'll let you know. Check your inbox to confirm." : "سنخبرك. تحققي من بريدك للتأكيد."}</p>

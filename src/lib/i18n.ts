@@ -11,7 +11,7 @@ export const ui = {
     home: { en: "Home", ar: "الرئيسية" },
     routine: { en: "Ritual", ar: "الروتين" },
     shelf: { en: "My tools", ar: "My tools" },
-    guide: { en: "Boutique", ar: "Boutique" },
+    guide: { en: "Oral boutique", ar: "Boutique" }, // EN tab label: her yes 27 Nov; page title stays "Oral care boutique". AR label still open (creative director Q4).
     health: { en: "Oral Lab", ar: "Oral Lab" },
     main: { en: "Main navigation", ar: "التنقل الرئيسي" },
     menu: { en: "Menu", ar: "القائمة" },

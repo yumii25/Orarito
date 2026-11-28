@@ -12,6 +12,8 @@ Map of every document: docs/INDEX.md (add any new file there).
 - 07: images in progress, she generates in Google Flow; approved files in docs/07-images/generated/. Hero video: 3 clips, prompts in docs/07-images/hero-video-prompt-v3-cinematography-27nov.md (clip 1 start frame = space-room-engraved-sign-v1-flow.jpg).
 - 08 build NEXT: the site already exists (Next.js). Do NOT re-run docs/01-website-build-prompt.md from scratch: it is the original brief; newer decisions (BRAND-SOURCE.md, this file) win. Stage 08 = apply approved copy, images, structure to the existing code.
 
+- 28 Nov: stage 08 Home rebuild started (prompt docs/08-build/BUILD-AGENT-PROMPT-27nov.md). SECTION 1 HERO APPROVED: SAMA proportions checked against SAMA's own 390/1440 screenshots (docs/research/desktop-comparison/evidence/shots/): headline + ONE serif line (first sentence of the promise) + rectangular button; video desktop / still mobile; header cream with paper texture B (her image, licence to confirm) on every page; new tab icons (arch · toothbrush+drop · storefront · flask+olive leaf); tab 3 label "Oral boutique" (page title stays "Oral care boutique"); Ask LAMA styled L A M A, smaller, Home only. PARKED for a later section: "THE AESTHETIC AND WELLNESS DUO" and "One step tonight. Years of it to come." Approved green for textured cards = #969D7D (her sage plaster image re-toned). NEXT: section 2.
+
 ## Stage order (founder rule, 26 Nov) — every session, cloud and desktop
 Her words: «لازم نمشي بالترتيب مهما كنا فين. لازم توقفيني لو طلعنا بالترتيب.»
 - Stages: 00 Brief → 01 Research → 02 References → 03 Brand guide (voice + visual) → 04 Strategy → 05 Content → 06 Design → 07 Images → 08 Build → 09 QA.

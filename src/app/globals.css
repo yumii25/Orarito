@@ -28,7 +28,10 @@
 
 html { background: var(--color-cream); }
 body {
-  background: var(--color-cream);
+  /* Cream wallpaper texture = option B, her choice 27 Nov: built from HER reference image (cream paper), re-toned so the mean colour is cream #FEFCF4,
+     grain softened, mirror-tiled. Source licence/origin to confirm before launch. Option A (linen, made in code) kept: scripts/make-linen-texture.py. */
+  background: var(--color-cream) url("/img/texture-paper-cream.jpg") repeat;
+  background-size: 512px 512px;
   color: var(--color-ink);
   font-family: var(--font-body-en);
   font-weight: 400;
@@ -83,3 +86,43 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
   .reveal-1, .reveal-2, .reveal-3 { animation: none; }
   * { scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* ---- SAMA motion (docs/research/sama/SAMA-motion-instructions.md, measured values) ---- */
+/* Text fade-up §3: opacity 0 -> 1, rises 68 px, 1.25 s ease, once. */
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(68px); } to { opacity: 1; transform: none; } }
+.fx { opacity: 0; transform: translateY(68px); }
+.fx-in { animation: fadeInUp 1.25s ease both; }
+/* Main button §5: olive-style pulse ring every 3.2 s (12 px, fades, ease-out) + shine sweep every 4.5 s (rests 70%). */
+@keyframes samaPulse { 0% { box-shadow: 0 0 0 0 rgba(107,78,55,.45); } 70%, 100% { box-shadow: 0 0 0 12px rgba(107,78,55,0); } }
+@keyframes samaShine { 0%, 70% { left: -60%; } 100% { left: 130%; } }
+.btn-sama { position: relative; overflow: hidden; animation: samaPulse 3.2s ease-out infinite; transition: background-color .28s ease; }
+.btn-sama::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; pointer-events: none;
+  background: linear-gradient(100deg, transparent, rgba(254,252,244,.38), transparent);
+  transform: skewX(-20deg); animation: samaShine 4.5s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fx { opacity: 1; transform: none; }
+  .fx-in { animation: none; }
+  .btn-sama, .btn-sama::after { animation: none; }
+}
+/* Keyboard focus on the hero button: cream ring (the default mocha ring is invisible on the dark photo). */
+.btn-sama:focus-visible { outline: 2px solid var(--color-cream); outline-offset: 4px; }
+/* LAMA written like the SAMA wordmark (her order 27 Nov): all capitals, wide letter spacing, thin serif. */
+.lama-mark { font-family: var(--font-serif-en); font-weight: 400; text-transform: uppercase; letter-spacing: .3em; margin-inline-end: -.3em; font-size: 1.1em; }
+/* Hero button = SAMA's hero button (their screenshots): a RECTANGLE, small capitals, wide spacing.
+   Mobile: thin cream outline on the photo. Desktop: light fill (SAMA uses khaki; ours is linen, from our palette) with ink text. */
+.btn-hero {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 28px;
+  border: 1px solid var(--color-cream); color: var(--color-cream); background: transparent;
+  font-family: var(--font-body-en); font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  transition: background-color .28s ease, color .28s ease;
+}
+.btn-hero:hover { background: rgba(254,252,244,.12); }
+.btn-hero:focus-visible { outline: 2px solid var(--color-cream); outline-offset: 4px; }
+@media (min-width: 768px) {
+  .btn-hero { background: var(--color-linen); border-color: var(--color-linen); color: var(--color-ink); }
+  .btn-hero:hover { background: var(--color-cream); }
+}
+/* Header: cream with the same paper wallpaper texture (B), her decision 27 Nov. */
+.header-tex { background: var(--color-cream) url("/img/texture-paper-cream.jpg") repeat; background-size: 512px 512px; }
