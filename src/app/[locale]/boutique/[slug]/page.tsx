@@ -5,6 +5,10 @@ import index from "@/content/core/index.json";
 import c1 from "@/content/core/toothpaste-fluoride.json";
 import c2 from "@/content/core/between-teeth-brushes.json";
 import c3 from "@/content/core/mouthwash.json";
+import Script from "next/script";
+import { BASE } from "@/lib/base";
+import { TheEdit } from "@/components/TheEdit";
+import { Reveal } from "@/components/Reveal";
 
 // One core chapter (structure first; she edits the visuals after). Content = the evidence writer's chapter, converted
 // by scripts/core-to-json.py (internal lists, markers and citation numbers removed). Draft, under her clinical review.
@@ -46,10 +50,11 @@ export default async function Chapter({ params }: { params: Promise<{ locale: Lo
         </ol>
       </section>
       {c.sections.map((s, i) => (
-        <section key={s.id} id={s.id} className={`${i === 0 ? "moment-terra" : i % 2 ? "c-stone" : "tex-cream"} py-14 md:py-20 px-5 md:px-6 scroll-mt-20`}>
+        <section key={s.id} id={s.id} className={`${i === 0 ? "moment-terra" : i % 2 ? "tex-cream" : "c-stone"} py-14 md:py-20 px-5 md:px-6 scroll-mt-20`}>
           <div className="mx-auto max-w-4xl">
             <p className={i === 0 ? "chapter-eyebrow !text-cream" : "chapter-eyebrow"}>{String(i + 1).padStart(2, "0")}</p>
-            <h2 className="mt-2 font-display font-light text-[30px] md:text-[44px] leading-[1.1]"><Rich text={s.title} /></h2>
+            <Reveal><h2 className="mt-2 font-display font-light text-[30px] md:text-[44px] leading-[1.1]"><Rich text={s.title} /></h2></Reveal>
+            {s.edit && <div className="mt-8"><TheEdit /></div>}
             <div className="core-prose mt-6" dangerouslySetInnerHTML={{ __html: s.html }} />
           </div>
         </section>
@@ -58,6 +63,7 @@ export default async function Chapter({ params }: { params: Promise<{ locale: Lo
         <p className="caps-label">NEXT CHAPTER</p>
         <Link href={L(`boutique/${next.slug}`)} className="mt-3 inline-block font-display text-[28px] md:text-[40px] leading-[1.15] hover:underline"><Rich text={next.question} /></Link>
       </section>
+      {slug === "toothpaste-fluoride" && <Script src={BASE + "/js/edit.js"} strategy="afterInteractive" />}
     </>
   );
 }

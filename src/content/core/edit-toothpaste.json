@@ -1,0 +1,151 @@
+{
+  "title": "The *Edit*",
+  "dek": "Start from what you notice. We show the toothpaste that fits, and why.",
+  "types": [
+    {
+      "id": "standard",
+      "name": "Standard *fluoride*",
+      "sub": "1,350–1,500 ppm",
+      "does": "Prevents decay; the default",
+      "forYou": "Almost every adult and child 7+",
+      "cant": "",
+      "level": "established",
+      "note": ""
+    },
+    {
+      "id": "sensitivity",
+      "name": "*Sensitivity* toothpaste",
+      "sub": "potassium salts, stannous fluoride, arginine, bioactive glass",
+      "does": "Calms the nerve or plugs open tubes in dentine",
+      "forYou": "Short, sharp twinge to cold, several teeth",
+      "cant": "Find the cause; fix a crack or cavity",
+      "level": "moderate",
+      "note": ""
+    },
+    {
+      "id": "stannous",
+      "name": "Stannous *fluoride*",
+      "sub": "fluoride + tin",
+      "does": "Fluoride for decay + fewer bleeding sites short term",
+      "forYou": "Bleeding gums, alongside cleaning; acid wear",
+      "cant": "Treat gum disease",
+      "level": "moderate",
+      "note": "All 18 trials manufacturer-sponsored"
+    },
+    {
+      "id": "whitening",
+      "name": "*Whitening* toothpaste",
+      "sub": "abrasives, low peroxide, blue pigment",
+      "does": "Removes surface stain",
+      "forYou": "Tea, coffee, smoke stain",
+      "cant": "Change the tooth's own colour, crowns or fillings",
+      "level": "moderate",
+      "note": "Long-term wear: still being studied"
+    },
+    {
+      "id": "nanoha",
+      "name": "Nano-*hydroxyapatite*",
+      "sub": "a mineral like enamel's, very small particles",
+      "does": "Promising for sensitivity; a few trials for decay",
+      "forYou": "Sensitivity; women avoiding fluoride, after a dentist's advice",
+      "cant": "Replace fluoride on current evidence",
+      "level": "still",
+      "note": ""
+    },
+    {
+      "id": "charcoal",
+      "name": "*Charcoal* toothpaste",
+      "sub": "",
+      "does": "No proven benefit; abrasive in laboratory tests; often no fluoride",
+      "forYou": "No group identified",
+      "cant": "Whiten safely (not shown)",
+      "level": "still",
+      "note": "",
+      "notRec": true
+    },
+    {
+      "id": "herbal",
+      "name": "Herbal / *fluoride-free*",
+      "sub": "",
+      "does": "Helps cleaning (the brush does it); no decay protection unless fluoride is added",
+      "forYou": "Preference, knowingly",
+      "cant": "Prevent decay without fluoride",
+      "level": "established",
+      "note": "Established: the protection is lost"
+    },
+    {
+      "id": "prescription",
+      "name": "*Prescription* high-fluoride",
+      "sub": "2,800 / 5,000 ppm",
+      "does": "Stronger decay prevention for high risk",
+      "forYou": "Active decay, dry mouth, exposed roots, head-and-neck radiotherapy",
+      "cant": "Replace cutting down sugar",
+      "level": "moderate",
+      "note": "UK conditional recommendation"
+    }
+  ],
+  "concerns": [
+    {
+      "id": "everyday",
+      "label": "Everyday care",
+      "show": [
+        "standard",
+        "herbal"
+      ],
+      "line": "If you have no special concern, choose a standard fluoride toothpaste (1,350–1,500 ppm), because it prevents decay and suits almost every adult and child 7+."
+    },
+    {
+      "id": "bleeding",
+      "label": "Bleeding gums",
+      "show": [
+        "stannous",
+        "standard"
+      ],
+      "line": "If your gums bleed, choose stannous fluoride alongside cleaning, because it adds fewer bleeding sites short term to fluoride's decay protection. It does not treat gum disease."
+    },
+    {
+      "id": "sensitivity",
+      "label": "Sensitivity",
+      "show": [
+        "sensitivity",
+        "nanoha",
+        "stannous"
+      ],
+      "line": "If cold gives several teeth a short, sharp twinge, choose a sensitivity toothpaste, because it calms the nerve or plugs open tubes in dentine. It cannot find the cause."
+    },
+    {
+      "id": "stains",
+      "label": "Stains",
+      "show": [
+        "whitening",
+        "charcoal",
+        "standard"
+      ],
+      "line": "If tea, coffee or smoke stain your teeth, choose a whitening toothpaste, because it removes surface stain. It cannot change the tooth's own colour."
+    },
+    {
+      "id": "nofluoride",
+      "label": "Fluoride-free",
+      "show": [
+        "nanoha",
+        "herbal",
+        "charcoal"
+      ],
+      "line": "If you prefer to avoid fluoride, choose nano-hydroxyapatite after a dentist's advice, because it is promising for sensitivity, but on current evidence it does not replace fluoride."
+    },
+    {
+      "id": "highrisk",
+      "label": "High decay risk",
+      "show": [
+        "prescription",
+        "standard"
+      ],
+      "line": "If you have active decay, a dry mouth or exposed roots, ask your dentist about prescription high-fluoride, because it gives stronger decay prevention for high risk."
+    }
+  ],
+  "levels": {
+    "established": "Established",
+    "moderate": "Moderate",
+    "still": "Still being studied"
+  }
+}

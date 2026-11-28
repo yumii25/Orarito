@@ -36,9 +36,17 @@ def clean(t):
 
 DROP = re.compile(r"(founder|Her line|Lines that are safe|Lines to avoid|her clinical wording|for the founder|IQ line|Copied exactly|file's own note|Structure idea taken|Gaps in the market file|could not be reached|this session|CSV rows|Notes on the file|^From: our market table|BRAND-SOURCE allows|proposed in R0|R0\d proposes|Mechanism per row|Head size is listed)", re.I)
 CUT = re.compile(r"^(sources?|source|date checked|date|spec in file|status.*|file status|flag.*)$", re.I)
-NUM = re.compile(r"^\s*(\d+[A-Za-z](\.\d+)?|\d+\.\d+)\s+")
-def polish(html):
+NUM = re.compile(r"^\s*(\d+[A-Za-z](\.\d+)?\.?|\d+\.\d+)\s+")
+def polish(html, edit=False):
     soup = BeautifulSoup(html, "html.parser")
+    if edit:                                                  # "The Edit" replaces the comparison table; the per-type answers fold away
+        h = soup.find("h3"); t = soup.find("table")
+        if h: h.decompose()
+        if t: t.decompose()
+        det = soup.new_tag("details", attrs={"class": "core-more"}); sm = soup.new_tag("summary"); sm.string = "The full answer for each type"
+        det.append(sm)
+        for el in list(soup.contents): det.append(el.extract())
+        soup.append(det)
     for el in soup.find_all(["p", "li", "h3", "h4"]):
         if DROP.search(el.get_text()): el.decompose()
     for el in soup.find_all(["h3", "h4", "strong"]):          # sub-numbers (2b.1, 5A) did not match the page's sections
@@ -88,11 +96,11 @@ for slug, fname, name, q in CH:
         KEEP = {"NHS", "ADA", "UK", "CPC", "HA", "WHO", "EFP"}
         ws = [w if w.strip(":,()") in KEEP else (w.lower() if w.isupper() else w) for w in ws]
         t = " ".join(ws); t = t[:1].upper() + t[1:]
-        html = polish(markdown.markdown(clean(body), extensions=["tables"]))
+        html = polish(markdown.markdown(clean(body), extensions=["tables"]), edit=(slug == "toothpaste-fluoride" and t.startswith("The difference")))
         sid = re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")[:40]
         kw = next((w for w in KEYW if re.search(r"\b" + re.escape(w) + r"\b", t)), None)   # key word in another colour (her rule)
         title_rich = re.sub(r"\b" + re.escape(kw) + r"\b", "*" + kw + "*", t, count=1) if kw else t
-        sections.append({"id": sid, "title": title_rich, "plain": t, "html": html})
+        sections.append({"id": sid, "title": title_rich, "plain": t, "html": html, "edit": slug == "toothpaste-fluoride" and t.startswith("The difference")})
     data = {"slug": slug, "name": name, "question": q, "sections": sections}
     (ROOT / "src/content/core" / f"{slug}.json").write_text(json.dumps(data, ensure_ascii=False))
     out_index.append({"slug": slug, "name": name, "question": q, "parts": [s["plain"] for s in sections]})

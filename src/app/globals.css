@@ -365,3 +365,37 @@ header .fx-in { animation-duration: .8s; }
   .core-prose table.core-table td.dash { display: none; }
 }
 main:has(> .band-khaki:last-child) + footer, main:has(> section.tex-cream:last-child) + footer { margin-top: 0; }
+/* "The Edit" (her yes 28 Nov): colour = meaning. Sage = your pick, khaki = moderate, blush/terracotta = still studied, muted stone = not recommended. */
+.edit-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.edit-chip { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(42,35,27,.4); background: transparent; color: var(--color-ink); font-size: 15px; transition: background-color .3s, color .3s, border-color .3s; }
+.edit-chip:hover { border-color: #606A4D; }
+.edit-chip[aria-pressed="true"] { background: #606A4D; border-color: #606A4D; color: #FEFCF4; }
+.edit-line { background: #F0E6DB; border-radius: 16px; padding: 14px 18px; font-size: 17px; line-height: 1.55; display: grid; gap: 4px; }
+.edit-line strong { color: #7F4726; font-size: 12px; letter-spacing: .14em; font-weight: 600; }
+.edit-shelf { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 340px)); }
+@media (max-width: 767px) { .edit-shelf { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 82%; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 6px 8px; } .edit-card { scroll-snap-align: start; } }
+.edit-card { position: relative; display: flex; flex-direction: column; gap: 8px; padding: 26px 22px 22px; border-radius: 20px; box-shadow: 0 10px 30px rgba(42,35,27,.12); transition: opacity .5s, transform .5s; }
+.edit-card[hidden] { display: none; }
+.edit-card.c-sage { outline: 2px solid #7F4726; outline-offset: 3px; }
+.edit-pick:empty { display: none; }
+.edit-pick { align-self: flex-start; background: #7F4726; color: #FEFCF4; font-size: 12px; letter-spacing: .16em; font-weight: 600; padding: 5px 12px; border-radius: 999px; }
+.edit-not { align-self: flex-start; font-size: 12px; letter-spacing: .14em; font-weight: 600; color: #7F4726; }
+.edit-muted { background: #E6E3D3; color: #4E463F; --em: #4E463F; }
+.edit-dim { filter: saturate(.6); }
+.edit-rows { display: grid; gap: 10px; margin-top: 8px; }
+.edit-rows dt { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; opacity: .8; }
+.edit-rows dd { font-size: 16px; line-height: 1.45; margin: 2px 0 0; }
+.edit-save { margin-top: 14px; min-height: 44px; border-radius: 999px; border: 1px solid currentColor; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; background: transparent; color: inherit; }
+.edit-save[aria-pressed="true"] { background: #F0E6DB; color: #7F4726; border-color: #F0E6DB; }
+.edit-all { min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid rgba(42,35,27,.45); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; }
+.edit-anim .edit-card:not([hidden]) { animation: editIn .6s cubic-bezier(.2,.7,.2,1) both; }
+.edit-anim .edit-card:nth-child(2) { animation-delay: .15s; } .edit-anim .edit-card:nth-child(3) { animation-delay: .3s; }
+@keyframes editIn { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .edit-anim .edit-card { animation: none; } }
+/* QA on The Edit (28 Nov): legible pick card, clear pills, saved state visible on stone. */
+.c-sage.edit-card h3 { color: #FEFCF4; }
+.c-sage .quiz-level--established { background: #FEFCF4; color: #606A4D; }
+.c-sage .edit-rows dt, .edit-card.c-sage p { opacity: 1; }
+.c-stone .quiz-level--still { box-shadow: inset 0 0 0 1px rgba(127,71,38,.35); }
+.edit-card[data-id="herbal"] .quiz-level--established { background: transparent; color: inherit; box-shadow: inset 0 0 0 1px currentColor; }
+.c-stone .edit-save[aria-pressed="true"] { background: #7F4726; color: #FEFCF4; border-color: #7F4726; }
