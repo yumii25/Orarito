@@ -153,3 +153,10 @@ One point per correct answer, 0–8. The cut-offs are my proposal (her call).
 - No exclamation marks. One italic word per title. Each why is at most 2 sentences. No brand appears except Dyson (news context). No price. No "best / only / first". No plain "a dentist".
 
 *Educational content, not a substitute for a dental examination.*
+
+
+## Her clinical wording (28 Nov, applied to src/content/awareness-quiz.json)
+- Q1 bristles: soft, medium, hard; hard is always avoided; "harder cleans better" is the opposite; hard bristles can lead to gum recession.
+- Dyson line: KEEP as written (incl. "six years"); "very important".
+- Adult strength: 1,350–1,500 ppm, stated as "according to the UK (British) guideline".
+- Bleeding: "If your gums bleed regularly, always see your dentist."

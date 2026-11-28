@@ -308,3 +308,14 @@ header .fx-in { animation-duration: .8s; }
 .quiz-opt.quiz-right { border-color: #606A4D; background-color: #E3E6D6; }
 .quiz-opt.quiz-wrong { border-color: #7F4726; background-color: #F0E6DB; color: #7F4726; }
 .quiz-opt:disabled { cursor: default; }
+/* Awareness quiz answer (her correction 28 Nov): light card, ink text, coloured verdict + evidence level, decision band in sage. */
+.quiz-answer { background: var(--color-cream) url("/img/texture-paper-cream.jpg"); background-size: 352px 352px; background-blend-mode: multiply; color: var(--color-ink); box-shadow: 0 10px 30px rgba(42,35,27,.12); }
+.quiz-verdict { display: inline-flex; align-items: center; min-height: 34px; padding: 0 16px; border-radius: 999px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
+.quiz-answer[data-state="right"] .quiz-verdict { background: #606A4D; color: #FEFCF4; }
+.quiz-answer[data-state="wrong"] .quiz-verdict { background: #7F4726; color: #FEFCF4; }
+.quiz-level { justify-self: start; display: inline-flex; padding: 4px 12px; border-radius: 999px; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; }
+.quiz-level--established { background: #606A4D; color: #FEFCF4; }
+.quiz-level--moderate { background: #D2CEAB; color: #2A231B; }
+.quiz-level--still { background: #F0E6DB; color: #7F4726; }
+.quiz-next { display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #FEFCF4; color: #2A231B; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; border-radius: 2px; }
+.quiz-next:hover { background: #F1EFE4; }

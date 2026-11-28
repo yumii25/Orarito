@@ -43,7 +43,8 @@
           else if (o === b) o.classList.add("quiz-wrong");
         });
         var ans = q.querySelector("[data-answer]");
-        ans.querySelector("[data-verdict]").textContent = right ? "YOU KNEW IT" : "MOST PEOPLE MISS THIS ONE";
+        ans.dataset.state = right ? "right" : "wrong";
+        ans.querySelector("[data-verdict]").textContent = right ? "You knew it" : "Most people miss this one";
         ans.hidden = false;
         ans.scrollIntoView({ behavior: "smooth", block: "nearest" });
       });
@@ -56,7 +57,7 @@
     score = 0; result.hidden = true;
     qs.forEach(function (q) {
       delete q.dataset.done;
-      q.querySelector("[data-answer]").hidden = true;
+      q.querySelector("[data-answer]").hidden = true; delete q.querySelector("[data-answer]").dataset.state;
       q.querySelectorAll("[data-opt]").forEach(function (o) { o.disabled = false; o.classList.remove("quiz-right", "quiz-wrong"); });
     });
     show(0);

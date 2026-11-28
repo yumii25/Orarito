@@ -55,15 +55,41 @@ export default async function Awareness({ params }: { params: Promise<{ locale: 
               ))}
             </div>
             {/* The answer: WHY + evidence + decision (her rule: always answer why) */}
-            <div data-answer hidden className="panel c-sage p-7 md:p-9 grid gap-4">
-              <p data-verdict className="caps-label" />
-              <p className="font-display text-[22px] md:text-[26px] leading-snug"><span className="caps-label block mb-2 opacity-90">WHY</span><Rich text={q.why} /></p>
-              {q.dyson && <p className="text-[16px] leading-relaxed border-s-2 border-cream/50 ps-4"><Rich text={q.dyson} /></p>}
-              <p className="text-[15px] leading-relaxed opacity-95"><span className="caps-label">EVIDENCE · {q.level}</span><br /><Rich text={clean(q.evidence)} /></p>
-              <p className="text-[16px] leading-relaxed"><span className="caps-label block mb-1">TAKEAWAY</span><Rich text={q.takeaway} /></p>
-              <div className="flex flex-wrap gap-3 pt-1">
-                <button type="button" data-next className="sig-btn">{i + 1 < qs.length ? "Next question" : "See my level"}</button>
-                <Link href={L(CHAPTER[q.chapter] ?? "rituals")} className="sig-btn">{"Read: " + (NAME[q.chapter] ?? "the chapter")}</Link>
+            {/* The answer (her correction 28 Nov: not a quote, not white-on-green): verdict chip → the answer → WHY → the proof
+                with its level → a "did you know" inset (Dyson) → YOUR DECISION as the highlighted band → actions. */}
+            <div data-answer hidden className="quiz-answer panel overflow-hidden">
+              <div className="flex flex-wrap items-center gap-3 px-6 md:px-9 pt-6 md:pt-8">
+                <span data-verdict className="quiz-verdict" />
+                <span className="text-[16px] md:text-[17px]">The answer: <strong className="font-semibold">{q.options.find((o) => o.id === q.correct)?.label}</strong></span>
+              </div>
+              <div className="px-6 md:px-9 py-6 md:py-7 grid gap-6">
+                <div className="grid md:grid-cols-[130px_1fr] gap-1 md:gap-6">
+                  <p className="caps-label text-terracotta pt-1">Why</p>
+                  <p className="text-[18px] md:text-[20px] leading-relaxed"><Rich text={q.why} /></p>
+                </div>
+                <div className="grid md:grid-cols-[130px_1fr] gap-1 md:gap-6 border-t hairline pt-5">
+                  <p className="caps-label text-terracotta pt-1">The proof</p>
+                  <div className="grid gap-2">
+                    <span className={`quiz-level quiz-level--${q.level.toLowerCase().split(" ")[0]}`}>{q.level}</span>
+                    <p className="text-[15px] md:text-[16px] leading-relaxed text-muted"><Rich text={clean(q.evidence)} /></p>
+                  </div>
+                </div>
+                {q.dyson && (
+                  <div className="grid md:grid-cols-[130px_1fr] gap-1 md:gap-6 border-t hairline pt-5">
+                    <p className="caps-label text-terracotta pt-1">Did you know</p>
+                    <p className="band-khaki rounded-[18px] px-5 py-4 text-[15px] md:text-[16px] leading-relaxed"><Rich text={q.dyson} /></p>
+                  </div>
+                )}
+              </div>
+              <div className="c-sage px-6 md:px-9 py-6 md:py-7 grid md:grid-cols-[130px_1fr] gap-2 md:gap-6">
+                <p className="caps-label pt-1">Your decision</p>
+                <div className="grid gap-5">
+                  <p className="font-display text-[22px] md:text-[26px] leading-snug"><Rich text={q.takeaway} /></p>
+                  <div className="flex flex-wrap gap-3">
+                    <button type="button" data-next className="quiz-next">{i + 1 < qs.length ? "Next question" : "See my level"}</button>
+                    <Link href={L(CHAPTER[q.chapter] ?? "rituals")} className="sig-btn">{"Read: " + (NAME[q.chapter] ?? "the chapter")}</Link>
+                  </div>
+                </div>
               </div>
             </div>
           </article>
