@@ -91,7 +91,7 @@ export function SignatureCarousel({ cards, button }: { cards: SigCard[]; button:
             <div aria-hidden="true" className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(42,35,27,.06) 0%, rgba(42,35,27,.12) 38%, rgba(42,35,27,.62) 62%, rgba(42,35,27,.78) 100%)" }} />
             <div className="relative z-10 h-full flex flex-col items-center justify-end text-center px-6 pb-10 md:pb-12 gap-3 text-cream">
               <h3 className="font-display text-[28px] md:text-[32px] leading-[1.1]">{c.title}</h3>
-              <p className="text-[17px] md:text-[18px] leading-[1.45] font-light">{c.text.split(/\*([^*]+)\*/).map((part, i) => (i % 2 ? <em key={i} className="font-display text-[1.15em]" style={{ color: "#E2B48C" }}>{part}</em> : part))}</p>
+              <p className="text-[17px] md:text-[18px] leading-[1.45] font-light">{c.text.split(/\*([^*]+)\*/).map((part, i) => (i % 2 ? <em key={i} className="font-display text-[1.15em]">{part}</em> : part))}</p>
               <Link href={c.href} className="sig-btn mt-2">{button}</Link>
             </div>
           </article>
