@@ -74,7 +74,6 @@ Footer on every page: *Educational content. It does not replace an examination b
 **The brush cleans. The paste *protects*.**
 Two jobs happen at once. The bristles lift plaque, the soft film of bacteria, off your teeth and gum line. The paste leaves a thin layer of fluoride on the enamel, helping it take minerals back after the day's acid. In a review of 96 trials, fluoride toothpaste prevented more decay than paste without it.
 **Strength:** Established
-**Not proven (tap):** that the higher adult strength adds more for adults. Only 3 of the 96 trials were in adults; the adult advice extends what was seen in children and teenagers.
 **Source:** UK Delivering Better Oral Health (2025) · Cochrane, 96 trials (2019)
 
 ### 02
