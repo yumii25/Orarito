@@ -27,7 +27,7 @@ export default async function Rituals({ params }: { params: Promise<{ locale: Lo
             <li key={g.slug}>
               <Reveal delay={150 + (i % 3) * 150} className="h-full">
                 <Link href={L(`rituals/${g.slug}`)} className={`panel overflow-hidden h-full flex flex-col shadow-[0_10px_30px_rgba(42,35,27,.12)] ${surf[i]}`}>
-                  {pics[i] ? <div className="relative aspect-[4/3]"><Photo image={pics[i]!} locale={locale} sizes="(min-width: 1024px) 33vw, 100vw" /></div> : <div className="aspect-[4/3] tex-weave" aria-hidden="true" /> /* same height as a photo so every row lines up; her photo for miswak and oils still to come */}
+                  {pics[i] ? <div className="relative aspect-square"><Photo image={pics[i]!} locale={locale} sizes="(min-width: 1024px) 33vw, 100vw" pos={pics[i] === img.tBrushes ? "50% 42%" : "50% 50%"} /></div> : <div className="aspect-square tex-weave" aria-hidden="true" /> /* same height as a photo so every row lines up; her photo for miswak and oils still to come */}
                   <div className="p-7 flex flex-col items-start gap-2 flex-1 min-h-[220px]">
                     <p className="caps-label opacity-80">{String(i + 1).padStart(2, "0")} · {g.tab}</p>
                     <h2 className="font-display text-[26px] md:text-[28px] leading-[1.15]"><Rich text={g.title} /></h2>
