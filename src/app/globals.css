@@ -136,3 +136,10 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 .sense-chip:hover { background: var(--color-linen); }
 .sense-chip[aria-pressed="true"] { background: var(--color-olive); border-color: var(--color-olive); color: var(--color-cream); }
 .sense-chip[aria-pressed="true"] svg { color: var(--color-cream); }
+/* SAMA curtain wipe (measured: background-attachment fixed + cover, ~727 px, 20-25% overlay). Phones: normal scroll
+   (SAMA's own phone recordings showed normal scrolling; fixed backgrounds are also unreliable on iOS). */
+.curtain { background-size: cover; background-position: center; background-color: var(--color-linen); }
+@media (min-width: 768px) { .curtain { background-attachment: fixed; } }
+@media (prefers-reduced-motion: reduce) { .curtain { background-attachment: scroll; } }
+/* Sage card: her plaster texture re-toned to #969D7D (approved supporting green), ink text. */
+.sage-card { background-color: var(--color-sagegreen); background-size: cover; background-position: center; color: var(--color-ink); box-shadow: 0 10px 30px rgba(42,35,27,.12); }

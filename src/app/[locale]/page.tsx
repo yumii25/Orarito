@@ -5,6 +5,7 @@ import { img } from "@/content/images";
 import { articleBySlug } from "@/content/articles";
 import { Photo, EvidenceMeter } from "@/components/bits";
 import { Reveal } from "@/components/Reveal";
+import { BASE } from "@/lib/base";
 import { HeroMedia } from "@/components/HeroMedia";
 import { SensationMap } from "@/components/SensationMap";
 import { FoundingMembers } from "@/components/Forms";
@@ -68,6 +69,40 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           </div>
         ) : (
           <Reveal><h2 id="seen-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
+      </section>
+
+      {/* SECTION 3 · The jolt (approved English script PART 3). SAMA page rhythm (SAMA-motion-instructions §1):
+          photo banner with a centred serif title + curtain wipe (fixed background, page scrolls over it, 25% dark overlay)
+          → a rounded sage card overlaps the bottom of the photo (half over the photo, half over the cream). */}
+      <section aria-labelledby="jolt-h" className="pb-16 md:pb-24">
+        <div className="curtain relative h-[460px] md:h-[727px]" style={{ backgroundImage: `url(${BASE}${img.shadowWall.src})` }}>
+          <div aria-hidden="true" className="absolute inset-0 bg-black/25" />
+          {/* extra soft scrim behind the title only: our wall is lighter than SAMA's photos, 25% alone gave 2.6:1 (needs 3:1) */}
+          <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 70% 42% at 50% 30%, rgba(42,35,27,.30), rgba(42,35,27,0) 100%)" }} />
+          <div className="relative z-10 h-full flex items-start justify-center px-6 pt-20 md:pt-44 text-center">
+            {en ? (
+              <Reveal>
+                <h2 id="jolt-h" className="font-display text-cream text-[38px] md:text-[64px] leading-[1.1] max-w-3xl">
+                  Pink in the sink is common. It isn&rsquo;t <em>normal.</em>
+                </h2>
+              </Reveal>
+            ) : (
+              <Reveal><h2 id="jolt-h" className="text-cream text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+            )}
+          </div>
+        </div>
+        {en && (
+          <div className="relative z-10 -mt-[150px] md:-mt-[130px] mx-auto max-w-[760px] px-4">
+            <Reveal delay={150}>
+              <div className="sage-card panel px-7 py-9 md:px-14 md:py-12 text-center" style={{ backgroundImage: `url(${BASE}${img.sagePlaster.src})` }}>
+                <p className="text-[17px] md:text-[19px] leading-relaxed">
+                  Bleeding gums are often the first sign of gum inflammation, long before any pain. Tonight, brush the gum line gently, then clean between your teeth.
+                </p>
+                <p className="mt-5 text-[12px] tracking-[.22em]">GUM CARE, CORRECTED</p>
+              </div>
+            </Reveal>
+          </div>
         )}
       </section>
 
