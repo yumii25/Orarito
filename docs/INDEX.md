@@ -87,3 +87,10 @@ If a file is not listed here, add it here in the same commit.
 - docs/content/medical/oral-lab-tooth-sensitivity-28nov.md — tooth sensitivity evidence DRAFT (28 Nov).
 - docs/content/medical/routine-05-miswak-28nov.md — miswak evidence DRAFT (28 Nov).
 - docs/content/medical/routine-06-natural-oils-28nov.md — natural oils / oil pulling evidence DRAFT (28 Nov).
+- docs/content/medical/routine-02-toothbrushes-technique-28nov.md — toothbrushes + adopted technique (modified Bass, proposal) + video prompt, DRAFT (28 Nov).
+- docs/content/medical/routine-03-interdental-28nov.md — floss, interdental brushes, water flossers, DRAFT (28 Nov).
+- docs/content/medical/routine-04-mouthwash-hyaluronic-28nov.md — mouthwash types + hyaluronic acid (Mouth Loob concept adapted), DRAFT (28 Nov).
+- docs/content/medical/braces-aligners-care-28nov.md — braces, aligners, retainers care, DRAFT (28 Nov).
+- docs/content/medical/oral-lab-health-conditions-28nov.md — diabetes, immune, cancer treatment, thyroid, bone medicines, dry-mouth medicines, heart, DRAFT (28 Nov).
+- docs/content/medical/life-pregnancy-28nov.md — pregnancy and the mouth, DRAFT (28 Nov).
+- docs/content/medical/life-mother-daughter-28nov.md — mother & daughter, DRAFT (28 Nov).
