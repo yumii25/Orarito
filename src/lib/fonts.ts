@@ -1,6 +1,6 @@
 // Self-hosted fonts via next/font (brief §5: font subsetting). Files are downloaded at build
 // time and served from our own domain; no request to Google from the visitor's browser.
-import { Cormorant_Garamond, Source_Sans_3, Markazi_Text, IBM_Plex_Sans_Arabic } from "next/font/google";
+import { Cormorant_Garamond, Source_Sans_3, Markazi_Text, IBM_Plex_Sans_Arabic, Mrs_Saint_Delafield } from "next/font/google";
 
 export const serifEn = Cormorant_Garamond({
   subsets: ["latin"], weight: ["300", "400", "500", "600"], style: ["normal", "italic"],
@@ -18,4 +18,6 @@ export const bodyAr = IBM_Plex_Sans_Arabic({
   subsets: ["arabic"], weight: ["300", "400", "500"], display: "swap", preload: false, variable: "--font-plex-ar",
 });
 
-export const fontVars = [serifEn.variable, bodyEn.variable, serifAr.variable, bodyAr.variable].join(" ");
+// Founder signature (her pick 28 Nov, option A): "Yumna Aboughaly" in a thin pen-style script.
+export const signature = Mrs_Saint_Delafield({ subsets: ["latin"], weight: "400", display: "swap", preload: false, variable: "--font-signature" });
+export const fontVars = [serifEn.variable, bodyEn.variable, serifAr.variable, bodyAr.variable, signature.variable].join(" ");

@@ -452,7 +452,10 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                   <p className="text-[17px] md:text-[19px] leading-relaxed text-ink">
                     Your mouth is your other skin, and it deserves the same devotion. In my chair, women kept asking me the same questions, always in a whisper. So we made Orarito the place that gathers us: the ritual, the boutique, the lab. Come in tonight.
                   </p>
-                  <p className="font-display italic text-[22px] text-terracotta">Until tonight, <span className="not-italic text-muted text-[14px]">[her name / signature pending]</span></p>
+                  <div className="grid gap-0 text-terracotta">
+                    <p className="font-display italic text-[20px]">Until tonight,</p>
+                    <p className="text-[34px] md:text-[38px] leading-[1.1]" style={{ fontFamily: "var(--font-signature)" }}>Yumna Aboughaly</p>
+                  </div>
                 </>
               ) : (
                 <h2 id="story-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
