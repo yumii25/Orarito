@@ -70,11 +70,11 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             <SignatureCarousel
               button="Step inside"
               cards={[
-                { title: "The Morning & Evening Ritual", text: "Your skin has a daily routine. Now your smile does too.", href: L("routine"), img: img.profile.src, alt: t(img.profile.alt, locale), pos: "50% 40%" },
-                { title: "The Space Between", text: "Where your brush stops. Where your ritual *begins*.", href: L("show-me-how/between-the-teeth"), img: posters["between-the-teeth"].src, alt: t(posters["between-the-teeth"].alt, locale), pos: "62% 50%" },
-                { title: "Your Smile Profile", text: "No two smiles are alike. Yours deserves a routine of its *own*.", href: L("routine"), img: img.closeup.src, alt: t(img.closeup.alt, locale), pos: "50% 40%" },
-                { title: "The 21-Day Smile Ritual", text: "One step a night. Twenty-one nights later, it’s simply *you*.", href: L("ritual"), img: img.hero.src, alt: t(img.hero.alt, locale), pos: "45% 22%", lift: 1.4 },
-                { title: "Oral care boutique", text: "Chosen the way you choose your skincare: by what’s *inside*.", href: L("guide"), img: img.tPaste.src, alt: t(img.tPaste.alt, locale), pos: "50% 50%" },
+                { title: "Which toothpaste is mine?", text: "By age, by sensitivity, by risk. The back of the tube *decides*.", href: L("boutique/toothpaste-fluoride"), img: img.tPaste.src, alt: t(img.tPaste.alt, locale), pos: "50% 50%" },
+                { title: "Floss, brush or water?", text: "Every space has its own tool. Here is *yours*.", href: L("boutique/between-teeth-brushes"), img: img.tBetween.src, alt: t(img.tBetween.alt, locale), pos: "50% 50%" },
+                { title: "Which mouthwash, and when?", text: "A rinse needs a reason, and the right *hour*.", href: L("boutique/mouthwash"), img: img.tRinse.src, alt: t(img.tRinse.alt, locale), pos: "50% 60%" },
+                { title: "Is an expensive brush worth it?", text: "What you pay for, and what your gums actually *feel*.", href: L("boutique/between-teeth-brushes#brushes"), img: img.tBrushes.src, alt: t(img.tBrushes.alt, locale), pos: "50% 42%" },
+                { title: "Your Smile Profile", text: "No two smiles are alike. Yours deserves a routine of its *own*.", href: L("routine"), img: img.closeup.src, alt: t(img.closeup.alt, locale), pos: "50% 30%" },
                 { title: "The Oral Lab", text: "Your smile has a future. Here is the *science* of keeping it.", href: L("health"), img: img.labGlass.src, alt: t(img.labGlass.alt, locale), pos: "50% 30%" },
                 { title: "Whisper It", text: "Ask what you never say out loud. We answer with *love*.", href: "#whisper-h", img: img.hijabi.src, alt: t(img.hijabi.alt, locale), pos: "76% 18%", lift: 1.45 },
               ]}

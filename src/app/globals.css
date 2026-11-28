@@ -322,3 +322,15 @@ header .fx-in { animation-duration: .8s; }
 /* Quiz "Did you know" (her order 28 Nov: pop colour, not terracotta, Dyson obvious): deep ink panel, khaki DYSON tag. */
 .quiz-dyson { background: #2A231B; color: #FEFCF4; --em: #D2CEAB; box-shadow: 0 12px 28px rgba(42,35,27,.28); }
 .quiz-dyson-tag { justify-self: start; font-size: 14px; letter-spacing: .42em; font-weight: 700; color: #2A231B; background: #D2CEAB; padding: 6px 14px; border-radius: 999px; }
+/* Boutique core chapters (structure first; visuals to be edited by her): readable prose and tables. */
+.core-prose { font-size: 17px; line-height: 1.7; font-weight: 300; }
+.core-prose p { margin: 0 0 1em; }
+.core-prose h3, .core-prose h4 { font-family: var(--font-cormorant), Georgia, serif; font-size: 24px; line-height: 1.2; margin: 1.6em 0 .5em; font-weight: 400; }
+.core-prose ul, .core-prose ol { margin: 0 0 1em; padding-inline-start: 1.3em; list-style: disc; }
+.core-prose ol { list-style: decimal; }
+.core-prose li { margin: .25em 0; }
+.core-prose strong { font-weight: 600; }
+.core-prose table { width: 100%; border-collapse: collapse; margin: 1.2em 0 1.6em; font-size: 15px; display: block; overflow-x: auto; }
+.core-prose th { text-align: start; font-weight: 600; background: #E3E6D6; padding: 10px 12px; border-bottom: 1px solid rgba(42,35,27,.15); vertical-align: top; }
+.core-prose td { padding: 10px 12px; border-bottom: 1px solid rgba(42,35,27,.1); vertical-align: top; }
+.core-prose blockquote { border-inline-start: 3px solid #7F4726; padding-inline-start: 14px; margin: 1em 0; }

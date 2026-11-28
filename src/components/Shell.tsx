@@ -46,7 +46,7 @@ export function Header({ locale }: { locale: Locale }) {
         <Link href={`/${locale}`} className="font-numeral text-[26px] tracking-wide" lang="en">{BRAND_NAME}</Link>
         <nav className="hidden md:flex gap-6 text-[15px]" aria-label={t(ui.nav.main, locale)}>
           {(["home", "routine", "guide", "health"] as const).map((k) => (
-            <Link key={k} href={k === "home" ? `/${locale}` : `/${locale}/${k === "routine" ? "rituals" : k}`} className="hover:text-olive">{t(ui.nav[k], locale)}</Link>
+            <Link key={k} href={k === "home" ? `/${locale}` : `/${locale}/${k === "routine" ? "rituals" : k === "guide" ? "boutique" : k}`} className="hover:text-olive">{t(ui.nav[k], locale)}</Link>
           ))}
         </nav>
         <div className="flex items-center gap-2">
@@ -71,7 +71,7 @@ export function Header({ locale }: { locale: Locale }) {
 
 export function BottomNav({ locale }: { locale: Locale }) {
   const path = usePathname() || "";
-  const items = [["home", ""], ["routine", "rituals"], ["guide", "guide"], ["health", "health"]] as const;
+  const items = [["home", ""], ["routine", "rituals"], ["guide", "boutique"], ["health", "health"]] as const;
   return (
     <nav aria-label={t(ui.nav.main, locale)} className="md:hidden fixed bottom-0 inset-x-0 z-30 grid grid-cols-4 tex-cream border-t hairline pt-2 pb-[max(14px,env(safe-area-inset-bottom))]">
       {items.map(([k, seg]) => {

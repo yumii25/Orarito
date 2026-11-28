@@ -40,6 +40,22 @@ export default async function Rituals({ params }: { params: Promise<{ locale: Lo
           ))}
         </ul>
       </section>
+      {/* Structure (approved 28 Nov): the Ritual also holds her Smile Profile and the 21-Day Ritual (reason to come back). */}
+      <section className="tex-cream pb-20 md:pb-28 px-4 md:px-6">
+        <ul className="mx-auto max-w-6xl grid md:grid-cols-2 gap-5">
+          {[
+            ["YOUR SMILE PROFILE", <>A routine cut to <em>measure</em>.</>, "Your answers, your tools, your first step tonight.", L("routine"), "c-stone"],
+            ["THE 21-DAY RITUAL", <>One step a night. Twenty-one nights later, it&rsquo;s simply <em>you</em>.</>, "A new step every evening, in the right order.", L("ritual"), "c-sage"],
+          ].map(([label, title, line, href, cls], i) => (
+            <li key={i}><Reveal delay={150 + i * 150} className="h-full"><Link href={href as string} className={`panel h-full flex flex-col gap-3 p-8 md:p-10 ${cls}`}>
+              <span className="caps-label opacity-90">{label as string}</span>
+              <span className="font-display text-[30px] md:text-[38px] leading-[1.1]">{title}</span>
+              <span className="text-[16px] opacity-90">{line as string}</span>
+              <span className="sig-btn mt-auto self-start">Step inside</span>
+            </Link></Reveal></li>
+          ))}
+        </ul>
+</section>
     </>
   );
 }
