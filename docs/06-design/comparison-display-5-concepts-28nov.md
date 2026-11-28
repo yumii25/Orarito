@@ -233,4 +233,4 @@ Goal bar: **If you** have a dry, sore or sensitive mouth, or prefer no alcohol, 
 2. **Between the teeth:** Concept 3 "The Space Between, fitted"; the method link goes to Ritual.
 3. **Mouthwash:** Concept 4 "The day, re-timed" as the body, Concept 5 "The promise · The answer" for its myths (and reused for myths in every chapter).
 
-Waits her: yes per concept · the 3 macro "space" photos and the night/rinse photos (briefs above, nothing generated) · her open clinical questions (adult ppm for the Gulf, stannous, hyaluronic acid wording).
+Waits her: yes per concept · the 3 macro "space" photos and the night/rinse photos (briefs above, nothing generated) · her anatomical check on any teeth photo · her open clinical questions (adult ppm for the Gulf, stannous, hyaluronic acid wording).
