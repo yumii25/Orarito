@@ -108,3 +108,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/05-content/toothpaste-section-concepts-28nov.md — 3 Vogue concepts for the toothpaste comparison (pick A 'The Shelf'), full copy, 28 Nov.
 - docs/07-images/glp1-chapter-image-list-28nov.md — 8 images for the GLP-1 chapter (one per block), prompts, 28 Nov.
 - docs/05-content/core-01-toothpaste-fluoride-28nov.md — Core 01 Toothpaste & Fluoride: types, kids/adults/high risk, fluoride rinse, white spots, myths, combinations, Kuwait market examples (DRAFT for her clinical review), 28 Nov.
+- docs/05-content/core-02-between-teeth-brushes-28nov.md — Core 02 Between the teeth & brushes: interdental brush vs floss vs water flosser, problems of each, why people don't floss, ortho, water flossers and electric brushes everyday vs high-end (Kuwait CSV), Gum-Line Method, 12 myths (DRAFT for her clinical review), 28 Nov.

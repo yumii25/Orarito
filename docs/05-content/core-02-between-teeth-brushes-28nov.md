@@ -389,7 +389,7 @@ Note: the size systems already differ inside one brand's listings ("0.5 mm", "si
 | Myth | Fact | Level | Sources |
 |---|---|---|---|
 | "Bleeding means stop flossing." | Bleeding is a sign the gum was already inflamed. Gentle daily cleaning is the advice; stopping keeps it inflamed | Established | [3][6] |
-| "Electric is always better." | Powered brushes remove a little more plaque on average, but "teeth can be cleaned effectively with either type" (NHS paraphrase of R02 [4]); the clinical importance is unclear | Moderate | [1][2][18] |
+| "Electric is always better." | Powered brushes remove a little more plaque on average, but "teeth can be cleaned effectively with either type" (NHS paraphrase of R02 [2]); the clinical importance is unclear | Moderate | [1][2][18] |
 | "Harder is cleaner." | Hard bristles are linked to more gum injury; bristle type does not change plaque removal much | Low certainty · Established as guidance | [1][21] |
 | "The more expensive the brush, the cleaner the teeth." | No review compares price tiers. The studied gains are powered vs manual (small) and a 2-minute timer | Still being studied | [19][20] |
 | "An app makes you brush better." | Mobile tools help as an adjunct; the app's own share is not isolated in trials | Still being studied | [31] **S** |
