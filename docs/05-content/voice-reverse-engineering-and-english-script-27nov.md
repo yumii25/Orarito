@@ -61,7 +61,7 @@ Every line names the device it mirrors. Medical lines follow the evidence check 
 **2 · Seen**
 - Headline: You track your sleep, your steps and your skincare routine. Your mouth keeps a *record* too. *(list → gap, SAMA)* — CHANGED by her 28 Nov: "your cycle" → "your skincare routine"
 - Line: Tap what you notice today. We'll tell you what it may mean, and what to do tonight. *(control, Doctor Saliva)*
-- Sensation map: Bleeding when I brush · Dry mouth · A metallic taste · Not fresh · Sensitive teeth · Bad breath · Fresh
+- Sensation map: Bleeding when I brush · Dry mouth · A metallic taste · Not fresh · Sensitive teeth · Bad breath · Feels fresh — CHANGED by her 28 Nov: "Fresh" → "Feels fresh"
 
 **3 · The jolt**
 - Headline: Pink in the sink is common. It isn't *normal.* *(myth → correction, SAMA)*

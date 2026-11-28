@@ -19,7 +19,7 @@ const icons: Record<string, React.ReactNode> = {
 };
 const chips: [string, string][] = [
   ["bleeding", "Bleeding when I brush"], ["dry", "Dry mouth"], ["metallic", "A metallic taste"], ["notfresh", "Not fresh"],
-  ["sensitive", "Sensitive teeth"], ["breath", "Bad breath"], ["fresh", "Fresh"],
+  ["sensitive", "Sensitive teeth"], ["breath", "Bad breath"], ["fresh", "Feels fresh"],
 ];
 
 export function SensationMap() {
