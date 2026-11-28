@@ -77,7 +77,11 @@ export default async function Awareness({ params }: { params: Promise<{ locale: 
                 {q.dyson && (
                   <div className="grid md:grid-cols-[130px_1fr] gap-1 md:gap-6 border-t hairline pt-5">
                     <p className="caps-label text-terracotta pt-1">Did you know</p>
-                    <p className="moment-terra rounded-[18px] px-6 py-5 text-[16px] md:text-[17px] leading-relaxed shadow-[0_10px_24px_rgba(127,71,38,.25)]"><Rich text={q.dyson} /></p>
+                    <div className="quiz-dyson rounded-[18px] px-6 py-6 md:px-8 md:py-7 grid gap-3">
+                      <p className="quiz-dyson-tag">DYSON</p>
+                      <p className="font-display text-[26px] md:text-[32px] leading-[1.1]">Even Dyson went after the <em>gap</em>.</p>
+                      <p className="text-[16px] md:text-[17px] leading-relaxed opacity-95"><Rich text={q.dyson} /></p>
+                    </div>
                   </div>
                 )}
               </div>

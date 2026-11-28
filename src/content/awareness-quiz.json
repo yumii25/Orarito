@@ -1,7 +1,7 @@
 {
  "intro": {
   "label": "WHAT WE WERE TOLD",
-  "title": "Eight beliefs most of us get *wrong*.",
+  "title": "Nine beliefs we were *taught*. Not all of them hold.",
   "line": "No judgement, only reasons. Every answer comes with its why.",
   "button": "Test my instincts"
  },
@@ -36,18 +36,18 @@
    "options": [
     {
      "id": "a",
-     "label": "Electric, by far"
+     "label": "Either, for two full minutes"
     },
     {
      "id": "b",
-     "label": "Manual, it's gentler"
+     "label": "Electric, by far"
     },
     {
      "id": "c",
-     "label": "Either, for two full minutes"
+     "label": "Manual, it's gentler"
     }
    ],
-   "correct": "c",
+   "correct": "a",
    "why": "Powered brushes remove a little more plaque on average, and reviewers call the size of that difference unclear. Time is clearer: two minutes removes more plaque than one.",
    "evidence": "Cochrane 2014: a small plaque benefit for powered brushes, clinical importance 'unclear'. 2025 meta-analysis: 2 minutes beats 1 (moderate certainty). UK guidance: no brushing mode proven superior. Source: core-02-between-teeth-brushes-28nov.md, Part 6B-6C [1][18][19][20].",
    "level": "Moderate",
@@ -67,18 +67,18 @@
     },
     {
      "id": "b",
-     "label": "A swish of mouthwash"
+     "label": "Spit, and nothing else"
     },
     {
      "id": "c",
-     "label": "Spit, and nothing else"
+     "label": "A swish of mouthwash"
     }
    ],
-   "correct": "c",
-   "why": "Toothpaste's main job is to leave fluoride on your enamel, and it only works if it stays. Water, or any mouthwash, even a fluoride one, washes it away.",
+   "correct": "b",
+   "why": "Toothpaste's main job is to leave fluoride on your enamel, and it only works if it stays. Water, or any mouthwash, even a fluoride one, washes much of it away.",
    "evidence": "UK Delivering Better Oral Health and the NHS: spit, don't rinse; a mouthwash goes at a different time, such as after lunch. Source: core-01-toothpaste-fluoride-28nov.md, Part 6 and Part 7 [1][2][5].",
    "level": "Established",
-   "takeaway": "If your night ends with a splash, choose to spit and stop, and move any rinse to after lunch, because what stays on your enamel is the protection.",
+   "takeaway": "If your night ends with a splash, choose to spit and stop, and move any rinse to after lunch, because what stays on your enamel is the protection, unless your dentist set its time.",
    "chapter": "core-01",
    "chapterLabel": "Toothpaste & fluoride · Part 7: Which toothpaste with which rinse, and when",
    "dyson": ""
@@ -107,9 +107,63 @@
    "dyson": ""
   },
   {
+   "id": "q9",
+   "topic": "miswak",
+   "q": "You use miswak during the day. What does your *toothpaste* still add?",
+   "options": [
+    {
+     "id": "a",
+     "label": "Nothing, the miswak has its own fluoride"
+    },
+    {
+     "id": "b",
+     "label": "Only a fresh taste"
+    },
+    {
+     "id": "c",
+     "label": "Fluoride, the protection the stick can't give"
+    }
+   ],
+   "correct": "c",
+   "why": "A miswak, used gently, cleans plaque well. But almost no fluoride comes out of the wood, and fluoride is what protects teeth from decay.",
+   "evidence": "Short trials: miswak alone cleaned plaque about as well as a toothbrush; best results were miswak alongside the brush. Laboratory studies: about 0.07 ppm fluoride released, against 1,350 to 1,500 ppm in adult toothpaste (UK guideline). Used with force, it is linked to the gum pulling back. Source: routine-05-miswak-28nov.md.",
+   "level": "Established",
+   "takeaway": "If you love your miswak, keep it, use it gently at another time of day, and brush with fluoride toothpaste last thing at night, because the stick cleans and the paste protects.",
+   "chapter": "core-01",
+   "chapterLabel": "",
+   "dyson": ""
+  },
+  {
+   "id": "q10",
+   "topic": "children",
+   "q": "Your child is two. Which toothpaste is *right*?",
+   "options": [
+    {
+     "id": "a",
+     "label": "A fluoride paste, a smear the size of a rice grain"
+    },
+    {
+     "id": "b",
+     "label": "A fluoride-free baby paste"
+    },
+    {
+     "id": "c",
+     "label": "Adult paste, a full strip"
+    }
+   ],
+   "correct": "a",
+   "why": "From the first tooth, guidance says fluoride paste of at least 1,000 ppm. What keeps it safe is the amount: a smear under 3, a pea-sized amount from 3 to 6.",
+   "evidence": "UK Delivering Better Oral Health and the ADA: fluoride from the first tooth; the safety lever is the amount, not a weaker paste. Too much swallowed while teeth form can leave faint white marks, mostly mild. Source: core-01.",
+   "level": "Established",
+   "takeaway": "If you brush a little one's teeth, choose a fluoride paste and only a smear, a pea from age 3, because the amount, not a fluoride-free tube, keeps the risk of white marks low.",
+   "chapter": "core-01",
+   "chapterLabel": "",
+   "dyson": ""
+  },
+  {
    "id": "q5",
    "topic": "between",
-   "q": "Brush well for two full minutes and floss becomes *optional*.",
+   "q": "A brush can't reach well into the space where two *teeth* meet.",
    "options": [
     {
      "id": "a",
@@ -120,7 +174,7 @@
      "label": "Myth"
     }
    ],
-   "correct": "b",
+   "correct": "a",
    "why": "A brush cleans the faces of your teeth. It can't reach well into the narrow space where two teeth meet, and that is where gum inflammation usually starts, without pain.",
    "evidence": "Every guideline body opened says clean between the teeth daily (UK Delivering Better Oral Health 2025, NHS, European periodontal guidance); the trials behind that advice are short and low certainty. Source: core-02-between-teeth-brushes-28nov.md, The story and Part 1 [1][3][8][9].",
    "level": "Established",
@@ -130,36 +184,9 @@
    "dyson": "Dyson, known for its blow dryers and vacuums, spent six years engineering a toothbrush with a camera and a water jet aimed at one place: the gaps between teeth, which its own research says we consistently miss. Even so, the dentists Allure asked said it does not replace floss."
   },
   {
-   "id": "q6",
-   "topic": "between",
-   "q": "Which tool cleans *between* your teeth best?",
-   "options": [
-    {
-     "id": "a",
-     "label": "Floss, in every space"
-    },
-    {
-     "id": "b",
-     "label": "A water flosser"
-    },
-    {
-     "id": "c",
-     "label": "Whatever fits the space"
-    }
-   ],
-   "correct": "c",
-   "why": "Where a small interdental brush slides in without force, it removes more plaque than floss. Floss is for the tight spaces where nothing else fits.",
-   "evidence": "Cochrane 2019: interdental brushes 'may be more effective than floss' (low certainty). European periodontal guidance: higher plaque reduction where they fit; floss for tight contacts. A water flosser eases bleeding in short trials but is weak on plaque. Source: core-02-between-teeth-brushes-28nov.md, Part 1 [8][9][13][14].",
-   "level": "Moderate",
-   "takeaway": "If a small brush slides in without bending, choose it for that space and keep floss for the tight ones, because the fit decides, not the habit.",
-   "chapter": "core-02",
-   "chapterLabel": "Between the teeth + brushes · Part 1: Interdental brush vs floss vs water flosser",
-   "dyson": ""
-  },
-  {
    "id": "q7",
    "topic": "bleeding",
-   "q": "Your gums bleed when you floss. What's the *kind* thing to do?",
+   "q": "Your gums bleed when you floss. What do you do *tomorrow night*?",
    "options": [
     {
      "id": "a",
@@ -167,18 +194,18 @@
     },
     {
      "id": "b",
-     "label": "Switch to an antiseptic rinse"
+     "label": "Keep cleaning it, gently, nightly"
     },
     {
      "id": "c",
-     "label": "Keep cleaning it, gently, nightly"
+     "label": "Switch to an antiseptic rinse"
     }
    ],
-   "correct": "c",
+   "correct": "b",
    "why": "Bleeding is the sign the gum was already inflamed by the plaque sitting there. Stop cleaning and the plaque stays, so the inflammation stays too.",
    "evidence": "NHS and ADA: bleeding on cleaning is a sign of gum inflammation; gentle daily cleaning is the advice. UK gingivitis guidance names no mouthwash at all: cleaning instruction and a professional clean (SDCEP 2024, strong recommendation, high certainty). Sources: core-02-between-teeth-brushes-28nov.md, Part 8 [3][6]; core-03-mouthwash-28nov.md, Part 3 [32].",
    "level": "Established",
-   "takeaway": "If you see pink on the floss, choose the same space, gently, tomorrow night too, because the bleeding is the inflammation speaking, not the floss. If your gums bleed regularly, always see your dentist.",
+   "takeaway": "If you see pink on the floss, choose the same space, gently, tomorrow night too, because the bleeding is the inflammation speaking, not the floss. If your gums bleed regularly, always see your dentist. Very sore or swollen gums, or a tooth that feels loose: the same day.",
    "chapter": "core-02",
    "chapterLabel": "Between the teeth + brushes · Part 3: Why people don't floss, and what helps",
    "dyson": ""
@@ -198,14 +225,14 @@
     },
     {
      "id": "c",
-     "label": "Mostly, that it contains alcohol"
+     "label": "Little about how well it works"
     }
    ],
    "correct": "c",
-   "why": "The burn usually comes from the alcohol that carries the ingredients, not from the part that works. And no rinse lifts the plaque between your teeth; that takes floss or a small brush.",
+   "why": "The sting is not the active part: in essential-oil rinses, the alcohol base alone did no better than a control. And no rinse lifts the plaque between your teeth; that takes floss or a small brush.",
    "evidence": "In essential-oil rinses, the alcohol liquid alone did no better than control (2026 umbrella review, funded by a mouthwash maker). A rinse never replaces brushing and cleaning between the teeth; the gum guideline calls mechanical cleaning 'the basis'. Source: core-03-mouthwash-28nov.md, Part 0 and Part 8 [4][7][8].",
    "level": "Moderate",
-   "takeaway": "If you rinse for the sting, choose an alcohol-free one at another time of day, because the effect lives in the active ingredient, not the burn.",
+   "takeaway": "If you rinse, choose one for a reason, alcohol-free, at a different time from brushing, or none at all, because no guideline asks healthy adults to rinse every day.",
    "chapter": "core-03",
    "chapterLabel": "Mouthwash · Part 1: Two families, cosmetic and therapeutic",
    "dyson": ""
@@ -265,16 +292,11 @@
   {
    "id": "l3",
    "min": 7,
-   "max": 8,
+   "max": 9,
    "name": "The Connoisseur",
    "line": "You know the why behind most steps. What's left is the fine print.",
    "pathTitle": "Your path begins in the *details*.",
    "path": [
-    {
-     "chapter": "core-03",
-     "label": "Mouthwash · Part 4: Hyaluronic acid",
-     "why": "The details live in the bottle now, including hyaluronic acid, the care step for gums that are healing, sore or dry."
-    },
     {
      "chapter": "core-02",
      "label": "Between the teeth + brushes · Part 2: The problems nobody tells you",
@@ -284,12 +306,17 @@
      "chapter": "core-01",
      "label": "Toothpaste & fluoride · Part 1: The difference between toothpastes",
      "why": "Then every tube on the shelf, from sensitivity to nano-hydroxyapatite, and what each one cannot do."
+    },
+    {
+     "chapter": "core-03",
+     "label": "Mouthwash · Part 4: Hyaluronic acid",
+     "why": "The details live in the bottle now, including hyaluronic acid, the care step for gums that are healing, sore or dry."
     }
    ]
   }
  ],
  "result": {
-  "title": "You knew {score} of 8. Here is your *path*.",
+  "title": "You knew {score} of 9. Here is your *path*.",
   "note": "This measures what you know, not how your mouth is. That part belongs to your check-up."
  }
 }
