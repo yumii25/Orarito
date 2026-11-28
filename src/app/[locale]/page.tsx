@@ -56,7 +56,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           <div className="grid gap-6 md:gap-8 justify-items-center">
             <Reveal>
               <h2 id="seen-h" className="font-display text-[30px] md:text-[46px] leading-[1.15] max-w-3xl">
-                You track your sleep, your steps and your cycle. Your mouth keeps a <em>record</em> too.
+                You track your sleep, your steps and your skincare routine. Your mouth keeps a <em>record</em> too.
               </h2>
             </Reveal>
             <Reveal delay={150}>

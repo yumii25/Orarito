@@ -59,7 +59,7 @@ Every line names the device it mirrors. Medical lines follow the evidence check 
 - Button: Start tonight's step
 
 **2 · Seen**
-- Headline: You track your sleep, your steps and your cycle. Your mouth keeps a *record* too. *(list → gap, SAMA)*
+- Headline: You track your sleep, your steps and your skincare routine. Your mouth keeps a *record* too. *(list → gap, SAMA)* — CHANGED by her 28 Nov: "your cycle" → "your skincare routine"
 - Line: Tap what you notice today. We'll tell you what it may mean, and what to do tonight. *(control, Doctor Saliva)*
 - Sensation map: Bleeding when I brush · Dry mouth · A metallic taste · Not fresh · Sensitive teeth · Bad breath · Fresh
 
