@@ -437,21 +437,22 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
           <Reveal>
             <div className="panel overflow-hidden h-full min-h-[300px] md:min-h-[600px] relative">
-              <Photo image={img.emptyRoom} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[40%_55%]" />
+              {/* framed on the engraved ORARITO sign, floor cropped (her order 28 Nov) */}
+              <div className="absolute inset-0 origin-top scale-[1.35]"><Photo image={img.roomSign} locale={locale} sizes="(min-width: 768px) 60vw, 100vw" className="object-[50%_0%]" /></div>
             </div>
           </Reveal>
           <Reveal delay={150}>
-            <div className="bg-linen panel h-full px-7 py-12 md:p-14 grid content-center gap-6">
+            <div className="sage-card panel h-full px-7 py-12 md:p-14 grid content-center gap-6" style={{ backgroundImage: `url(${BASE}${img.sagePlaster.src})` }}>
               {en ? (
                 <>
-                  <p className="caps-label text-olive">My storyline</p>
-                  <h2 id="story-h" className="font-display title-accent text-[34px] md:text-[46px] leading-[1.1]">
+                  <p className="caps-label text-ink">My storyline</p>
+                  <h2 id="story-h" className="font-display text-[34px] md:text-[46px] leading-[1.1]">
                     Oral care was never meant to be dull. I wanted it to feel <em>coveted</em>.
                   </h2>
                   <p className="text-[17px] md:text-[19px] leading-relaxed text-ink">
                     Your mouth is your other skin, and it deserves the same devotion. In my chair, women kept asking me the same questions, always in a whisper. So we made Orarito the place that gathers us: the ritual, the boutique, the lab. Come in tonight.
                   </p>
-                  <p className="font-display italic text-[22px] text-olive">Until tonight, <span className="not-italic text-muted text-[14px] font-body">[her name / signature pending]</span></p>
+                  <p className="font-display italic text-[22px] text-ink">Until tonight, <span className="not-italic text-ink text-[14px]">[her name / signature pending]</span></p>
                 </>
               ) : (
                 <h2 id="story-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
