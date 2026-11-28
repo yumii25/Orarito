@@ -211,7 +211,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             </Reveal>
             <div className="relative grid md:grid-cols-2 gap-14 md:gap-8">
               <Reveal delay={150}>
-                <div className="tex-cream text-ink panel h-full p-8 md:p-10 grid gap-6 content-between text-center">
+                <div className="tex-cream panel h-full p-8 md:p-10 grid gap-6 content-between text-center" style={{ color: "#2A231B" }}>
                   <div className="grid gap-3">
                     <h3 className="font-display text-[28px] md:text-[32px]">A usual routine</h3>
                     <p className="text-[17px] text-muted">brush, rinse, done</p>
@@ -454,13 +454,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             </div>
           </Reveal>
         </div>
-              {/* Her yes 28 Nov: the boutique as a shelf of four real tool photos (gentle zoom on hover). */}
-        <ul className="mt-5 md:mt-6 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-5">
-          {([[img.tOrtho, "Braces kit"], [img.tTongue, "Tongue cleaners"], [img.tHeads, "Brush heads"], [img.tWater, "Water flosser"]] as const).map(([im, label]) => (
-            <li key={label}><Reveal><div className="shelf-photo panel overflow-hidden"><div className="relative aspect-[4/5]"><Photo image={im} locale={locale} sizes="(min-width: 768px) 25vw, 50vw" /></div><p className="caps-label text-center py-3 bg-linen">{label}</p></div></Reveal></li>
-          ))}
-        </ul>
-      </section>
+            </section>
 
       {/* THE ORARITO EXPERIENCE = SAMA "The SAMA Experience" carousel (her order 28 Nov): one slide every 2.5 s, arrows + dots,
           photo + dark overlay + centred serif title + one sans line. Lines approved by her 28 Nov. Behaviour: public/js/sama.js. */}
@@ -520,13 +514,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             <Photo image={img.group} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" className="object-[35%_55%]" />
           </div>
         </Reveal>
-              {/* Her yes 28 Nov: every age in faces: teen, mother and daughter, sixties, seventies (mixed sizes). */}
-        <div className="mt-4 md:mt-5 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-5">
-          {([[img.teen, "50% 25%"], [img.motherDaughter, "50% 40%"], [img.sixties, "50% 25%"], [img.seventies, "50% 30%"]] as const).map(([im, pos], i) => (
-            <Reveal key={i} delay={150 + i * 120}><div className={`panel overflow-hidden relative ${i % 2 ? "aspect-[4/5] md:mt-10" : "aspect-[4/5]"}`}><Photo image={im} locale={locale} sizes="(min-width: 768px) 25vw, 50vw" pos={pos} /></div></Reveal>
-          ))}
-        </div>
-      </section>
+            </section>
 
       {/* SECTION 13 · My storyline (approved English script PART 3, her own words). SAMA "Meet Dr. Jaskaren" block:
           a portrait + a stone-coloured text card (SAMA stone = our linen). Her order 28 Nov: NO founder face → image = the empty room (option C; her order: boutique wall not here, maybe section 14). Copy = creative-director Vogue rewrite (DRAFT, her final yes pending):
