@@ -405,30 +405,29 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
-      {/* SECTION 12 · Every age (approved English script PART 3). Prompt image: engraved-wall-longevity-ritual-v1-flow.webp.
-          The photo carries its own engraved line, so no text goes on it: photo + text column, on a khaki band (surfaces rotate like SAMA). */}
-      <section className="bg-khaki py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="everyage-h">
-        <div className="mx-auto max-w-6xl px-4 md:px-6 grid md:grid-cols-2 gap-8 md:gap-14 items-center">
-          <Reveal>
-            <div className="panel overflow-hidden aspect-[4/5] max-h-[560px] md:max-h-none mx-auto w-full">
-              <Photo image={img.engravedWall} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_55%]" />
-            </div>
-          </Reveal>
-          {en ? (
-            <div className="grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
-              <Reveal delay={150}>
-                <h2 id="everyage-h" className="font-display title-accent text-[40px] md:text-[60px] leading-[1.08] text-balance">
-                  For you. For her. For&nbsp;<em>us.</em>
-                </h2>
-              </Reveal>
-              <Reveal delay={300}>
-                <p className="text-[17px] md:text-[19px] leading-relaxed text-ink max-w-md">Guided by a dentist who cares how your smile ages.</p>
-              </Reveal>
-            </div>
-          ) : (
-            <Reveal><h2 id="everyage-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-          )}
-        </div>
+      {/* SECTION 12 · Every age (approved English script PART 3). Her correction 28 Nov: this section takes the GROUP photo
+          (all ages, "Every age. One ritual."), not the engraved wall; khaki rejected here ("I didn't like the colours") → cream.
+          Centred serif title + line, then the wide photo (faces never covered by text). */}
+      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28 text-center" aria-labelledby="everyage-h">
+        {en ? (
+          <div className="grid gap-4 md:gap-5 justify-items-center mb-8 md:mb-12">
+            <Reveal>
+              <h2 id="everyage-h" className="font-display title-accent text-[40px] md:text-[64px] leading-[1.08]">
+                For you. For her. For&nbsp;<em>us.</em>
+              </h2>
+            </Reveal>
+            <Reveal delay={150}>
+              <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-md">Guided by a dentist who cares how your smile ages.</p>
+            </Reveal>
+          </div>
+        ) : (
+          <Reveal><h2 id="everyage-h" className="text-[16px] tracking-wide mb-8" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
+        <Reveal delay={300}>
+          <div className="panel overflow-hidden aspect-[1024/579]">
+            <Photo image={img.group} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" className="object-[35%_55%]" />
+          </div>
+        </Reveal>
       </section>
 
       {/* 5. The one dark section: evidence */}
