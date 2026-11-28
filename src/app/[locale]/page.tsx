@@ -431,13 +431,13 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       </section>
 
       {/* SECTION 13 · My storyline (approved English script PART 3, her own words). SAMA "Meet Dr. Jaskaren" block:
-          a portrait + a stone-coloured text card (SAMA stone = our linen). Her order 28 Nov: NO founder face → draft image = boutique wall (option A). Copy = creative-director Vogue rewrite (DRAFT, her final yes pending):
+          a portrait + a stone-coloured text card (SAMA stone = our linen). Her order 28 Nov: NO founder face → image = the empty room (option C; her order: boutique wall not here, maybe section 14). Copy = creative-director Vogue rewrite (DRAFT, her final yes pending):
           her title idea 'never meant to be dull', Mouth Loob 'other skin' adapted (legal list), her chair, Orarito = the place that gathers us (not a routine). */}
       <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="story-h">
         <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
           <Reveal>
             <div className="panel overflow-hidden h-full min-h-[300px] md:min-h-[600px] relative">
-              <Photo image={img.boothWall} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[55%_40%]" />
+              <Photo image={img.emptyRoom} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[40%_55%]" />
             </div>
           </Reveal>
           <Reveal delay={150}>
