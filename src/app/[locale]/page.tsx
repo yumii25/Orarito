@@ -465,26 +465,30 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
-      {/* SECTION 14 · Closing (approved English script PART 3). Image = the boutique wall (her order 28 Nov: "maybe the last slide").
-          SAMA rhythm: wide photo banner (curtain wipe on desktop) → a rounded card overlapping its bottom with the closing line.
-          The photo carries its own engraved words, so no text is laid on it. */}
-      <section aria-labelledby="closing-h" className="pb-24 md:pb-32">
-        <div className="curtain relative h-[420px] md:h-[640px]" style={{ backgroundImage: `url(${BASE}${img.boothWall.src})`, backgroundPosition: "50% 35%" }} role="img" aria-label={t(img.boothWall.alt, locale)} />
-        <div className="relative z-10 -mt-[70px] md:-mt-[110px] mx-auto max-w-[820px] px-4">
-          <Reveal>
-            <div className="tex-cream panel border hairline px-7 py-12 md:px-16 md:py-16 text-center grid gap-5 justify-items-center shadow-[0_10px_30px_rgba(42,35,27,.12)]">
-              {en ? (
-                <>
-                  <h2 id="closing-h" className="font-display text-[34px] md:text-[54px] leading-[1.1]">
-                    One small step tonight. <span className="text-terracotta">A vision we complete <em>together.</em></span>
-                  </h2>
-                  <p className="caps-label text-olive">Built for the long run</p>
-                </>
-              ) : (
-                <h2 id="closing-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
-              )}
+      {/* SECTION 14 · Closing (approved English script PART 3), v2 "stronger end" (her order 28 Nov: take SAMA + Doctor Saliva).
+          SAMA: ends on its one dark block with a big light serif line and its pulsing CTA (Book Now: pulse 3.2 s + shine 4.5 s).
+          Doctor Saliva: every piece ends with what you do now (an action, never a summary).
+          → the boutique-wall photo (her pick) runs straight into the ONE dark mocha block: a very large serif line in cream,
+            the key word in khaki italic, the approved caps, and the approved hero action "Start tonight's step" with SAMA's pulse. */}
+      <section aria-labelledby="closing-h">
+        <div className="curtain relative h-[360px] md:h-[560px]" style={{ backgroundImage: `url(${BASE}${img.boothWall.src})`, backgroundPosition: "50% 35%" }} role="img" aria-label={t(img.boothWall.alt, locale)} />
+        <div className="surface-dark px-6 pt-20 pb-24 md:pt-28 md:pb-32 text-center">
+          {en ? (
+            <div className="mx-auto max-w-5xl grid gap-8 md:gap-10 justify-items-center">
+              <Reveal><p className="caps-label text-khaki">Built for the long run</p></Reveal>
+              <Reveal delay={150}>
+                <h2 id="closing-h" className="font-display text-cream text-[44px] sm:text-[56px] md:text-[96px] leading-[1.02]">
+                  One small step tonight.<br />
+                  <span className="text-khaki">A vision we complete <em>together.</em></span>
+                </h2>
+              </Reveal>
+              <Reveal delay={300}>
+                <Link href={L("ritual")} className="btn-closing btn-sama">Start tonight&rsquo;s step</Link>
+              </Reveal>
             </div>
-          </Reveal>
+          ) : (
+            <h2 id="closing-h" className="text-[16px] tracking-wide text-cream" lang="en" dir="ltr">Arabic copy pending approval</h2>
+          )}
         </div>
       </section>
 

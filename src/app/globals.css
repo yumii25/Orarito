@@ -209,3 +209,13 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 }
 .sig-btn:hover { background: rgba(254,252,244,.14); }
 .sig-btn:focus-visible { outline: 2px solid var(--color-cream); outline-offset: 3px; }
+/* Closing CTA on the dark block: cream rectangle, ink text (SAMA hero/Book Now family), pulse ring in cream so it shows on mocha. */
+.btn-closing {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 40px;
+  background: var(--color-cream); color: var(--color-ink);
+  font-family: var(--font-body-en); font-size: 14px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;
+}
+.btn-closing:hover { background: var(--color-khaki); }
+.btn-closing:focus-visible { outline: 2px solid var(--color-cream); outline-offset: 4px; }
+.surface-dark .btn-sama { animation-name: samaPulseLight; }
+@keyframes samaPulseLight { 0% { box-shadow: 0 0 0 0 rgba(254,252,244,.45); } 70%, 100% { box-shadow: 0 0 0 12px rgba(254,252,244,0); } }
