@@ -86,7 +86,7 @@ export function SignatureCarousel({ cards, button }: { cards: SigCard[]; button:
       >
         {cards.map((c) => (
           <article key={c.title} data-card className="sig-card">
-            <Image src={BASE + c.img} alt={c.alt} fill sizes="(min-width: 768px) 25vw, 85vw" className="object-cover" style={{ objectPosition: c.pos ?? "50% 50%", transform: c.lift ? `scale(${c.lift})` : undefined, transformOrigin: "50% 100%" }} />
+            <Image src={BASE + c.img} alt={c.alt} fill loading="eager" sizes="(min-width: 768px) 25vw, 85vw" className="object-cover" style={{ objectPosition: c.pos ?? "50% 50%", transform: c.lift ? `scale(${c.lift})` : undefined, transformOrigin: "50% 100%" }} />
             {/* Her fix 28 Nov: the text must not cover faces. Text sits in the lower part; a soft gradient darkens only there, the face above stays bright. */}
             <div aria-hidden="true" className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(42,35,27,.06) 0%, rgba(42,35,27,.12) 38%, rgba(42,35,27,.62) 62%, rgba(42,35,27,.78) 100%)" }} />
             <div className="relative z-10 h-full flex flex-col items-center justify-end text-center px-6 pb-10 md:pb-12 gap-3 text-cream">
