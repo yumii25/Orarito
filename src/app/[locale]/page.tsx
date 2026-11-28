@@ -135,6 +135,35 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         )}
       </section>
 
+      {/* SECTION 3B · Why we care: the 1 billion (her decisions 28 Nov: dark surface, words final, NO drawing, NO image).
+          Source verified at WHO "Oral health" fact sheet (who.int, 17 Mar 2025): "Severe periodontal diseases are estimated to affect
+          more than 1 billion cases worldwide"; her order: write "people". Spec: docs/proposals/gum-bleeding-story-from-sama-carousel-28nov.md */}
+      <section className="surface-dark py-20 md:py-28" aria-labelledby="billion-h">
+        <div className="mx-auto max-w-6xl px-6 md:px-10">
+        {en ? (
+          <>
+            <Reveal><p className="caps-label text-on-olive-muted">ACCORDING TO WHO</p></Reveal>
+            <Reveal delay={150}>
+              <p aria-hidden="true" className="font-display leading-[.82] mt-6 mb-6 flex items-start" style={{ fontVariantNumeric: "lining-nums", fontFeatureSettings: '"lnum" 1', fontSize: "clamp(150px, 30vw, 440px)", letterSpacing: "-0.02em" }}>
+                1B<span style={{ color: "#D9A27C", fontSize: ".38em", marginLeft: ".06em", marginTop: ".12em" }}>+</span>
+              </p>
+            </Reveal>
+            <Reveal delay={300}>
+              <div className="h-px w-[min(220px,40vw)] bg-cream/40 mb-8" aria-hidden="true" />
+              <h2 id="billion-h" className="font-display text-[34px] md:text-[54px] leading-[1.12] max-w-[16ch]">
+                <span className="sr-only">More than one billion </span>people live with severe gum <em>disease.</em>
+              </h2>
+              <p className="mt-6 text-[17px] md:text-[19px] leading-relaxed max-w-[40ch] text-on-olive-muted">
+                It often starts quietly, with a little pink in the sink.
+              </p>
+            </Reveal>
+          </>
+        ) : (
+          <Reveal><h2 id="billion-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
+        </div>
+      </section>
+
       {/* SECTION 4 · Tonight's step (approved English script PART 3). SAMA "Invisalign" block (SAMA-full-analysis §4 block 5):
           a full photo + a text column. Image (her correction 28 Nov): a woman brushing her teeth, mirror-morning-01 (not the floss image). */}
       <section className="bg-linen py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="step-h">
