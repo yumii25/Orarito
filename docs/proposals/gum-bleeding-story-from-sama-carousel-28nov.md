@@ -20,3 +20,9 @@ Where: Oral Lab (full story) + a short teaser on Home next to "The jolt" (Pink i
 | 4 Early signs | slide 5 | signs list + "not normal" line | docs/content/medical/gum-early-signs-draft-27nov.md | macro gum image (needs her anatomical OK) |
 | 5 Action | slide 6 | Tonight's step (gum line + between the teeth) + "When to see a dentist" | gum early-signs draft | clinic photo allowed ONLY here (her rule) |
 Not copied: SAMA's words, photos, illustration, logo.
+
+## Number VERIFIED (28 Nov, read directly from the WHO fact sheet "Oral health", https://www.who.int/news-room/fact-sheets/detail/oral-health)
+- Exact WHO wording: "Severe periodontal diseases are estimated to affect more than 1 billion cases worldwide." (WHO counts CASES, not people: write "1 billion cases" or "more than 1 billion", never "1 billion people").
+- Same page: "oral diseases affect nearly 3.7 billion people" (all oral diseases; a second strong number if needed).
+- Same page: periodontal disease "is characterized by bleeding or swollen gums (gingivitis), pain and sometimes bad breath"; severe form: gum comes away from tooth and bone, teeth loosen and may fall out. Main risk factors: poor oral hygiene and tobacco use.
+- Her decision 28 Nov: the 1 billion figure is a KEY number to show why Orarito matters.
