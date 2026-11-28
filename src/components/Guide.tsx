@@ -160,18 +160,35 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
         </section>
       ))}
 
+      {/* Her order 28 Nov: no research-paper table. Each option is its own palette card (SAMA card rhythm, fade-up 150 ms apart),
+          evidence shown as 3 dots, the watch-out as a small line at the bottom. */}
       {g.compare && (
         <section className="bg-khaki py-16 md:py-24 px-4 md:px-6" aria-labelledby="cmp-h">
           <div className="mx-auto max-w-6xl">
             <Reveal><h2 id="cmp-h" className="font-display font-light text-[32px] md:text-[46px] text-center">Side by <em>side</em></h2></Reveal>
-            <Reveal delay={150}>
-              <div className="mt-8 panel bg-cream overflow-x-auto shadow-[0_10px_30px_rgba(42,35,27,.10)]">
-                <table className="w-full text-[14px] md:text-[15px] text-start">
-                  <thead><tr className="bg-linen">{g.compare.head.map((h) => <th key={h} className="p-4 text-start caps-label text-olive">{h}</th>)}</tr></thead>
-                  <tbody>{g.compare.rows.map((r, i) => <tr key={i} className="border-t border-ink/10 align-top">{r.map((c, k) => <td key={k} className={`p-4 ${k === 0 ? "font-display text-[17px]" : "font-light"}`}><Rich text={c} /></td>)}</tr>)}</tbody>
-                </table>
-              </div>
-            </Reveal>
+            <Reveal delay={150}><p className="mt-3 text-center text-[14px] text-ink/75">Evidence: <span aria-hidden="true">●●●</span> established · <span aria-hidden="true">●●○</span> moderate · <span aria-hidden="true">●○○</span> still being studied</p></Reveal>
+            <ul className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+              {g.compare.rows.map((r, i) => {
+                const ev = (r[2] || "").toLowerCase();
+                const dots = ev.startsWith("established") ? 3 : ev.startsWith("moderate") ? 2 : 1;
+                const cls = ["bg-cream text-ink", "bg-palesage text-ink", "bg-samaolive text-cream", "bg-linen text-ink", "bg-terracotta text-cream", "surface-dark tex-dark"][i % 6];
+                return (
+                  <li key={i}>
+                    <Reveal delay={150 + (i % 3) * 150} className="h-full">
+                      <div className={`panel h-full p-6 md:p-7 grid content-start gap-3 shadow-[0_10px_30px_rgba(42,35,27,.10)] ${cls}`}>
+                        <h3 className="font-display text-[25px] md:text-[27px] leading-[1.12]"><Rich text={r[0]} /></h3>
+                        <p className="flex items-center gap-2" aria-label={`Evidence: ${r[2]}`}>
+                          {[0, 1, 2].map((k) => <span key={k} aria-hidden="true" className={`inline-block w-3 h-3 rounded-full border border-current ${k < dots ? "bg-current" : ""}`} />)}
+                          <span className="caps-label opacity-80 ms-1">{(r[2] || "").split(/[(,;]/)[0]}</span>
+                        </p>
+                        <p className="text-[15px] md:text-[16px] leading-relaxed font-light"><span className="caps-label opacity-75 me-1">Best for</span> <Rich text={r[1]} /></p>
+                        {r[3] && <p className="mt-1 pt-3 border-t border-current/20 text-[14px] leading-snug font-light opacity-90"><span className="caps-label opacity-75 me-1">Watch out</span> <Rich text={r[3]} /></p>}
+                      </div>
+                    </Reveal>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
         </section>
       )}
