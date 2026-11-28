@@ -3,6 +3,11 @@
 Preview link: https://claude.ai/artifact/KWLaKFbcKwEddHqR2cbvfA
 Rule: nothing moves to "Built" without (1) words approved by her, (2) the editorial director, (3) the visual QA editor.
 
+## 0 · THE STRUCTURE (her words, 28 Nov late, decided)
+- **Oral boutique = the THINGS we use:** toothpaste, toothbrushes, floss, interdental (dental) brushes, water flossers, mouthwash… every tool of the routine lives here.
+- **Ritual = the WAY of doing it:** the method and the habits (how, when, in which order).
+- **Oral Lab = the SCIENCE beyond the mouth:** the oral microbiome and the relation of the mouth to the rest of the body.
+
 ## 1 · What is on the site now (her approved 19:22 version)
 | Tab | Section | Status |
 |---|---|---|
