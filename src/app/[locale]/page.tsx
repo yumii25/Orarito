@@ -306,7 +306,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
           {en ? (
             <div className="order-2 md:order-1 grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
-              <Reveal><p className="text-[12px] tracking-[.24em] text-olive">NO NAME · NO LOGIN · ANSWERED BY A DENTIST</p></Reveal>
+              <Reveal><p className="font-display italic text-[26px] md:text-[30px] text-olive leading-none">Whisper It</p></Reveal>
+              <Reveal delay={100}><p className="text-[12px] tracking-[.24em] text-olive">NO NAME · NO LOGIN · ANSWERED BY A DENTIST</p></Reveal>
               <Reveal delay={150}>
                 <h2 id="whisper-h" className="font-display text-[34px] md:text-[52px] leading-[1.1]">
                   The questions we never ask out loud. A dentist <em>answers</em> them here.
