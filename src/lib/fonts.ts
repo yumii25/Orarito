@@ -3,7 +3,7 @@
 import { Cormorant_Garamond, Source_Sans_3, Markazi_Text, IBM_Plex_Sans_Arabic } from "next/font/google";
 
 export const serifEn = Cormorant_Garamond({
-  subsets: ["latin"], weight: ["300", "400", "500"], style: ["normal", "italic"],
+  subsets: ["latin"], weight: ["300", "400", "500", "600"], style: ["normal", "italic"],
   display: "swap", variable: "--font-cormorant",
 });
 export const bodyEn = Source_Sans_3({

@@ -58,7 +58,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         {en ? (
           <div className="grid gap-6 md:gap-8 justify-items-center">
             <Reveal>
-              <h2 id="seen-h" className="font-display text-[30px] md:text-[46px] leading-[1.15] max-w-3xl">
+              <h2 id="seen-h" className="font-display title-accent text-[30px] md:text-[46px] leading-[1.15] max-w-3xl">
                 You track your sleep, your steps and your skincare routine. Your mouth keeps a <em>record</em> too.
               </h2>
             </Reveal>
@@ -101,7 +101,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                 <p className="text-[17px] md:text-[19px] leading-relaxed">
                   Bleeding gums are often the first sign of gum inflammation, long before any pain. Tonight, brush the gum line gently, then clean between your teeth.
                 </p>
-                <p className="mt-5 text-[12px] tracking-[.22em]">GUM CARE, CORRECTED</p>
+                <p className="mt-5 caps-label">GUM CARE, CORRECTED</p>
               </div>
             </Reveal>
           </div>
@@ -110,7 +110,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
 
       {/* SECTION 4 · Tonight's step (approved English script PART 3). SAMA "Invisalign" block (SAMA-full-analysis §4 block 5):
           a full photo + a text column. Image (her correction 28 Nov): a woman brushing her teeth, mirror-morning-01 (not the floss image). */}
-      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="step-h">
+      <section className="bg-linen py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="step-h">
+        <div className="mx-auto max-w-6xl px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
           <Reveal>
             <div className="panel overflow-hidden aspect-[4/5] max-h-[520px] md:max-h-none mx-auto w-full md:w-auto">
@@ -120,7 +121,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           {en ? (
             <div className="grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
               <Reveal delay={150}>
-                <h2 id="step-h" className="font-display text-[34px] md:text-[52px] leading-[1.1]">
+                <h2 id="step-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
                   Brushed your teeth? <em>Not quite.</em>
                 </h2>
               </Reveal>
@@ -137,6 +138,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             <Reveal><h2 id="step-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
           )}
         </div>
+        </div>
       </section>
 
       {/* SECTION 5 · The contrast (approved English script PART 3). SAMA "Normal visit vs Gateway" comparison
@@ -146,7 +148,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         {en ? (
           <>
             <Reveal>
-              <h2 id="contrast-h" className="font-display text-center text-[34px] md:text-[52px] leading-[1.1] mb-10 md:mb-14">
+              <h2 id="contrast-h" className="font-display title-accent text-center text-[34px] md:text-[52px] leading-[1.1] mb-10 md:mb-14">
                 Same brush. A very different <em>routine.</em>
               </h2>
             </Reveal>
@@ -179,17 +181,18 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
 
       {/* SECTION 6 · Worth (approved English script PART 3). Same SAMA photo + text column as section 4, mirrored
           (text left, photo right) so the page alternates. Image (prompt): vanity-tray-v3-toothpaste-candlefixed.jpg. */}
-      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="worth-h">
+      <section className="bg-khaki py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="worth-h">
+        <div className="mx-auto max-w-6xl px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
           {en ? (
             <div className="order-2 md:order-1 grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
               <Reveal>
-                <h2 id="worth-h" className="font-display text-[34px] md:text-[52px] leading-[1.1]">
+                <h2 id="worth-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
                   Oral care was never a chore. It&rsquo;s <em>time for yourself.</em>
                 </h2>
               </Reveal>
               <Reveal delay={150}>
-                <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-md">Two minutes, every night, that are only yours.</p>
+                <p className="text-[17px] md:text-[19px] leading-relaxed text-ink max-w-md">Two minutes, every night, that are only yours.</p>
               </Reveal>
             </div>
           ) : (
@@ -200,6 +203,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
               <Photo image={img.vanityTray} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_55%]" />
             </div>
           </Reveal>
+        </div>
         </div>
       </section>
 
@@ -230,14 +234,14 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         {en && (
           <div className="relative z-10 -mt-[36px] md:-mt-[60px] mx-auto max-w-[760px] px-4">
             <Reveal delay={150}>
-              <div className="tex-cream panel border hairline px-7 py-9 md:px-14 md:py-12 text-center grid gap-5 shadow-[0_10px_30px_rgba(42,35,27,.12)]">
+              <div className="bg-linen panel border hairline px-7 py-9 md:px-14 md:py-12 text-center grid gap-5 shadow-[0_10px_30px_rgba(42,35,27,.12)]">
                 <p className="text-[17px] md:text-[19px] leading-relaxed">
                   Gum health is linked to how well we age. So we care for the mouth the way we care for our skin: daily, gently, for the long run.
                 </p>
                 <p className="text-[17px] md:text-[19px] leading-relaxed">
                   Large studies have also linked gum disease and tooth loss with memory decline and dementia, including Alzheimer&rsquo;s. A link is not proof. It is one more reason to start <em>tonight</em>.
                 </p>
-                <p className="text-[12px] tracking-[.22em] text-olive">LONGEVITY STARTS TONIGHT</p>
+                <p className="caps-label text-olive">LONGEVITY STARTS TONIGHT</p>
                 <p className="text-[12px] leading-relaxed text-muted">Sources: 2025 umbrella meta-analysis, Clin Exp Dent Res, PMC12606017; association only.</p>
               </div>
             </Reveal>
@@ -257,7 +261,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           {en ? (
             <div className="grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
               <Reveal delay={150}>
-                <h2 id="speaks-h" className="font-display text-[34px] md:text-[52px] leading-[1.1]">
+                <h2 id="speaks-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
                   Sometimes the mouth is the first place a <em>change</em> shows.
                 </h2>
               </Reveal>
@@ -275,20 +279,21 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
 
       {/* SECTION 9 · The Orarito Ritual Protocol (approved English script PART 3). No photo and NO drawing (her rule 28 Nov:
           no new drawing without her draft yes). Three numbered beats with serif numerals and fine dividers, SAMA "small numbered annotations". */}
-      <section className="mx-auto max-w-5xl px-6 pb-20 md:pb-28 text-center" aria-labelledby="protocol-h">
+      <section className="surface-dark py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="protocol-h">
+        <div className="mx-auto max-w-5xl px-6  text-center">
         {en ? (
           <>
-            <Reveal><p className="text-[12px] tracking-[.24em] text-olive mb-4">WHAT WE FOLLOW, EVERY DAY</p></Reveal>
+            <Reveal><p className="caps-label text-on-olive-muted mb-4">WHAT WE FOLLOW, EVERY DAY</p></Reveal>
             <Reveal delay={150}>
               <h2 id="protocol-h" className="font-display text-[34px] md:text-[52px] leading-[1.1] mb-12 md:mb-16">
                 The Orarito Ritual <em>Protocol.</em>
               </h2>
             </Reveal>
-            <ol className="grid md:grid-cols-3 border-t hairline md:border-t-0">
+            <ol className="grid md:grid-cols-3 border-t border-cream/25 md:border-t-0">
               {["Notice the signs.", "Do one step tonight.", "Keep it for the long run."].map((beat, i) => (
-                <li key={beat} className={`border-b hairline md:border-b-0 ${i > 0 ? "md:border-s" : ""} py-8 md:py-4 md:px-8`}>
+                <li key={beat} className={`border-b border-cream/25 md:border-b-0 ${i > 0 ? "md:border-s md:border-cream/25" : ""} py-8 md:py-4 md:px-8`}>
                   <Reveal delay={300 + i * 150}>
-                    <span className="block font-numeral text-[44px] md:text-[56px] leading-none text-olive mb-4">{`0${i + 1}`}</span>
+                    <span className="block font-numeral text-[44px] md:text-[56px] leading-none text-palesage mb-4">{`0${i + 1}`}</span>
                     <span className="font-display text-[24px] md:text-[28px] leading-snug">{beat}</span>
                   </Reveal>
                 </li>
@@ -298,18 +303,20 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         ) : (
           <Reveal><h2 id="protocol-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
         )}
+        </div>
       </section>
 
       {/* SECTION 10 · Whisper It (approved English script PART 3). Image (prompt): public/img/hijabi-closeup-01.jpg.
           SAMA photo + text column, photo RIGHT (alternates with section 8). Mock form only, no backend. */}
-      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="whisper-h">
+      <section className="bg-linen py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="whisper-h">
+        <div className="mx-auto max-w-6xl px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
           {en ? (
             <div className="order-2 md:order-1 grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
               <Reveal><p className="font-display italic text-[26px] md:text-[30px] text-olive leading-none">Whisper It</p></Reveal>
-              <Reveal delay={100}><p className="text-[12px] tracking-[.24em] text-olive">NO NAME · NO LOGIN · ANSWERED BY A DENTIST</p></Reveal>
+              <Reveal delay={100}><p className="caps-label text-olive">NO NAME · NO LOGIN · ANSWERED BY A DENTIST</p></Reveal>
               <Reveal delay={150}>
-                <h2 id="whisper-h" className="font-display text-[34px] md:text-[52px] leading-[1.1]">
+                <h2 id="whisper-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
                   The questions we never ask out loud. A dentist <em>answers</em> them here.
                 </h2>
               </Reveal>
@@ -323,6 +330,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
               <Photo image={img.hijabiClose} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[62%_35%]" />
             </div>
           </Reveal>
+        </div>
         </div>
       </section>
 
