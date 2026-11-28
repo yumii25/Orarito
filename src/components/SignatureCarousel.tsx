@@ -13,7 +13,7 @@ import { BASE } from "@/lib/base";
  * - Pauses on hover or touch. Dots under the carousel (one per scroll position).
  * - Reduced motion: no drift; she swipes / scrolls by hand.
  */
-export type SigCard = { title: string; text: string; href: string; img: string; alt: string; pos?: string };
+export type SigCard = { title: string; text: string; href: string; img: string; alt: string; pos?: string; lift?: number };
 
 const SPEED = 73;       // px per second (measured on SAMA)
 const REWIND_MS = 5000; // rewind duration (measured on SAMA)
@@ -86,9 +86,10 @@ export function SignatureCarousel({ cards, button }: { cards: SigCard[]; button:
       >
         {cards.map((c) => (
           <article key={c.title} data-card className="sig-card">
-            <Image src={BASE + c.img} alt={c.alt} fill sizes="(min-width: 768px) 25vw, 85vw" className="object-cover" style={{ objectPosition: c.pos ?? "50% 50%" }} />
-            <div aria-hidden="true" className="absolute inset-0" style={{ background: "rgba(42,35,27,.48)" }} />
-            <div className="relative z-10 h-full flex flex-col items-center justify-center text-center px-6 gap-4 text-cream">
+            <Image src={BASE + c.img} alt={c.alt} fill sizes="(min-width: 768px) 25vw, 85vw" className="object-cover" style={{ objectPosition: c.pos ?? "50% 50%", transform: c.lift ? `scale(${c.lift})` : undefined, transformOrigin: "50% 100%" }} />
+            {/* Her fix 28 Nov: the text must not cover faces. Text sits in the lower part; a soft gradient darkens only there, the face above stays bright. */}
+            <div aria-hidden="true" className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(42,35,27,.06) 0%, rgba(42,35,27,.12) 38%, rgba(42,35,27,.62) 62%, rgba(42,35,27,.78) 100%)" }} />
+            <div className="relative z-10 h-full flex flex-col items-center justify-end text-center px-6 pb-10 md:pb-12 gap-3 text-cream">
               <h3 className="font-display text-[28px] md:text-[32px] leading-[1.1]">{c.title}</h3>
               <p className="text-[17px] md:text-[18px] leading-[1.45] font-light">{c.text.split(/\*([^*]+)\*/).map((part, i) => (i % 2 ? <em key={i} className="font-display text-[1.15em]">{part}</em> : part))}</p>
               <Link href={c.href} className="sig-btn mt-2">{button}</Link>
