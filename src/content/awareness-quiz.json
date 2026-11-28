@@ -1,0 +1,4 @@
+{"intro":{"label":"AWARENESS","title":"Quiz *coming*","line":"Words in writing.","button":"Begin"},
+ "questions":[{"id":"q1","topic":"between","q":"Placeholder question","options":[{"id":"a","label":"A"},{"id":"b","label":"B"}],"correct":"a","why":"","evidence":"","level":"Established","takeaway":"","chapter":"core-02","chapterLabel":"","dyson":""}],
+ "levels":[{"id":"l1","min":0,"max":1,"name":"Level","line":"","pathTitle":"","path":[{"chapter":"core-02","label":"Chapter","why":""}]}],
+ "result":{"title":"Your level","note":""}}
