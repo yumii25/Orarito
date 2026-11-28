@@ -17,3 +17,13 @@ Her setup (28 Nov): ONE chat discusses and decides (ideas, words, evidence, prom
 - docs/content/medical/gum-body-links-28nov.md · evidence for gums ↔ diabetes, heart, pregnancy, kidneys, memory (DRAFT, her clinical review).
 - docs/content/medical/gum-early-signs-draft-27nov.md, glp1-mouth-evidence-27nov.md, mouth-first-signs-check-27nov.md, gum-health-ageing-check-27nov.md, new-angles-scout-27nov.md · evidence drafts (27 Nov).
 - docs/05-content/your-gums-and-your-body-DRAFT-28nov.md · OLD draft, replaced by the Oral Lab Vogue text above. Do not use.
+
+## WHAT IS BUILT vs WHAT WAS WRITTEN (checked 28 Nov, to avoid conflicts)
+- BUILT: the whole Home (sections 1–14 + carousel + film + 1B + name block). The demo artifact "Orarito — Home demo" = this Home.
+- BUILT BUT OLD (pre-rebuild, not touched since 25 Nov): the Oral Lab tab page /health ("Mouth & health" title) with 5 old articles in src/content/articles.ts: glp1-weight-loss-and-your-mouth · gums-and-diabetes · bleeding-gums · oral-microbiome · keep-your-teeth-as-you-age.
+- CONFLICTS with the new approved Oral Lab text (docs/05-content/oral-lab-page-VOGUE-v1-28nov.md):
+  1. Page title: old "Mouth & health" vs approved tab name "Oral Lab" (Oral Longevity Lab).
+  2. Old articles bleeding-gums + oral-microbiome cover the same ground as the new 4 questions + 4 steps.
+  3. Old article gums-and-diabetes = new section 4.1 (blood sugar).
+  4. Her decision (CLAUDE.md, 28 Nov): Oral Lab signs = exactly 3 topics: early signs of gum inflammation · GLP-1 and the mouth · tooth sensitivity. "keep-your-teeth-as-you-age" is not one of them.
+- PROPOSED RESOLUTION (WAITS HER YES, do not apply yet): the new Oral Lab page becomes topic 1 (gum inflammation) and replaces the old landing text + the old bleeding-gums, oral-microbiome and gums-and-diabetes articles; GLP-1 and tooth sensitivity stay as the other 2 topics (sensitivity file: docs/content/medical/oral-lab-tooth-sensitivity-28nov.md); keep-your-teeth-as-you-age is parked (not deleted).
