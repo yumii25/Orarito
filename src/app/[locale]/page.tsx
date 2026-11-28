@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Locale } from "@/lib/config";
 import { t } from "@/lib/i18n";
-import { img } from "@/content/images";
+import { img, posters } from "@/content/images";
 import { articleBySlug } from "@/content/articles";
 import { Photo, EvidenceMeter } from "@/components/bits";
 import { Reveal } from "@/components/Reveal";
@@ -9,6 +9,7 @@ import { BASE } from "@/lib/base";
 import { HeroMedia } from "@/components/HeroMedia";
 import { SensationMap } from "@/components/SensationMap";
 import { FilmLoop } from "@/components/FilmLoop";
+import { SignatureCarousel } from "@/components/SignatureCarousel";
 import { WhisperMock } from "@/components/WhisperMock";
 import { FoundingMembers } from "@/components/Forms";
 
@@ -51,6 +52,34 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             </Reveal>
           )}
         </div>
+      </section>
+
+      {/* SIGNATURE RITUALS CAROUSEL = SAMA "Signature Services" (block 3 on SAMA, right after the hero). Her yes: stage-04 site map v2
+          ("Signature rituals cards ✅ her yes"); section title "Our signature rituals" (structure-additions item 3, her yes).
+          Card names = approved signature names. Card descriptions + the button "Step inside" = DRAFTS by the creative director
+          (28 Nov), shown for her approval. Images: existing files (stage-07 mapping, no repeats with other sections). The brushes image is NOT used here: her order 28 Nov, it belongs to 'when to replace your brush'. */}
+      <section className="pt-16 md:pt-24 pb-20 md:pb-28" aria-labelledby="sig-h">
+        {en ? (
+          <>
+            <Reveal>
+              <h2 id="sig-h" className="font-display text-center text-[38px] md:text-[56px] leading-[1.1] mb-10 md:mb-12 px-6">Our signature rituals</h2>
+            </Reveal>
+            <SignatureCarousel
+              button="Step inside"
+              cards={[
+                { title: "The Morning & Evening Ritual", text: "Your skin gets a morning and an evening. Now your mouth does too: two calm moments, the right step in the right order.", href: L("routine"), img: img.profile.src, alt: t(img.profile.alt, locale), pos: "50% 40%" },
+                { title: "The Space Between", text: "Your brush can’t fully reach the space between your teeth. We show you how, one step at a time.", href: L("show-me-how/between-the-teeth"), img: posters["between-the-teeth"].src, alt: t(posters["between-the-teeth"].alt, locale), pos: "62% 50%" },
+                { title: "Your Smile Profile", text: "Five short questions. Then your priority, why it matters, and your own morning and evening routine, made for you.", href: L("routine"), img: img.closeup.src, alt: t(img.closeup.alt, locale), pos: "50% 40%" },
+                { title: "The 21-Day Smile Ritual", text: "One small step a night, for 21 nights. We check in along the way, and you finish with your Smile Report Card.", href: L("ritual"), img: img.hero.src, alt: t(img.hero.alt, locale), pos: "50% 35%" },
+                { title: "Oral care boutique", text: "Not every product suits every woman. We choose, compare and explain each one by ingredient, for exactly what you need.", href: L("guide"), img: img.tPaste.src, alt: t(img.tPaste.alt, locale), pos: "50% 50%" },
+                { title: "Oral Longevity Lab", text: "Sometimes your mouth shows a change first. We explain the signs, how mouth and body are linked, and the science, sources shown.", href: L("health"), img: img.sixties.src, alt: t(img.sixties.alt, locale), pos: "50% 35%" },
+                { title: "Whisper It", text: "The questions we never ask out loud, answered by our wellness dentist. No name, no login. Just ask.", href: "#whisper-h", img: img.hijabi.src, alt: t(img.hijabi.alt, locale), pos: "40% 40%" },
+              ]}
+            />
+          </>
+        ) : (
+          <Reveal><h2 id="sig-h" className="text-center text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
       </section>
 
       {/* SECTION 2 · Seen + sensation map (approved English script PART 3). No photo. SAMA: centred serif title, generous white space, fade-up. */}
