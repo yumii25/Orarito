@@ -1,7 +1,7 @@
 import Script from "next/script";
 import Link from "next/link";
 import type { Locale } from "@/lib/config";
-import { BASE } from "@/lib/config";
+import { BASE } from "@/lib/base";
 import quiz from "@/content/awareness-quiz.json";
 
 // AWARENESS QUIZ (her order 28 Nov): questions most people answer wrong; every answer shows WHY + evidence + a decision,
