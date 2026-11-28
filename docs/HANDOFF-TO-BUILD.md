@@ -9,3 +9,11 @@ Her setup (28 Nov): ONE chat discusses and decides (ideas, words, evidence, prom
 
 ## NOT READY (still being decided in the discussion chat)
 - Oral Lab page: TEXT APPROVED (docs/05-content/oral-lab-page-VOGUE-v1-28nov.md). Waits: garden/earthy-lab images (her references coming) + 2 [VERIFY] microbiome lines. Do not build yet.
+
+## CONTENT WRITTEN IN THE DISCUSSION CHAT (read it; build only what is under READY)
+- docs/05-content/oral-lab-page-VOGUE-v1-28nov.md · Oral Lab page text, Vogue style · TEXT APPROVED by her 28 Nov.
+- docs/07-images/ORAL-LAB-GARDEN-PROMPTS-28nov.md · the Oral Lab sections + 10 image prompts (garden lab) · she generates the images in Flow.
+- docs/proposals/gum-bleeding-story-from-sama-carousel-28nov.md · bleeding-gums story + WHO 1 billion check (source, wording).
+- docs/content/medical/gum-body-links-28nov.md · evidence for gums ↔ diabetes, heart, pregnancy, kidneys, memory (DRAFT, her clinical review).
+- docs/content/medical/gum-early-signs-draft-27nov.md, glp1-mouth-evidence-27nov.md, mouth-first-signs-check-27nov.md, gum-health-ageing-check-27nov.md, new-angles-scout-27nov.md · evidence drafts (27 Nov).
+- docs/05-content/your-gums-and-your-body-DRAFT-28nov.md · OLD draft, replaced by the Oral Lab Vogue text above. Do not use.
