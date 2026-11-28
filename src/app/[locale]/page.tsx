@@ -272,6 +272,33 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
+      {/* SECTION 9 · The Orarito Ritual Protocol (approved English script PART 3). No photo and NO drawing (her rule 28 Nov:
+          no new drawing without her draft yes). Three numbered beats with serif numerals and fine dividers, SAMA "small numbered annotations". */}
+      <section className="mx-auto max-w-5xl px-6 pb-20 md:pb-28 text-center" aria-labelledby="protocol-h">
+        {en ? (
+          <>
+            <Reveal><p className="text-[12px] tracking-[.24em] text-olive mb-4">WHAT WE FOLLOW, EVERY DAY</p></Reveal>
+            <Reveal delay={150}>
+              <h2 id="protocol-h" className="font-display text-[34px] md:text-[52px] leading-[1.1] mb-12 md:mb-16">
+                The Orarito Ritual <em>Protocol.</em>
+              </h2>
+            </Reveal>
+            <ol className="grid md:grid-cols-3 border-t hairline md:border-t-0">
+              {["Notice the signs.", "Do one step tonight.", "Keep it for the long run."].map((beat, i) => (
+                <li key={beat} className={`border-b hairline md:border-b-0 ${i > 0 ? "md:border-s" : ""} py-8 md:py-4 md:px-8`}>
+                  <Reveal delay={300 + i * 150}>
+                    <span className="block font-numeral text-[44px] md:text-[56px] leading-none text-olive mb-4">{`0${i + 1}`}</span>
+                    <span className="font-display text-[24px] md:text-[28px] leading-snug">{beat}</span>
+                  </Reveal>
+                </li>
+              ))}
+            </ol>
+          </>
+        ) : (
+          <Reveal><h2 id="protocol-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
+      </section>
+
       {/* THE CAMPAIGN FILM (her choice 28 Nov: the ONLY video on the site; music rejected, audio track removed).
           Her pick 28 Nov: the original film, intro shortened (starts at 2.0 s of the lines-free base so the room shows ~1.4 s), 17.5 s. Its own block, shown the SAMA way (silent autoplay loop, no controls); never the hero (her order: hero unchanged)
           (the film has its own burned-in lines and a "Coming soon" end card). Position on the page: her call. */}
