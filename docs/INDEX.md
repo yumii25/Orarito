@@ -81,3 +81,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/08-build/home-decisions-audit-28nov.md — audit: every founder decision touching Home vs what is built (85 items, 28 Nov). READ before building any Home section.
 - docs/08-build/sama-design-system-gap-28nov.md — SAMA typography/colour system vs our build (gap study + proposal, 28 Nov).
 - docs/05-content/content-master-part3-language-rules-28nov.md — LANGUAGE RULES from her 28 Nov corrections. Every writer reads before writing.
+- docs/05-content/content-master-part1-references-28nov.md — every reference → agreed content sections + writing devices; content map per tab (28 Nov).
