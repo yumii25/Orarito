@@ -1,8 +1,8 @@
 /* Orarito awareness quiz (vanilla, works in the static demo too). Markup: src/app/[locale]/awareness/page.tsx */
 (function () {
   var root = document.querySelector("[data-quiz]");
-  if (!root || root.dataset.ready) return;
-  root.dataset.ready = "1";
+  if (!root || window.__oraQuiz) return; // JS flag, not a DOM attribute (the static demo snapshot keeps DOM attributes)
+  window.__oraQuiz = true;
   var qs = Array.prototype.slice.call(root.querySelectorAll("[data-q]"));
   var bar = root.querySelector("[data-quiz-bar]");
   var count = root.querySelector("[data-quiz-count]");

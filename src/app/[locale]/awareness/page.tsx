@@ -9,6 +9,9 @@ import quiz from "@/content/awareness-quiz.json";
 // works in the static demo. Words: docs/05-content/awareness-quiz-copy-v1-28nov.md (Vogue writer, dentist's substance).
 
 type Q = (typeof quiz)["questions"][number];
+const NAME: Record<string, string> = { "core-01": "Toothpaste & fluoride", "core-02": "Between the teeth & brushes", "core-03": "Mouthwash" };
+// Evidence lines carry internal file references for the founder's review; the visitor sees the reference text only.
+const clean = (t: string) => t.replace(/\s*Source:[\s\S]*$/, "").trim();
 const CHAPTER: Record<string, string> = {
   "core-01": "rituals/toothpaste",
   "core-02": "rituals/the-space-between",
@@ -56,11 +59,11 @@ export default async function Awareness({ params }: { params: Promise<{ locale: 
               <p data-verdict className="caps-label" />
               <p className="font-display text-[22px] md:text-[26px] leading-snug"><span className="caps-label block mb-2 opacity-90">WHY</span><Rich text={q.why} /></p>
               {q.dyson && <p className="text-[16px] leading-relaxed border-s-2 border-cream/50 ps-4"><Rich text={q.dyson} /></p>}
-              <p className="text-[15px] leading-relaxed opacity-95"><span className="caps-label">EVIDENCE · {q.level}</span><br /><Rich text={q.evidence} /></p>
+              <p className="text-[15px] leading-relaxed opacity-95"><span className="caps-label">EVIDENCE · {q.level}</span><br /><Rich text={clean(q.evidence)} /></p>
               <p className="text-[16px] leading-relaxed"><span className="caps-label block mb-1">TAKEAWAY</span><Rich text={q.takeaway} /></p>
               <div className="flex flex-wrap gap-3 pt-1">
                 <button type="button" data-next className="sig-btn">{i + 1 < qs.length ? "Next question" : "See my level"}</button>
-                <Link href={L(CHAPTER[q.chapter] ?? "rituals")} className="sig-btn">{q.chapterLabel || "Read the chapter"}</Link>
+                <Link href={L(CHAPTER[q.chapter] ?? "rituals")} className="sig-btn">{"Read: " + (NAME[q.chapter] ?? "the chapter")}</Link>
               </div>
             </div>
           </article>
@@ -68,19 +71,25 @@ export default async function Awareness({ params }: { params: Promise<{ locale: 
 
         {/* Result: her awareness level decides the guided path */}
         <div data-quiz-result hidden className="grid gap-8 text-center">
-          <p className="caps-label text-olive">{quiz.result.title}</p>
-          <p className="font-numeral text-[72px] md:text-[96px] leading-none"><span data-score>0</span><span className="text-[36px] md:text-[44px] opacity-70"> / {qs.length}</span></p>
+          {(() => {
+            const [a, b = ""] = quiz.result.title.split("{score}");
+            return (
+              <h2 className="font-display text-[30px] md:text-[44px] leading-[1.12]">
+                <Rich text={a} /><span data-score className="font-numeral text-[56px] md:text-[80px] align-middle">0</span><Rich text={b} />
+              </h2>
+            );
+          })()}
           {quiz.levels.map((lv) => (
             <div key={lv.id} data-level={lv.id} data-min={lv.min} data-max={lv.max} hidden className="grid gap-6">
               <h2 className="font-display text-[34px] md:text-[52px] leading-[1.1]"><Rich text={lv.name} /></h2>
               <p className="text-[17px] md:text-[19px] leading-relaxed max-w-xl mx-auto"><Rich text={lv.line} /></p>
-              <p className="caps-label text-olive mt-2">{lv.pathTitle}</p>
+              <p className="caps-label text-olive mt-2"><Rich text={lv.pathTitle} /></p>
               <ol className="grid gap-4 text-start">
                 {lv.path.map((st, k) => (
                   <li key={k}>
                     <Link href={L(CHAPTER[st.chapter] ?? "rituals")} className={`panel ${k % 2 ? "c-stone" : "c-sage"} p-6 md:p-7 grid gap-2 hover:opacity-95`}>
                       <span className="caps-label opacity-90">{String(k + 1).padStart(2, "0")}</span>
-                      <span className="font-display text-[24px] md:text-[28px] leading-snug"><Rich text={st.label} /></span>
+                      <span className="font-display text-[24px] md:text-[28px] leading-snug">{NAME[st.chapter] ?? st.label}</span>
                       <span className="text-[15px] leading-relaxed opacity-95"><Rich text={st.why} /></span>
                     </Link>
                   </li>
