@@ -297,3 +297,4 @@ header .fx-in { animation-duration: .8s; }
 .moment-mocha { background: #6B4E37 url("/img/texture-paper-mocha.jpg") repeat; background-size: 352px 352px; color: var(--color-cream); --em: #E6D9B0; }
 .moment-terra .text-olive, .moment-mocha .text-olive { color: #E6D9B0; }
 .moment-terra .sig-btn, .moment-mocha .sig-btn { color: var(--color-cream); border-color: rgba(254,252,244,.6); }
+.c-sage .sig-btn, .tex-cream .c-sage .sig-btn, .moment-terra .sig-btn, .moment-mocha .sig-btn { color: var(--color-cream); border-color: rgba(254,252,244,.65); }

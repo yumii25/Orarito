@@ -233,7 +233,7 @@ export type LabArticleT = {
   tonightTitle: string; tonight: { name: string; text: string }[]; tonightNote: string; when: { level: string; text: string }[];
 };
 
-export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; locale: string; chapter: string; hero?: React.ReactNode }) {
+export function LabArticle({ a, locale, chapter, hero, spreads = {} }: { a: LabArticleT; locale: string; chapter: string; hero?: React.ReactNode; spreads?: Record<number, React.ReactNode> }) {
   const L = (p: string) => `/${locale}/${p}`;
   return (
     <>
@@ -260,6 +260,7 @@ export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; local
 
       {a.blocks.map((b, i) => (
         <div key={i}>
+          {spreads[i]}
           <section className={`${MOMENT[a.slug]?.[0] === i ? MOMENT[a.slug][1] : SURF[i % SURF.length]} py-16 md:py-24 px-6`}>
             <div className={`mx-auto max-w-5xl grid gap-8 md:gap-14 ${b.bigs.length ? "md:grid-cols-[1.3fr_1fr]" : ""}`}>
               <div>
