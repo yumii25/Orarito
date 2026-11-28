@@ -20,6 +20,7 @@ Map of every document: docs/INDEX.md (add any new file there).
 - 28 Nov: SECTION 4 APPROVED (Tonight's step): SAMA photo + text column; main photo = woman brushing at the mirror (to be REPLACED, see reminder) (floss inset tried and REMOVED by her: too busy); rectangular 'Show me how' → /show-me-how/between-the-teeth. NEXT: section 5.
 - 28 Nov: SECTION 5 APPROVED (The contrast): two cards (cream 'A usual routine' vs sage 'The Orarito Ritual'), SAMA VS. badge (2 rings 1.75x, 3.2 s, 1.1 s lag) + goal-bar sheen (12°, 9 s, 1.5 s delay). NEXT: section 6.
 - 28 Nov: SECTION 6 APPROVED (Worth): text left + vanity tray photo right, no button. NEXT: section 7.
+- 28 Nov: SECTION 7 APPROVED (Longevity): stone-sink curtain banner positioned to show the toothpaste + brush (card overlaps only 36/60 px, her order: never cover the photo idea), cream card with both lines + LONGEVITY STARTS TONIGHT + source line. Chip result texts: orarito-evidence-writer started in parallel (docs/content/medical/sensation-map-7-chips-draft-28nov.md) for her clinical review. NEXT: section 8.
 - REMINDER (her order 28 Nov, bring it up at the END of the Home build): REPLACE the section 4 image `mirror-morning-01.jpg`: reflection does not match (hand/side), grip is not a brushing grip (held like a pen, bristles away from the teeth), 600x800 only. New image from her (Flow): woman really brushing, bristles at the gum line ~45°, mirror reflection identical. Offer to write the prompt (her photographer-brief XML).
 
 ## Stage order (founder rule, 26 Nov) — every session, cloud and desktop
