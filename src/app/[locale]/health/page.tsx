@@ -24,8 +24,8 @@ function Bridge({ children }: { children: React.ReactNode }) {
 }
 
 /* Her order 28 Nov: the five body links must POP, each its own strong palette colour + texture (not muted cream cards):
-   blood sugar = sand-sage plaster · heart = terracotta · pregnancy = sand · kidneys = SAMA olive canvas · memory = textured mocha. */
-const POP = ["tex-sand", "bg-terracotta text-cream", "bg-sand text-ink", "bg-samaolive text-cream", "surface-dark tex-dark"];
+   blood sugar = sand-sage plaster (calmed for reading) · heart = textured mocha · pregnancy = sand · kidneys = SAMA olive canvas · memory = light clay. Her fix 28 Nov: no terracotta right after the terracotta "deeper" band. */
+const POP = ["tex-sand", "surface-dark tex-dark", "bg-sand text-ink", "bg-samaolive text-cream", "tex-terra-clay"];
 
 function NotProven({ id, text }: { id: string; text: string }) {
   return (
