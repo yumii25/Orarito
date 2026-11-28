@@ -5,7 +5,7 @@ import { BASE } from "@/lib/base";
 
 /**
  * Hero background (SAMA §2 + §7): a still photo; optional silent looping video on desktop.
- * 28 Nov (her order): the site uses ONE video only (the campaign film, its own section), so the hero has NO video now.
+ * 28 Nov (later, her order "a hero closer to the reference"): desktop hero = silent montage cut from the campaign film (hero-montage.mp4, 5 hard cuts of 2.4 s, 12 s loop); phones keep the still, like SAMA.
  * The still is always rendered underneath (it is the LCP image and the mobile image).
  * The video is only mounted on >= 768 px and when the visitor has not asked for reduced motion.
  * Overlay: warm brown rgb(42,35,27) at 40% (SAMA hero value), plus a stronger centre scrim

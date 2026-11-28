@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Script from "next/script";
 import type { Locale } from "@/lib/config";
 import { t } from "@/lib/i18n";
 import { img, posters } from "@/content/images";
@@ -26,7 +27,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         {/* SAMA proportions (their own 390 / 1440 screenshots, 26 Nov): mobile hero ~40% of the screen, desktop ~76%; header stays cream with texture (her decision 27 Nov);
             headline + ONE serif line + ONE rectangular button. Our "ORAL SKINCARE · LONGEVITY" is already engraved on the wall in the photo.
             Parked for another section (her choice): "THE AESTHETIC AND WELLNESS DUO" and "One step tonight. Years of it to come." */}
-        <HeroMedia src={img.heroRoom.src} alt={t(img.heroRoom.alt, locale)} />
+        <HeroMedia src={img.heroRoom.src} alt={t(img.heroRoom.alt, locale)} video="/video/hero-montage.mp4" />
         <div className="relative z-10 h-full mx-auto max-w-4xl px-6 flex flex-col items-center justify-end pb-12 md:justify-center md:pb-0 md:pt-10 text-center">
           {en ? (
             <div className="grid justify-items-center gap-4 md:gap-6">
@@ -138,7 +139,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       {/* SECTION 3B · Why we care: the 1 billion (her decisions 28 Nov: dark surface, words final, NO drawing, NO image).
           Source verified at WHO "Oral health" fact sheet (who.int, 17 Mar 2025): "Severe periodontal diseases are estimated to affect
           more than 1 billion cases worldwide"; her order: write "people". Spec: docs/proposals/gum-bleeding-story-from-sama-carousel-28nov.md */}
-      <section className="surface-dark py-20 md:py-28" aria-labelledby="billion-h">
+      <section className="surface-dark tex-dark py-20 md:py-28" aria-labelledby="billion-h">
         <div className="mx-auto max-w-6xl px-6 md:px-10">
         {en ? (
           <>
@@ -154,7 +155,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                 <span className="sr-only">More than one billion </span>people live with severe gum <em>disease.</em>
               </h2>
               <p className="mt-6 text-[17px] md:text-[19px] leading-relaxed max-w-[40ch] text-on-olive-muted">
-                It often starts quietly, with a little pink in the sink.
+                It often starts quietly.
               </p>
             </Reveal>
           </>
@@ -305,6 +306,16 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         )}
       </section>
 
+      {/* PRESS-QUOTE STRIP (her order 28 Nov: SAMA khaki strip with a centred italic quote). Line approved 28 Nov:
+          the sentence on her boutique wall. */}
+      {en && (
+        <section className="bg-khaki quote-strip py-14 md:py-20 mb-20 md:mb-28" aria-label="Quote">
+          <Reveal>
+            <p className="font-display italic text-[30px] md:text-[46px] leading-[1.15] px-6 text-ink">&ldquo;Oral care is the new skincare.&rdquo;</p>
+          </Reveal>
+        </section>
+      )}
+
       {/* SECTION 8 · The mouth speaks first (approved English script PART 3). Her image pick 28 Nov: lips + metal brush
           (lips-metal-brush-v2-flow). SAMA photo + text column, photo LEFT (sections alternate: 4 left, 6 right, 8 left). */}
       <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="speaks-h">
@@ -345,12 +356,23 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                 The Orarito Ritual <em>Protocol.</em>
               </h2>
             </Reveal>
-            <ol className="grid md:grid-cols-3 border-t border-cream/25 md:border-t-0">
-              {["Notice the signs.", "Do one step tonight.", "Keep it for the long run."].map((beat, i) => (
-                <li key={beat} className={`border-b border-cream/25 md:border-b-0 ${i > 0 ? "md:border-s md:border-cream/25" : ""} py-8 md:py-4 md:px-8`}>
+            {/* SAMA accordion (her order 28 Nov): each beat opens to one line; height slide 0.45 s, arrow turns (public/js/sama.js). Lines approved by her 28 Nov. */}
+            <ol className="grid md:grid-cols-3 border-t border-cream/25 md:border-t-0 text-start md:text-center">
+              {[
+                ["Notice the signs.", "Bleeding, dryness, a change in breath: a reason to check, not a diagnosis."],
+                ["Do one step tonight.", "One small step each night, shown in under a minute."],
+                ["Keep it for the long run.", "Small nightly steps add up across years, the way skincare does."],
+              ].map(([beat, line], i) => (
+                <li key={beat} className={`border-b border-cream/25 md:border-b-0 ${i > 0 ? "md:border-s md:border-cream/25" : ""} py-6 md:py-4 md:px-8`}>
                   <Reveal delay={300 + i * 150}>
-                    <span className="block font-numeral text-[44px] md:text-[56px] leading-none text-palesage mb-4">{`0${i + 1}`}</span>
-                    <span className="font-display text-[24px] md:text-[28px] leading-snug">{beat}</span>
+                    <button type="button" data-acc aria-expanded="false" aria-controls={`beat-${i}`} className="w-full grid md:justify-items-center gap-3 text-start md:text-center cursor-pointer">
+                      <span className="block font-numeral text-[44px] md:text-[56px] leading-none text-palesage">{`0${i + 1}`}</span>
+                      <span className="flex md:justify-center items-center gap-3 font-display text-[24px] md:text-[28px] leading-snug">
+                        {beat}
+                        <svg className="acc-arrow shrink-0" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.4" /></svg>
+                      </span>
+                    </button>
+                    <div id={`beat-${i}`} className="acc-panel"><div><p className="pt-3 text-[16px] md:text-[17px] leading-relaxed font-light text-on-olive-muted max-w-[32ch] md:mx-auto">{line}</p></div></div>
                   </Reveal>
                 </li>
               ))}
@@ -430,6 +452,38 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           </Reveal>
         </div>
       </section>
+
+      {/* THE ORARITO EXPERIENCE = SAMA "The SAMA Experience" carousel (her order 28 Nov): one slide every 2.5 s, arrows + dots,
+          photo + dark overlay + centred serif title + one sans line. Lines approved by her 28 Nov. Behaviour: public/js/sama.js. */}
+      {en && (
+        <section data-exp className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="exp-h">
+          <Reveal><h2 id="exp-h" className="font-display text-[34px] md:text-[52px] leading-[1.1] text-center mb-8 md:mb-10">The Orarito <em>Experience.</em></h2></Reveal>
+          <div className="relative overflow-hidden panel" role="region" aria-roledescription="carousel" aria-label="The Orarito Experience" tabIndex={0}>
+            <div data-exp-track className="exp-track">
+              {[
+                [img.emptyRoom, "The Ritual Room", "Where your evening steps live, one at a time."],
+                [img.tOrtho, "The Boutique", "Shelves edited by a dentist, never by trends."],
+                [img.glp1, "The Oral Lab", "The science of your smile, in plain words."],
+                [img.hijabi, "Whisper It", "The questions you keep to yourself, finally answered."],
+              ].map(([im, title, line], i) => (
+                <div key={i} className="relative h-[440px] md:h-[560px]" role="group" aria-roledescription="slide" aria-label={`${i + 1} of 4`}>
+                  <Photo image={im as typeof img.hijabi} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" />
+                  <div aria-hidden="true" className="absolute inset-0" style={{ background: "rgba(42,35,27,.42)" }} />
+                  <div className="absolute inset-0 grid place-content-center text-center text-cream px-16 gap-3">
+                    <h3 className="font-display text-[34px] md:text-[52px] leading-[1.1]">{title as string}</h3>
+                    <p className="text-[17px] md:text-[19px] font-light">{line as string}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <button type="button" data-exp-prev aria-label="Previous slide" className="exp-arrow absolute left-3 md:left-5 top-1/2 -translate-y-1/2"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" strokeWidth="1.5" /></svg></button>
+            <button type="button" data-exp-next aria-label="Next slide" className="exp-arrow absolute right-3 md:right-5 top-1/2 -translate-y-1/2"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" strokeWidth="1.5" /></svg></button>
+          </div>
+          <div className="flex justify-center gap-2.5 mt-4" role="group" aria-label="Slides">
+            {[0, 1, 2, 3].map((i) => <button key={i} type="button" data-exp-dot aria-label={`Go to slide ${i + 1}`} className="exp-dot" />)}
+          </div>
+        </section>
+      )}
 
       {/* SECTION 12 · Every age (approved English script PART 3). Her correction 28 Nov: this section takes the GROUP photo
           (all ages, "Every age. One ritual."), not the engraved wall; khaki rejected here ("I didn't like the colours") → cream.
@@ -536,6 +590,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           <h2 id="name-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
         )}
       </section>
+      <Script src={BASE + "/js/sama.js"} strategy="afterInteractive" />
     </>
   );
 }

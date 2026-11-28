@@ -223,3 +223,24 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 @media (max-width: 767px) {
   .phil-bg { background-size: 100% auto !important; background-position: top center !important; background-repeat: no-repeat; background-color: #3A2E24; min-height: 0 !important; }
 }
+/* 1B section (her order 28 Nov): the dark mocha surface also carries the paper texture B, never flat.
+   Tile = texture B grain re-toned to mocha #6B4E37 (public/img/texture-paper-mocha.jpg), because multiply hid the grain on dark. */
+.tex-dark { background: var(--color-olive) url("/img/texture-paper-mocha.jpg") repeat; background-size: 352px 352px; }
+/* SAMA §3 (measured): section headings wait 500 ms before they rise (items keep their 150 ms stagger). */
+.fx-in[style*="animation-delay:0ms"]:has(> h2) { animation-delay: 500ms !important; }
+/* SAMA Experience carousel: one slide, 0.5 s slide (SAMA §4). */
+.exp-track { display: flex; transition: transform .5s ease; will-change: transform; }
+.exp-track > * { flex: 0 0 100%; }
+.exp-arrow { width: 44px; height: 44px; border-radius: 999px; display: grid; place-items: center; color: var(--color-cream); border: 1px solid rgba(254,252,244,.6); background: rgba(42,35,27,.25); transition: background .25s; }
+.exp-arrow:hover { background: rgba(42,35,27,.5); }
+.exp-dot { width: 10px; height: 10px; border-radius: 999px; background: var(--color-khaki); }
+.exp-dot[aria-current="true"] { background: var(--color-ink); }
+@media (prefers-reduced-motion: reduce) { .exp-track { transition: none; } }
+/* Accordion (SAMA §7): height slide ~0.45 s, soft ease, arrow turns. */
+.acc-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .45s ease; }
+.acc-panel > div { overflow: hidden; }
+[aria-expanded="true"] + .acc-panel { grid-template-rows: 1fr; }
+.acc-arrow { transition: transform .45s ease; }
+[aria-expanded="true"] .acc-arrow { transform: rotate(180deg); }
+/* Press-quote strip (SAMA: centred Cormorant italic on khaki). */
+.quote-strip { text-align: center; }
