@@ -83,3 +83,14 @@ If a file is not listed here, add it here in the same commit.
 - docs/05-content/content-master-part3-language-rules-28nov.md — LANGUAGE RULES from her 28 Nov corrections. Every writer reads before writing.
 - docs/05-content/content-master-part1-references-28nov.md — every reference → agreed content sections + writing devices; content map per tab (28 Nov).
 - docs/05-content/content-master-part2-medical-28nov.md — all medical info in the project by tab: approved / draft for her review / old unreviewed / missing; open clinical questions; gaps (28 Nov).
+- docs/content/medical/routine-01-toothpaste-28nov.md — toothpaste (all types) evidence DRAFT for her clinical review (28 Nov).
+- docs/content/medical/oral-lab-tooth-sensitivity-28nov.md — tooth sensitivity evidence DRAFT (28 Nov).
+- docs/content/medical/routine-05-miswak-28nov.md — miswak evidence DRAFT (28 Nov).
+- docs/content/medical/routine-06-natural-oils-28nov.md — natural oils / oil pulling evidence DRAFT (28 Nov).
+- docs/content/medical/routine-02-toothbrushes-technique-28nov.md — toothbrushes + adopted technique (modified Bass, proposal) + video prompt, DRAFT (28 Nov).
+- docs/content/medical/routine-03-interdental-28nov.md — floss, interdental brushes, water flossers, DRAFT (28 Nov).
+- docs/content/medical/routine-04-mouthwash-hyaluronic-28nov.md — mouthwash types + hyaluronic acid (Mouth Loob concept adapted), DRAFT (28 Nov).
+- docs/content/medical/braces-aligners-care-28nov.md — braces, aligners, retainers care, DRAFT (28 Nov).
+- docs/content/medical/oral-lab-health-conditions-28nov.md — diabetes, immune, cancer treatment, thyroid, bone medicines, dry-mouth medicines, heart, DRAFT (28 Nov).
+- docs/content/medical/life-pregnancy-28nov.md — pregnancy and the mouth, DRAFT (28 Nov).
+- docs/content/medical/life-mother-daughter-28nov.md — mother & daughter, DRAFT (28 Nov).
