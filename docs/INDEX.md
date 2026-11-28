@@ -105,3 +105,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/05-content/oral-lab-glp1-article-v1-28nov.md — Oral Lab Chapter 2 'GLP-1 and your mouth' article v1 (English, waits her yes), 28 Nov.
 - docs/07-images/glp1-pen-still-life-prompt-28nov.md — image prompt: unbranded weekly injection pen beside morning coffee (GLP-1 article), 28 Nov.
 - docs/content/medical/glp1-dry-mouth-reflux-deep-28nov.md — deep evidence: GLP-1 and dry mouth / acid reflux / teeth, 28 Nov.
+- docs/05-content/toothpaste-section-concepts-28nov.md — 3 Vogue concepts for the toothpaste comparison (pick A 'The Shelf'), full copy, 28 Nov.
