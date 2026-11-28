@@ -267,3 +267,10 @@ h1 em, h2 em, h3 em, .font-display em, .font-numeral em { color: var(--em, #606A
 section[aria-labelledby="hero-h"] em { color: inherit; }
 /* First screen of chapter and guide pages: the header must not feel slow (her note 28 Nov). */
 header .fx-in { animation-duration: .8s; }
+/* Her three terracotta textures 28 Nov, re-toned to the palette terracotta:
+   deep plaster = every terracotta card (default) · leaf-shadow wall = big dramatic bands (Oral Lab "When it goes deeper",
+   the sensitivity chapter opener) · light clay = a warm reading band in the Ritual guides (ink text). */
+.bg-terracotta { background-image: url("/img/texture-terra-deep.jpg"); background-size: cover; background-position: center; }
+.tex-terra-shadow { background: linear-gradient(rgba(58,28,12,.24), rgba(58,28,12,.24)), url("/img/texture-terra-shadow.jpg") center / cover; color: var(--color-cream); --em: #F0D9B5; }
+.tex-terra-clay { background: #C08460 url("/img/texture-terra-clay.jpg") center / cover; color: var(--color-ink); --em: #5A2A12; }
+.tex-terra-clay .text-olive { color: var(--color-ink); }

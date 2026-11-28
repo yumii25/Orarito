@@ -19,6 +19,7 @@ const SURF = [
   "bg-khaki text-ink",
   "bg-palesage text-ink",
   "tex-sand",
+  "tex-terra-clay",
   "bg-linen text-ink",
 ];
 const CARD = ["bg-cream", "bg-linen", "bg-palesage", "bg-cream"];
@@ -245,7 +246,7 @@ export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; local
         </ul>
       </nav>
 
-      <header className={`${a.slug === "sensitivity" ? "bg-terracotta" : "bg-samaolive"} text-cream`}>
+      <header className={`${a.slug === "sensitivity" ? "tex-terra-shadow" : "bg-samaolive"} text-cream`}>
         {hero}
         <div className="mx-auto max-w-4xl text-center px-6 py-16 md:py-24">
           <Reveal><p className="caps-label opacity-85">ORAL LAB · {chapter.toUpperCase()}</p></Reveal>
