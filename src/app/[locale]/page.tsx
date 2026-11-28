@@ -430,6 +430,37 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </Reveal>
       </section>
 
+      {/* SECTION 13 · My storyline (approved English script PART 3, her own words). SAMA "Meet Dr. Jaskaren" block:
+          a portrait + a stone-coloured text card (SAMA stone = our linen). Prompt: an EMPTY frame for her real photo and her
+          signature (no AI face). Both frames are visible placeholders until she sends them. */}
+      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="story-h">
+        <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
+          <Reveal>
+            <div className="img-slot panel h-full min-h-[380px] md:min-h-[600px] !items-center justify-center border border-dashed border-sand">
+              <span>Placeholder · founder&rsquo;s photo (her own, not AI)</span>
+            </div>
+          </Reveal>
+          <Reveal delay={150}>
+            <div className="bg-linen panel h-full px-7 py-12 md:p-14 grid content-center gap-6">
+              {en ? (
+                <>
+                  <p className="caps-label text-olive">My storyline</p>
+                  <h2 id="story-h" className="font-display title-accent text-[34px] md:text-[48px] leading-[1.1]">
+                    I wanted oral care to feel like something <em>in</em>, like skincare.
+                  </h2>
+                  <p className="text-[17px] md:text-[19px] leading-relaxed text-ink">
+                    Before I was a dentist, I was a woman with a skincare shelf, a morning routine, and a mouth I never gave a second thought. Then I saw the same questions in my chair, again and again, with no clear answers in our language. Orarito is the routine I wished existed: for you, for her, for us.
+                  </p>
+                  <div className="mt-2 h-16 w-56 rounded-xl border border-dashed border-sand grid place-items-center text-[12px] text-muted">Placeholder · her signature</div>
+                </>
+              ) : (
+                <h2 id="story-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
+              )}
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       {/* 5. The one dark section: evidence */}
       <section className="mt-14 bg-olive text-cream">
         <div className="mx-auto max-w-5xl px-6 py-12 grid md:grid-cols-[1fr_1.2fr] gap-8">
