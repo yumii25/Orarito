@@ -490,6 +490,23 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
+      {/* THE NAME (her pick C, 28 Nov; approved idea "one line explaining the name"). Ora = mouth (Latin os, oris) and "now" (Italian);
+          rito = rite / ritual (Italian). Small, calm, centred: one place only, right under "Our Philosophy". */}
+      <section className="mx-auto max-w-3xl px-6 py-20 md:py-24 text-center grid gap-4 justify-items-center" aria-labelledby="name-h">
+        {en ? (
+          <>
+            <Reveal><p id="name-h" className="caps-label text-terracotta !tracking-[.3em]">Or·a·ri·to · Oral + Rito</p></Reveal>
+            <Reveal delay={150}>
+              <p className="font-display text-[28px] md:text-[40px] leading-[1.25]">
+                <em>Ora</em>: the mouth in Latin, <em className="text-terracotta">now</em> in Italian.<br className="hidden md:block" />{" "}
+                <em>Rito</em>: the ritual we gather for, tonight.
+              </p>
+            </Reveal>
+          </>
+        ) : (
+          <h2 id="name-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
+        )}
+      </section>
     </>
   );
 }
