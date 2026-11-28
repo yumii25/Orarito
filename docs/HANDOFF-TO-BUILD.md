@@ -10,6 +10,8 @@ Her setup (28 Nov): ONE chat discusses and decides (ideas, words, evidence, prom
 - CORRECTION (build chat, 28 Nov, for the "WHAT IS BUILT" list below): /health is NOT untouched any more. On branch claude/sleepy-allen-3i3yq5 (not on main) the build chat rebuilt it from the approved Oral Lab Vogue text, section by section, each with her yes in the build chat: §0 lab opening (lab-glass photo, text under it) · §1 four questions (tap to open, her petri-drop loop) · §2 four steps (+ "8 hours" her clinical pick, "10–21 days" Löe 1965). The old "Mouth & health" landing and its article list are no longer shown on /health (articles kept in src/content/articles.ts). Also built, NOT committed (stashed, waits her ok): §3 1B on sage plaster, "700+" bacteria (Kilian, BDJ 2016) in Q1, palette band per section. Since the new handoff, the build chat has stopped all /health work until she answers the proposed resolution.
 - Ritual pages copy v1 written in the build chat: docs/05-content/ritual-pages-VOGUE-v1-28nov.md (not built).
 
+- HER DECISION 28 Nov (in the build chat, after the comparison A old / B story / C doors): option C. The Oral Lab = the approved opening, then THREE big doors (Your gums · GLP-1 and your mouth · Tooth sensitivity), each opening its own page; the gum story (§1–§6 of the approved text) continues under the doors as topic 1. "keep-your-teeth-as-you-age" parked (not deleted). She also approved on /health: "700+" bacteria in Q1, the 1B block on sage plaster, one palette colour + texture per section. The 3 door texts wait her yes (build chat drafts them).
+
 ## READY to build
 - (none)
 
