@@ -111,9 +111,13 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           a full photo + a text column. Image (her correction 28 Nov): a woman brushing her teeth, mirror-morning-01 (not the floss image). */}
       <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="step-h">
         <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
-          <Reveal>
+          <Reveal className="relative">
             <div className="panel overflow-hidden aspect-[4/5] max-h-[520px] md:max-h-none mx-auto w-full md:w-auto">
               <Photo image={img.mirror} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_35%]" />
+            </div>
+            {/* DRAFT-INSET: small floss photo overlapping the bottom-right corner (her idea 28 Nov: brush → floss) */}
+            <div className="floss-inset absolute -bottom-6 end-2 md:-bottom-8 md:-end-8 w-[34%] md:w-[38%] aspect-[3/4] panel !rounded-[20px] overflow-hidden ring-[6px] ring-cream shadow-[0_10px_30px_rgba(42,35,27,.18)]">
+              <Photo image={img.tBetween} locale={locale} sizes="(min-width: 768px) 20vw, 35vw" className="object-[40%_40%]" />
             </div>
           </Reveal>
           {en ? (
