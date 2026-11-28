@@ -431,13 +431,13 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       </section>
 
       {/* SECTION 13 · My storyline (approved English script PART 3, her own words). SAMA "Meet Dr. Jaskaren" block:
-          a portrait + a stone-coloured text card (SAMA stone = our linen). Prompt: an EMPTY frame for her real photo and her
-          signature (no AI face). Both frames are visible placeholders until she sends them. */}
+          a portrait + a stone-coloured text card (SAMA stone = our linen). Her order 28 Nov: NO founder face → draft image = boutique wall (option A). Copy = creative-director Vogue rewrite (DRAFT, her final yes pending):
+          her title idea 'never meant to be dull', Mouth Loob 'other skin' adapted (legal list), her chair, Orarito = the place that gathers us (not a routine). */}
       <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="story-h">
         <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
           <Reveal>
-            <div className="img-slot panel h-full min-h-[380px] md:min-h-[600px] !items-center justify-center border border-dashed border-sand">
-              <span>Placeholder · founder&rsquo;s photo (her own, not AI)</span>
+            <div className="panel overflow-hidden h-full min-h-[300px] md:min-h-[600px] relative">
+              <Photo image={img.boothWall} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[55%_40%]" />
             </div>
           </Reveal>
           <Reveal delay={150}>
@@ -445,13 +445,13 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
               {en ? (
                 <>
                   <p className="caps-label text-olive">My storyline</p>
-                  <h2 id="story-h" className="font-display title-accent text-[34px] md:text-[48px] leading-[1.1]">
-                    I wanted oral care to feel like something <em>in</em>, like skincare.
+                  <h2 id="story-h" className="font-display title-accent text-[34px] md:text-[46px] leading-[1.1]">
+                    Oral care was never meant to be dull. I wanted it to feel <em>coveted</em>.
                   </h2>
                   <p className="text-[17px] md:text-[19px] leading-relaxed text-ink">
-                    Before I was a dentist, I was a woman with a skincare shelf, a morning routine, and a mouth I never gave a second thought. Then I saw the same questions in my chair, again and again, with no clear answers in our language. Orarito is the routine I wished existed: for you, for her, for us.
+                    Your mouth is your other skin, and it deserves the same devotion. In my chair, women kept asking me the same questions, always in a whisper. So we made Orarito the place that gathers us: the ritual, the boutique, the lab. Come in tonight.
                   </p>
-                  <div className="mt-2 h-16 w-56 rounded-xl border border-dashed border-sand grid place-items-center text-[12px] text-muted">Placeholder · her signature</div>
+                  <p className="font-display italic text-[22px] text-olive">Until tonight, <span className="not-italic text-muted text-[14px] font-body">[her name / signature pending]</span></p>
                 </>
               ) : (
                 <h2 id="story-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
