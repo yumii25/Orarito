@@ -25,10 +25,10 @@ export default async function Boutique({ params }: { params: Promise<{ locale: L
           {index.map((c, i) => (
             <li key={c.slug}>
               <Reveal delay={150 + i * 150} className="h-full">
-                <Link href={L(`boutique/${c.slug}`)} className={`panel h-full flex flex-col gap-3 p-8 ${i % 2 ? "c-stone" : "c-sage"}`}>
+                <Link href={L(`boutique/${c.slug}`)} className={`panel h-full flex flex-col gap-3 p-8 ${i % 2 ? "c-sage" : "c-stone"}`}>
                   <span className="caps-label opacity-90">Chapter {i + 1} · {c.name}</span>
                   <span className="font-display text-[30px] md:text-[34px] leading-[1.12]"><Rich text={c.question} /></span>
-                  <ul className="mt-2 grid gap-1 text-[14px] opacity-90 list-disc ps-5">
+                  <ul className="mt-2 grid gap-1 text-[16px] leading-[1.5] font-normal list-disc ps-5">
                     {c.parts.slice(1).map((p) => <li key={p}>{p}</li>)}
                   </ul>
                   <span className="sig-btn mt-auto self-start">Step inside</span>

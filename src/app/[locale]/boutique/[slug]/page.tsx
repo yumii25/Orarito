@@ -27,16 +27,16 @@ export default async function Chapter({ params }: { params: Promise<{ locale: Lo
   return (
     <>
       <nav aria-label="Boutique chapters" className="bg-linen border-b hairline">
-        <ul className="mx-auto max-w-5xl px-4 flex flex-wrap justify-center gap-x-6 gap-y-1 py-3 caps-label">
+        <ul className="mx-auto max-w-5xl px-4 flex flex-nowrap overflow-x-auto whitespace-nowrap md:justify-center gap-6 py-3 caps-label">
           <li><Link href={L("boutique")} className="hover:text-olive">Oral boutique</Link></li>
-          {index.map((x, i) => <li key={x.slug}><Link href={L(`boutique/${x.slug}`)} className={x.slug === slug ? "text-olive" : "hover:text-olive"}>Chapter {i + 1} · {x.name}</Link></li>)}
+          {index.map((x, i) => <li key={x.slug}><Link href={L(`boutique/${x.slug}`)} className={x.slug === slug ? "text-olive" : "hover:text-olive"}>Ch. {i + 1} · {x.name.split(" ")[0]}</Link></li>)}
         </ul>
       </nav>
       <header className="c-sage py-16 md:py-24 text-center px-6">
         <p className="caps-label opacity-90">ORAL BOUTIQUE · CHAPTER {n + 1}</p>
         <h1 className="mt-4 font-display font-light text-[36px] md:text-[60px] leading-[1.06] max-w-4xl mx-auto"><Rich text={c.question} /></h1>
         <p className="mt-4 font-display text-[18px] md:text-[22px]">{c.name}</p>
-        <p className="text-[12px] opacity-90 mt-6">Prototype · content under medical review</p>
+        <p className="text-[14px] mt-6">Prototype · content under medical review</p>
       </header>
       {/* In this chapter: the parts, so she can jump */}
       <section className="tex-cream px-6 py-10 border-b hairline">
@@ -45,9 +45,9 @@ export default async function Chapter({ params }: { params: Promise<{ locale: Lo
         </ol>
       </section>
       {c.sections.map((s, i) => (
-        <section key={s.id} id={s.id} className={`${i % 2 ? "c-stone" : "tex-cream"} py-14 md:py-20 px-5 md:px-6 scroll-mt-20`}>
+        <section key={s.id} id={s.id} className={`${i === 0 ? "moment-terra" : i % 2 ? "c-stone" : "tex-cream"} py-14 md:py-20 px-5 md:px-6 scroll-mt-20`}>
           <div className="mx-auto max-w-4xl">
-            <p className="caps-label text-olive">{String(i + 1).padStart(2, "0")}</p>
+            <p className={i === 0 ? "chapter-eyebrow !text-cream" : "chapter-eyebrow"}>{String(i + 1).padStart(2, "0")}</p>
             <h2 className="mt-2 font-display font-light text-[30px] md:text-[44px] leading-[1.1]">{s.title}</h2>
             <div className="core-prose mt-6" dangerouslySetInnerHTML={{ __html: s.html }} />
           </div>

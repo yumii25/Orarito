@@ -111,3 +111,5 @@ If a file is not listed here, add it here in the same commit.
 - docs/05-content/core-02-between-teeth-brushes-28nov.md — Core 02 Between the teeth & brushes: interdental brush vs floss vs water flosser, problems of each, why people don't floss, ortho, water flossers and electric brushes everyday vs high-end (Kuwait CSV), Gum-Line Method, 12 myths (DRAFT for her clinical review), 28 Nov.
 - docs/05-content/core-03-mouthwash-28nov.md — Core 03 Mouthwash: cosmetic vs therapeutic, 11 rinse types, hyaluronic acid hero role (wording for her approval), chlorhexidine, dentist-only rinses, combinations, 14 myths, Kuwait market everyday vs high-end (DRAFT for her clinical review), 28 Nov.
 - docs/05-content/awareness-quiz-AUDIT-28nov.md — Awareness Quiz audit by orarito-dental-quiz-auditor: drop q6, rewrite q8, add miswak + children toothpaste (9 questions), answer-position fix, safety flags (proposal, waits her yes), 28 Nov.
+- docs/HANDOFF-NEXT-CHAT-28nov.md — handoff for the next chat: rules, what is built, open decisions, next steps (28 Nov late).
+- docs/05-content/awareness-quiz-AUDIT-28nov.md — Gulf dental quiz auditor's audit of the Awareness Quiz (28 Nov).

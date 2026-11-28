@@ -334,3 +334,18 @@ header .fx-in { animation-duration: .8s; }
 .core-prose th { text-align: start; font-weight: 600; background: #E3E6D6; padding: 10px 12px; border-bottom: 1px solid rgba(42,35,27,.15); vertical-align: top; }
 .core-prose td { padding: 10px 12px; border-bottom: 1px solid rgba(42,35,27,.1); vertical-align: top; }
 .core-prose blockquote { border-inline-start: 3px solid #7F4726; padding-inline-start: 14px; margin: 1em 0; }
+/* QA fixes 28 Nov (visual editor): key word on sage in apricot; readable tables; takeaways as blush panels; phone tables stack. */
+.c-sage { --em: #E2B48C; }
+.core-prose td { font-weight: 400; color: var(--color-ink); }
+.core-prose blockquote { border: 0; padding: 0; margin: 1.2em 0; }
+.core-prose .takeaway { background: #F0E6DB; color: #2A231B; border-radius: 16px; padding: 14px 18px; margin: 0; font-weight: 400; }
+.core-prose .takeaway strong { color: #7F4726; letter-spacing: .08em; }
+.chapter-eyebrow { font-family: var(--font-source-sans), system-ui, sans-serif; font-variant-numeric: lining-nums; font-size: 14px; letter-spacing: .14em; color: #606A4D; font-weight: 600; }
+@media (max-width: 767px) {
+  .core-prose table.core-table, .core-prose table.core-table tbody, .core-prose table.core-table tr, .core-prose table.core-table td { display: block; width: 100%; }
+  .core-prose table.core-table thead { display: none; }
+  .core-prose table.core-table tr { background: rgba(254,252,244,.7); border: 1px solid rgba(42,35,27,.1); border-radius: 14px; padding: 8px 12px; margin-bottom: 12px; }
+  .core-prose table.core-table td { border: 0; padding: 6px 0; }
+  .core-prose table.core-table td::before { content: attr(data-label); display: block; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: #606A4D; margin-bottom: 2px; }
+  .core-prose table.core-table td:empty { display: none; }
+}

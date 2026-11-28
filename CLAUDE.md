@@ -37,6 +37,8 @@ Map of every document: docs/INDEX.md (add any new file there).
 - REMINDER 2 (her order 28 Nov, same END-of-Home list): REPLACE carousel card 1 image `profile-routine-01.jpg`: grip like a pen at the end of the handle, brush far from the mouth, AI hand (fingers), tiny unrealistic bristle tuft, 600x800 only. Keep the face/light/expression. Offer a prompt in her photographer-brief XML.
 - REMINDER (her order 28 Nov, bring it up at the END of the Home build): REPLACE the section 4 image `mirror-morning-01.jpg`: reflection does not match (hand/side), grip is not a brushing grip (held like a pen, bristles away from the teeth), 600x800 only. New image from her (Flow): woman really brushing, bristles at the gum line ~45°, mirror reflection identical. Offer to write the prompt (her photographer-brief XML).
 
+- 28 Nov (LATE, read first): session handoff = docs/HANDOFF-NEXT-CHAT-28nov.md (structure built: Oral boutique + 3 core chapters, Awareness Quiz after the Gulf auditor, Home carousel = core questions; all fonts self-hosted; demo pipeline in scripts/demo/README.md). Work is on branch claude/sleepy-allen-3i3yq5, not yet on main.
+
 ## Stage order (founder rule, 26 Nov) — every session, cloud and desktop
 Her words: «لازم نمشي بالترتيب مهما كنا فين. لازم توقفيني لو طلعنا بالترتيب.»
 - Stages: 00 Brief → 01 Research → 02 References → 03 Brand guide (voice + visual) → 04 Strategy → 05 Content → 06 Design → 07 Images → 08 Build → 09 QA.

@@ -70,7 +70,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             <SignatureCarousel
               button="Step inside"
               cards={[
-                { title: "Which toothpaste is mine?", text: "By age, by sensitivity, by risk. The back of the tube *decides*.", href: L("boutique/toothpaste-fluoride"), img: img.tPaste.src, alt: t(img.tPaste.alt, locale), pos: "50% 50%" },
+                { title: "Which toothpaste is yours?", text: "By age, by sensitivity, by risk. The back of the tube *decides*.", href: L("boutique/toothpaste-fluoride"), img: img.tPaste.src, alt: t(img.tPaste.alt, locale), pos: "50% 50%" },
                 { title: "Floss, brush or water?", text: "Every space has its own tool. Here is *yours*.", href: L("boutique/between-teeth-brushes"), img: img.tBetween.src, alt: t(img.tBetween.alt, locale), pos: "50% 50%" },
                 { title: "Which mouthwash, and when?", text: "A rinse needs a reason, and the right *hour*.", href: L("boutique/mouthwash"), img: img.tRinse.src, alt: t(img.tRinse.alt, locale), pos: "50% 60%" },
                 { title: "Is an expensive brush worth it?", text: "What you pay for, and what your gums actually *feel*.", href: L("boutique/between-teeth-brushes#brushes"), img: img.tBrushes.src, alt: t(img.tBrushes.alt, locale), pos: "50% 42%" },
