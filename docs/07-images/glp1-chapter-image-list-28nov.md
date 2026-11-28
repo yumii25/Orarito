@@ -21,7 +21,7 @@ Priority if only three: #1 (the moment), #3 (reflux), #5 (taste).
 
 ---
 ## Image 1 · FULL PROMPT (her order 28 Nov: very detailed, with one of our models; new look, not the usual reference set)
-Identity reference to upload: public/img/hero-smile-01.jpg (the woman with the loose low bun, laughing on the travertine bench).
+Identity reference to upload: docs/07-images/generated/dyson-story-portrait-v1-flow.jpg (her pick 28 Nov: a face not yet used on the site; use her FACE only, ignore the device in her mouth). (First choice hero-smile-01 rejected: used too often.)
 ```xml
 <persona>
 You are a senior editorial photographer with 15 years shooting quiet, cinematic night-time health and beauty stories for Vogue and luxury wellness brands in the Gulf. You light with practical lamps and window light only, and you photograph real people, never stock.
@@ -33,7 +33,7 @@ Orarito is an oral-care platform guided by a dentist. This photo opens an articl
 Photograph the woman from the identity photo sitting up in bed at 3 a.m., awake, with a dry mouth.
 </task>
 <shot>
-- She sits up against cream linen pillows, the sheet gathered at her waist, wearing a loose cream linen sleep shirt; her dark hair is half out of its low bun, a few strands across her cheek.
+- She sits up against cream linen pillows, the sheet gathered at her waist, wearing a loose cream linen sleep shirt; her dark hair, pulled back, has loosened at night, a few strands across her cheek.
 - One hand rests lightly at the base of her throat; her lips are slightly parted and dry; her other hand is reaching toward a glass of water on the bedside table.
 - Bedside table: honed travertine, a ribbed glass of water half full, a small ceramic dish, a closed linen-bound book; nothing else.
 - Composition: 4:5 portrait, 50 mm lens, f/2, camera at her eye level from the foot-corner of the bed; she sits in the left two-thirds, the glass in the right third; calm empty dark wall above her head.
@@ -49,7 +49,7 @@ Photograph the woman from the identity photo sitting up in bed at 3 a.m., awake,
 - Real, natural eyes: soft catchlights from the window, natural lashes, relaxed lids; the expression is quiet puzzlement, not fear or pain.
 </eyes>
 <face_and_skin>
-- Same woman as the identity photo: same face shape, eyebrows, nose, skin tone and dark wavy hair.
+- Same woman as the identity photo: same face shape, strong dark eyebrows, brown eyes, nose, skin tone and dark hair. Use ONLY her face from the identity photo; ignore the device and anything in her mouth there.
 - Real skin texture with visible pores and a faint night shine; no makeup; lips natural, slightly dry; teeth not shown.
 - Hands natural, short clean nails.
 </face_and_skin>
