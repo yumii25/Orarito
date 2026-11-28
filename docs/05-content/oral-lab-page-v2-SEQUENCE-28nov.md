@@ -13,12 +13,12 @@ ORAL LAB
 There is a whole world living on your smile. Most of us have never *met* it.
 Before the products, before the routine, a lab begins with one question: what is actually happening in there?
 
-> Bridge · NEW: Here is how a quiet garden turns *pink*.
+> Bridge · APPROVED 28 Nov (her pick 1): Healthy gums don't bleed. Here is how they *start*.
 
 ## Block 1 · The garden → the film → the first pink · MERGED (old §1 questions + old §2 steps; her question in italics above each step; answers always visible, no tap)
 
 **01** · *What lives in my mouth?*
-The quiet *garden* · **700+**
+In *balance* · **700+** (her order 28 Nov: the garden is a PHOTO, never a word: image G1 "The quiet garden" from docs/07-images/ORAL-LAB-GARDEN-PROMPTS-28nov.md; temporary: her petri-drop loop)
 More than 700 kinds of bacteria live in your mouth, most of them on your side. A healthy mouth is not an empty one; it is a balanced one. Nothing bleeds. Nothing aches.
 
 **02** · *What is plaque?*
