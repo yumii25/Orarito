@@ -1,0 +1,297 @@
+import Link from "next/link";
+import Script from "next/script";
+import { Reveal } from "@/components/Reveal";
+import { BASE } from "@/lib/base";
+
+/**
+ * Guide renderers for the Ritual pages and the Oral Lab chapters (her 4-hour finish, 28 Nov).
+ * Content comes from the approved copy docs via scripts/md-to-guides.py (src/content/*.json).
+ * SAMA rules: each block its own palette surface + texture, fade-up with 150 ms stagger, accordions for "Not proven",
+ * pulse/shine button, her question in italics above each title, one italic word per title.
+ */
+export function Rich({ text }: { text: string }) {
+  const parts = text.split(/\*([^*]+)\*/);
+  return <>{parts.map((p, i) => (i % 2 ? <em key={i}>{p}</em> : p))}</>;
+}
+
+const SURF = [
+  "tex-weave text-ink",
+  "bg-khaki text-ink",
+  "bg-linen text-ink",
+  "bg-palesage text-ink",
+];
+const CARD = ["bg-cream", "bg-linen", "bg-palesage", "bg-cream"];
+
+function NotProven({ id, text }: { id: string; text: string }) {
+  if (!text) return null;
+  return (
+    <div className="mt-5 border-t border-current/20">
+      <button type="button" data-acc aria-expanded="false" aria-controls={id} className="w-full flex items-center justify-between gap-3 pt-3 cursor-pointer text-start">
+        <span className="caps-label">Not proven</span>
+        <svg className="acc-arrow shrink-0" width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.4" /></svg>
+      </button>
+      <div id={id} className="acc-panel"><div><p className="pt-2 text-[15px] leading-relaxed font-light opacity-90"><Rich text={text.charAt(0).toUpperCase() + text.slice(1)} /></p></div></div>
+    </div>
+  );
+}
+
+function Bridge({ text }: { text: string }) {
+  if (!text) return null;
+  return (
+    <div className="tex-cream py-12 md:py-16 text-center px-6">
+      <Reveal><p className="font-display italic text-[26px] md:text-[38px] leading-[1.2] max-w-3xl mx-auto"><Rich text={text.replace(/\*/g, "") === text ? text : text} /></p></Reveal>
+    </div>
+  );
+}
+
+function When({ items, title = "When to see your dentist" }: { items: { level: string; text: string }[]; title?: string }) {
+  const cls = ["bg-terracotta text-cream", "bg-khaki text-ink", "bg-palesage text-ink", "bg-linen text-ink", "bg-cream text-ink"];
+  return (
+    <div className="mt-12">
+      <p className="caps-label text-center text-on-olive-muted mb-5">{title}</p>
+      <div className="grid md:grid-cols-3 gap-4">
+        {items.map((w, i) => (
+          <div key={i} className={`panel p-6 ${cls[i % cls.length]}`}>
+            <p className="font-display text-[22px] md:text-[24px] leading-tight">{w.level}</p>
+            <p className="mt-2 text-[15px] leading-relaxed font-light"><Rich text={w.text} /></p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export type RitualGuideT = {
+  slug: string; tab: string; name: string; title: string; dek: string; routine: string[];
+  blocks: { q: string; title: string; body: string[]; strength: string; np: string; source: string }[];
+  extras: { heading: string; items: string[] }[]; compare: { head: string[]; rows: string[][] } | null;
+  myths: { myth: string; know: string }[]; tonight: string; when: { level: string; text: string }[]; method: { name: string; text: string }[];
+};
+
+export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: string; all: RitualGuideT[] }) {
+  const L = (p: string) => `/${locale}/${p}`;
+  return (
+    <>
+      <nav aria-label="Ritual guides" className="bg-linen border-b hairline">
+        <ul className="mx-auto max-w-6xl px-4 flex flex-wrap justify-center gap-x-5 gap-y-1 py-3 text-[12px] tracking-[.12em] uppercase font-display font-semibold">
+          {all.map((x) => <li key={x.slug}><Link href={L(`rituals/${x.slug}`)} className={x.slug === g.slug ? "text-olive" : "hover:text-olive"}>{x.tab}</Link></li>)}
+        </ul>
+      </nav>
+
+      <header className="tex-dark text-cream py-20 md:py-28 text-center px-6">
+        <Reveal><p className="caps-label text-on-olive-muted">THE RITUAL · {g.tab.toUpperCase()}</p></Reveal>
+        <Reveal delay={150}><h1 className="mt-4 font-display font-light text-[36px] md:text-[64px] leading-[1.06] max-w-4xl mx-auto"><Rich text={g.title} /></h1></Reveal>
+        <Reveal delay={300}><p className="mt-5 font-display text-[18px] md:text-[23px] leading-snug max-w-2xl mx-auto"><Rich text={g.dek} /></p></Reveal>
+        <Reveal delay={450}><p className="text-[12px] opacity-75 mt-6">Prototype · content under medical review</p></Reveal>
+      </header>
+
+      {g.extras.filter((e) => /skincare order/i.test(e.heading)).map((e) => (
+        <section key={e.heading} className="bg-khaki py-16 md:py-20 px-6">
+          <div className="mx-auto max-w-5xl">
+            <Reveal><p className="caps-label text-olive text-center mb-6">{e.heading.toUpperCase()}</p></Reveal>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              {e.items.map((it, i) => <Reveal key={i} delay={150 + i * 150}><div className={`panel p-6 h-full ${CARD[i % 4]}`}><Rich text={it} /></div></Reveal>)}
+            </div>
+          </div>
+        </section>
+      ))}
+
+      <section className="sage-card py-16 md:py-20 px-6" style={{ backgroundImage: `url(${BASE}/img/texture-sage-plaster.jpg)` }} aria-labelledby="routine-h">
+        <div className="mx-auto max-w-4xl">
+          <Reveal><h2 id="routine-h" className="font-display text-[32px] md:text-[44px] text-center">The <em>routine</em></h2></Reveal>
+          <ol className="mt-8 grid gap-3">
+            {g.routine.map((r, i) => (
+              <Reveal key={i} delay={150 + i * 150}>
+                <li className="panel bg-cream/90 p-5 md:p-6 grid grid-cols-[auto_1fr] gap-5 items-baseline">
+                  <span className="font-numeral text-[34px] leading-none text-olive">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="text-[17px] md:text-[18px] leading-relaxed"><Rich text={r} /></span>
+                </li>
+              </Reveal>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {g.blocks.map((b, i) => (
+        <section key={i} className={`${SURF[i % SURF.length]} py-16 md:py-24 px-6`}>
+          <div className="mx-auto max-w-4xl grid md:grid-cols-[auto_1fr] gap-6 md:gap-12">
+            <Reveal><span className="font-numeral text-[64px] md:text-[96px] leading-none opacity-70">{String(i + 1).padStart(2, "0")}</span></Reveal>
+            <div>
+              <Reveal delay={150}><p className="font-display italic text-[20px] md:text-[22px] opacity-85">&ldquo;{b.q}&rdquo;</p></Reveal>
+              <Reveal delay={300}><h2 className="mt-2 font-display font-light text-[32px] md:text-[46px] leading-[1.1]"><Rich text={b.title} /></h2></Reveal>
+              <Reveal delay={450}>
+                {b.body.map((p, k) => <p key={k} className="mt-4 text-[17px] md:text-[19px] leading-relaxed font-light"><Rich text={p} /></p>)}
+                {b.strength && <p className="mt-5 caps-label text-olive">Strength · {b.strength}</p>}
+                <NotProven id={`np-${g.slug}-${i}`} text={b.np} />
+                {b.source && <p className="mt-4 text-[12px] opacity-70">Source: {b.source}</p>}
+              </Reveal>
+            </div>
+          </div>
+        </section>
+      ))}
+
+      {g.method.length > 0 && (
+        <section className="bg-samaolive text-cream py-16 md:py-24 px-6" aria-labelledby="method-h">
+          <div className="mx-auto max-w-5xl">
+            <Reveal><p className="caps-label text-center">SHOW ME HOW · ILLUSTRATION</p></Reveal>
+            <Reveal delay={150}><h2 id="method-h" className="mt-3 font-display font-light text-[34px] md:text-[52px] text-center">The Gum-Line <em>Method</em></h2></Reveal>
+            <ol className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {g.method.map((m, i) => (
+                <Reveal key={i} delay={150 + i * 150}>
+                  <li className="panel bg-cream/10 border border-cream/25 p-6 h-full">
+                    <span className="font-numeral text-[40px] leading-none">{i + 1}</span>
+                    <p className="mt-2 font-display text-[24px]">{m.name}</p>
+                    <p className="mt-2 text-[15px] leading-relaxed font-light">{m.text}</p>
+                  </li>
+                </Reveal>
+              ))}
+            </ol>
+            <Reveal delay={300}><div className="mt-10 flex justify-center"><Link href={L("show-me-how/brushing-technique")} className="btn-closing btn-sama">Show me how</Link></div></Reveal>
+          </div>
+        </section>
+      )}
+
+      {g.extras.filter((e) => !/skincare order/i.test(e.heading)).map((e) => (
+        <section key={e.heading} className="bg-linen py-16 md:py-20 px-6">
+          <div className="mx-auto max-w-4xl">
+            <Reveal><h2 className="font-display text-[30px] md:text-[40px] text-center"><Rich text={e.heading} /></h2></Reveal>
+            <ol className="mt-8 grid gap-3">{e.items.map((it, i) => <Reveal key={i} delay={150 + i * 100}><li className="panel bg-cream p-5 text-[16px] leading-relaxed"><Rich text={it} /></li></Reveal>)}</ol>
+          </div>
+        </section>
+      ))}
+
+      {g.compare && (
+        <section className="bg-khaki py-16 md:py-24 px-4 md:px-6" aria-labelledby="cmp-h">
+          <div className="mx-auto max-w-6xl">
+            <Reveal><h2 id="cmp-h" className="font-display font-light text-[32px] md:text-[46px] text-center">Side by <em>side</em></h2></Reveal>
+            <Reveal delay={150}>
+              <div className="mt-8 panel bg-cream overflow-x-auto shadow-[0_10px_30px_rgba(42,35,27,.10)]">
+                <table className="w-full text-[14px] md:text-[15px] text-start">
+                  <thead><tr className="bg-linen">{g.compare.head.map((h) => <th key={h} className="p-4 text-start caps-label text-olive">{h}</th>)}</tr></thead>
+                  <tbody>{g.compare.rows.map((r, i) => <tr key={i} className="border-t border-ink/10 align-top">{r.map((c, k) => <td key={k} className={`p-4 ${k === 0 ? "font-display text-[17px]" : "font-light"}`}><Rich text={c} /></td>)}</tr>)}</tbody>
+                </table>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+      )}
+
+      {g.myths.length > 0 && (
+        <section className="tex-weave py-16 md:py-24 px-6">
+          <div className="mx-auto max-w-5xl">
+            <Reveal><h2 className="font-display font-light text-[32px] md:text-[46px] text-center">What you heard. What we <em>know</em>.</h2></Reveal>
+            <div className="mt-8 grid md:grid-cols-3 gap-4">
+              {g.myths.map((m, i) => (
+                <Reveal key={i} delay={150 + i * 150} className="h-full">
+                  <div className="panel h-full overflow-hidden shadow-[0_10px_30px_rgba(42,35,27,.08)]">
+                    <div className="bg-terracotta text-cream p-5"><p className="caps-label opacity-80">Myth</p><p className="mt-1 font-display text-[21px] leading-snug">&ldquo;{m.myth}&rdquo;</p></div>
+                    <div className="bg-cream p-5"><p className="caps-label text-olive">What we know</p><p className="mt-1 text-[15px] leading-relaxed font-light"><Rich text={m.know} /></p></div>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <section className="surface-dark tex-dark py-16 md:py-24 px-6">
+        <div className="mx-auto max-w-5xl text-center">
+          <Reveal><p className="caps-label text-on-olive-muted">TONIGHT</p></Reveal>
+          <Reveal delay={150}><p className="mt-3 font-display font-light text-[28px] md:text-[42px] leading-[1.15] max-w-3xl mx-auto"><Rich text={g.tonight} /></p></Reveal>
+          <Reveal delay={300}><div className="mt-8 flex justify-center"><Link href={L("ritual")} className="btn-closing btn-sama">Start tonight&rsquo;s step</Link></div></Reveal>
+          <div className="text-start"><When items={g.when} /></div>
+        </div>
+      </section>
+      <Script src={BASE + "/js/sama.js"} strategy="afterInteractive" />
+    </>
+  );
+}
+
+export type LabArticleT = {
+  slug: string; door: { title: string; dek: string }; explainer: string;
+  blocks: { name: string; q: string; title: string; body: string[]; bigs: { big: string; text: string }[]; strength: string; np: string; bridge: string }[];
+  tonightTitle: string; tonight: { name: string; text: string }[]; tonightNote: string; when: { level: string; text: string }[];
+};
+
+export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; locale: string; chapter: string; hero?: React.ReactNode }) {
+  const L = (p: string) => `/${locale}/${p}`;
+  return (
+    <>
+      <nav aria-label="Oral Lab chapters" className="bg-linen border-b hairline">
+        <ul className="mx-auto max-w-6xl px-4 flex flex-wrap justify-center gap-x-6 gap-y-1 py-3 text-[12px] md:text-[13px] tracking-[.14em] uppercase font-display font-semibold">
+          <li><Link href={L("health")} className="hover:text-olive">Chapter 1 · Your gums</Link></li>
+          <li aria-hidden="true" className="text-sand">—</li>
+          <li><Link href={L("health/glp1-weight-loss-and-your-mouth")} className={a.slug.startsWith("glp1") ? "text-olive" : "hover:text-olive"}>Chapter 2 · GLP-1 and your mouth</Link></li>
+          <li aria-hidden="true" className="text-sand">—</li>
+          <li><Link href={L("health/sensitivity")} className={a.slug === "sensitivity" ? "text-olive" : "hover:text-olive"}>Chapter 3 · Tooth sensitivity</Link></li>
+        </ul>
+      </nav>
+
+      <header className={`${a.slug === "sensitivity" ? "bg-terracotta" : "bg-samaolive"} text-cream`}>
+        {hero}
+        <div className="mx-auto max-w-4xl text-center px-6 py-16 md:py-24">
+          <Reveal><p className="caps-label opacity-85">ORAL LAB · {chapter.toUpperCase()}</p></Reveal>
+          <Reveal delay={150}><h1 className="mt-4 font-display font-light text-[34px] md:text-[58px] leading-[1.08]"><Rich text={a.door.title} /></h1></Reveal>
+          <Reveal delay={300}><p className="mt-5 font-display text-[18px] md:text-[23px] leading-snug max-w-2xl mx-auto opacity-95"><Rich text={a.door.dek} /></p></Reveal>
+          {a.explainer && <Reveal delay={450}><p className="mt-8 text-[16px] md:text-[17px] leading-relaxed font-light max-w-2xl mx-auto opacity-90"><Rich text={a.explainer} /></p></Reveal>}
+          <Reveal delay={600}><p className="text-[12px] opacity-75 mt-6">Prototype · content under medical review</p></Reveal>
+        </div>
+      </header>
+
+      {a.blocks.map((b, i) => (
+        <div key={i}>
+          <section className={`${SURF[i % SURF.length]} py-16 md:py-24 px-6`}>
+            <div className={`mx-auto max-w-5xl grid gap-8 md:gap-14 ${b.bigs.length ? "md:grid-cols-[1.3fr_1fr]" : ""}`}>
+              <div>
+                {b.q && <Reveal><p className="font-display italic text-[20px] md:text-[22px] opacity-85">&ldquo;{b.q}&rdquo;</p></Reveal>}
+                <Reveal delay={150}><h2 className="mt-2 font-display font-light text-[32px] md:text-[46px] leading-[1.1]"><Rich text={b.title} /></h2></Reveal>
+                <Reveal delay={300}>{b.body.map((p, k) => <p key={k} className="mt-4 text-[17px] md:text-[19px] leading-relaxed font-light"><Rich text={p.replace(/^-\s*/, "")} /></p>)}</Reveal>
+                <Reveal delay={450}>
+                  {b.strength && <p className="mt-5 caps-label text-olive">Strength · {b.strength}</p>}
+                  <NotProven id={`np-${a.slug}-${i}`} text={b.np} />
+                </Reveal>
+              </div>
+              {b.bigs.length > 0 && (
+                <div className="grid content-start gap-4">
+                  {b.bigs.map((g, k) => (
+                    <Reveal key={k} delay={300 + k * 150}>
+                      <div className={`panel p-6 md:p-8 ${["bg-terracotta text-cream", "bg-samaolive text-cream", "surface-dark tex-dark", "bg-cream text-ink"][i % 4]}`}>
+                        <p className="font-numeral text-[44px] md:text-[60px] leading-[1.02]"><Rich text={g.big} /></p>
+                        <p className="mt-3 text-[14px] md:text-[15px] leading-relaxed font-light opacity-95"><Rich text={g.text} /></p>
+                      </div>
+                    </Reveal>
+                  ))}
+                </div>
+              )}
+            </div>
+          </section>
+          <Bridge text={b.bridge} />
+        </div>
+      ))}
+
+      <section className="surface-dark tex-dark py-16 md:py-24 px-6">
+        <div className="mx-auto max-w-5xl">
+          <div className="text-center">
+            <Reveal><p className="caps-label text-on-olive-muted">TONIGHT</p></Reveal>
+            <Reveal delay={150}><h2 className="mt-3 font-display font-light text-[34px] md:text-[54px] leading-[1.08]"><Rich text={a.tonightTitle} /></h2></Reveal>
+          </div>
+          <ol className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {a.tonight.map((s, i) => (
+              <Reveal key={i} delay={150 + i * 100} className="h-full">
+                <li className="panel h-full bg-cream/10 border border-cream/25 p-6">
+                  <span className="font-numeral text-[36px] leading-none">{i + 1}</span>
+                  <p className="mt-2 font-display text-[22px] leading-snug">{s.name}</p>
+                  <p className="mt-2 text-[15px] leading-relaxed font-light opacity-90"><Rich text={s.text} /></p>
+                </li>
+              </Reveal>
+            ))}
+          </ol>
+          {a.tonightNote && <p className="mt-6 text-center text-[14px] opacity-80 max-w-2xl mx-auto"><Rich text={a.tonightNote} /></p>}
+          <Reveal delay={300}><div className="mt-8 flex justify-center"><Link href={L("ritual")} className="btn-closing btn-sama">Start tonight&rsquo;s step</Link></div></Reveal>
+          <When items={a.when} title="When to get help" />
+        </div>
+      </section>
+      <Script src={BASE + "/js/sama.js"} strategy="afterInteractive" />
+    </>
+  );
+}

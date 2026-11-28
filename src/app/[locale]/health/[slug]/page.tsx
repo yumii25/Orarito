@@ -6,6 +6,9 @@ import { articles, articleBySlug } from "@/content/articles";
 import { stepBySlug } from "@/content/steps";
 import { img } from "@/content/images";
 import { Photo, Slot, Byline, EvidenceMeter, Num } from "@/components/bits";
+import labArticles from "@/content/lab-articles.json";
+import { LabArticle, type LabArticleT } from "@/components/Guide";
+const lab = labArticles as LabArticleT[];
 
 const heroFor: Record<string, keyof typeof img> = {
   "glp1-weight-loss-and-your-mouth": "glp1",
@@ -20,6 +23,13 @@ export function generateStaticParams() {
 
 export default async function ArticlePage({ params }: { params: Promise<{ locale: Locale; slug: string }> }) {
   const { locale, slug } = await params;
+  // Oral Lab chapters 2 and 3 (28 Nov): new articles from the approved copy docs replace the old ones.
+  const la = lab.find((x) => x.slug === slug);
+  if (la && locale === "en") {
+    const chapter = slug === "sensitivity" ? "Chapter 3" : "Chapter 2";
+    const heroImg = slug.startsWith("glp1") ? img.glp1 : null;
+    return <LabArticle a={la} locale={locale} chapter={chapter} hero={heroImg ? <div className="relative h-[300px] md:h-[60vh] md:max-h-[640px]"><Photo image={heroImg} locale={locale} priority sizes="100vw" /></div> : undefined} />;
+  }
   const a = articleBySlug(slug);
   if (!a) notFound();
   const en = locale === "en";

@@ -1,0 +1,938 @@
+[
+ {
+  "name": "Toothpaste",
+  "routine": [
+   "Turn the tube over and find the fluoride line (\"ppm F\": parts per million of fluoride). For adults: 1,350 to 1,500.",
+   "Brush last thing at night, and once more during the day.",
+   "About two minutes.",
+   "Spit. Do not rinse: no water, and no mouthwash.",
+   "Go to bed with it on."
+  ],
+  "blocks": [
+   {
+    "q": "If the brush does the cleaning, why does my toothpaste matter?",
+    "title": "The brush cleans. The paste *protects*.",
+    "body": [
+     "Two jobs happen at once. The bristles lift plaque, the soft film of bacteria, off your teeth and gum line. The paste leaves a thin layer of fluoride on the enamel, helping it take minerals back after the day's acid. In a review of 96 trials, fluoride toothpaste prevented more decay than paste without it."
+    ],
+    "strength": "Established",
+    "np": "that the higher adult strength adds more for adults. Only 3 of the 96 trials were in adults; the adult advice extends what was seen in children and teenagers.",
+    "source": "UK Delivering Better Oral Health (2025) · Cochrane, 96 trials (2019)"
+   },
+   {
+    "q": "Isn't rinsing the clean way to finish?",
+    "title": "The final rinse washes your protection *away*.",
+    "body": [
+     "Rinsing is what \"finished\" feels like. But the water carries off the fluoride your toothpaste just left on your teeth. UK guidance and the UK National Health Service (NHS) say the same thing: spit out the extra and leave the rest, especially last thing at night. A mouthwash straight after brushing does the same harm, even a fluoride one."
+    ],
+    "strength": "Established",
+    "np": "how much decay not rinsing prevents on its own. The trials behind this advice are thinner than the advice.",
+    "source": "UK Delivering Better Oral Health (2025) · NHS (2025)"
+   },
+   {
+    "q": "Does whitening toothpaste actually whiten?",
+    "title": "It lifts the stain. Not the *shade*.",
+    "body": [
+     "Tea, coffee and smoke stain the surface of the teeth, and whitening pastes lift that stain better than ordinary paste. The colour inside the tooth is different: only bleaching changes it, and bleaching is a treatment your dentist gives. Pressing harder removes no more stain. Keep a light hand."
+    ],
+    "strength": "Moderate",
+    "np": "long-term wear on enamel. The newest analysis says none of its trials measured it.",
+    "source": "meta-analysis of 14 trials (2025) · American Dental Association (2026)"
+   },
+   {
+    "q": "Cold water makes one side of my mouth jump. Will a sensitivity toothpaste fix it?",
+    "title": "Calm the sting. Then find the *cause*.",
+    "body": [
+     "Sensitivity pastes either quieten the nerve or seal the tiny open channels in exposed dentine, the layer under the enamel. Used twice a day, with fluoride, they can ease it. But pain in one tooth, pain that lingers, or pain that wakes you is not simple sensitivity. It can mean decay or a crack."
+    ],
+    "strength": "Moderate",
+    "np": "which ingredient works best. Reviews rank them differently, and dental companies paid for more than half of the trials.",
+    "source": "American Dental Association (2026) · scoping review (2022)"
+   },
+   {
+    "q": "Everyone says nano-hydroxyapatite is the new fluoride. Is it?",
+    "title": "Promising. Not yet the new *fluoride*.",
+    "body": [
+     "Hydroxyapatite is a mineral like the one your enamel is made of; \"nano\" means the particles are very small. Early trials look good for sensitivity. For decay there is a handful of trials, against about a hundred for fluoride, and the best-known reviews were written with scientists from a company that makes it. No guideline body recommends it instead of fluoride."
+    ],
+    "strength": "Still being studied",
+    "np": "that it protects adults from decay as well as fluoride does over years.",
+    "source": "review of 3 trials (2021) · UK Delivering Better Oral Health (2025) · American Dental Association (2026)"
+   }
+  ],
+  "extras": [],
+  "compare": {
+   "head": [
+    "Option",
+    "Best for",
+    "Evidence",
+    "Watch-out"
+   ],
+   "rows": [
+    [
+     "Standard fluoride (1,350 to 1,500 ppm)",
+     "Almost every adult, and children from 7",
+     "Established",
+     "Rinsing it off"
+    ],
+    [
+     "High-fluoride (prescription only)",
+     "Active decay or high risk, a dry mouth, exposed roots, when your dentist prescribes it",
+     "Moderate",
+     "For a period only; never for young children"
+    ],
+    [
+     "Sensitivity paste",
+     "A short, sharp jump to cold from exposed dentine",
+     "Moderate",
+     "It can hide decay or a crack"
+    ],
+    [
+     "Stannous fluoride (fluoride joined to tin)",
+     "Bleeding gums, alongside careful cleaning",
+     "Moderate (short term; every trial in the main review was paid for by the maker)",
+     "Not a treatment for gum disease"
+    ],
+    [
+     "Whitening paste",
+     "Surface stain from tea, coffee, smoke",
+     "Moderate",
+     "Does not change the tooth's own colour; long-term wear not measured"
+    ],
+    [
+     "Nano-hydroxyapatite",
+     "Sensitivity; women who avoid fluoride, after talking to their dentist",
+     "Still being studied",
+     "Not a proven replacement for fluoride; check if the tube also has fluoride"
+    ],
+    [
+     "Charcoal",
+     "No group found",
+     "Still being studied",
+     "More abrasive in laboratory tests; often no fluoride"
+    ],
+    [
+     "Fluoride-free or \"natural\"",
+     "Adults who accept the trade-off knowingly",
+     "Established (what is lost)",
+     "No decay protection"
+    ],
+    [
+     "Children's paste",
+     "First tooth to age 6: a smear until 3, then pea-sized",
+     "Established",
+     "Low- or no-fluoride \"training\" pastes; at least 1,000 ppm is the guidance"
+    ],
+    [
+     "Dry-mouth paste",
+     "Comfort when the mouth is dry",
+     "Still being studied",
+     "Comfort only; the fluoride matters more"
+    ]
+   ]
+  },
+  "myths": [
+   {
+    "myth": "Fluoride-free is the safer choice.",
+    "know": "in adults, too much fluoride from toothpaste is \"very rare\"; what you lose is the decay protection."
+   },
+   {
+    "myth": "Charcoal is a natural whitener.",
+    "know": "there is not enough evidence that it whitens, and laboratory tests find it abrasive."
+   },
+   {
+    "myth": "Wait 30 minutes after eating before you brush.",
+    "know": "there is no strong evidence that timing matters much; the exception is after vomiting: rinse with water, do not brush."
+   }
+  ],
+  "tonight": "Turn the tube over before you brush. Then spit, and let the fluoride stay with you until morning.",
+  "when": [
+   {
+    "level": "Today",
+    "text": "swelling, or throbbing pain."
+   },
+   {
+    "level": "Within a week",
+    "text": "a brown or black spot, a hole, or toothache; sensitivity in one tooth, pain that lingers, or a broken filling; one tooth that has darkened."
+   },
+   {
+    "level": "At your next check-up",
+    "text": "ask which strength suits you. If you use a fluoride-free paste, say so."
+   }
+  ],
+  "method": [],
+  "slug": "toothpaste",
+  "tab": "Your Toothpaste",
+  "title": "The front promises. The back *decides*.",
+  "dek": "You read every serum label twice. One line on your toothpaste matters more than all the others."
+ },
+ {
+  "name": "Toothbrush and the Gum-Line Method",
+  "routine": [
+   "A soft or medium brush with a small head. Never hard.",
+   "Tilt the bristles toward the gum line.",
+   "Small, gentle movements, two teeth at a time.",
+   "The same route every night: outside, inside, chewing surfaces, top then bottom.",
+   "Two minutes. Spit, do not rinse."
+  ],
+  "blocks": [
+   {
+    "q": "Is there one right way to brush?",
+    "title": "No method is proven best. We chose *one*.",
+    "body": [
+     "Honestly, no technique has been shown to beat the others. We teach the Gum-Line Method, known to dentists as the modified Bass method, because its whole design puts the bristle tips on the gum line, where early inflammation starts. It follows one fixed route, so no surface is skipped, and it is easy to repeat the same way every night."
+    ],
+    "strength": "Still being studied",
+    "np": "that this method, or any named method, cleans better than the rest. The newest review leans very slightly toward small circles, with low confidence.",
+    "source": "UK Delivering Better Oral Health (2025) · American Dental Association (2026) · network meta-analysis, 15 studies (2024)"
+   },
+   {
+    "q": "Soft, medium or hard: which one do I buy?",
+    "title": "Soft or medium. *Never* hard.",
+    "body": [
+     "The bristles matter less than reaching every surface. But hard bristles have been linked to more small injuries to the gum than soft or medium ones. Choose a small head and hold it lightly. If the label says hard, tonight is the night to change it."
+    ],
+    "strength": "Established",
+    "np": "that soft cleans better than medium. For plaque, the bristle type does not appear to matter.",
+    "source": "UK Delivering Better Oral Health (2025) · NHS, the UK National Health Service (2025) · systematic review (2019)"
+   },
+   {
+    "q": "Do I need an electric toothbrush?",
+    "title": "Manual or electric. The *method* matters more.",
+    "body": [
+     "Both work. In trials, powered brushes removed a little more plaque and calmed the gums a little more, and some women find them easier, especially with braces or stiff hands. Whatever you own, the angle and the route stay the same."
+    ],
+    "strength": "Moderate",
+    "np": "that the small difference changes gum health in the long run, or prevents decay.",
+    "source": "Cochrane, 56 trials (2014) · network meta-analysis (2022) · NHS (2025)"
+   },
+   {
+    "q": "Is one minute really not enough?",
+    "title": "The second minute still *counts*.",
+    "body": [
+     "In a 2025 analysis, two minutes of brushing removed more plaque than one, with manual and powered brushes alike. The first minute does most of the work; the second still adds. A phone timer helps: four quarters of your mouth, about thirty seconds each."
+    ],
+    "strength": "Moderate",
+    "np": "that three minutes beats two. There is no data.",
+    "source": "meta-analysis, 5 studies (2025) · NHS (2025)"
+   },
+   {
+    "q": "How often do I really need a new brush?",
+    "title": "Watch the bristles, not the *calendar*.",
+    "body": [
+     "About every three months, sooner if the tufts bend outwards past the edge of the head. In a study of 516 used brushes, splayed bristles predicted poorer cleaning better than the brush's age. Let it dry upright in the open air: a cap on a wet brush keeps it damp, and damp favours microbes."
+    ],
+    "strength": "Established",
+    "np": "the exact interval. Three months is guidance, not a tested number.",
+    "source": "American Dental Association (2026) · study of 516 brushes (2019)"
+   }
+  ],
+  "extras": [],
+  "compare": {
+   "head": [
+    "Option",
+    "Best for",
+    "Evidence",
+    "Watch-out"
+   ],
+   "rows": [
+    [
+     "Manual, soft or medium, small head",
+     "Everyone",
+     "Established",
+     "Hard bristles; scrubbing; skipping inside surfaces; under two minutes"
+    ],
+    [
+     "Powered, round head that turns (oscillating-rotating)",
+     "Anyone; especially braces, stiff hands, plaque that keeps returning",
+     "Moderate",
+     "Pressing it like a manual brush"
+    ],
+    [
+     "Powered, normal head that vibrates (sonic)",
+     "Anyone who prefers a normal head shape",
+     "Moderate (very slightly behind the round head for plaque)",
+     "Scrubbing with it instead of gliding"
+    ],
+    [
+     "Timer, built in or on your phone",
+     "Anyone who stops early",
+     "Moderate",
+     "Rushing the inside surfaces to beat the clock"
+    ],
+    [
+     "Pressure sensor",
+     "Women who brush hard, or have gums pulling back",
+     "Still being studied",
+     "Trusting the light instead of a light hand"
+    ],
+    [
+     "End-tuft brush (one small tuft)",
+     "Back molars, crowded teeth, braces, implants",
+     "Still being studied",
+     "An addition, never the main brush"
+    ],
+    [
+     "Orthodontic head",
+     "Fixed braces",
+     "Still being studied",
+     "Not shown to beat a normal brush used well"
+    ]
+   ]
+  },
+  "myths": [
+   {
+    "myth": "Hard bristles give a real clean.",
+    "know": "hard bristles are linked to more small gum injuries; soft or medium is the guidance."
+   },
+   {
+    "myth": "Cap your brush to keep it clean.",
+    "know": "a closed, damp brush grows more microbes. Let it dry upright in the open air."
+   },
+   {
+    "myth": "Always throw your brush away after a cold.",
+    "know": "there is no evidence that the brush makes you ill again. Replace it if you prefer."
+   }
+  ],
+  "tonight": "Tilt the bristles to the gum and take the long way round: outside, inside, every tooth, two minutes.",
+  "when": [
+   {
+    "level": "Today",
+    "text": "gums that are very sore and swollen, or a tooth that feels loose."
+   },
+   {
+    "level": "Within a week",
+    "text": "a gum edge that has visibly moved, or new sensitivity to cold; bleeding in the same places that has not settled; a brown or black spot near a brace."
+   },
+   {
+    "level": "At your next check-up",
+    "text": "ask which brush suits your gums; mention plaque that keeps returning at the same back tooth, or bristles that splay within weeks."
+   }
+  ],
+  "method": [
+   {
+    "name": "Angle",
+    "text": "Rest the bristles where tooth meets gum, tilted about 45° toward the gum: half on the gum edge, half on the tooth."
+   },
+   {
+    "name": "Small",
+    "text": "Short, gentle back-and-forth movements on the spot, two teeth at a time. The bristle tips stay where they are."
+   },
+   {
+    "name": "Sweep",
+    "text": "Roll the bristles away from the gum, toward the biting edge. Move along, overlapping one tooth."
+   },
+   {
+    "name": "Route",
+    "text": "Upper teeth: outside from right to left, then inside, back again. Behind the front teeth, turn the brush upright and use its tip. Then the chewing surfaces, bristles flat. The same on the lower teeth, and the back of the last tooth in each row."
+   },
+   {
+    "name": "Time",
+    "text": "About thirty seconds for each quarter of your mouth: two minutes. Inside surfaces get the same time as outside."
+   },
+   {
+    "name": "Light",
+    "text": "Light enough that the bristles stay straight and never fan out. Then spit, and do not rinse."
+   }
+  ],
+  "slug": "toothbrush-gum-line-method",
+  "tab": "Your Brush",
+  "title": "Not harder. *Closer* to the gum.",
+  "dek": "Scrubbing feels thorough, the way scrubbing a pan does. Your gums were asking for something gentler, and closer."
+ },
+ {
+  "name": "The Space Between (cleaning between the teeth)",
+  "routine": [
+   "Once a day, before you brush (UK guidance).",
+   "Floss or tape where teeth sit tight, curved into a C shape against each tooth.",
+   "A small interdental brush wherever it slides in without forcing.",
+   "If a spot bleeds, clean it gently again tomorrow night. Do not skip it.",
+   "Then brush, spit, and do not rinse."
+  ],
+  "blocks": [
+   {
+    "q": "Wasn't flossing proven useless?",
+    "title": "The advice is unanimous. The trials are *quieter*.",
+    "body": [
+     "Every major body, from UK guidance to the European gum specialists, says: clean between your teeth every day. The trials behind that advice are short and rated low certainty, partly because people find it hard to do well. Weak evidence is not negative evidence: the experts say people who clean correctly may still benefit."
+    ],
+    "strength": "Moderate",
+    "np": "that it prevents decay between the teeth. No trial has shown it either way.",
+    "source": "Cochrane, 35 trials (2019) · European Federation of Periodontology (2016)"
+   },
+   {
+    "q": "Which is better, floss or the little brushes?",
+    "title": "Where it fits, the brush *wins*.",
+    "body": [
+     "Where a small interdental brush slides in without force, it usually cleans better than floss. UK and European guidance now recommend it first. Where teeth sit tight, floss or tape is the tool. Young, healthy gums may simply have no room for a brush, so never force one in."
+    ],
+    "strength": "Moderate",
+    "np": "the long-term benefit. Most trials lasted one to three months.",
+    "source": "Cochrane, 9 trials (2019) · European Federation of Periodontology (2015) · UK Delivering Better Oral Health (2025)"
+   },
+   {
+    "q": "How do I know which size is mine?",
+    "title": "Snug, never *forced*.",
+    "body": [
+     "The right brush fills the space and slides in without force: no bending, no pain. Many mouths need more than one size, and sizes change as gums heal. Your first size is best chosen with your dentist or hygienist, who can also show you how."
+    ],
+    "strength": "Established",
+    "np": "",
+    "source": "UK Delivering Better Oral Health (2025) · NHS, the UK National Health Service (2025) · European Federation of Periodontology (2016)"
+   },
+   {
+    "q": "Can a water flosser replace floss?",
+    "title": "A beautiful addition. Never a *substitute*.",
+    "body": [
+     "For bleeding gums, recent reviews put water flossers roughly level with floss, and ahead of brushing alone, in the short term. For plaque, they are weaker. They suit braces, bridges, implants, hands that find floss hard, and anyone who stopped flossing because it bled. They never replace brushing."
+    ],
+    "strength": "Moderate",
+    "np": "any effect beyond a few months, or on plaque. Manufacturers fund many of these trials.",
+    "source": "review of 16 trials (2023) · review of 18 trials (2025)"
+   },
+   {
+    "q": "I started flossing and my gums bleed. Am I hurting them?",
+    "title": "It bleeds because it was already *inflamed*.",
+    "body": [
+     "Healthy gums do not bleed from gentle cleaning; inflamed gums do. The bleeding is the inflammation showing itself, and gentle daily cleaning is what lets it settle. Stopping is the one thing that keeps it that way. If it hurts, check the tool: a brush that bends or hurts is too big."
+    ],
+    "strength": "Established",
+    "np": "how long it takes to settle. No guideline gives a number.",
+    "source": "NHS (2026) · American Dental Association (2026)"
+   }
+  ],
+  "extras": [],
+  "compare": {
+   "head": [
+    "Option",
+    "Best for",
+    "Evidence",
+    "Watch-out"
+   ],
+   "rows": [
+    [
+     "Floss or dental tape",
+     "Tight contacts; healthy narrow spaces",
+     "Moderate to low",
+     "Hard to do well; the C shape matters; waxed and unwaxed work equally well"
+    ],
+    [
+     "Floss picks and holders",
+     "Hands that struggle; on the go",
+     "Still being studied",
+     "The evidence is a handful of small trials"
+    ],
+    [
+     "Interdental brushes",
+     "Spaces they fit without force; gaps; gums pulling back; treated gum disease; under a brace wire",
+     "Moderate",
+     "Size must match; often more than one size; never forced into healthy tight spaces"
+    ],
+    [
+     "Water flosser",
+     "An addition with braces, bridges, implants, or after bleeding made you stop",
+     "Moderate (bleeding, short term) · Still being studied (plaque)",
+     "Not a replacement for brushing"
+    ],
+    [
+     "Air flosser",
+     "Preference",
+     "Still being studied",
+     "No evidence it beats floss"
+    ],
+    [
+     "Soft rubber picks",
+     "Comfort; travel; when brushes feel harsh",
+     "Still being studied",
+     "Half the trials were paid for by one maker"
+    ],
+    [
+     "Dental wood sticks",
+     "Occasional use in open spaces",
+     "Still being studied",
+     "Not the same as a food toothpick"
+    ]
+   ]
+  },
+  "myths": [
+   {
+    "myth": "If it bleeds, stop and let it heal.",
+    "know": "bleeding is a sign of inflammation; gentle daily cleaning is what lets it settle."
+   },
+   {
+    "myth": "A water flosser replaces brushing.",
+    "know": "it neither replaces brushing nor makes up for brushing done poorly."
+   },
+   {
+    "myth": "A wooden toothpick does the same job.",
+    "know": "the NHS advises against wooden toothpicks for trapped food."
+   }
+  ],
+  "tonight": "Before the brush, one quiet pass through every space. Then let the brush finish.",
+  "when": [
+   {
+    "level": "Today",
+    "text": "gums that are very sore and swollen; a tooth that feels loose; bleeding with fever or a swollen face."
+   },
+   {
+    "level": "Within a week",
+    "text": "one space that bleeds heavily every time; a space that traps food and is sore, or shows a dark spot; bleeding gums if you are pregnant or living with diabetes."
+   },
+   {
+    "level": "At your next check-up",
+    "text": "bleeding that is getting less with daily cleaning; to choose your brush sizes; floss that shreds in the same place."
+   }
+  ],
+  "method": [],
+  "slug": "the-space-between",
+  "tab": "The Space Between",
+  "title": "Every space has its own *tool*.",
+  "dek": "It caught at lunch, or the floss came out pink. That small surprise is where better care begins."
+ },
+ {
+  "name": "Mouthwash and hyaluronic acid",
+  "routine": [
+   "At night: brush, spit, and do not rinse, not even with mouthwash.",
+   "Ask yourself if you have a reason for a rinse: a higher risk of decay, gums your dentist is treating, or a dry mouth.",
+   "If you do, move it to midday, after lunch.",
+   "After a fluoride rinse, no food or drink for 30 minutes.",
+   "For a dry mouth, choose alcohol-free."
+  ],
+  "blocks": [
+   {
+    "q": "Everyone around me uses mouthwash. Am I missing a step?",
+    "title": "A rinse needs a *reason*.",
+    "body": [
+     "Probably not. Brushing with fluoride toothpaste and cleaning between your teeth are the steps every guideline asks for. No UK guidance tells healthy adults to use an antiseptic rinse every day. The American Dental Association calls mouthwash a helpful addition for some people, never a replacement."
+    ],
+    "strength": "Established",
+    "np": "that a daily antiseptic rinse protects a healthy mouth over years.",
+    "source": "UK Delivering Better Oral Health (2025) · American Dental Association (2026)"
+   },
+   {
+    "q": "Isn't mouthwash the last step after brushing?",
+    "title": "Meet the *midday* rinse.",
+    "body": [
+     "For years, the last step undid the one before it. A rinse straight after brushing, even a fluoride one, washes away the fluoride your toothpaste left behind. So the rinse moves: after lunch, or in the afternoon. After a fluoride rinse, nothing to eat or drink for thirty minutes."
+    ],
+    "strength": "Established",
+    "np": "",
+    "source": "NHS, the UK National Health Service (2025) · UK Delivering Better Oral Health (2025)"
+   },
+   {
+    "q": "If it stings, it must be working, right?",
+    "title": "The burn was never the *active*.",
+    "body": [
+     "In many rinses the burn comes from alcohol, the liquid that carries the ingredients. In essential-oil rinses, trials that compared the oils with the same liquid without them found the oils did the work; the alcohol liquid alone did no better than the control. Alcohol-free rinses exist, and the NHS suggests them for a dry mouth."
+    ],
+    "strength": "Moderate",
+    "np": "that the trials are independent. Most were linked to the maker.",
+    "source": "umbrella review, 62 trials (2026) · NHS (2023)"
+   },
+   {
+    "q": "So which mouthwash, if any?",
+    "title": "Decay or gums: know your *why*.",
+    "body": [
+     "A fluoride rinse is for decay: for people at higher risk, from age 8, or on your dentist's advice. Cetylpyridinium chloride, an antiseptic, and essential-oil rinses are for plaque and gums: a modest extra on top of brushing. Chlorhexidine, the strongest, is a short-term tool used only on your dentist's advice. Four weeks or more stains teeth."
+    ],
+    "strength": "Moderate",
+    "np": "a long-term benefit from daily antiseptic rinses in a healthy mouth.",
+    "source": "Cochrane, 37 trials (2016) · Cochrane, 51 trials (2017) · meta-analysis, 14 papers (2025)"
+   },
+   {
+    "q": "Hyaluronic acid works on my face. Will it work in my mouth?",
+    "title": "What hyaluronic acid can do, and *cannot*.",
+    "body": [
+     "Hyaluronic acid is a natural molecule that holds water; in skin, it is key to moisture. In the mouth, its evidence lives where tissue is sore or healing: less pain a week after wisdom tooth surgery, and comfort for a dry mouth after radiotherapy, in one small trial. No trial has tested it in a healthy mouth.",
+     "**It can** (as far as the evidence goes)",
+     "- Ease pain a week after lower wisdom tooth surgery. *Moderate*",
+     "- Bring comfort to a dry mouth, in one small trial after radiotherapy. *Still being studied*",
+     "- Help as an addition your dentist applies after a deep gum cleaning. *Still being studied*",
+     "**It cannot** (or has not been shown to)",
+     "- Prevent decay. It has no fluoride.",
+     "- Treat gum disease when used at home in a healthy mouth.",
+     "- Make your mouth produce more saliva, or fix the cause of dryness.",
+     "- Rebuild bone after a tooth is removed.",
+     "- Make your gums look younger."
+    ],
+    "strength": "Still being studied · Moderate for pain after wisdom tooth surgery",
+    "np": "that daily use protects your gums, or makes them look younger.",
+    "source": "meta-analysis, 22 studies (2023) · randomised trial, 32 people (2023) · meta-analysis, 16 trials (2025)"
+   }
+  ],
+  "extras": [
+   {
+    "heading": "The oral skincare order",
+    "items": [
+     "Cleanse. Brush twice a day. Clean between your teeth.",
+     "Protect. Fluoride toothpaste at night. Spit, do not rinse.",
+     "Balance, only with a reason. A rinse at another time of day, chosen for your situation.",
+     "Care, only when needed. Comfort for a mouth that is dry or healing. This is where hyaluronic acid belongs."
+    ]
+   }
+  ],
+  "compare": {
+   "head": [
+    "Option",
+    "Best for",
+    "Evidence",
+    "Watch-out"
+   ],
+   "rows": [
+    [
+     "Fluoride rinse",
+     "Higher decay risk from age 8; braces; a dry mouth",
+     "Moderate",
+     "Never straight after brushing; 30 minutes without food or drink; not under 6"
+    ],
+    [
+     "Cetylpyridinium chloride (an antiseptic)",
+     "An optional daily extra for plaque and gums",
+     "Moderate (short term)",
+     "Brown stain is possible"
+    ],
+    [
+     "Essential oils",
+     "An optional daily extra for plaque and gums",
+     "Moderate (six-month trials, mostly linked to the maker)",
+     "Often contains alcohol; the sting is not the active"
+    ],
+    [
+     "Chlorhexidine",
+     "A short period on your dentist's advice: after treatment, surgery, or when brushing is hard",
+     "Established",
+     "Stains at four weeks or more; taste change; for a period only"
+    ],
+    [
+     "Alcohol-free versions",
+     "A dry or sore mouth; anyone who prefers no alcohol",
+     "Established (dry mouth)",
+     "\"Alcohol-free\" says nothing about what the rinse does"
+    ],
+    [
+     "Whitening or hydrogen peroxide rinse",
+     "Not recommended for whitening on current evidence",
+     "Still being studied",
+     "Sensitivity; irritation"
+    ],
+    [
+     "Dry-mouth (saliva-like) rinse",
+     "Comfort for a dry mouth",
+     "Still being studied",
+     "Comfort only"
+    ],
+    [
+     "Probiotic",
+     "Interest in \"balance\"",
+     "Still being studied (very low certainty)",
+     "Strain and dose unknown"
+    ],
+    [
+     "Herbal",
+     "Preference",
+     "Still being studied (short trials)",
+     "\"Herbal\" names the source, not the effect"
+    ],
+    [
+     "Hyaluronic acid rinse or gel",
+     "A mouth that is dry, sore or healing",
+     "Still being studied · Moderate after wisdom tooth surgery",
+     "Not an antiseptic; not a decay protector"
+    ]
+   ]
+  },
+  "myths": [
+   {
+    "myth": "Mouthwash is the last step after brushing.",
+    "know": "it washes the toothpaste fluoride away; use it at another time of day."
+   },
+   {
+    "myth": "Chlorhexidine is the strongest, so use it every day.",
+    "know": "four weeks or more stains teeth; it is meant for a period, on your dentist's advice."
+   },
+   {
+    "myth": "Hyaluronic acid works in the mouth like a face serum.",
+    "know": "its evidence is in healing and dry mouth, not in daily use in a healthy mouth."
+   }
+  ],
+  "tonight": "End on the brush. Let the rinse wait for tomorrow's lunch.",
+  "when": [
+   {
+    "level": "Today",
+    "text": "swelling of the lips, tongue or throat, or trouble swallowing, while using a rinse (call emergency services if your throat feels tight); gums that are very sore and swollen, or a loose tooth."
+   },
+   {
+    "level": "Within a week",
+    "text": "a new brown or black spot, or a hole; burning or soreness from a rinse that does not ease; a mouth ulcer that has lasted more than three weeks."
+   },
+   {
+    "level": "At your next check-up",
+    "text": "brown stain after starting a rinse; ask whether you have a reason for a rinse at all, and which type."
+   }
+  ],
+  "method": [],
+  "slug": "mouthwash-and-hyaluronic-acid",
+  "tab": "Rinse & Care",
+  "title": "Not every mouth step should *sting*.",
+  "dek": "The burn always felt like proof. Your mouth deserves a step that feels like care."
+ },
+ {
+  "name": "Miswak",
+  "routine": [
+   "Last thing at night: brush with fluoride toothpaste. Spit, do not rinse.",
+   "Use the miswak at another time of day.",
+   "Light pressure, gentle up-and-down strokes, no hard side-to-side scrubbing.",
+   "Reach the inside surfaces and the back teeth, not only the front.",
+   "Trim the used tip and open a fresh one."
+  ],
+  "blocks": [
+   {
+    "q": "Does my miswak really count as cleaning?",
+    "title": "A real tool, with real *limits*.",
+    "body": [
+     "Yes. The miswak is a twig or root of the arak tree, chewed until its fibres open into a small brush. In short trials, used with a correct technique, it removed plaque about as well as a toothbrush. A 2025 review also found an added benefit when it was used alongside brushing."
+    ],
+    "strength": "Moderate",
+    "np": "that it matches a toothbrush for gum health over years. The trials lasted weeks.",
+    "source": "randomised trial, 78 adults (2023) · review of 10 trials (2025) · scoping review, 21 studies (2021)"
+   },
+   {
+    "q": "Miswak has natural fluoride. Isn't that enough?",
+    "title": "Natural, yes. Fluoride, almost *none*.",
+    "body": [
+     "The wood holds a trace of fluoride, but almost none of it comes out when you use it, and fluoride is what protects enamel from decay. Used without toothpaste, the miswak gives you the cleaning and none of that protection. So the fluoride toothpaste stays, every night."
+    ],
+    "strength": "Established",
+    "np": "that miswak prevents cavities. No study has measured new decay.",
+    "source": "review (2012) · UK Delivering Better Oral Health (2025) · review of traditional practices, 31 studies (2026)"
+   },
+   {
+    "q": "My front teeth look longer and feel cold. I use miswak a lot. Is it the miswak?",
+    "title": "Hold it lightly. Your gums *notice*.",
+    "body": [
+     "It may be one reason. Gum recession and wear at the gum line were reported more often in miswak users, linked to force, frequency and hard fibres. These are surveys, so \"linked to\", not \"causes\", and recession has other causes, including gum disease. Lighter pressure, fewer and shorter sessions, a fresh soft tip."
+    ],
+    "strength": "Moderate",
+    "np": "how much is the stick, and how much is the technique.",
+    "source": "scoping review, 21 studies (2021)"
+   },
+   {
+    "q": "Doesn't the World Health Organization recommend miswak?",
+    "title": "What the experts *actually* say.",
+    "body": [
+     "We could not find a World Health Organization document that recommends it. Its current oral health advice, from March 2025, does not mention chewing sticks. It asks for the same thing for everyone: brushing twice a day with fluoride toothpaste. The miswak can stay in your day. The toothpaste stays in your night."
+    ],
+    "strength": "Established",
+    "np": "",
+    "source": "World Health Organization (2025)"
+   }
+  ],
+  "extras": [
+   {
+    "heading": "How we use it",
+    "items": [
+     "No guideline body has published a miswak technique. These steps follow the method used in a 2023 randomised trial in which the stick matched the toothbrush.",
+     "Soak a new stick in fresh water for a day to soften it.",
+     "Peel about a centimetre of bark from one end, then chew until the fibres open into a soft brush.",
+     "Hold it with all five fingers, the stick at a right angle to the tooth.",
+     "Gentle up-and-down strokes, lightly along the gum edge.",
+     "Outside, inside, then the back teeth and chewing surfaces.",
+     "Cut off the used tip every day."
+    ]
+   }
+  ],
+  "compare": {
+   "head": [
+    "Option",
+    "Best for",
+    "Evidence",
+    "Watch-out"
+   ],
+   "rows": [
+    [
+     "Miswak alone",
+     "Cleaning plaque, with a correct technique",
+     "Moderate (short trials)",
+     "No fluoride; inside surfaces and back teeth are easy to miss"
+    ],
+    [
+     "Toothbrush with fluoride toothpaste",
+     "Everyone; the guideline standard",
+     "Established",
+     "Rinsing it off"
+    ],
+    [
+     "Miswak and toothbrush together",
+     "Keeping the miswak and the protection",
+     "Moderate",
+     "Force, or front teeth only, is linked to recession"
+    ],
+    [
+     "Miswak toothpaste",
+     "Preference",
+     "Still being studied (the miswak part)",
+     "Judge it by its fluoride, not by the miswak on the box"
+    ]
+   ]
+  },
+  "myths": [
+   {
+    "myth": "Miswak is better than a toothbrush.",
+    "know": "in short trials, it is comparable for plaque; used alongside a brush, it did better."
+   },
+   {
+    "myth": "Its natural fluoride is enough.",
+    "know": "almost none comes out in use; fluoride toothpaste is what protects against decay."
+   },
+   {
+    "myth": "A miswak toothpaste must be good because of the miswak.",
+    "know": "read the fluoride on the tube; for adults, 1,350 to 1,500 parts per million."
+   }
+  ],
+  "tonight": "Fluoride toothpaste at night. The miswak tomorrow, gently, everywhere.",
+  "when": [
+   {
+    "level": "Today",
+    "text": "a tooth that feels loose."
+   },
+   {
+    "level": "Within a week",
+    "text": "gums pulling back that is new, changing or bleeding; a brown or black spot, a hole, or toothache."
+   },
+   {
+    "level": "At your next check-up",
+    "text": "tell your dentist you use a miswak, so they can check the gum line of your front teeth; bring your miswak toothpaste tube."
+   }
+  ],
+  "method": [],
+  "slug": "miswak",
+  "tab": "The Miswak",
+  "title": "Keep your miswak. Add the *fluoride*.",
+  "dek": "It lives in your handbag, by the prayer mat, in your father's pocket. It counts, and it has limits."
+ },
+ {
+  "name": "Natural oils",
+  "routine": [
+   "If you oil pull, do it before brushing, never instead of it.",
+   "A small amount, head level. Do not gargle, do not swallow, spit it out.",
+   "Then brush for two minutes with fluoride toothpaste.",
+   "Clean between your teeth.",
+   "Spit, do not rinse."
+  ],
+  "blocks": [
+   {
+    "q": "Does oil pulling actually clean my teeth?",
+    "title": "Fewer bacteria is not the same as *healthier*.",
+    "body": [
+     "Swishing for ten minutes does lower the bacteria counted in saliva. That part is real. But when trials measured what matters, the plaque on your teeth and the inflammation in your gums, the pooled results found no clear difference from the comparison groups."
+    ],
+    "strength": "Moderate",
+    "np": "that it reduces plaque, gum inflammation or decay.",
+    "source": "meta-analysis, 9 trials (2022) · review of coconut oil trials (2020)"
+   },
+   {
+    "q": "So should I stop?",
+    "title": "Keep it as an *extra*.",
+    "body": [
+     "The American Dental Association does not recommend oil pulling as a dental hygiene practice: no reliable study shows it reduces cavities, whitens teeth or improves oral health. Its advice instead is twice-daily brushing for two minutes with fluoride toothpaste, and cleaning between the teeth once a day. The oil is not the danger. The swap is."
+    ],
+    "strength": "Established",
+    "np": "",
+    "source": "American Dental Association (2026) · UK Delivering Better Oral Health (2025)"
+   },
+   {
+    "q": "Does it pull toxins out, or whiten my teeth?",
+    "title": "No study has measured a single *toxin*.",
+    "body": [
+     "The trials measured plaque, gum scores and bacteria counts; none measured \"toxins\". No reliable study shows that it whitens. The one related finding, coconut oil staining teeth less than chlorhexidine over two weeks, tells you about chlorhexidine, not about whitening."
+    ],
+    "strength": "Established (no evidence for either claim)",
+    "np": "",
+    "source": "American Dental Association (2026) · meta-analysis, 9 trials (2022) · review of coconut oil trials (2020)"
+   },
+   {
+    "q": "Is it safe? It's only coconut oil.",
+    "title": "Gentle, as long as it stays in your *mouth*.",
+    "body": [
+     "For healthy adults who spit it out, the trials reported no side effects. The known risk is rare: oil breathed into the lungs has caused lung inflammation in a few case reports. So keep your head level, do not gargle, do not swallow. A new cough in someone who oil pulls daily is a reason to see a doctor, and to mention it."
+    ],
+    "strength": "Still being studied",
+    "np": "how often this happens. Case reports cannot give a rate.",
+    "source": "review of coconut oil trials (2020) · case report, two people (2015)"
+   },
+   {
+    "q": "Is essential-oil mouthwash the same as oil pulling?",
+    "title": "Two oils. Two very different *stories*.",
+    "body": [
+     "Oil pulling uses a kitchen oil. An essential-oil mouthwash is a tested product with a fixed mix of thymol, eucalyptol, menthol and methyl salicylate, and the American Dental Association names it among rinses that help control plaque and gum inflammation alongside brushing. Bottled tea tree oil is different again: in pooled trials, it showed no clear plaque benefit."
+    ],
+    "strength": "Moderate",
+    "np": "that tea tree oil treats gum disease, or that bottled essential oils belong in a home rinse.",
+    "source": "American Dental Association (2026) · meta-analysis, tea tree oil (2024) · meta-analysis, essential-oil rinses (2025)"
+   }
+  ],
+  "extras": [],
+  "compare": {
+   "head": [
+    "Option",
+    "Best for",
+    "Evidence",
+    "Watch-out"
+   ],
+   "rows": [
+    [
+     "Oil pulling (coconut or sesame)",
+     "A ritual you enjoy, as an extra",
+     "Moderate that the effect is small or absent",
+     "No fluoride; never instead of brushing; do not breathe it in"
+    ],
+    [
+     "Essential-oil mouthwash",
+     "An optional daily extra for plaque and gums",
+     "Moderate",
+     "Often contains alcohol; many trials linked to the maker"
+    ],
+    [
+     "Tea tree oil rinse",
+     "No group shown",
+     "Still being studied",
+     "No clear plaque benefit in pooled trials"
+    ]
+   ]
+  },
+  "myths": [
+   {
+    "myth": "Oil pulling can replace brushing.",
+    "know": "no. The American Dental Association does not recommend it as a dental hygiene practice."
+   },
+   {
+    "myth": "It heals cavities.",
+    "know": "no trial has measured decay, and oil carries no fluoride."
+   },
+   {
+    "myth": "Coconut oil is better than sesame.",
+    "know": "no trial has compared the two head to head."
+   }
+  ],
+  "tonight": "If the oil comes first, the brush still has the last word. Two minutes, fluoride, spit, no rinse.",
+  "when": [
+   {
+    "level": "Today",
+    "text": "swelling of the face or jaw, fever with tooth or gum pain, or difficulty opening your mouth or swallowing. If breathing is difficult, see a doctor today."
+   },
+   {
+    "level": "Within a week",
+    "text": "gums that bleed and have not settled with careful daily cleaning; a brown or black spot, or toothache; sore gums or toothache that keeps coming back."
+   },
+   {
+    "level": "At your next check-up",
+    "text": "tell your dentist you oil pull. If you started because of a symptom, that symptom is the reason to book."
+   }
+  ],
+  "method": [],
+  "slug": "natural-oils",
+  "tab": "Natural Oils",
+  "title": "Oil pulling: an extra, never a *swap*.",
+  "dek": "A spoon of coconut oil and ten slow minutes feel like care. Keep it if you love it, never in place of the brush."
+ }
+]

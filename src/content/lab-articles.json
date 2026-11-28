@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "sensitivity",
+  "door": {
+   "title": "That sharp little *wince* at the first cold sip.",
+   "dek": "It is a sign that a surface is open. It can often be calmed."
+  },
+  "explainer": "",
+  "blocks": [
+   {
+    "name": "The moment",
+    "q": "Why does the first cold sip hurt, and only for a second?",
+    "title": "First sip. One *flash*. Then nothing.",
+    "body": [
+     "Iced coffee, the first sip. A flash runs through one side of your mouth and is gone before you can point to it. So you adapt. You drink on the other side. You let the ice cream soften first. You tell yourself your teeth are simply sensitive, the way some skin is. That flash is not a personality. It is a message about a surface."
+    ],
+    "bigs": [],
+    "strength": "",
+    "np": "",
+    "bridge": "So what is the message *saying*?"
+   },
+   {
+    "name": "What is happening",
+    "q": "What is actually happening inside the tooth?",
+    "title": "Under the enamel, a layer full of tiny *tubes*.",
+    "body": [
+     "A tooth is built in layers. Enamel covers the part you see. A thinner layer covers the root under the gum. Beneath both sits dentine, crossed by microscopic tubes that run toward the nerve. When the cover wears thin or the gum moves back, those tubes open to your mouth. Cold, sweet, acid, even air reach through. The fluid inside moves, and the nerve reads it as a flash."
+    ],
+    "bigs": [
+     {
+      "big": "dentine hypersensitivity.",
+      "text": "A short, sharp pain from exposed dentine, in a tooth that is otherwise healthy. Source: standard definition, as quoted by Cekici et al., *Frontiers in Oral Health*, 2025; layers, tubes and triggers: American Dental Association, *Sensitive teeth*."
+     }
+    ],
+    "strength": "ESTABLISHED (open tubes let cold, heat, sweet and acid reach the nerve).",
+    "np": "the moving-fluid explanation (the \"hydrodynamic theory\") is the most widely accepted one, and it is still a theory.",
+    "bridge": "Tubes do not open on their own. Something *uncovered* them."
+   },
+   {
+    "name": "What opened it: the gum and the acid",
+    "q": "What uncovered them?",
+    "title": "Two quiet ways in: the gum and the *acid*.",
+    "body": [
+     "Sometimes the gum moves back and uncovers the root, which has no enamel at all. Gum disease, brushing habits, bite and anatomy can all play a part. Sometimes acid dissolves the surface: acidic food and drink, a lemon water sipped all morning, stomach acid from reflux. Grinding at night can wear teeth too. UK guidance notes sensitivity can appear with very little wear, especially near the gum line."
+    ],
+    "bigs": [
+     {
+      "big": "40.8%",
+      "text": "of people worldwide show tooth wear of some kind, in a 2025 pooling of 133 studies. Small note under the number: it measures wear, not sensitivity, and the studies varied widely. Source: Salari et al., *Public Health in Practice*, 2025."
+     }
+    ],
+    "strength": "ESTABLISHED (recession exposes dentine; acid erodes teeth; grinding wears them) · MODERATE (why the gum moved back).",
+    "np": "how much each cause contributes in any one woman.",
+    "bridge": "The third way in is the one *in your hand*."
+   },
+   {
+    "name": "The hand",
+    "q": "Is my toothbrush too hard?",
+    "title": "Blame the bristle less. Watch the *hand*.",
+    "body": [
+     "Scrubbing feels thorough. Brushing too hard, or with a very abrasive toothpaste, is on the UK list of causes of wear, on low-quality evidence. The bristle itself is less clear. A 2026 review found only two studies, and no clear link between bristle stiffness and sensitivity. Neither measured force or technique, which the authors think may matter more. They still call soft bristles the prudent choice."
+    ],
+    "bigs": [
+     {
+      "big": "2 studies · 2,233 people · no clear link",
+      "text": "between bristle stiffness and sensitivity. Both at high risk of bias; certainty very low. Source: Molina et al., *Canadian Journal of Dental Hygiene*, 2026."
+     }
+    ],
+    "strength": "STILL BEING STUDIED (bristle stiffness) · MODERATE AT BEST (pressure and technique).",
+    "np": "which brushing technique is best.",
+    "bridge": "Some flashes arrive after something you chose for your *smile*."
+   },
+   {
+    "name": "The beauty moments: whitening, and a deep cleaning",
+    "q": "I whitened my teeth and now they zing. Did I damage them?",
+    "title": "A whiter smile, and a passing *zing*.",
+    "body": [
+     "The NHS lists sensitivity to cold or sweet as a side effect of whitening. In a Cochrane review of 71 trials of home whitening, sensitivity and irritation in the mouth were the most common side effects: more frequent at higher strengths, mild, and passing. The cause differs here: the peroxide irritates the living centre of the tooth. After a deep cleaning, removing hardened deposits can uncover root that was hidden."
+    ],
+    "bigs": [
+     {
+      "big": "up to 2 in 3",
+      "text": "people feel mild to moderate sensitivity early in whitening. Source: American Dental Association, *Whitening*."
+     }
+    ],
+    "strength": "ESTABLISHED (whitening causes temporary sensitivity) · MODERATE (after a deep cleaning).",
+    "np": "how to prevent it; which whitening method causes least (low to very low certainty).",
+    "bridge": "Most flashes come from a surface. Some do *not*."
+   },
+   {
+    "name": "Why it matters",
+    "q": "How do I know it is only sensitivity?",
+    "title": "Same flash. A different *story*.",
+    "body": [
+     "Sensitivity has a precise meaning: short, sharp, triggered, in an otherwise healthy tooth. A cavity, a cracked tooth or a worn filling can feel the same, and those do not settle on their own. The NHS lists a sharp pain with hot, cold or sweet things among the signs of tooth decay. Sorting one from the other needs your dentist's eyes, not a mirror."
+    ],
+    "bigs": [
+     {
+      "big": "4 words · short · sharp · triggered · healthy.",
+      "text": "Anything that breaks one of them is no longer simple sensitivity until your dentist says so. Source: standard definition, as quoted by Cekici 2025."
+     }
+    ],
+    "strength": "ESTABLISHED.",
+    "np": "nothing at home can tell them apart.",
+    "bridge": "Once your dentist has ruled those out, the flash can often be *calmed*."
+   },
+   {
+    "name": "What the toothpaste can do",
+    "q": "Do sensitivity toothpastes actually work?",
+    "title": "It calms the flash. It cannot tell you *why*.",
+    "body": [
+     "Desensitising toothpastes work in one of two ways. Some quiet the nerve, such as potassium nitrate. Others plug the open tubes: stannous fluoride (fluoride with tin), arginine (an amino acid), calcium sodium phosphosilicate (a bioactive glass). Several have trial evidence of moderate certainty. None works in one night: relief builds over several applications, and trials read their results at two to eight weeks."
+    ],
+    "bigs": [
+     {
+      "big": "58%",
+      "text": "of the toothpaste trials were funded by dental companies. The reviewers found the funding was not related to positive results. Small note: we tell you both halves. Source: Martins et al., *Journal of Applied Oral Science*, 2022."
+     }
+    ],
+    "strength": "MODERATE.",
+    "np": "which ingredient is best for which woman. Reviews disagree on potassium nitrate: a 2006 Cochrane review found \"no clear evidence\", later analyses rate it effective with moderate certainty.",
+    "bridge": "So tonight does two jobs: calm the flash, and stop opening the *surface*."
+   }
+  ],
+  "tonightTitle": "Tonight, let the toothpaste *stay*.",
+  "tonight": [
+   {
+    "name": "Switch to a desensitising toothpaste with fluoride.",
+    "text": "Twice a day, in place of your usual one."
+   },
+   {
+    "name": "Soft brush, light hand.",
+    "text": "Small, gentle movements at the gum line. No scrubbing. Do not skip the sensitive spot: plaque left there brings its own problems."
+   },
+   {
+    "name": "Spit. Do not rinse.",
+    "text": "So the fluoride stays on the teeth."
+   },
+   {
+    "name": "After anything acidic, rinse with water.",
+    "text": "Have acidic drinks with meals; do not hold or swish them. Waiting before you brush will not hurt, but nobody has shown it protects. How often acid touches your teeth matters more. ()"
+   },
+   {
+    "name": "If you are whitening, pause for now.",
+    "text": "Tell your dentist."
+   },
+   {
+    "name": "Notice two things.",
+    "text": "One tooth or several. Does the flash stop in a second, or stay. It is the first thing your dentist will ask."
+   }
+  ],
+  "tonightNote": "Keep using it. Stopping may let the sensitivity return (good-practice advice from an expert panel, not trial evidence).",
+  "when": [
+   {
+    "level": "Today, emergency department",
+    "text": "swelling around the eye or neck, or swelling that makes it hard to breathe, swallow or speak."
+   },
+   {
+    "level": "Today, an urgent dental appointment",
+    "text": "swelling of the gum, cheek or jaw, a bad taste, or fever, with tooth pain."
+   },
+   {
+    "level": "Your dentist, within a week",
+    "text": "pain when you bite or release; a dark spot, a hole, a rough edge, or a filling that feels different; pain that stays after the cold is gone (it no longer fits the definition); toothache that lasts more than 2 days or does not ease with painkillers."
+   },
+   {
+    "level": "The dentist who treated you",
+    "text": "sensitivity after whitening or a cleaning that is not fading, or is severe. If it is fading, mention it at your next visit."
+   },
+   {
+    "level": "Your dentist, at your next check-up (book one if none is due)",
+    "text": "a quick flash with cold or sweet in several teeth, gone in a second or two. Ask where the surface is open, and why. Also: grinding with worn teeth or sensitivity; acid wear you suspect."
+   }
+  ]
+ },
+ {
+  "slug": "glp1-weight-loss-and-your-mouth",
+  "door": {
+   "title": "Everyone talks about what the injection does to appetite. Few ask what it does to your *mouth*.",
+   "dek": "A sour taste at night. A mouth that stays dry. What the studies show, what they have not measured yet, and your step for tonight."
+  },
+  "explainer": "GLP-1 medicines copy a hormone your gut releases after you eat: they tell the brain you are full and slow how fast the stomach empties. Doctors prescribe them for type 2 diabetes and for weight management, most as a weekly or daily injection, one as a daily tablet.",
+  "blocks": [
+   {
+    "name": "The moment",
+    "q": "Why do I wake up with a dry, sour mouth?",
+    "title": "3 a.m. A dry tongue. A taste you cannot *name*.",
+    "body": [
+     "A few weeks into the injection. You wake in the night with your tongue stuck to the roof of your mouth and something sour at the back of it. Water helps for a minute. In the morning, the coffee you have made the same way for years tastes flat. You wonder if it is you. It is not only you. Both changes are on record, and both matter to the same thing: your enamel."
+    ],
+    "bigs": [],
+    "strength": "",
+    "np": "",
+    "bridge": "So why is no one *saying* it?"
+   },
+   {
+    "name": "The trend, and the silence",
+    "q": "Why did no one tell me?",
+    "title": "Twelve trials. Not one of them looked *inside*.",
+    "body": [
+     "The conversation about these medicines is about appetite, the scale, the stomach. The mouth sits just above all three, and it rarely comes up. Not because nothing happens there: a dry mouth and acid reflux are both reported. What has been missing is anyone asking what they mean for your teeth. The mouth is the next question about these medicines. We are asking it now."
+    ],
+    "bigs": [
+     {
+      "big": "12 trials · 0 looked at the mouth.",
+      "text": "Of 12 randomised trials of semaglutide mapped in 2026, none set out to measure oral or dental outcomes. Source: Muknickas et al., *BMC Oral Health*, 2026 (scoping review of trials)."
+     }
+    ],
+    "strength": "STILL BEING STUDIED.",
+    "np": "no study does not mean no effect, and it does not mean harm. It means no one has counted yet.",
+    "bridge": "The clearest change starts a little lower, in the *stomach*."
+   },
+   {
+    "name": "Reflux (the strongest link)",
+    "q": "Where is this sour taste coming from?",
+    "title": "A slower stomach. A sour *night*.",
+    "body": [
+     "These medicines slow how fast the stomach empties. It is part of how they keep you full. A fuller stomach for longer is the route researchers point to for reflux: stomach acid rising toward the throat, felt as heartburn, or only as a sour taste in the mouth. Across large studies, reflux is diagnosed more often in people taking them. The extra risk is real, and small."
+    ],
+    "bigs": [
+     {
+      "big": "226,485 users. One mouth-and-throat diagnosis rose: *reflux*.",
+      "text": "In one matched study of GLP-1 users, reflux was the most frequent of the conditions examined (5.36% of users) and the only one that increased. Source: Oyewole and Owosho, *Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology*, 2026, as reported in Bolchis et al., *Pharmaceutics*, 2026 (real-world cohort; figures taken from the review, the original paper not yet opened by us)."
+     }
+    ],
+    "strength": "MODERATE (small extra risk, consistent across studies).",
+    "np": "whether the risk is the same for women using these medicines for weight (most studies are in type 2 diabetes); whether it eases with time; how much is more diagnosis rather than more reflux. One force pulls the other way: losing weight eases reflux (NHS).",
+    "bridge": "Acid in the mouth needs a defence. Usually, that defence is *saliva*."
+   },
+   {
+    "name": "Dry mouth",
+    "q": "I drink more water than ever. Why is my mouth still dry?",
+    "title": "More water than ever. Still *dry*.",
+    "body": [
+     "Saliva is the mouth's own buffer: it dilutes acid and helps protect enamel. In an oral medicine clinic, three women on semaglutide for weight loss came in with mouths so dry that their saliva was low on the clinic's test. All three were drinking 1.3 to 2.5 litres of water a day. The dryness began about four weeks into treatment. The US safety database flags dry mouth too."
+    ],
+    "bigs": [
+     {
+      "big": "3 women · up to 2.5 litres of water a day · still dry.",
+      "text": "Source: Mawardi et al., *Medicine*, 2023 (case series). Saliva as buffer: Delivering Better Oral Health, Chapter 7, 2025. Database flag: Shu et al., *Frontiers in Public Health*, 2022."
+     }
+    ],
+    "strength": "STILL BEING STUDIED.",
+    "np": "how often it happens; whether it is the medicine itself, eating and drinking less, or fluid loss; whether it lasts. No controlled study has yet measured saliva flow in people taking these medicines (Bolchis 2026).",
+    "bridge": "A mouth that is dry, and sometimes sour, changes what you *taste*."
+   },
+   {
+    "name": "Taste",
+    "q": "Is it me, or does my coffee taste different?",
+    "title": "Same cup. Same beans. A different *coffee*.",
+    "body": [
+     "Taste change is one of the most reported mouth effects of these medicines, flagged in safety databases in the US, Europe and Japan. Researchers point to GLP-1 receptors in the taste buds, and to the medicine's work on the brain's taste and reward pathways; some see it as part of how appetite quietens. A dry mouth dulls taste further. Reflux leaves its own sour note."
+    ],
+    "bigs": [
+     {
+      "big": "1,469",
+      "text": "reports of taste change to the US FDA safety database, six GLP-1 medicines, 2005 to 2024. Source: Chen et al., *Scientific Reports*, 2025 (safety-database signal)."
+     }
+    ],
+    "strength": "MODERATE.",
+    "np": "how often. Studies not designed to ask found from under 1% to about 6%. Nor whether it fades: in one small study of 32 people on the tablet, a metallic taste lasted through all 26 weeks (Volpe 2023).",
+    "bridge": "Taste is what you notice. Breath is what others *might*."
+   },
+   {
+    "name": "Breath",
+    "q": "I brush the same as always. Why has my breath changed?",
+    "title": "Same brush. Same paste. A different *breath*.",
+    "body": [
+     "The routes are ordinary ones. With less saliva, odour-making bacteria settle on the back of the tongue. Reflux brings its own: the NHS lists bad breath among its signs, next to a sour taste, a hoarse voice and a cough that keeps coming back. And burping is the strongest digestive signal for semaglutide in the US safety database."
+    ],
+    "bigs": [
+     {
+      "big": "320",
+      "text": "reports of burping for semaglutide in the US FDA database, the strongest digestive signal in that analysis. Source: Shu et al., *Frontiers in Public Health*, 2022 (safety-database signal)."
+     }
+    ],
+    "strength": "STILL BEING STUDIED.",
+    "np": "no study has measured breath in people on these medicines. In one large study, bad breath was recorded in 0.4% of 2,549 patients (Hepşen 2026). The routes come from general dentistry, not from GLP-1 studies.",
+    "bridge": "Breath clears with a glass of water. What acid does to enamel *stays*."
+   },
+   {
+    "name": "Teeth (why it matters)",
+    "q": "Can the injection damage my teeth?",
+    "title": "No study shows the injection harms teeth. The honest worry is the *acid*.",
+    "body": [
+     "Stomach acid is one of the things that wears enamel away, and reflux is a recognised risk factor for tooth wear in UK prevention guidance. Saliva is what dilutes that acid, so a drier mouth has less defence. Worn enamel does not grow back. The first sign is one you can see in the mirror: front teeth that lose their shine and start to look like frosted glass."
+    ],
+    "bigs": [
+     {
+      "big": "51.5% vs 21.4%.",
+      "text": "Dental erosion was found in about half of people with reflux, against about one in five without it: 28 studies, 4,379 people. Source: Yanushevich et al., *Dentistry Journal*, 2022 (meta-analysis; studies vary widely)."
+     }
+    ],
+    "strength": "ESTABLISHED that reflux acid wears enamel (guideline; the guideline itself rates its evidence base as low quality) · STILL BEING STUDIED for GLP-1 medicines and teeth.",
+    "np": "that people taking these medicines actually get more erosion or decay. No trial of these medicines has reported erosion, and in the one trial that recorded decay, it appeared in the placebo group too (Muknickas 2026). No one has measured enamel in GLP-1 users yet.",
+    "bridge": "So what is certain, and what is *not*?"
+   },
+   {
+    "name": "What we know (closing panel)",
+    "q": "",
+    "title": "What we know. What we are still *learning*.",
+    "body": [
+     "> Bridge (the hope, just before the action): One woman in the clinic's case series kept taking her medicine, and by week 16 her saliva had recovered to an acceptable level (Mawardi 2023). The medicine is your doctor's decision. Tonight's step is *yours*."
+    ],
+    "bigs": [],
+    "strength": "line on the panel: Reflux MODERATE · Acid and enamel ESTABLISHED · Dry mouth STILL BEING STUDIED · Taste MODERATE · Teeth in GLP-1 users STILL BEING STUDIED.",
+    "np": "",
+    "bridge": ""
+   }
+  ],
+  "tonightTitle": "Tonight, close the kitchen three hours before *bed*.",
+  "tonight": [
+   {
+    "name": "Finish eating 3 to 4 hours before you lie down.",
+    "text": "A fuller stomach at bedtime is where the sour taste starts. (NHS Heartburn and acid reflux)"
+   },
+   {
+    "name": "Raise the head of your bed 10 to 20 cm.",
+    "text": "A block under the bed legs, not extra pillows. (NHS Heartburn and acid reflux)"
+   },
+   {
+    "name": "Keep water by the bed.",
+    "text": "Sip when your mouth feels dry; by day, chew sugar-free gum after meals. Skip acidic artificial saliva products if you have your own teeth. (NHS Dry mouth)"
+   },
+   {
+    "name": "After a sour taste, rinse with water.",
+    "text": "Then brush as usual, twice a day, with a fluoride toothpaste that is not highly abrasive. Spit, do not rinse. (Delivering Better Oral Health, Chapter 7, 2025)"
+   },
+   {
+    "name": "Write it down.",
+    "text": "When the sour taste or the dryness comes, next to your dose days. It is the first thing the doctor who prescribed it will want to see."
+   }
+  ],
+  "tonightNote": "Keep taking your medicine unless you are advised to stop. If you want to change anything, talk to the doctor who prescribed it. (NHS, all three medicine pages)",
+  "when": [
+   {
+    "level": "Now, emergency number",
+    "text": "a swollen tongue or throat with a rash or trouble breathing. The NHS lists it as a sign of a serious allergic reaction to these medicines."
+   },
+   {
+    "level": "Your doctor, without waiting",
+    "text": "food that sticks when you swallow, or reflux that is getting worse quickly. (NHS Heartburn and acid reflux)"
+   },
+   {
+    "level": "The doctor who prescribed it, or your pharmacist, within a week",
+    "text": "heartburn on most days, or not helped by pharmacy remedies; dryness that makes talking or eating difficult; a taste change that stops you eating or drinking enough; a dry mouth with needing to pee a lot, or with dry eyes. (NHS)"
+   },
+   {
+    "level": "The dentist who checks your teeth, or your doctor, within a week",
+    "text": "a painful, red, swollen or bleeding mouth, or sore white patches. (NHS routes these to the GP; Orarito adds the dentist, her clinical call)"
+   },
+   {
+    "level": "The dentist who checks your teeth, at your next visit (book one if none is due)",
+    "text": "front teeth losing their shine or looking glassy at the edges; new sensitivity to cold or sweet; dryness still there after a few weeks of home care; breath that has not settled after a few weeks. Say which medicine, which dose, and that you have a sour taste or reflux."
+   },
+   {
+    "level": "Your doctor",
+    "text": "a metallic taste that does not go away or has no clear cause. (NHS Metallic taste)"
+   }
+  ]
+ }
+]
