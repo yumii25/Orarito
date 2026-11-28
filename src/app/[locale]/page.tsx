@@ -244,6 +244,36 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         )}
       </section>
 
+      {/* SECTION 8 · The mouth speaks first (approved English script PART 3). No photo: a fine-line drawing in code
+          (lips + soft waves going out = a sign that starts in the mouth). Terracotta = small-detail accent. */}
+      <section className="mx-auto max-w-3xl px-6 pb-20 md:pb-28 text-center" aria-labelledby="speaks-h">
+        <Reveal>
+          <svg viewBox="0 0 240 120" width="200" height="100" className="mx-auto mb-8 text-terracotta" fill="none" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M80 60c10-12 22-16 30-10 4-3 16-3 20 0 8-6 20-2 30 10-12 14-26 20-40 20s-28-6-40-20z" />
+            <path d="M80 60c14 4 26 5 40 5s26-1 40-5" />
+            <path d="M58 40a42 42 0 0 0 0 40M182 40a42 42 0 0 1 0 40" opacity=".7" />
+            <path d="M40 28a66 66 0 0 0 0 64M200 28a66 66 0 0 1 0 64" opacity=".45" />
+            <path d="M22 16a90 90 0 0 0 0 88M218 16a90 90 0 0 1 0 88" opacity=".25" />
+          </svg>
+        </Reveal>
+        {en ? (
+          <div className="grid gap-6 justify-items-center">
+            <Reveal delay={150}>
+              <h2 id="speaks-h" className="font-display text-[34px] md:text-[52px] leading-[1.1]">
+                Sometimes the mouth is the first place a <em>change</em> shows.
+              </h2>
+            </Reveal>
+            <Reveal delay={300}>
+              <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-xl">
+                A sore tongue, a dry mouth or bleeding gums can be linked to something happening elsewhere in the body. A sign in the mouth is a reason to check, not a diagnosis.
+              </p>
+            </Reveal>
+          </div>
+        ) : (
+          <Reveal><h2 id="speaks-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
+      </section>
+
       {/* THE CAMPAIGN FILM (her choice 28 Nov: the ONLY video on the site; music rejected, audio track removed).
           Her pick 28 Nov: the original film, intro shortened (starts at 2.0 s of the lines-free base so the room shows ~1.4 s), 17.5 s. Its own block, shown the SAMA way (silent autoplay loop, no controls); never the hero (her order: hero unchanged)
           (the film has its own burned-in lines and a "Coming soon" end card). Position on the page: her call. */}
