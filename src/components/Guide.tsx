@@ -251,8 +251,8 @@ export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; local
           <Reveal><p className="caps-label opacity-85">ORAL LAB · {chapter.toUpperCase()}</p></Reveal>
           <Reveal delay={150}><h1 className="mt-4 font-display font-light text-[34px] md:text-[58px] leading-[1.08]"><Rich text={a.door.title} /></h1></Reveal>
           <Reveal delay={300}><p className="mt-5 font-display text-[18px] md:text-[23px] leading-snug max-w-2xl mx-auto opacity-95"><Rich text={a.door.dek} /></p></Reveal>
-          {a.explainer && <Reveal delay={450}><p className="mt-8 text-[16px] md:text-[17px] leading-relaxed font-light max-w-2xl mx-auto opacity-90"><Rich text={a.explainer} /></p></Reveal>}
-          <Reveal delay={600}><p className="text-[12px] opacity-75 mt-6">Prototype · content under medical review</p></Reveal>
+          {a.explainer && <Reveal delay={300}><p className="mt-8 text-[16px] md:text-[17px] leading-relaxed font-light max-w-2xl mx-auto opacity-90"><Rich text={a.explainer} /></p></Reveal>}
+          <Reveal delay={300}><p className="text-[12px] opacity-75 mt-6">Prototype · content under medical review</p></Reveal>
         </div>
       </header>
 
