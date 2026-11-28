@@ -11,6 +11,7 @@ import { SensationMap } from "@/components/SensationMap";
 import { FilmLoop } from "@/components/FilmLoop";
 import { SignatureCarousel } from "@/components/SignatureCarousel";
 import { WhisperMock } from "@/components/WhisperMock";
+import { BoutiqueLockup } from "@/components/BoutiqueLockup";
 import { FoundingMembers } from "@/components/Forms";
 
 export default async function Home({ params }: { params: Promise<{ locale: Locale }> }) {
@@ -376,6 +377,32 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             />
           </div>
         </Reveal>
+      </section>
+
+      {/* SECTION 11 · Oral care boutique teaser (approved English script PART 3). Prompt: on-the-go-pouch-v2-orarito.jpg + the lockup
+          "LONGEVITY (curved above) · Orarito · ORAL CARE BOUTIQUE". SAMA "Meet the doctor" pattern: photo + a solid colour card side by side.
+          Lockup card = mocha (her mock, right option). No button in the approved script. */}
+      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="boutique-h">
+        <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
+          <Reveal>
+            <div className="surface-dark panel h-full px-7 py-14 md:p-14 grid content-center justify-items-center text-center gap-8">
+              <h2 id="boutique-h" className="sr-only">Oral care boutique</h2>
+              <BoutiqueLockup />
+              {en ? (
+                <p className="text-[17px] md:text-[19px] leading-relaxed max-w-sm">
+                  Not every product suits every woman. Here we choose, compare and explain each ingredient, for exactly what you need.
+                </p>
+              ) : (
+                <p className="text-[16px]" lang="en" dir="ltr">Arabic copy pending approval</p>
+              )}
+            </div>
+          </Reveal>
+          <Reveal delay={150}>
+            <div className="panel overflow-hidden h-full min-h-[300px] md:min-h-[520px] relative">
+              <Photo image={img.pouch} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[40%_50%]" />
+            </div>
+          </Reveal>
+        </div>
       </section>
 
       {/* 5. The one dark section: evidence */}
