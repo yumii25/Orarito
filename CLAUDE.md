@@ -4,7 +4,7 @@
 Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthetic dentist, Kuwait) in a previous Claude chat (24–25 Nov 2026).
 
 Map of every document: docs/INDEX.md (add any new file there).
-**SITE STRUCTURE (her words 28 Nov late):** Oral boutique = the THINGS we use (toothpaste, brushes, floss, interdental brushes, water flossers, mouthwash: every routine tool). Ritual = the WAY of doing it / the habits; ALL methods live here (right brushing, right flossing, every technique). Oral Lab = the oral microbiome + the mouth's relation to the rest of the body.
+**SITE STRUCTURE (her words 28 Nov late):** Oral boutique = the THINGS we use (toothpaste, brushes, floss, interdental brushes, water flossers, mouthwash: every routine tool). Ritual = the WAY of doing it / the habits; ALL methods live here (right brushing, right flossing, every technique) + the "how to deal with" pages (bad breath, dry mouth, bleeding, sensitivity). Oral Lab = the oral microbiome + the mouth's relation to the rest of the body.
 **ONE STATUS PAGE: docs/STATUS-BOARD.md (what is on the site, what is left to write, what is delayed, what waits her). Update it at the end of every session.**
 
 ## STATUS 27 Nov 2026 (read first in a new session)

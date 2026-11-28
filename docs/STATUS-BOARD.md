@@ -5,7 +5,7 @@ Rule: nothing moves to "Built" without (1) words approved by her, (2) the editor
 
 ## 0 · THE STRUCTURE (her words, 28 Nov late, decided)
 - **Oral boutique = the THINGS we use:** toothpaste, toothbrushes, floss, interdental (dental) brushes, water flossers, mouthwash… every tool of the routine lives here.
-- **Ritual = the WAY of doing it:** the method and the habits (how, when, in which order). ALL methods live here: the right brushing, the right flossing, every technique (her words, 28 Nov late).
+- **Ritual = the WAY of doing it:** the method and the habits (how, when, in which order). ALL methods live here: the right brushing, the right flossing, every technique (her words, 28 Nov late). ALSO the "how to deal with" pages: bad breath, dry mouth, bleeding gums, sensitivity (her words: "it can be with rituals").
 - **Oral Lab = the SCIENCE beyond the mouth:** the oral microbiome and the relation of the mouth to the rest of the body.
 
 ## 1 · What is on the site now (her approved 19:22 version)
@@ -26,7 +26,7 @@ Rule: nothing moves to "Built" without (1) words approved by her, (2) the editor
 | 1 | Your Smile Profile | 📝 Words v2 written, waits her yes | She reads v2 → yes/changes → build |
 | 2 | The 21-Day Smile Ritual | ⬜ Titles only | Writer drafts words |
 | 3 | Oral boutique: Toothpaste · Between the teeth · Mouthwash | ⬜ Evidence only (core-01..03); long chapters + The Edit taken off the preview, saved | Rewrite in the BENEFIT CARD SHAPE + "Texture Portrait" photos |
-| 4 | Oral Lab: bleeding · bad breath · dry mouth | ⬜ Not written | Evidence writer |
+| 4 | Ritual: how to deal with bleeding · bad breath · dry mouth · sensitivity | ⬜ Not written (sensitivity article exists in Oral Lab, to move) | Evidence writer |
 | 5 | Whisper It page | ⬜ Idea approved, page not written | Writer |
 | 6 | About + Who writes and reviews | ⬜ Not written | Writer |
 | 7 | Legal pages + medical disclaimer | ⬜ Not written | Later in this list |
