@@ -8,6 +8,7 @@ import c3 from "@/content/core/mouthwash.json";
 
 // One core chapter (structure first; she edits the visuals after). Content = the evidence writer's chapter, converted
 // by scripts/core-to-json.py (internal lists, markers and citation numbers removed). Draft, under her clinical review.
+const SHORT: Record<string, string> = { "toothpaste-fluoride": "Toothpaste", "between-teeth-brushes": "Between teeth", "mouthwash": "Mouthwash" };
 const CH: Record<string, typeof c1> = { "toothpaste-fluoride": c1, "between-teeth-brushes": c2, "mouthwash": c3 };
 export function generateStaticParams() {
   return LOCALES.flatMap((locale) => Object.keys(CH).map((slug) => ({ locale, slug })));
@@ -27,9 +28,9 @@ export default async function Chapter({ params }: { params: Promise<{ locale: Lo
   return (
     <>
       <nav aria-label="Boutique chapters" className="bg-linen border-b hairline">
-        <ul className="mx-auto max-w-5xl px-4 flex flex-nowrap overflow-x-auto whitespace-nowrap md:justify-center gap-6 py-3 caps-label">
+        <ul className="chapter-strip mx-auto max-w-5xl px-4 flex flex-nowrap overflow-x-auto whitespace-nowrap md:justify-center gap-6 py-3 caps-label">
           <li><Link href={L("boutique")} className="hover:text-olive">Oral boutique</Link></li>
-          {index.map((x, i) => <li key={x.slug}><Link href={L(`boutique/${x.slug}`)} className={x.slug === slug ? "text-olive" : "hover:text-olive"}>Ch. {i + 1} · {x.name.split(" ")[0]}</Link></li>)}
+          {index.map((x, i) => <li key={x.slug}><Link href={L(`boutique/${x.slug}`)} className={x.slug === slug ? "text-olive" : "hover:text-olive"} aria-current={x.slug === slug ? "page" : undefined}>Ch. {i + 1} · {SHORT[x.slug]}</Link></li>)}
         </ul>
       </nav>
       <header className="c-sage py-16 md:py-24 text-center px-6">
@@ -41,14 +42,14 @@ export default async function Chapter({ params }: { params: Promise<{ locale: Lo
       {/* In this chapter: the parts, so she can jump */}
       <section className="tex-cream px-6 py-10 border-b hairline">
         <ol className="mx-auto max-w-4xl grid sm:grid-cols-2 gap-x-8 gap-y-2">
-          {c.sections.map((s, i) => <li key={s.id}><a href={`#${s.id}`} className="flex gap-3 hover:text-olive"><span className="font-numeral text-olive">{String(i + 1).padStart(2, "0")}</span><span>{s.title}</span></a></li>)}
+          {c.sections.map((s, i) => <li key={s.id}><a href={`#${s.id}`} className="flex gap-3 hover:text-olive"><span className="font-numeral text-olive">{String(i + 1).padStart(2, "0")}</span><span>{s.plain}</span></a></li>)}
         </ol>
       </section>
       {c.sections.map((s, i) => (
         <section key={s.id} id={s.id} className={`${i === 0 ? "moment-terra" : i % 2 ? "c-stone" : "tex-cream"} py-14 md:py-20 px-5 md:px-6 scroll-mt-20`}>
           <div className="mx-auto max-w-4xl">
             <p className={i === 0 ? "chapter-eyebrow !text-cream" : "chapter-eyebrow"}>{String(i + 1).padStart(2, "0")}</p>
-            <h2 className="mt-2 font-display font-light text-[30px] md:text-[44px] leading-[1.1]">{s.title}</h2>
+            <h2 className="mt-2 font-display font-light text-[30px] md:text-[44px] leading-[1.1]"><Rich text={s.title} /></h2>
             <div className="core-prose mt-6" dangerouslySetInnerHTML={{ __html: s.html }} />
           </div>
         </section>

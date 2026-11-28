@@ -293,7 +293,7 @@ header .fx-in { animation-duration: .8s; }
 .band-khaki { background-color: var(--color-khaki); color: var(--color-ink); --em: #5A2A12; } /* QA 28 Nov: darker terracotta, readable on khaki */
 /* OPTION C (her yes 28 Nov): the SAMA base above + ONE rich textured "moment" per page at the story's turning point
    (terracotta OR mocha, never two, never adjacent to each other) + Vogue editorial type. */
-.moment-terra { background: linear-gradient(rgba(58,28,12,.28), rgba(58,28,12,.28)), url("/img/texture-terra-shadow.jpg") center / cover; color: var(--color-cream); --em: #F0D9B5; }
+.moment-terra { background: linear-gradient(rgba(58,28,12,.42), rgba(58,28,12,.42)), url("/img/texture-terra-shadow.jpg") center / cover; color: var(--color-cream); --em: #F0D9B5; }
 .moment-mocha { background: #6B4E37 url("/img/texture-paper-mocha.jpg") repeat; background-size: 352px 352px; color: var(--color-cream); --em: #E6D9B0; }
 .moment-terra .text-olive, .moment-mocha .text-olive { color: #E6D9B0; }
 .moment-terra .sig-btn, .moment-mocha .sig-btn { color: var(--color-cream); border-color: rgba(254,252,244,.6); }
@@ -349,3 +349,19 @@ header .fx-in { animation-duration: .8s; }
   .core-prose table.core-table td::before { content: attr(data-label); display: block; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; color: #606A4D; margin-bottom: 2px; }
   .core-prose table.core-table td:empty { display: none; }
 }
+
+/* QA re-check 28 Nov (visual editor): chapters readable, shorter on phones, no seams. */
+.core-prose { font-weight: 400; }
+.core-prose > hr:last-child { display: none; }
+.c-stone .core-prose th { background: #D9D3BF; }
+.core-more { margin: 1em 0 1.6em; }
+.core-more > summary { cursor: pointer; display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid rgba(42,35,27,.45); border-radius: 999px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; list-style: none; }
+.core-more > summary::-webkit-details-marker { display: none; }
+.core-more > summary::after { content: "+"; margin-inline-start: 10px; font-size: 16px; }
+.core-more[open] > summary::after { content: "–"; }
+.chapter-strip { -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
+@media (min-width: 768px) { .chapter-strip { -webkit-mask-image: none; mask-image: none; } }
+@media (max-width: 767px) {
+  .core-prose table.core-table td.dash { display: none; }
+}
+main:has(> .band-khaki:last-child) + footer, main:has(> section.tex-cream:last-child) + footer { margin-top: 0; }
