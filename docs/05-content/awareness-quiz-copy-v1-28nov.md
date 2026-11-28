@@ -160,3 +160,4 @@ One point per correct answer, 0–8. The cut-offs are my proposal (her call).
 - Dyson line: KEEP as written (incl. "six years"); "very important".
 - Adult strength: 1,350–1,500 ppm, stated as "according to the UK (British) guideline".
 - Bleeding: "If your gums bleed regularly, always see your dentist."
+- Q1 stays as she wrote it (28 Nov, her words: 'the hard bristles is not recommended'): statement 'Harder bristles give a deeper clean' = Myth; the auditor's flip to 'Soft bristles can clean as well as hard ones' is REJECTED.

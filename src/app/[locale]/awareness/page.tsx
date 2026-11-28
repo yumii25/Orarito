@@ -77,7 +77,7 @@ export default async function Awareness({ params }: { params: Promise<{ locale: 
                 {q.dyson && (
                   <div className="grid md:grid-cols-[130px_1fr] gap-1 md:gap-6 border-t hairline pt-5">
                     <p className="caps-label text-terracotta pt-1">Did you know</p>
-                    <p className="band-khaki rounded-[18px] px-5 py-4 text-[15px] md:text-[16px] leading-relaxed"><Rich text={q.dyson} /></p>
+                    <p className="moment-terra rounded-[18px] px-6 py-5 text-[16px] md:text-[17px] leading-relaxed shadow-[0_10px_24px_rgba(127,71,38,.25)]"><Rich text={q.dyson} /></p>
                   </div>
                 )}
               </div>
