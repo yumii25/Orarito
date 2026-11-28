@@ -18,22 +18,20 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
     <>
       {/* SECTION 0 · Lab opening. Large image, only the lab name + the two lines on it (approved text §0).
           SAMA hero pattern: full-bleed image, warm overlay, centred serif title, fade-up. Temporary image: her Gemini lab-glass photo. */}
-      <section className="relative isolate overflow-hidden text-cream md:h-[86vh] md:min-h-[680px] md:max-h-[920px] tex-dark md:bg-transparent" aria-labelledby="lab-h">
-        {/* Her rule (28 Nov): text never covers a face. The face stays in the upper part; the text sits low over a bottom-only gradient. */}
-        {/* Phones: photo on top (face clear), text below on the textured mocha. Desktop: text low over the photo. */}
-        <div className="relative h-[340px] md:absolute md:inset-0 md:h-auto md:-z-10"><Photo image={img.labGlass} locale={locale} priority sizes="100vw" pos="50% 22%" /></div>
-        <div aria-hidden="true" className="hidden md:block absolute inset-0 -z-10" style={{ background: "linear-gradient(to bottom, rgba(42,35,27,.10) 0%, rgba(42,35,27,.10) 38%, rgba(42,35,27,.62) 66%, rgba(42,35,27,.82) 100%)" }} />
-        <div className="relative z-10 md:h-full mx-auto max-w-4xl px-6 flex flex-col items-center justify-end text-center pt-10 pb-12 md:pt-0 md:pb-16 gap-3">
+      <section className="text-cream tex-dark" aria-labelledby="lab-h">
+        {/* Her order 28 Nov: the text sits UNDER the photo, never over the girl (desktop and phone). Photo first, then the lines on the textured mocha. */}
+        <div className="relative h-[340px] md:h-[72vh] md:min-h-[560px] md:max-h-[820px]"><Photo image={img.labGlass} locale={locale} priority sizes="100vw" pos="50% 30%" /></div>
+        <div className="mx-auto max-w-4xl px-6 flex flex-col items-center text-center pt-10 pb-12 md:pt-16 md:pb-20 gap-4">
           {en ? (
             <>
               <Reveal><p className="caps-label">ORAL LAB</p></Reveal>
               <Reveal delay={150}>
-                <h1 id="lab-h" className="font-display font-light text-[30px] sm:text-[38px] md:text-[52px] leading-[1.08] max-w-3xl">
+                <h1 id="lab-h" className="font-display font-light text-[30px] sm:text-[38px] md:text-[60px] leading-[1.08] max-w-3xl">
                   There is a whole world living on your smile. Most of us have never <em>met</em> it.
                 </h1>
               </Reveal>
               <Reveal delay={300}>
-                <p className="font-display text-[17px] md:text-[21px] leading-snug max-w-xl">
+                <p className="font-display text-[17px] md:text-[23px] leading-snug max-w-xl">
                   Before the products, before the routine, a lab begins with one question: what is actually happening in there?
                 </p>
               </Reveal>

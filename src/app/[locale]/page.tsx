@@ -461,11 +461,11 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           <div className="relative overflow-hidden panel" role="region" aria-roledescription="carousel" aria-label="The Orarito Experience" tabIndex={0}>
             <div data-exp-track className="exp-track">
               {[
-                [img.roomSign, "The Ritual Room", "Where your evening steps live, one at a time."],
-                [img.boothWall, "The Boutique", "Shelves edited by a dentist, never by trends."],
-                [img.labGlass, "The Oral Lab", "The science of your smile, in plain words."],
-                [img.hijabi, "Whisper It", "The questions you keep to yourself, finally answered."],
-              ].map(([im, title, line], i) => (
+                [img.roomSign, "The Ritual Room", "Where your evening steps live, one at a time.", L("routine")],
+                [img.boothWall, "The Boutique", "Shelves edited by a dentist, never by trends.", L("guide")],
+                [img.labGlass, "The Oral Lab", "The science of your smile, in plain words.", L("health")],
+                [img.hijabi, "Whisper It", "The questions you keep to yourself, finally answered.", "#whisper-h"],
+              ].map(([im, title, line, href], i) => (
                 <div key={i} className="relative h-[440px] md:h-[560px]" role="group" aria-roledescription="slide" aria-label={`${i + 1} of 4`}>
                   <Photo image={im as typeof img.hijabi} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" pos={["50% 12%", "50% 22%", "50% 30%", "50% 30%"][i]} />
                   {/* Her rule 28 Nov: text never covers a face or the idea of the photo: text sits low, the gradient darkens only the bottom. */}
@@ -473,6 +473,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                   <div className="absolute inset-x-0 bottom-0 grid justify-items-center text-center text-cream px-16 pb-12 md:pb-14 gap-2">
                     <h3 className="font-display text-[34px] md:text-[52px] leading-[1.1]">{title as string}</h3>
                     <p className="text-[17px] md:text-[19px] font-light">{line as string}</p>
+                    {/* Her yes 28 Nov: each slide opens its page (same button as the signature carousel). */}
+                    <Link href={href as string} className="sig-btn mt-2" tabIndex={i === 0 ? 0 : -1}>Step inside</Link>
                   </div>
                 </div>
               ))}
