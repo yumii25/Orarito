@@ -470,10 +470,12 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           Copy = creative-director DRAFT (waits her yes): caps line = her own parked line; paragraph folds in her
           "the aesthetic and wellness duo"; button = the approved hero action. The earlier closing line
           "One small step tonight. A vision we complete together." + "BUILT FOR THE LONG RUN" are parked (footer candidate). */}
-      <section aria-labelledby="closing-h" className="curtain relative min-h-[700px] md:min-h-[860px] flex items-end" style={{ backgroundImage: `url(${BASE}${img.boothWall.src})`, backgroundPosition: "50% 0%" }}>
+      <section aria-labelledby="closing-h" className="curtain phil-bg relative min-h-[700px] md:min-h-[860px] flex items-end" style={{ backgroundImage: `url(${BASE}${img.boothWall.src})`, backgroundPosition: "50% 0%" }}>
         <div aria-hidden="true" className="absolute inset-0" style={{ background: "rgba(42,35,27,.52)" }} />
+        {/* phones: the whole photo shows at the top (zoomed out, her order 28 Nov) and fades into the dark ground under the text */}
+        <div aria-hidden="true" className="absolute inset-0 md:hidden" style={{ background: "linear-gradient(to bottom, rgba(58,46,36,0) 0, rgba(58,46,36,0) 150px, rgba(58,46,36,1) 230px)" }} />
         <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 60% 50% at 50% 68%, rgba(42,35,27,.46), rgba(42,35,27,0) 100%)" }} />
-        <div className="relative z-10 mx-auto max-w-3xl px-6 pt-48 pb-20 md:pt-0 md:pb-24 text-center text-cream grid gap-6 md:gap-7 justify-items-center">
+        <div className="relative z-10 mx-auto max-w-3xl px-6 pt-[250px] pb-20 md:pt-0 md:pb-24 text-center text-cream grid gap-6 md:gap-7 justify-items-center">
           {en ? (
             <>
               <Reveal><h2 id="closing-h" className="font-display text-[48px] md:text-[80px] leading-[1.05]">Our Philosophy</h2></Reveal>
