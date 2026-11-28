@@ -79,7 +79,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         <div className="curtain relative h-[460px] md:h-[727px]" style={{ backgroundImage: `url(${BASE}${img.shadowWall.src})` }}>
           <div aria-hidden="true" className="absolute inset-0 bg-black/25" />
           {/* extra soft scrim behind the title only: our wall is lighter than SAMA's photos, 25% alone gave 2.6:1 (needs 3:1) */}
-          <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 70% 42% at 50% 30%, rgba(42,35,27,.30), rgba(42,35,27,0) 100%)" }} />
+          <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 70% 42% at 50% 30%, rgba(42,35,27,.38), rgba(42,35,27,0) 100%)" }} />
           <div className="relative z-10 h-full flex items-start justify-center px-6 pt-20 md:pt-44 text-center">
             {en ? (
               <Reveal>
