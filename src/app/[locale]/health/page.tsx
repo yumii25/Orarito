@@ -17,7 +17,7 @@ import { FilmLoop } from "@/components/FilmLoop";
  */
 function Bridge({ children }: { children: React.ReactNode }) {
   return (
-    <div className="tex-cream py-14 md:py-20 text-center px-6">
+    <div className="band-khaki py-14 md:py-20 text-center px-6">
       <Reveal><p className="font-display italic text-[28px] md:text-[42px] leading-[1.2] max-w-3xl mx-auto text-ink">{children}</p></Reveal>
     </div>
   );
@@ -25,7 +25,7 @@ function Bridge({ children }: { children: React.ReactNode }) {
 
 /* Her order 28 Nov: the five body links must POP, each its own strong palette colour + texture (not muted cream cards):
    blood sugar = sand-sage plaster (calmed for reading) · heart = textured mocha · pregnancy = sand · kidneys = SAMA olive canvas · memory = light clay. Her fix 28 Nov: no terracotta right after the terracotta "deeper" band. */
-const POP = ["surface-dark tex-dark", "bg-samaolive text-cream", "bg-palesage text-ink", "bg-cream text-ink", "tex-terra-clay"];
+const POP = ["c-sage", "c-stone", "c-sage", "c-sage", "c-stone"]; // SAMA system: two card colours, checkerboard
 
 function NotProven({ id, text }: { id: string; text: string }) {
   return (
@@ -64,7 +64,7 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
       </nav>
 
       {/* BLOCK 0 · Opening (APPROVED, unchanged). Photo first, text under it on textured mocha (her order: nothing covers the girl). */}
-      <section id="ch1" className="text-cream tex-dark" aria-labelledby="lab-h">
+      <section id="ch1" className="tex-cream text-ink" aria-labelledby="lab-h">
         <div className="relative h-[340px] md:h-[72vh] md:min-h-[560px] md:max-h-[820px]"><Photo image={img.labGlass} locale={locale} priority sizes="100vw" pos="50% 30%" /></div>
         <div className="mx-auto max-w-4xl px-6 flex flex-col items-center text-center pt-10 pb-12 md:pt-16 md:pb-20 gap-4">
           <Reveal><p className="caps-label">ORAL LAB</p></Reveal>
@@ -87,7 +87,7 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
       {/* BLOCK 1 · In balance → the film → the first pink (old §1 questions + §2 steps MERGED; her question above each step; answers
           always visible). Surface: her linen-weave texture; cards rotate pale sage · khaki · SAMA olive. The garden is a PHOTO
           (her order): her petri-drop loop stands in until image G1 "The quiet garden" arrives. */}
-      <section className="tex-weave py-20 md:py-28" aria-labelledby="steps-h">
+      <section className="tex-cream py-20 md:py-28" aria-labelledby="steps-h">
         <div className="mx-auto max-w-6xl px-4 md:px-6">
           <h2 id="steps-h" className="sr-only">From healthy to the first bleeding, in three steps</h2>
           <Reveal>
@@ -97,9 +97,9 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
           </Reveal>
           <ol className="grid md:grid-cols-3 gap-4 md:gap-5">
             {[
-              { n: "01", q: "What lives in my mouth?", t1: "In", em: "balance", stat: "700+", body: "More than 700 kinds of bacteria live in your mouth, most of them on your side. A healthy mouth is not an empty one; it is a balanced one. Nothing bleeds. Nothing aches.", cls: "bg-palesage text-ink" },
-              { n: "02", q: "What is plaque?", t1: "The film you never", em: "see", stat: "8 hours", body: "It starts again within hours of brushing. Skip the gum line and the bacteria gather into plaque, a soft film that hugs the edge of the gum. Invisible at first, it is the fuzz you feel on your teeth by evening.", extra: "In as little as eight hours, plaque left in place can begin to harden into tartar, which only your dentist can remove.", cls: "bg-khaki text-ink" },
-              { n: "03", q: "Why do my gums bleed? Is a little normal?", t1: "The first", em: "pink", stat: "10–21 days", body: "When plaque stays at the gum line, the gum becomes inflamed, and inflamed gum bleeds when it is touched. Common, yes. Normal, no. This is gingivitis, and it rarely hurts, which is exactly why it is so easy to ignore.", extra: "In a classic study, healthy gums left uncleaned turned inflamed in 10 to 21 days.", cls: "bg-samaolive text-cream" },
+              { n: "01", q: "What lives in my mouth?", t1: "In", em: "balance", stat: "700+", body: "More than 700 kinds of bacteria live in your mouth, most of them on your side. A healthy mouth is not an empty one; it is a balanced one. Nothing bleeds. Nothing aches.", cls: "c-stone" },
+              { n: "02", q: "What is plaque?", t1: "The film you never", em: "see", stat: "8 hours", body: "It starts again within hours of brushing. Skip the gum line and the bacteria gather into plaque, a soft film that hugs the edge of the gum. Invisible at first, it is the fuzz you feel on your teeth by evening.", extra: "In as little as eight hours, plaque left in place can begin to harden into tartar, which only your dentist can remove.", cls: "c-sage" },
+              { n: "03", q: "Why do my gums bleed? Is a little normal?", t1: "The first", em: "pink", stat: "10–21 days", body: "When plaque stays at the gum line, the gum becomes inflamed, and inflamed gum bleeds when it is touched. Common, yes. Normal, no. This is gingivitis, and it rarely hurts, which is exactly why it is so easy to ignore.", extra: "In a classic study, healthy gums left uncleaned turned inflamed in 10 to 21 days.", cls: "c-stone" },
             ].map((s, i) => (
               <li key={s.n}>
                 <Reveal delay={150 + i * 150} className="h-full">
@@ -123,7 +123,7 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
 
       {/* BLOCK 2 · 1B, moved right after she recognises herself (audit option B: number + approved small line; Home's headline not repeated).
           Surface: her sage plaster. Source: WHO Oral health fact sheet 2025. */}
-      <section className="sage-card py-20 md:py-28 text-ink" style={{ backgroundImage: `url(${BASE}${img.sagePlaster.src})` }} aria-labelledby="lab-billion-h">
+      <section className="tex-cream py-20 md:py-28" aria-labelledby="lab-billion-h">
         <div className="mx-auto max-w-6xl px-6 md:px-10">
           <Reveal><p className="caps-label text-ink/75">ACCORDING TO WHO</p></Reveal>
           <Reveal delay={150}>
@@ -143,7 +143,7 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
       <Bridge>And if I leave it?</Bridge>
 
       {/* BLOCK 3 · Step 04 (APPROVED, moved). Surface: terracotta, the darkest step of the colour story. */}
-      <section className="tex-terra-shadow py-20 md:py-28" aria-labelledby="deeper-h">
+      <section className="c-sage py-20 md:py-28" aria-labelledby="deeper-h">
         <div className="mx-auto max-w-4xl px-6 grid md:grid-cols-[auto_1fr] gap-6 md:gap-12 items-start">
           <Reveal><span className="font-numeral text-[72px] md:text-[110px] leading-none opacity-80">04</span></Reveal>
           <div>
@@ -157,7 +157,7 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
 
       {/* BLOCK 4 · Beyond the mouth (APPROVED intro, note, five cards in strength order; heart warning kept by her) + ticker (her decision)
           + "What we know" folded in as the closing panel. Surface: khaki band; cards alternate cream and linen; closing panel SAMA olive. */}
-      <section className="bg-khaki py-20 md:py-28" aria-labelledby="beyond-h">
+      <section className="tex-cream py-20 md:py-28" aria-labelledby="beyond-h">
         <div className="mx-auto max-w-6xl px-4 md:px-6">
           <div className="text-center max-w-3xl mx-auto">
             <Reveal><h2 id="beyond-h" className="font-display font-light text-[36px] md:text-[56px] leading-[1.08]">Your mouth is not a separate <em>world.</em></h2></Reveal>
@@ -205,7 +205,7 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
           </ul>
 
           <Reveal delay={150}>
-            <div className="mt-6 panel bg-samaolive text-cream p-8 md:p-10 grid md:grid-cols-[1fr_1fr_1fr] gap-6 md:gap-10 shadow-[0_10px_30px_rgba(42,35,27,.12)]">
+            <div className="mt-6 panel c-sage p-8 md:p-10 grid md:grid-cols-[1fr_1fr_1fr] gap-6 md:gap-10 shadow-[0_10px_30px_rgba(42,35,27,.12)]">
               <h3 className="font-display text-[30px] md:text-[36px] leading-[1.1]">What we know. What we are still <em>learning.</em></h3>
               <div><p className="caps-label mb-2">Known</p><p className="text-[16px] leading-relaxed font-light">Bleeding gums are a sign of inflammation. Daily cleaning can reverse the early stage. Diabetes and gum health affect each other.</p></div>
               <div><p className="caps-label mb-2">Still being learned</p><p className="text-[16px] leading-relaxed font-light">Whether caring for your gums protects the heart, the kidneys, a pregnancy or memory.</p></div>
@@ -217,7 +217,7 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
       <Bridge>It took weeks to turn pink. It took about a week to <em>heal</em>.</Bridge>
 
       {/* BLOCK 5 · Tonight (APPROVED; "a dentist" → "your dentist", rule 11). Surface: textured mocha, pulsing button (SAMA). */}
-      <section className="surface-dark tex-dark py-20 md:py-28" aria-labelledby="tonight-h">
+      <section className="c-sage py-20 md:py-28" aria-labelledby="tonight-h">
         <div className="mx-auto max-w-5xl px-6">
           <div className="text-center max-w-3xl mx-auto">
             <Reveal><p className="caps-label text-on-olive-muted">TONIGHT</p></Reveal>
@@ -230,9 +230,9 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
               <p className="caps-label text-center text-on-olive-muted mb-5">When to see your dentist</p>
               <div className="grid md:grid-cols-3 gap-4">
                 {[
-                  ["Today", "Swelling of the face or gum with fever, or trouble swallowing or opening your mouth.", "bg-terracotta text-cream"],
-                  ["Within a week", "Gums that bleed most days, a loose tooth, gums pulling back, a bad taste that stays, an ulcer that has lasted three weeks.", "bg-khaki text-ink"],
-                  ["At your next check-up", "Occasional bleeding with no other sign. Book now if you are pregnant, planning a pregnancy, or living with diabetes.", "bg-palesage text-ink"],
+                  ["Today", "Swelling of the face or gum with fever, or trouble swallowing or opening your mouth.", "c-stone"],
+                  ["Within a week", "Gums that bleed most days, a loose tooth, gums pulling back, a bad taste that stays, an ulcer that has lasted three weeks.", "c-stone"],
+                  ["At your next check-up", "Occasional bleeding with no other sign. Book now if you are pregnant, planning a pregnancy, or living with diabetes.", "c-stone"],
                 ].map(([w, txt, cls]) => (
                   <div key={w} className={`panel p-6 md:p-7 ${cls}`}>
                     <p className="font-display text-[24px] md:text-[26px] leading-tight">{w}</p>
@@ -252,8 +252,8 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
       <section className="tex-cream pb-24 md:pb-32" aria-label="Two more chapters">
         <div className="mx-auto max-w-6xl px-4 md:px-6 grid md:grid-cols-2 gap-5">
           {[
-            { ch: "Chapter 2", title: <>Everyone talks about what the injection does to appetite. Few ask what it does to your <em>mouth</em>.</>, dek: "Taste, saliva and acid reflux: what is reported, what is still being studied, and the step for tonight.", href: L("health/glp1-weight-loss-and-your-mouth"), image: img.glp1, cls: "bg-samaolive text-cream" },
-            { ch: "Chapter 3", title: <>That sharp little <em>wince</em> at the first cold sip.</>, dek: "It is a sign that a surface is open. It can often be calmed.", href: L("health/sensitivity"), image: null, cls: "bg-terracotta text-cream" },
+            { ch: "Chapter 2", title: <>Everyone talks about what the injection does to appetite. Few ask what it does to your <em>mouth</em>.</>, dek: "Taste, saliva and acid reflux: what is reported, what is still being studied, and the step for tonight.", href: L("health/glp1-weight-loss-and-your-mouth"), image: img.glp1, cls: "c-sage" },
+            { ch: "Chapter 3", title: <>That sharp little <em>wince</em> at the first cold sip.</>, dek: "It is a sign that a surface is open. It can often be calmed.", href: L("health/sensitivity"), image: null, cls: "c-stone" },
           ].map((d, i) => (
             <Reveal key={d.ch} delay={150 + i * 150} className="h-full">
               <Link href={d.href} className={`group panel overflow-hidden h-full grid shadow-[0_10px_30px_rgba(42,35,27,.14)] ${d.cls}`}>

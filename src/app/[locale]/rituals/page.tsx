@@ -9,14 +9,14 @@ import { Photo } from "@/components/bits";
 /** RITUAL tab landing (28 Nov): her six routine guides in her content order + the 21-day ritual and the routine quiz. */
 const all = guides as RitualGuideT[];
 const pics = [img.tPaste, img.tBrushes, img.tBetween, img.tRinse, null, null];
-const surf = ["bg-palesage text-ink", "bg-khaki text-ink", "bg-samaolive text-cream", "bg-terracotta text-cream", "tex-sand", "surface-dark tex-dark"];
+const surf = ["c-stone", "c-sage", "c-stone", "c-sage", "c-stone", "c-sage"]; // SAMA system: two card colours, checkerboard
 export default async function Rituals({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
   const L = (p: string) => `/${locale}/${p}`;
   if (locale !== "en") return <section className="py-24 text-center"><h1 className="text-[16px]" lang="en" dir="ltr">Arabic copy pending approval</h1></section>;
   return (
     <>
-      <header className="tex-dark text-cream py-20 md:py-28 text-center px-6">
+      <header className="c-sage py-20 md:py-28 text-center px-6">
         <Reveal><p className="caps-label text-on-olive-muted">THE RITUAL</p></Reveal>
         <Reveal delay={150}><h1 className="mt-4 font-display font-light text-[38px] md:text-[64px] leading-[1.06] max-w-4xl mx-auto">Your skin has a daily routine. Now your smile does <em>too</em>.</h1></Reveal>
         <Reveal delay={300}><div className="mt-8 flex flex-wrap justify-center gap-3"><Link href={L("ritual")} className="btn-closing btn-sama">Start the 21-Day Smile Ritual</Link><Link href={L("routine")} className="sig-btn">Find your routine</Link></div></Reveal>

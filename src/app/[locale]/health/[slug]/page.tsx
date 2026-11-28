@@ -28,7 +28,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
   if (la && locale === "en") {
     const chapter = slug === "sensitivity" ? "Chapter 3" : "Chapter 2";
     // GLP-1: her re-coloured tape image (4:5, text in the image) shown whole on linen, like a magazine opener.
-    const hero = slug.startsWith("glp1") ? <div className="tex-weave py-10 md:py-14"><div className="relative mx-auto w-[min(88vw,520px)] aspect-[4/5] panel overflow-hidden shadow-[0_10px_30px_rgba(42,35,27,.14)]"><Photo image={img.glp1Tape} locale={locale} priority sizes="520px" /></div></div> : undefined;
+    const hero = slug.startsWith("glp1") ? <div className="tex-cream py-10 md:py-14"><div className="relative mx-auto w-[min(88vw,520px)] aspect-[4/5] panel overflow-hidden shadow-[0_10px_30px_rgba(42,35,27,.14)]"><Photo image={img.glp1Tape} locale={locale} priority sizes="520px" /></div></div> : undefined;
     return <LabArticle a={la} locale={locale} chapter={chapter} hero={hero} />;
   }
   const a = articleBySlug(slug);
@@ -58,7 +58,7 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
       {a.notSettled.length > 0 && (
         <section className="grid gap-2"><h2 className="font-display text-[24px]">{en ? "Not yet settled" : "غير محسوم بعد"}</h2>{a.notSettled.map((n, i) => <p key={i} className="text-muted leading-relaxed">{t(n, locale)}</p>)}</section>
       )}
-      <section className="bg-palesage panel p-6 grid gap-1"><h2 className="font-display text-[22px]">{en ? "When to see a dentist" : "متى تزورين الطبيب"}</h2><p>{t(a.seeDentist, locale)}</p></section>
+      <section className="c-stone panel p-6 grid gap-1"><h2 className="font-display text-[22px]">{en ? "When to see a dentist" : "متى تزورين الطبيب"}</h2><p>{t(a.seeDentist, locale)}</p></section>
       <section className="grid gap-2"><h2 className="font-display text-[22px]">{en ? "Sources" : "المصادر"}</h2><ul className="text-[14px] text-muted grid gap-1">{a.sources.map((s) => <li key={s}>{s}</li>)}</ul></section>
       {step && <Link href={`/${locale}/show-me-how/${step.slug}`} className="btn-primary justify-self-start">{en ? "Tonight's step: " : "خطوة الليلة: "}{t(step.title, locale)}</Link>}
     </article>

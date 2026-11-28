@@ -15,15 +15,8 @@ export function Rich({ text }: { text: string }) {
   return <>{parts.map((p, i) => (i % 2 ? <em key={i}>{p}</em> : p))}</>;
 }
 
-const SURF = [
-  "tex-weave text-ink",
-  "bg-khaki text-ink",
-  "bg-palesage text-ink",
-  "tex-sand",
-  "tex-terra-clay",
-  "bg-linen text-ink",
-];
-const CARD = ["bg-cream", "bg-linen", "bg-palesage", "bg-cream"];
+const SURF = ["tex-cream text-ink border-t hairline"]; // SAMA system: cream page, khaki bridges between blocks
+const CARD = ["c-stone", "c-sage"];
 
 function NotProven({ id, text }: { id: string; text: string }) {
   if (!text) return null;
@@ -41,14 +34,14 @@ function NotProven({ id, text }: { id: string; text: string }) {
 function Bridge({ text }: { text: string }) {
   if (!text) return null;
   return (
-    <div className="tex-cream py-12 md:py-16 text-center px-6">
+    <div className="band-khaki py-12 md:py-16 text-center px-6">
       <Reveal><p className="font-display italic text-[26px] md:text-[38px] leading-[1.2] max-w-3xl mx-auto"><Rich text={text.replace(/\*/g, "") === text ? text : text} /></p></Reveal>
     </div>
   );
 }
 
 function When({ items, title = "When to see your dentist" }: { items: { level: string; text: string }[]; title?: string }) {
-  const cls = ["bg-terracotta text-cream ring-1 ring-cream/25", "bg-khaki text-ink", "bg-palesage text-ink", "bg-cream text-ink", "bg-samaolive text-cream", "bg-terracotta text-cream"];
+  const cls = ["c-stone"];
   return (
     <div className="mt-12">
       <p className="caps-label text-center text-on-olive-muted mb-5">{title}</p>
@@ -82,7 +75,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
         </ul>
       </nav>
 
-      <header className="tex-dark text-cream py-20 md:py-28 text-center px-6">
+      <header className="c-sage py-20 md:py-28 text-center px-6">
         <Reveal><p className="caps-label text-on-olive-muted">THE RITUAL · {g.tab.toUpperCase()}</p></Reveal>
         <Reveal delay={150}><h1 className="mt-4 font-display font-light text-[36px] md:text-[64px] leading-[1.06] max-w-4xl mx-auto"><Rich text={g.title} /></h1></Reveal>
         <Reveal delay={300}><p className="mt-5 font-display text-[18px] md:text-[23px] leading-snug max-w-2xl mx-auto"><Rich text={g.dek} /></p></Reveal>
@@ -90,23 +83,23 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
       </header>
 
       {g.extras.filter((e) => /skincare order/i.test(e.heading)).map((e) => (
-        <section key={e.heading} className="bg-khaki py-16 md:py-20 px-6">
+        <section key={e.heading} className="tex-cream py-16 md:py-20 px-6">
           <div className="mx-auto max-w-5xl">
             <Reveal><p className="caps-label text-olive text-center mb-6">{e.heading.toUpperCase()}</p></Reveal>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-              {e.items.map((it, i) => <Reveal key={i} delay={150 + i * 150}><div className={`panel p-6 h-full ${CARD[i % 4]}`}><Rich text={it} /></div></Reveal>)}
+              {e.items.map((it, i) => <Reveal key={i} delay={150 + i * 150}><div className={`panel p-6 h-full ${CARD[i % 2]}`}><Rich text={it} /></div></Reveal>)}
             </div>
           </div>
         </section>
       ))}
 
-      <section className="sage-card py-16 md:py-20 px-6" style={{ backgroundImage: `url(${BASE}/img/texture-sage-plaster.jpg)` }} aria-labelledby="routine-h">
+      <section className="c-sage py-16 md:py-20 px-6" aria-labelledby="routine-h">
         <div className="mx-auto max-w-4xl">
           <Reveal><h2 id="routine-h" className="font-display text-[32px] md:text-[44px] text-center">The <em>routine</em></h2></Reveal>
           <ol className="mt-8 grid gap-3">
             {g.routine.map((r, i) => (
               <Reveal key={i} delay={150 + i * 150}>
-                <li className="panel bg-cream/90 p-5 md:p-6 grid grid-cols-[auto_1fr] gap-5 items-baseline">
+                <li className="panel c-stone p-5 md:p-6 grid grid-cols-[auto_1fr] gap-5 items-baseline">
                   <span className="font-numeral text-[34px] leading-none text-olive">{String(i + 1).padStart(2, "0")}</span>
                   <span className="text-[17px] md:text-[18px] leading-relaxed"><Rich text={r} /></span>
                 </li>
@@ -135,14 +128,14 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
       ))}
 
       {g.method.length > 0 && (
-        <section className="bg-samaolive text-cream py-16 md:py-24 px-6" aria-labelledby="method-h">
+        <section className="tex-cream text-ink border-t hairline py-16 md:py-24 px-6" aria-labelledby="method-h">
           <div className="mx-auto max-w-5xl">
             <Reveal><p className="caps-label text-center">SHOW ME HOW · ILLUSTRATION</p></Reveal>
             <Reveal delay={150}><h2 id="method-h" className="mt-3 font-display font-light text-[34px] md:text-[52px] text-center">The Gum-Line <em>Method</em></h2></Reveal>
             <ol className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {g.method.map((m, i) => (
                 <Reveal key={i} delay={150 + i * 150}>
-                  <li className="panel bg-cream text-ink p-6 h-full">
+                  <li className="panel c-stone p-6 h-full">
                     <span className="font-numeral text-[40px] leading-none">{i + 1}</span>
                     <p className="mt-2 font-display text-[24px]">{m.name}</p>
                     <p className="mt-2 text-[15px] leading-relaxed">{m.text}</p>
@@ -156,10 +149,10 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
       )}
 
       {g.extras.filter((e) => !/skincare order/i.test(e.heading)).map((e) => (
-        <section key={e.heading} className="bg-linen py-16 md:py-20 px-6">
+        <section key={e.heading} className="tex-cream border-t hairline py-16 md:py-20 px-6">
           <div className="mx-auto max-w-4xl">
             <Reveal><h2 className="font-display text-[30px] md:text-[40px] text-center"><Rich text={e.heading} /></h2></Reveal>
-            <ol className="mt-8 grid gap-3">{e.items.map((it, i) => <Reveal key={i} delay={150 + i * 100}><li className="panel bg-cream p-5 text-[16px] leading-relaxed"><Rich text={it} /></li></Reveal>)}</ol>
+            <ol className="mt-8 grid gap-3">{e.items.map((it, i) => <Reveal key={i} delay={150 + i * 100}><li className="panel c-stone p-5 text-[16px] leading-relaxed"><Rich text={it} /></li></Reveal>)}</ol>
           </div>
         </section>
       ))}
@@ -167,7 +160,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
       {/* Her order 28 Nov: no research-paper table. Each option is its own palette card (SAMA card rhythm, fade-up 150 ms apart),
           evidence shown as 3 dots, the watch-out as a small line at the bottom. */}
       {g.compare && (
-        <section className="bg-khaki py-16 md:py-24 px-4 md:px-6" aria-labelledby="cmp-h">
+        <section className="tex-cream border-t hairline py-16 md:py-24 px-4 md:px-6" aria-labelledby="cmp-h">
           <div className="mx-auto max-w-6xl">
             <Reveal><h2 id="cmp-h" className="font-display font-light text-[32px] md:text-[46px] text-center">Side by <em>side</em></h2></Reveal>
             <Reveal delay={150}><p className="mt-3 text-center text-[14px] text-ink/75">Evidence: <span aria-hidden="true">●●●</span> established · <span aria-hidden="true">●●○</span> moderate · <span aria-hidden="true">●○○</span> still being studied</p></Reveal>
@@ -175,7 +168,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
               {g.compare.rows.map((r, i) => {
                 const ev = (r[2] || "").toLowerCase();
                 const dots = ev.startsWith("established") ? 3 : ev.startsWith("moderate") ? 2 : 1;
-                const cls = ["bg-cream text-ink", "bg-terracotta text-cream", "bg-samaolive text-cream", "surface-dark tex-dark", "bg-palesage text-ink", "bg-linen text-ink"][i % 6];
+                const cls = ["c-stone", "c-sage"][i % 2];
                 return (
                   <li key={i}>
                     <Reveal delay={150 + (i % 3) * 150} className="h-full">
@@ -198,15 +191,15 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
       )}
 
       {g.myths.length > 0 && (
-        <section className="tex-weave py-16 md:py-24 px-6">
+        <section className="tex-cream border-t hairline py-16 md:py-24 px-6">
           <div className="mx-auto max-w-5xl">
             <Reveal><h2 className="font-display font-light text-[32px] md:text-[46px] text-center">What you heard. What we <em>know</em>.</h2></Reveal>
             <div className="mt-8 grid md:grid-cols-3 gap-4">
               {g.myths.map((m, i) => (
                 <Reveal key={i} delay={150 + i * 150} className="h-full">
                   <div className="panel h-full overflow-hidden flex flex-col shadow-[0_10px_30px_rgba(42,35,27,.08)]">
-                    <div className="bg-terracotta text-cream p-5"><p className="caps-label opacity-80">Myth</p><p className="mt-1 font-display text-[21px] leading-snug">&ldquo;{m.myth}&rdquo;</p></div>
-                    <div className="bg-cream p-5 flex-1"><p className="caps-label text-olive">What we know</p><p className="mt-1 text-[15px] leading-relaxed font-light"><Rich text={m.know} /></p></div>
+                    <div className="c-sage p-5"><p className="caps-label opacity-80">Myth</p><p className="mt-1 font-display text-[21px] leading-snug">&ldquo;{m.myth}&rdquo;</p></div>
+                    <div className="c-stone p-5 flex-1"><p className="caps-label text-olive">What we know</p><p className="mt-1 text-[15px] leading-relaxed font-light"><Rich text={m.know} /></p></div>
                   </div>
                 </Reveal>
               ))}
@@ -215,7 +208,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
         </section>
       )}
 
-      <section className="surface-dark tex-dark py-16 md:py-24 px-6">
+      <section className="c-sage py-16 md:py-24 px-6">
         <div className="mx-auto max-w-5xl text-center">
           <Reveal><p className="caps-label text-on-olive-muted">TONIGHT</p></Reveal>
           <Reveal delay={150}><p className="mt-3 font-display font-light text-[28px] md:text-[42px] leading-[1.15] max-w-3xl mx-auto"><Rich text={g.tonight} /></p></Reveal>
@@ -248,7 +241,7 @@ export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; local
         </ul>
       </nav>
 
-      <header className={`${a.slug === "sensitivity" ? "tex-terra-shadow" : "bg-samaolive"} text-cream`}>
+      <header className={`c-sage`}>
         {hero}
         <div className="mx-auto max-w-4xl text-center px-6 py-16 md:py-24">
           <Reveal><p className="caps-label opacity-85">ORAL LAB · {chapter.toUpperCase()}</p></Reveal>
@@ -276,7 +269,7 @@ export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; local
                 <div className="grid content-start gap-4">
                   {b.bigs.map((g, k) => (
                     <Reveal key={k} delay={300 + k * 150}>
-                      <div className={`panel p-6 md:p-8 ${["bg-terracotta text-cream", "bg-samaolive text-cream", "surface-dark tex-dark", "bg-cream text-ink", "bg-cream text-ink", "bg-samaolive text-cream"][i % 6]}`}>
+                      <div className={`panel p-6 md:p-8 ${["c-sage", "c-stone"][i % 2]}`}>
                         <p className="font-numeral text-[44px] md:text-[60px] leading-[1.02]"><Rich text={g.big} /></p>
                         <p className="mt-3 text-[14px] md:text-[15px] leading-relaxed font-light opacity-95"><Rich text={g.text} /></p>
                       </div>
@@ -290,7 +283,7 @@ export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; local
         </div>
       ))}
 
-      <section className="surface-dark tex-dark py-16 md:py-24 px-6">
+      <section className="c-sage py-16 md:py-24 px-6">
         <div className="mx-auto max-w-5xl">
           <div className="text-center">
             <Reveal><p className="caps-label text-on-olive-muted">TONIGHT</p></Reveal>
@@ -299,7 +292,7 @@ export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; local
           <ol className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {a.tonight.map((s, i) => (
               <Reveal key={i} delay={150 + i * 100} className="h-full">
-                <li className="panel h-full bg-cream text-ink p-6">
+                <li className="panel h-full c-stone p-6">
                   <span className="font-numeral text-[36px] leading-none">{i + 1}</span>
                   <p className="mt-2 font-display text-[22px] leading-snug">{s.name}</p>
                   <p className="mt-2 text-[15px] leading-relaxed"><Rich text={s.text} /></p>
