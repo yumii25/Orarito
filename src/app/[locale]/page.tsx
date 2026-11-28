@@ -405,6 +405,32 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
+      {/* SECTION 12 · Every age (approved English script PART 3). Prompt image: engraved-wall-longevity-ritual-v1-flow.webp.
+          The photo carries its own engraved line, so no text goes on it: photo + text column, on a khaki band (surfaces rotate like SAMA). */}
+      <section className="bg-khaki py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="everyage-h">
+        <div className="mx-auto max-w-6xl px-4 md:px-6 grid md:grid-cols-2 gap-8 md:gap-14 items-center">
+          <Reveal>
+            <div className="panel overflow-hidden aspect-[4/5] max-h-[560px] md:max-h-none mx-auto w-full">
+              <Photo image={img.engravedWall} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_55%]" />
+            </div>
+          </Reveal>
+          {en ? (
+            <div className="grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
+              <Reveal delay={150}>
+                <h2 id="everyage-h" className="font-display title-accent text-[40px] md:text-[60px] leading-[1.08] text-balance">
+                  For you. For her. For&nbsp;<em>us.</em>
+                </h2>
+              </Reveal>
+              <Reveal delay={300}>
+                <p className="text-[17px] md:text-[19px] leading-relaxed text-ink max-w-md">Guided by a dentist who cares how your smile ages.</p>
+              </Reveal>
+            </div>
+          ) : (
+            <Reveal><h2 id="everyage-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+          )}
+        </div>
+      </section>
+
       {/* 5. The one dark section: evidence */}
       <section className="mt-14 bg-olive text-cream">
         <div className="mx-auto max-w-5xl px-6 py-12 grid md:grid-cols-[1fr_1.2fr] gap-8">
