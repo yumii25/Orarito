@@ -103,3 +103,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/content/medical/oral-lab-numbers-sources-28nov.md — sources of every number on the Oral Lab page (700+, within hours, 8 hours, 10–21 days, about a week, 1B, study counts), 28 Nov.
 - docs/05-content/oral-lab-page-v2-SEQUENCE-28nov.md — Oral Lab text v2, new sequence per the story audit (WAITS HER YES), 28 Nov.
 - docs/05-content/oral-lab-glp1-article-v1-28nov.md — Oral Lab Chapter 2 'GLP-1 and your mouth' article v1 (English, waits her yes), 28 Nov.
+- docs/07-images/glp1-pen-still-life-prompt-28nov.md — image prompt: unbranded weekly injection pen beside morning coffee (GLP-1 article), 28 Nov.

@@ -8,6 +8,7 @@ The angle, said honestly: the trend everyone discusses, and the mouth nobody mea
 ---
 
 ## Door card (Oral Lab page + library)
+**HER PICK 28 Nov: Option C** ("Everyone talks about what the injection does to appetite. Few ask what it does to your *mouth*."). Also her orders 28 Nov: never frame around vomiting (the link = dry mouth + acid reflux); explain what GLP-1 is for readers who do not know it; add a photo that shows these medicines (prompt: docs/07-images/glp1-pen-still-life-prompt-28nov.md). Deep research running: docs/content/medical/glp1-dry-mouth-reflux-deep-28nov.md.
 
 **Option A · PICK**
 Title: The injection is having its moment. Your mouth was left out of the *conversation*.
