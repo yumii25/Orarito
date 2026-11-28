@@ -111,13 +111,9 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           a full photo + a text column. Image (her correction 28 Nov): a woman brushing her teeth, mirror-morning-01 (not the floss image). */}
       <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="step-h">
         <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
-          <Reveal className="relative">
+          <Reveal>
             <div className="panel overflow-hidden aspect-[4/5] max-h-[520px] md:max-h-none mx-auto w-full md:w-auto">
               <Photo image={img.mirror} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_35%]" />
-            </div>
-            {/* Small floss photo on the corner = her pick A (28 Nov): the brush photo → the floss photo, like the line. */}
-            <div className="floss-inset absolute -bottom-6 end-2 md:-bottom-8 md:-end-8 w-[34%] md:w-[38%] aspect-[3/4] panel !rounded-[20px] overflow-hidden ring-[6px] ring-cream shadow-[0_10px_30px_rgba(42,35,27,.18)]">
-              <Photo image={img.tBetween} locale={locale} sizes="(min-width: 768px) 20vw, 35vw" className="object-[40%_40%]" />
             </div>
           </Reveal>
           {en ? (
@@ -140,6 +136,44 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             <Reveal><h2 id="step-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
           )}
         </div>
+      </section>
+
+      {/* SECTION 5 · The contrast (approved English script PART 3). SAMA "Normal visit vs Gateway" comparison
+          (SAMA-motion-instructions §5): "VS." badge = two rings pulsing to 1.75x, 3.2 s loop, second ring 1.1 s behind;
+          "Goal" bar = a light sheen skewed 12°, every 9 s, starting after 1.5 s. No photo. */}
+      <section className="mx-auto max-w-5xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="contrast-h">
+        {en ? (
+          <>
+            <Reveal>
+              <h2 id="contrast-h" className="font-display text-center text-[34px] md:text-[52px] leading-[1.1] mb-10 md:mb-14">
+                Same brush. A very different <em>routine.</em>
+              </h2>
+            </Reveal>
+            <div className="relative grid md:grid-cols-2 gap-14 md:gap-8">
+              <Reveal delay={150}>
+                <div className="tex-cream panel border hairline h-full p-8 md:p-10 grid gap-6 content-between text-center">
+                  <div className="grid gap-3">
+                    <h3 className="font-display text-[28px] md:text-[32px]">A usual routine</h3>
+                    <p className="text-[17px] text-muted">brush, rinse, done</p>
+                  </div>
+                  <p className="goal-bar">goal: clean for today</p>
+                </div>
+              </Reveal>
+              <div className="vs-badge" aria-hidden="true"><span>VS.</span></div>
+              <Reveal delay={300}>
+                <div className="sage-card panel h-full p-8 md:p-10 grid gap-6 content-between text-center" style={{ backgroundImage: `url(${BASE}${img.sagePlaster.src})` }}>
+                  <div className="grid gap-3">
+                    <h3 className="font-display text-[28px] md:text-[32px]">The Orarito Ritual</h3>
+                    <p className="text-[17px]">the right step, in the right order</p>
+                  </div>
+                  <p className="goal-bar goal-bar--shine">goal: a smile that stays healthy for years</p>
+                </div>
+              </Reveal>
+            </div>
+          </>
+        ) : (
+          <Reveal><h2 id="contrast-h" className="text-[16px] tracking-wide text-center" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
       </section>
 
       {/* THE CAMPAIGN FILM (her choice 28 Nov: the ONLY video on the site; music rejected, audio track removed).
