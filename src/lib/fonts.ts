@@ -1,10 +1,22 @@
 // Self-hosted fonts via next/font (brief §5: font subsetting). Files are downloaded at build
 // time and served from our own domain; no request to Google from the visitor's browser.
-import { Cormorant_Garamond, Source_Sans_3, Markazi_Text, IBM_Plex_Sans_Arabic, Mrs_Saint_Delafield } from "next/font/google";
+import localFont from "next/font/local";
+import { Source_Sans_3, Markazi_Text, IBM_Plex_Sans_Arabic, Mrs_Saint_Delafield } from "next/font/google";
 
-export const serifEn = Cormorant_Garamond({
-  subsets: ["latin"], weight: ["300", "400", "500", "600"], style: ["normal", "italic"],
-  display: "swap", variable: "--font-cormorant",
+// Cormorant Garamond self-hosted from src/fonts (28 Nov: Google now serves its italic files
+// through extension-less URLs that next/font/google cannot parse, which broke the build).
+export const serifEn = localFont({
+  src: [
+    { path: "../fonts/cormorant/cormorant-300-normal.woff2", weight: "300", style: "normal" },
+    { path: "../fonts/cormorant/cormorant-300-italic.woff2", weight: "300", style: "italic" },
+    { path: "../fonts/cormorant/cormorant-400-normal.woff2", weight: "400", style: "normal" },
+    { path: "../fonts/cormorant/cormorant-400-italic.woff2", weight: "400", style: "italic" },
+    { path: "../fonts/cormorant/cormorant-500-normal.woff2", weight: "500", style: "normal" },
+    { path: "../fonts/cormorant/cormorant-500-italic.woff2", weight: "500", style: "italic" },
+    { path: "../fonts/cormorant/cormorant-600-normal.woff2", weight: "600", style: "normal" },
+    { path: "../fonts/cormorant/cormorant-600-italic.woff2", weight: "600", style: "italic" },
+  ],
+  display: "swap", variable: "--font-cormorant", fallback: ["Georgia", "serif"],
 });
 export const bodyEn = Source_Sans_3({
   subsets: ["latin"], weight: ["300", "400", "600"], display: "swap", variable: "--font-source-sans",

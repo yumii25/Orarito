@@ -95,7 +95,9 @@ def article(fname, slug):
             elif s.startswith("- Big number:") : continue
             elif re.match(r"- (\*\*)?Strength", s): b["strength"] = clean(re.sub(r"- (\*\*)?Strength:?(\*\*)?:?", "", s))
             elif re.match(r"- (\*\*)?Not proven", s): b["np"] = clean(re.sub(r"- (\*\*)?Not proven:?(\*\*)?:?", "", s))
-            elif s.startswith("> Bridge:"): b["bridge"] = clean(s[len("> Bridge:"):])
+            elif s.startswith("> Bridge"): b["bridge"] = clean(re.sub(r"^> Bridge[^:]*:", "", s))
+            elif s.startswith(">"): continue
+            elif re.match(r"(Strength|Source)[^:]*:", s) and len(s) < 60: continue
             elif s.startswith("- "): continue
             else: b["body"].append(clean(s))
         if b["strength"].lower().startswith("n/a"): b["strength"] = ""

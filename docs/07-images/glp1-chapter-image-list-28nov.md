@@ -66,3 +66,16 @@ One photorealistic image, 4:5 portrait, at least 1600 x 2000 px, editorial quali
 Think of a still from a quiet European film: a woman awake in the blue hour, a glass of water catching the light, nothing explained, everything felt.
 </example>
 ```
+
+---
+## Image 1 · v1 received 28 Nov (her generation) + her edit request
+v1 shown in chat (the file has not reached the repo yet). Her note: make it more dramatic: cracked dry lips, visible dryness/dullness on the face, the water glass right beside her. Edit prompt (keep everything else):
+```
+Edit this exact photo. Keep the same woman, face, hair, pose, linen shirt, bed, travertine table, window, arch and the blue-moonlight + warm-lamp lighting exactly as they are.
+Change only:
+1. Lips: visibly dry and dehydrated: fine vertical cracks, a few flaky lifted edges, matte (no gloss), slightly paler than now, a faint dry line at the corners. Realistic, not bloody, not wounded.
+2. Skin: a dehydrated night look: dull and matte (no glow), slightly paler, faint fine dryness lines on the cheeks and under the eyes, very tired eyes with a slight shadow. Keep her real skin texture and freckles. Not sick, not grey.
+3. Water: move the ribbed glass closer, right beside her, on the table edge at her hand, about two-thirds full, with a few condensation drops; her fingers just touching it. A second empty glass behind it.
+4. Mood: more dramatic: deepen the shadows on the RIGHT side of the room and the wall, keep the moonlight on her face and lips so the dry lips are the brightest detail; slightly cooler overall.
+Do not add text, logos, medicine or a phone. Keep it 4:5, photorealistic, fine grain.
+```

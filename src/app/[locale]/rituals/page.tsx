@@ -9,7 +9,7 @@ import { Photo } from "@/components/bits";
 /** RITUAL tab landing (28 Nov): her six routine guides in her content order + the 21-day ritual and the routine quiz. */
 const all = guides as RitualGuideT[];
 const pics = [img.tPaste, img.tBrushes, img.tBetween, img.tRinse, null, null];
-const surf = ["bg-palesage", "bg-khaki", "bg-linen", "bg-samaolive text-cream", "bg-terracotta text-cream", "surface-dark tex-dark"];
+const surf = ["bg-palesage text-ink", "bg-khaki text-ink", "bg-samaolive text-cream", "bg-terracotta text-cream", "tex-sand", "surface-dark tex-dark"];
 export default async function Rituals({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
   const L = (p: string) => `/${locale}/${p}`;

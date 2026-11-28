@@ -10,7 +10,8 @@ import { BASE } from "@/lib/base";
  * pulse/shine button, her question in italics above each title, one italic word per title.
  */
 export function Rich({ text }: { text: string }) {
-  const parts = text.split(/\*([^*]+)\*/);
+  const t = text.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\s*\(\s*\)/g, "").replace(/^-\s+/, "");
+  const parts = t.split(/\*([^*]+)\*/);
   return <>{parts.map((p, i) => (i % 2 ? <em key={i}>{p}</em> : p))}</>;
 }
 
@@ -47,7 +48,7 @@ function Bridge({ text }: { text: string }) {
 }
 
 function When({ items, title = "When to see your dentist" }: { items: { level: string; text: string }[]; title?: string }) {
-  const cls = ["bg-terracotta text-cream", "bg-khaki text-ink", "bg-palesage text-ink", "bg-linen text-ink", "bg-cream text-ink"];
+  const cls = ["bg-terracotta text-cream ring-1 ring-cream/25", "bg-khaki text-ink", "bg-palesage text-ink", "bg-cream text-ink", "bg-samaolive text-cream", "bg-terracotta text-cream"];
   return (
     <div className="mt-12">
       <p className="caps-label text-center text-on-olive-muted mb-5">{title}</p>
@@ -72,6 +73,7 @@ export type RitualGuideT = {
 
 export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: string; all: RitualGuideT[] }) {
   const L = (p: string) => `/${locale}/${p}`;
+  const off = Math.max(0, all.findIndex((x) => x.slug === g.slug)); // rotate surfaces per page (QA: no identical template)
   return (
     <>
       <nav aria-label="Ritual guides" className="bg-linen border-b hairline">
@@ -84,7 +86,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
         <Reveal><p className="caps-label text-on-olive-muted">THE RITUAL · {g.tab.toUpperCase()}</p></Reveal>
         <Reveal delay={150}><h1 className="mt-4 font-display font-light text-[36px] md:text-[64px] leading-[1.06] max-w-4xl mx-auto"><Rich text={g.title} /></h1></Reveal>
         <Reveal delay={300}><p className="mt-5 font-display text-[18px] md:text-[23px] leading-snug max-w-2xl mx-auto"><Rich text={g.dek} /></p></Reveal>
-        <Reveal delay={450}><p className="text-[12px] opacity-75 mt-6">Prototype · content under medical review</p></Reveal>
+        <Reveal delay={450}><p className="text-[12px] opacity-90 mt-6">Prototype · content under medical review</p></Reveal>
       </header>
 
       {g.extras.filter((e) => /skincare order/i.test(e.heading)).map((e) => (
@@ -115,7 +117,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
       </section>
 
       {g.blocks.map((b, i) => (
-        <section key={i} className={`${SURF[i % SURF.length]} py-16 md:py-24 px-6`}>
+        <section key={i} className={`${SURF[(i + off) % SURF.length]} py-16 md:py-24 px-6`}>
           <div className="mx-auto max-w-4xl grid md:grid-cols-[auto_1fr] gap-6 md:gap-12">
             <Reveal><span className="font-numeral text-[64px] md:text-[96px] leading-none opacity-70">{String(i + 1).padStart(2, "0")}</span></Reveal>
             <div>
@@ -125,7 +127,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
                 {b.body.map((p, k) => <p key={k} className="mt-4 text-[17px] md:text-[19px] leading-relaxed font-light"><Rich text={p} /></p>)}
                 {b.strength && <p className="mt-5 caps-label text-olive">Strength · {b.strength}</p>}
                 <NotProven id={`np-${g.slug}-${i}`} text={b.np} />
-                {b.source && <p className="mt-4 text-[12px] opacity-70">Source: {b.source}</p>}
+                {b.source && <p className="mt-4 text-[13px] opacity-90">Source: {b.source}</p>}
               </Reveal>
             </div>
           </div>
@@ -140,10 +142,10 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
             <ol className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {g.method.map((m, i) => (
                 <Reveal key={i} delay={150 + i * 150}>
-                  <li className="panel bg-cream/10 border border-cream/25 p-6 h-full">
+                  <li className="panel bg-cream text-ink p-6 h-full">
                     <span className="font-numeral text-[40px] leading-none">{i + 1}</span>
                     <p className="mt-2 font-display text-[24px]">{m.name}</p>
-                    <p className="mt-2 text-[15px] leading-relaxed font-light">{m.text}</p>
+                    <p className="mt-2 text-[15px] leading-relaxed">{m.text}</p>
                   </li>
                 </Reveal>
               ))}
@@ -173,14 +175,14 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
               {g.compare.rows.map((r, i) => {
                 const ev = (r[2] || "").toLowerCase();
                 const dots = ev.startsWith("established") ? 3 : ev.startsWith("moderate") ? 2 : 1;
-                const cls = ["bg-cream text-ink", "bg-palesage text-ink", "bg-samaolive text-cream", "bg-linen text-ink", "bg-terracotta text-cream", "surface-dark tex-dark"][i % 6];
+                const cls = ["bg-cream text-ink", "bg-terracotta text-cream", "bg-samaolive text-cream", "surface-dark tex-dark", "bg-palesage text-ink", "bg-linen text-ink"][i % 6];
                 return (
                   <li key={i}>
                     <Reveal delay={150 + (i % 3) * 150} className="h-full">
                       <div className={`panel h-full p-6 md:p-7 grid content-start gap-3 shadow-[0_10px_30px_rgba(42,35,27,.10)] ${cls}`}>
                         <h3 className="font-display text-[25px] md:text-[27px] leading-[1.12]"><Rich text={r[0]} /></h3>
-                        <p className="flex items-center gap-2" aria-label={`Evidence: ${r[2]}`}>
-                          {[0, 1, 2].map((k) => <span key={k} aria-hidden="true" className={`inline-block w-3 h-3 rounded-full border border-current ${k < dots ? "bg-current" : ""}`} />)}
+                        <p className="flex items-center gap-2 whitespace-nowrap" aria-label={`Evidence: ${r[2]}`}>
+                          {[0, 1, 2].map((k) => <span key={k} aria-hidden="true" className={`inline-block shrink-0 w-3 h-3 rounded-full border border-current ${k < dots ? "bg-current" : ""}`} />)}
                           <span className="caps-label opacity-80 ms-1">{(r[2] || "").split(/[(,;]/)[0]}</span>
                         </p>
                         <p className="text-[15px] md:text-[16px] leading-relaxed font-light"><span className="caps-label opacity-75 me-1">Best for</span> <Rich text={r[1]} /></p>
@@ -202,9 +204,9 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
             <div className="mt-8 grid md:grid-cols-3 gap-4">
               {g.myths.map((m, i) => (
                 <Reveal key={i} delay={150 + i * 150} className="h-full">
-                  <div className="panel h-full overflow-hidden shadow-[0_10px_30px_rgba(42,35,27,.08)]">
+                  <div className="panel h-full overflow-hidden flex flex-col shadow-[0_10px_30px_rgba(42,35,27,.08)]">
                     <div className="bg-terracotta text-cream p-5"><p className="caps-label opacity-80">Myth</p><p className="mt-1 font-display text-[21px] leading-snug">&ldquo;{m.myth}&rdquo;</p></div>
-                    <div className="bg-cream p-5"><p className="caps-label text-olive">What we know</p><p className="mt-1 text-[15px] leading-relaxed font-light"><Rich text={m.know} /></p></div>
+                    <div className="bg-cream p-5 flex-1"><p className="caps-label text-olive">What we know</p><p className="mt-1 text-[15px] leading-relaxed font-light"><Rich text={m.know} /></p></div>
                   </div>
                 </Reveal>
               ))}
@@ -253,7 +255,7 @@ export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; local
           <Reveal delay={150}><h1 className="mt-4 font-display font-light text-[34px] md:text-[58px] leading-[1.08]"><Rich text={a.door.title} /></h1></Reveal>
           <Reveal delay={300}><p className="mt-5 font-display text-[18px] md:text-[23px] leading-snug max-w-2xl mx-auto opacity-95"><Rich text={a.door.dek} /></p></Reveal>
           {a.explainer && <Reveal delay={300}><p className="mt-8 text-[16px] md:text-[17px] leading-relaxed font-light max-w-2xl mx-auto opacity-90"><Rich text={a.explainer} /></p></Reveal>}
-          <Reveal delay={300}><p className="text-[12px] opacity-75 mt-6">Prototype · content under medical review</p></Reveal>
+          <Reveal delay={300}><p className="text-[12px] opacity-90 mt-6">Prototype · content under medical review</p></Reveal>
         </div>
       </header>
 
@@ -274,7 +276,7 @@ export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; local
                 <div className="grid content-start gap-4">
                   {b.bigs.map((g, k) => (
                     <Reveal key={k} delay={300 + k * 150}>
-                      <div className={`panel p-6 md:p-8 ${["bg-terracotta text-cream", "bg-samaolive text-cream", "surface-dark tex-dark", "bg-cream text-ink"][i % 4]}`}>
+                      <div className={`panel p-6 md:p-8 ${["bg-terracotta text-cream", "bg-samaolive text-cream", "surface-dark tex-dark", "bg-cream text-ink", "bg-cream text-ink", "bg-samaolive text-cream"][i % 6]}`}>
                         <p className="font-numeral text-[44px] md:text-[60px] leading-[1.02]"><Rich text={g.big} /></p>
                         <p className="mt-3 text-[14px] md:text-[15px] leading-relaxed font-light opacity-95"><Rich text={g.text} /></p>
                       </div>
@@ -297,10 +299,10 @@ export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; local
           <ol className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {a.tonight.map((s, i) => (
               <Reveal key={i} delay={150 + i * 100} className="h-full">
-                <li className="panel h-full bg-cream/10 border border-cream/25 p-6">
+                <li className="panel h-full bg-cream text-ink p-6">
                   <span className="font-numeral text-[36px] leading-none">{i + 1}</span>
                   <p className="mt-2 font-display text-[22px] leading-snug">{s.name}</p>
-                  <p className="mt-2 text-[15px] leading-relaxed font-light opacity-90"><Rich text={s.text} /></p>
+                  <p className="mt-2 text-[15px] leading-relaxed"><Rich text={s.text} /></p>
                 </li>
               </Reveal>
             ))}
