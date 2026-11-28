@@ -176,6 +176,32 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         )}
       </section>
 
+      {/* SECTION 6 · Worth (approved English script PART 3). Same SAMA photo + text column as section 4, mirrored
+          (text left, photo right) so the page alternates. Image (prompt): vanity-tray-v3-toothpaste-candlefixed.jpg. */}
+      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="worth-h">
+        <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
+          {en ? (
+            <div className="order-2 md:order-1 grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
+              <Reveal>
+                <h2 id="worth-h" className="font-display text-[34px] md:text-[52px] leading-[1.1]">
+                  Oral care was never a chore. It&rsquo;s <em>time for yourself.</em>
+                </h2>
+              </Reveal>
+              <Reveal delay={150}>
+                <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-md">Two minutes, every night, that are only yours.</p>
+              </Reveal>
+            </div>
+          ) : (
+            <Reveal className="order-2 md:order-1"><h2 id="worth-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+          )}
+          <Reveal className="order-1 md:order-2" delay={150}>
+            <div className="panel overflow-hidden aspect-[4/5] max-h-[520px] md:max-h-none mx-auto w-full">
+              <Photo image={img.vanityTray} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_55%]" />
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       {/* THE CAMPAIGN FILM (her choice 28 Nov: the ONLY video on the site; music rejected, audio track removed).
           Her pick 28 Nov: the original film, intro shortened (starts at 2.0 s of the lines-free base so the room shows ~1.4 s), 17.5 s. Its own block, shown the SAMA way (silent autoplay loop, no controls); never the hero (her order: hero unchanged)
           (the film has its own burned-in lines and a "Coming soon" end card). Position on the page: her call. */}
