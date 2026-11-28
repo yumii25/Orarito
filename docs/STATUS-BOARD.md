@@ -5,7 +5,7 @@ Rule: nothing moves to "Built" without (1) words approved by her, (2) the editor
 
 ## 0 · THE STRUCTURE (her words, 28 Nov late, decided)
 - **Oral boutique = the THINGS we use:** toothpaste, toothbrushes, floss, interdental (dental) brushes, water flossers, mouthwash… every tool of the routine lives here.
-- **Ritual = the WAY of doing it:** the method and the habits (how, when, in which order).
+- **Ritual = the WAY of doing it:** the method and the habits (how, when, in which order). ALL methods live here: the right brushing, the right flossing, every technique (her words, 28 Nov late).
 - **Oral Lab = the SCIENCE beyond the mouth:** the oral microbiome and the relation of the mouth to the rest of the body.
 
 ## 1 · What is on the site now (her approved 19:22 version)
