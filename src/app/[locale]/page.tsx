@@ -72,7 +72,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                 { title: "The 21-Day Smile Ritual", text: "One step a night. Twenty-one nights later, it’s simply *you*.", href: L("ritual"), img: img.hero.src, alt: t(img.hero.alt, locale), pos: "50% 35%" },
                 { title: "Oral care boutique", text: "Chosen the way you choose your skincare: by what’s *inside*.", href: L("guide"), img: img.tPaste.src, alt: t(img.tPaste.alt, locale), pos: "50% 50%" },
                 { title: "Oral Longevity Lab", text: "Your smile has a future. Here is the *science* of keeping it.", href: L("health"), img: img.sixties.src, alt: t(img.sixties.alt, locale), pos: "50% 35%" },
-                { title: "Whisper It", text: "Your dentist answers with *love*.", href: "#whisper-h", img: img.hijabi.src, alt: t(img.hijabi.alt, locale), pos: "40% 40%" },
+                { title: "Whisper It", text: "Your dentist answers with *love*.", href: "#whisper-h", img: img.hijabi.src, alt: t(img.hijabi.alt, locale), pos: "88% 40%" },
               ]}
             />
           </>
