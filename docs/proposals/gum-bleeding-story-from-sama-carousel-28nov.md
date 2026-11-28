@@ -27,3 +27,6 @@ Not copied: SAMA's words, photos, illustration, logo.
 - Same page: periodontal disease "is characterized by bleeding or swollen gums (gingivitis), pain and sometimes bad breath"; severe form: gum comes away from tooth and bone, teeth loosen and may fall out. Main risk factors: poor oral hygiene and tobacco use.
 - Her decision 28 Nov: the 1 billion figure is a KEY number to show why Orarito matters.
 - HER DECISION 28 Nov: write "people" ("more than 1 billion people"), not "cases". Note: WHO's "cases" are prevalent cases (one case = one person living with the condition), so "people" stays faithful to the figure. Source line under it: "WHO, Oral health fact sheet".
+
+## 1B Home section, her decisions 28 Nov
+- Surface: DARK (mocha). Words: ACCORDING TO WHO · 1B+ · "people live with severe gum disease." (italic: disease.) · line under: A or B (OPEN). No drawing, no icon, no image. Place: right after section 3.
