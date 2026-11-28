@@ -202,6 +202,48 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
+      {/* SECTION 7 · Longevity (approved English script PART 3). Prompt: vanity-stone-sink-v1-flow.jpg as a curtain-wipe banner.
+          SAMA rhythm again: photo banner + centred serif title (curtain wipe, 25% overlay) → a rounded card overlapping its bottom ONLY slightly (her order 28 Nov: never cover the toothpaste and brush, the idea of the photo).
+          The medical line carries its source in small print (BRAND-SOURCE §0 item 14: every medical link has a source + association language). */}
+      <section aria-labelledby="longevity-h" className="pb-20 md:pb-28">
+        <div className="curtain relative h-[560px] md:h-[727px]" style={{ backgroundImage: `url(${BASE}${img.stoneSink.src})`, backgroundPosition: "50% 80%" }} role="img" aria-label={t(img.stoneSink.alt, locale)}>
+          <div aria-hidden="true" className="absolute inset-0 bg-black/25" />
+          <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 80% 55% at 50% 34%, rgba(42,35,27,.62), rgba(42,35,27,0) 100%)" }} />
+          <div className="relative z-10 h-full flex items-start justify-center px-6 pt-20 md:pt-40 text-center">
+            {en ? (
+              <div className="grid gap-4 justify-items-center">
+                <Reveal>
+                  <h2 id="longevity-h" className="font-display text-cream text-[38px] md:text-[64px] leading-[1.1] max-w-3xl">
+                    Not more years. More years <em>smiling</em>.
+                  </h2>
+                </Reveal>
+                <Reveal delay={150}>
+                  <p className="font-display text-cream text-[20px] md:text-[28px]">Your routine at thirty. Your smile at seventy.</p>
+                </Reveal>
+              </div>
+            ) : (
+              <Reveal><h2 id="longevity-h" className="text-cream text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+            )}
+          </div>
+        </div>
+        {en && (
+          <div className="relative z-10 -mt-[36px] md:-mt-[60px] mx-auto max-w-[760px] px-4">
+            <Reveal delay={150}>
+              <div className="tex-cream panel border hairline px-7 py-9 md:px-14 md:py-12 text-center grid gap-5 shadow-[0_10px_30px_rgba(42,35,27,.12)]">
+                <p className="text-[17px] md:text-[19px] leading-relaxed">
+                  Gum health is linked to how well we age. So we care for the mouth the way we care for our skin: daily, gently, for the long run.
+                </p>
+                <p className="text-[17px] md:text-[19px] leading-relaxed">
+                  Large studies have also linked gum disease and tooth loss with memory decline and dementia, including Alzheimer&rsquo;s. A link is not proof. It is one more reason to start <em>tonight</em>.
+                </p>
+                <p className="text-[12px] tracking-[.22em] text-olive">LONGEVITY STARTS TONIGHT</p>
+                <p className="text-[12px] leading-relaxed text-muted">Sources: 2025 umbrella meta-analysis, Clin Exp Dent Res, PMC12606017; association only.</p>
+              </div>
+            </Reveal>
+          </div>
+        )}
+      </section>
+
       {/* THE CAMPAIGN FILM (her choice 28 Nov: the ONLY video on the site; music rejected, audio track removed).
           Her pick 28 Nov: the original film, intro shortened (starts at 2.0 s of the lines-free base so the room shows ~1.4 s), 17.5 s. Its own block, shown the SAMA way (silent autoplay loop, no controls); never the hero (her order: hero unchanged)
           (the film has its own burned-in lines and a "Coming soon" end card). Position on the page: her call. */}
