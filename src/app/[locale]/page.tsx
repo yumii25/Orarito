@@ -42,7 +42,11 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                 </p>
               </Reveal>
               <Reveal delay={300}>
+                <div className="flex flex-col items-center gap-4">
                 <Link href={L("ritual")} className="btn-hero mt-1">Start tonight&rsquo;s step</Link>
+                {/* TEMPORARY entry to the Awareness Quiz (28 Nov) so she can open it; final placement waits her entry-flow decision. */}
+                <Link href={L("awareness")} className="text-[15px] md:text-[16px] underline underline-offset-4 decoration-cream/60 hover:decoration-cream">Test what you know: 9 beliefs we were taught</Link>
+                </div>
               </Reveal>
             </div>
           ) : (
