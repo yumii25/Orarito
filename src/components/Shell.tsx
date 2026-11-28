@@ -73,7 +73,7 @@ export function BottomNav({ locale }: { locale: Locale }) {
   const path = usePathname() || "";
   const items = [["home", ""], ["routine", "routine"], ["guide", "guide"], ["health", "health"]] as const;
   return (
-    <nav aria-label={t(ui.nav.main, locale)} className="md:hidden fixed bottom-0 inset-x-0 z-30 grid grid-cols-4 bg-cream/95 backdrop-blur border-t hairline pt-2 pb-[max(14px,env(safe-area-inset-bottom))]">
+    <nav aria-label={t(ui.nav.main, locale)} className="md:hidden fixed bottom-0 inset-x-0 z-30 grid grid-cols-4 tex-cream border-t hairline pt-2 pb-[max(14px,env(safe-area-inset-bottom))]">
       {items.map(([k, seg]) => {
         const href = `/${locale}${seg ? "/" + seg : ""}`;
         const active = seg ? path.startsWith(href) : path === href || path === href + "/";
@@ -168,7 +168,7 @@ export function ConsentBanner({ locale }: { locale: Locale }) {
   if (!show || hasConsent()) return null;
   const choose = (v: boolean) => { setConsent(v); setShow(false); };
   return (
-    <div role="region" aria-label="Cookies" className="fixed z-50 inset-x-3 bottom-24 md:bottom-6 md:start-auto md:end-6 md:max-w-sm bg-white panel p-5 shadow-xl grid gap-3 text-sm">
+    <div role="region" aria-label="Cookies" className="fixed z-50 inset-x-3 bottom-24 md:bottom-6 md:start-auto md:end-6 md:max-w-sm tex-cream panel p-5 shadow-xl grid gap-3 text-sm">
       <p>{locale === "en" ? "We use privacy-friendly analytics only if you agree. It helps us learn which steps help." : "نستخدم تحليلات تحترم خصوصيتك فقط إذا وافقتِ، لنعرف أي الخطوات تفيد."}</p>
       <div className="flex gap-2">
         <button className="btn-secondary !min-h-11 flex-1" onClick={() => choose(false)}>{locale === "en" ? "Essential only" : "الضروري فقط"}</button>

@@ -34,12 +34,12 @@ body {
   background-size: 352px 352px;
   color: var(--color-ink);
   font-family: var(--font-body-en);
-  font-weight: 400;
+  font-weight: 300; /* SAMA body: Source Sans w300 (measured on samaoralhealth.com) */
   -webkit-font-smoothing: antialiased;
 }
 html[lang="ar"] body { font-family: var(--font-body-ar); }
 
-.font-display { font-family: var(--font-serif-en); font-weight: 400; letter-spacing: 0; }
+.font-display { font-family: var(--font-serif-en); font-weight: 300; letter-spacing: 0; } /* SAMA section/card titles: Cormorant w300 */
 html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 500; line-height: 1.55; }
 .font-numeral { font-family: var(--font-serif-en); }
 .font-ar-display { font-family: var(--font-serif-ar); font-weight: 500; }
@@ -136,3 +136,90 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 .sense-chip:hover { background: var(--color-linen); }
 .sense-chip[aria-pressed="true"] { background: var(--color-olive); border-color: var(--color-olive); color: var(--color-cream); }
 .sense-chip[aria-pressed="true"] svg { color: var(--color-cream); }
+/* SAMA curtain wipe (measured: background-attachment fixed + cover, ~727 px, 20-25% overlay). Phones: normal scroll
+   (SAMA's own phone recordings showed normal scrolling; fixed backgrounds are also unreliable on iOS). */
+.curtain { background-size: cover; background-position: center; background-color: var(--color-linen); }
+@media (min-width: 768px) { .curtain { background-attachment: fixed; } }
+@media (prefers-reduced-motion: reduce) { .curtain { background-attachment: scroll; } }
+/* Sage card: her plaster texture re-toned to #969D7D (approved supporting green), ink text. */
+.sage-card { background-color: var(--color-sagegreen); background-size: cover; background-position: center; color: var(--color-ink); box-shadow: 0 10px 30px rgba(42,35,27,.12); }
+/* Her standing order (28 Nov): EVERY light cream surface carries the paper wallpaper texture B, never flat cream/white.
+   Applies to cream and linen panels, cards, the footer, the mobile tab bar, dialogs and the cookie card.
+   Form fields (inputs, selects) stay plain for legibility. Multiply keeps each surface's own colour (linen stays linen). */
+.bg-cream, .bg-linen, .tex-cream {
+  background-image: url("/img/texture-paper-cream.jpg");
+  background-size: 352px 352px;
+  background-blend-mode: multiply;
+}
+.tex-cream { background-color: var(--color-cream); }
+/* Section button on light backgrounds: same family as the SAMA hero button (rectangle, small caps, wide spacing), ink outline. */
+.btn-rect {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 28px;
+  border: 1px solid var(--color-ink); color: var(--color-ink);
+  font-family: var(--font-body-en); font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  transition: background-color .28s ease, color .28s ease;
+}
+.btn-rect:hover { background: var(--color-olive); border-color: var(--color-olive); color: var(--color-cream); }
+/* Section 5 · SAMA comparison accents (measured on samaoralhealth.com, SAMA-motion-instructions §5). */
+.vs-badge {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2;
+  width: 64px; height: 64px; border-radius: 999px; display: grid; place-items: center;
+  background: var(--color-olive); color: var(--color-cream); font-family: var(--font-serif-en); font-size: 18px; letter-spacing: .04em;
+}
+.vs-badge::before, .vs-badge::after {
+  content: ""; position: absolute; inset: 0; border-radius: 999px; border: 1px solid var(--color-olive);
+  animation: sgPulse 3.2s ease-out infinite; pointer-events: none;
+}
+.vs-badge::after { animation-delay: 1.1s; }
+@keyframes sgPulse { 0% { transform: scale(1); opacity: .6; } 100% { transform: scale(1.75); opacity: 0; } }
+.goal-bar {
+  position: relative; overflow: hidden; border-radius: 999px; padding: 12px 18px;
+  background: rgba(254,252,244,.7); color: var(--color-ink);
+  font-size: 12px; letter-spacing: .16em; text-transform: uppercase;
+}
+.goal-bar--shine::after {
+  content: ""; position: absolute; top: 0; bottom: 0; left: -40%; width: 30%; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.75), transparent); transform: skewX(-12deg);
+  animation: sgSheen 9s linear 1.5s infinite;
+}
+@keyframes sgSheen { 0% { left: -40%; } 12%, 100% { left: 130%; } }
+@media (prefers-reduced-motion: reduce) { .vs-badge::before, .vs-badge::after, .goal-bar--shine::after { animation: none; } }
+
+/* ---- SAMA typography roles + surfaces (her order 28 Nov: "fonts like SAMA", khaki like SAMA). Measured: sama-home-1440.json ---- */
+/* Small labels: SAMA sets them in Cormorant 15px w600 CAPS with wide spacing (not sans). */
+.caps-label { font-family: var(--font-serif-en); font-size: 15px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; line-height: 1.3; }
+/* Key italic word in section titles: SAMA prints part of some titles in its olive/sage green. Ours: SAMA olive #606A4D (5.8:1 on cream, AA). */
+.title-accent em { color: var(--color-samaolive); }
+/* Surfaces rotate block to block like SAMA: cream · linen (=SAMA stone) · khaki strips · sage cards · one dark block. All light ones carry paper texture B. */
+.bg-khaki { background-color: var(--color-khaki); background-image: url("/img/texture-paper-cream.jpg"); background-size: 352px 352px; background-blend-mode: multiply; }
+.surface-dark { background: var(--color-olive); color: var(--color-cream); }
+/* Signature carousel (SAMA "Signature Services", measured): full-bleed row, 20 px gaps, square tall cards, 4 visible desktop / 1 mobile. */
+.sig-track { display: flex; gap: 20px; overflow-x: auto; scrollbar-width: none; padding-inline: 24px; }
+.sig-track::-webkit-scrollbar { display: none; }
+.sig-card { position: relative; flex: 0 0 calc(100vw - 48px); aspect-ratio: 345 / 470; overflow: hidden; }
+@media (min-width: 768px) {
+  .sig-track { padding-inline: 0; }
+  .sig-card { flex-basis: calc((100% - 60px) / 4); aspect-ratio: 345 / 605; }
+}
+.sig-btn {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 24px;
+  border: 1px solid var(--color-cream); color: var(--color-cream);
+  font-family: var(--font-body-en); font-size: 14px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase;
+  transition: background-color .28s ease;
+}
+.sig-btn:hover { background: rgba(254,252,244,.14); }
+.sig-btn:focus-visible { outline: 2px solid var(--color-cream); outline-offset: 3px; }
+/* Closing CTA on the dark block: cream rectangle, ink text (SAMA hero/Book Now family), pulse ring in cream so it shows on mocha. */
+.btn-closing {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 0 40px;
+  background: var(--color-cream); color: var(--color-ink);
+  font-family: var(--font-body-en); font-size: 14px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase;
+}
+.btn-closing:hover { background: var(--color-khaki); }
+.btn-closing:focus-visible { outline: 2px solid var(--color-cream); outline-offset: 4px; }
+.surface-dark .btn-sama, .curtain .btn-sama { animation-name: samaPulseLight; }
+@keyframes samaPulseLight { 0% { box-shadow: 0 0 0 0 rgba(254,252,244,.45); } 70%, 100% { box-shadow: 0 0 0 12px rgba(254,252,244,0); } }
+/* Philosophy end on phones: show the WHOLE landscape photo (no heavy zoom), then a dark ground for the text. Desktop keeps cover + curtain wipe. */
+@media (max-width: 767px) {
+  .phil-bg { background-size: 100% auto !important; background-position: top center !important; background-repeat: no-repeat; background-color: #3A2E24; min-height: 0 !important; }
+}

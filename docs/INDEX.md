@@ -76,3 +76,10 @@ Every report has a coverage log and an `evidence/` folder; all 271 local links w
 
 ## Rule
 If a file is not listed here, add it here in the same commit.
+- docs/content/medical/sensation-map-7-chips-draft-28nov.md — 7 sensation-map chips (Home section 2): may mean / tonight / when to see a dentist, with sources. DRAFT for her clinical review (28 Nov).
+- docs/07-images/section8-mouth-speaks-prompt-28nov.md — image prompt for Home section 8 (woman checking her gums in the mirror), for her to generate in Flow (28 Nov).
+- docs/08-build/home-decisions-audit-28nov.md — audit: every founder decision touching Home vs what is built (85 items, 28 Nov). READ before building any Home section.
+- docs/08-build/sama-design-system-gap-28nov.md — SAMA typography/colour system vs our build (gap study + proposal, 28 Nov).
+- docs/05-content/content-master-part3-language-rules-28nov.md — LANGUAGE RULES from her 28 Nov corrections. Every writer reads before writing.
+- docs/05-content/content-master-part1-references-28nov.md — every reference → agreed content sections + writing devices; content map per tab (28 Nov).
+- docs/05-content/content-master-part2-medical-28nov.md — all medical info in the project by tab: approved / draft for her review / old unreviewed / missing; open clinical questions; gaps (28 Nov).

@@ -4,13 +4,14 @@ import { useEffect, useState } from "react";
 import { BASE } from "@/lib/base";
 
 /**
- * Hero background (SAMA §2 + §7): silent looping video on desktop, a still photo on mobile.
+ * Hero background (SAMA §2 + §7): a still photo; optional silent looping video on desktop.
+ * 28 Nov (her order): the site uses ONE video only (the campaign film, its own section), so the hero has NO video now.
  * The still is always rendered underneath (it is the LCP image and the mobile image).
  * The video is only mounted on >= 768 px and when the visitor has not asked for reduced motion.
  * Overlay: warm brown rgb(42,35,27) at 40% (SAMA hero value), plus a stronger centre scrim
  * so cream text passes WCAG AA on our bright room (checked in the screenshots).
  */
-export function HeroMedia({ src, alt, video }: { src: string; alt: string; video: string }) {
+export function HeroMedia({ src, alt, video }: { src: string; alt: string; video?: string }) {
   const [useVideo, setUseVideo] = useState(false);
   const [playing, setPlaying] = useState(false);
   useEffect(() => {
@@ -23,7 +24,7 @@ export function HeroMedia({ src, alt, video }: { src: string; alt: string; video
   return (
     <>
       <Image src={BASE + src} alt={alt} fill priority sizes="(max-width: 767px) 350vw, 100vw" className="object-cover object-[50%_30%] md:object-[50%_0%]" />
-      {useVideo && (
+      {video && useVideo && (
         <video
           aria-hidden="true"
           className={`absolute inset-0 h-full w-full object-cover object-[50%_30%] md:object-[50%_0%] ${playing ? "opacity-100" : "opacity-0"}`}
