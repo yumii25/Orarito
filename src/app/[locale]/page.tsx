@@ -9,6 +9,7 @@ import { BASE } from "@/lib/base";
 import { HeroMedia } from "@/components/HeroMedia";
 import { SensationMap } from "@/components/SensationMap";
 import { FilmLoop } from "@/components/FilmLoop";
+import { WhisperMock } from "@/components/WhisperMock";
 import { FoundingMembers } from "@/components/Forms";
 
 export default async function Home({ params }: { params: Promise<{ locale: Locale }> }) {
@@ -297,6 +298,31 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         ) : (
           <Reveal><h2 id="protocol-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
         )}
+      </section>
+
+      {/* SECTION 10 · Whisper It (approved English script PART 3). Image (prompt): public/img/hijabi-closeup-01.jpg.
+          SAMA photo + text column, photo RIGHT (alternates with section 8). Mock form only, no backend. */}
+      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="whisper-h">
+        <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
+          {en ? (
+            <div className="order-2 md:order-1 grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
+              <Reveal><p className="text-[12px] tracking-[.24em] text-olive">NO NAME · NO LOGIN · ANSWERED BY A DENTIST</p></Reveal>
+              <Reveal delay={150}>
+                <h2 id="whisper-h" className="font-display text-[34px] md:text-[52px] leading-[1.1]">
+                  The questions we never ask out loud. A dentist <em>answers</em> them here.
+                </h2>
+              </Reveal>
+              <Reveal delay={300} className="w-full flex justify-center md:justify-start"><WhisperMock /></Reveal>
+            </div>
+          ) : (
+            <Reveal className="order-2 md:order-1"><h2 id="whisper-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+          )}
+          <Reveal className="order-1 md:order-2" delay={150}>
+            <div className="panel overflow-hidden aspect-[4/3] md:aspect-[4/4.6]">
+              <Photo image={img.hijabiClose} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[62%_35%]" />
+            </div>
+          </Reveal>
+        </div>
       </section>
 
       {/* THE CAMPAIGN FILM (her choice 28 Nov: the ONLY video on the site; music rejected, audio track removed).
