@@ -76,3 +76,4 @@ Every report has a coverage log and an `evidence/` folder; all 271 local links w
 
 ## Rule
 If a file is not listed here, add it here in the same commit.
+- docs/content/medical/sensation-map-7-chips-draft-28nov.md — 7 sensation-map chips (Home section 2): may mean / tonight / when to see a dentist, with sources. DRAFT for her clinical review (28 Nov).
