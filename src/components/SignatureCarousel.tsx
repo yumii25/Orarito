@@ -97,7 +97,7 @@ export function SignatureCarousel({ cards, button }: { cards: SigCard[]; button:
           </article>
         ))}
       </div>
-      <div className="flex justify-center gap-2.5 mt-4" role="group" aria-label="Carousel position">
+      <div className="flex justify-center gap-2.5 mt-3" role="group" aria-label="Carousel position">
         {Array.from({ length: pages }).map((_, i) => (
           <button key={i} type="button" onClick={() => goTo(i)} aria-label={`Go to card ${i + 1}`} aria-current={i === Math.min(active, pages - 1) ? "true" : undefined}
             className={`w-2.5 h-2.5 rounded-full ${i === Math.min(active, pages - 1) ? "bg-ink" : "bg-khaki"}`} />

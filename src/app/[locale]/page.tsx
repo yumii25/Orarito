@@ -57,11 +57,12 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       {/* SIGNATURE RITUALS CAROUSEL = SAMA "Signature Services" (block 3 on SAMA, right after the hero). Her yes: stage-04 site map v2
           ("Signature rituals cards ✅ her yes"); section title "Our signature rituals" (structure-additions item 3, her yes).
           Card names = approved signature names. Card subtitles v2 (her rule 28 Nov: max 2 short sentences with a feeling, SAMA/Vogue voice) + button "Step inside" = DRAFTS by the creative director, shown for her approval. Images: existing files (stage-07 mapping, no repeats with other sections). The brushes image is NOT used here: her order 28 Nov, it belongs to 'when to replace your brush'. */}
-      <section className="pt-16 md:pt-24 pb-20 md:pb-28" aria-labelledby="sig-h">
+      {/* Spacing measured on SAMA 1440: hero → title ≈ 130 px, title → cards ≈ 20 px, cards → dots 12 px, then the next block. */}
+      <section className="pt-14 md:pt-[110px] pb-6 md:pb-8" aria-labelledby="sig-h">
         {en ? (
           <>
             <Reveal>
-              <h2 id="sig-h" className="font-display text-center text-[38px] md:text-[56px] leading-[1.1] mb-10 md:mb-12 px-6">Our signature rituals</h2>
+              <h2 id="sig-h" className="font-display text-center text-[38px] md:text-[56px] leading-[1.1] mb-5 md:mb-6 px-6">Our signature rituals</h2>
             </Reveal>
             <SignatureCarousel
               button="Step inside"
