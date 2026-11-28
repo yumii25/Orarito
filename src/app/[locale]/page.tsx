@@ -8,6 +8,7 @@ import { Reveal } from "@/components/Reveal";
 import { BASE } from "@/lib/base";
 import { HeroMedia } from "@/components/HeroMedia";
 import { SensationMap } from "@/components/SensationMap";
+import { FilmLoop } from "@/components/FilmLoop";
 import { FoundingMembers } from "@/components/Forms";
 
 export default async function Home({ params }: { params: Promise<{ locale: Locale }> }) {
@@ -107,17 +108,15 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       </section>
 
       {/* THE CAMPAIGN FILM (her choice 28 Nov: the ONLY video on the site; music rejected, audio track removed).
-          Its own block like SAMA's "Welcome" film (SAMA-full-analysis §4 block 9): poster + play, never a hero background
+          Her pick 28 Nov: the original film, intro shortened (starts at 2.0 s of the lines-free base so the room shows ~1.4 s), 17.5 s. Its own block, shown the SAMA way (silent autoplay loop, no controls); never the hero (her order: hero unchanged)
           (the film has its own burned-in lines and a "Coming soon" end card). Position on the page: her call. */}
       <section className="mx-auto max-w-6xl px-4 md:px-6 pb-16 md:pb-24" aria-label="Orarito film">
         <Reveal>
           <div className="panel overflow-hidden bg-ink aspect-video shadow-[0_10px_30px_rgba(42,35,27,.12)]">
-            <video
-              className="h-full w-full object-cover"
+            <FilmLoop
               src={`${BASE}/video/orarito-ad-1080p-silent.mp4`}
               poster={`${BASE}/video/orarito-ad-poster-notext.jpg`}
-              controls playsInline preload="none"
-              aria-label="Orarito film, 19 seconds, no sound"
+              label="Orarito film, no sound"
             />
           </div>
         </Reveal>
