@@ -12,7 +12,7 @@ import { FilmLoop } from "@/components/FilmLoop";
  * ORAL LAB page, rebuilt section by section (her order 28 Nov: "step by step, section by section").
  * Text: docs/05-content/oral-lab-page-VOGUE-v1-28nov.md (APPROVED by her 28 Nov).
  * Images: temporary until her garden-lab images (docs/07-images/ORAL-LAB-GARDEN-PROMPTS-28nov.md) arrive.
- * Built so far: section 0 (lab opening, approved) · section 1 (four questions).
+ * Built so far: section 0 (lab opening, approved) · section 1 (four questions, approved) · section 2 (four steps).
  */
 export default async function Health({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
@@ -81,6 +81,42 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
               </ul>
             </div>
           </div>
+        </section>
+      )}
+
+      {/* SECTION 2 · What happens, in four steps (approved text §2). Her garden close-ups (G1–G4) are not generated yet, so no images.
+          Colour story (her palette, distributed like SAMA): the cards darken step by step, from a calm garden to "deeper":
+          pale sage · khaki · SAMA olive · mocha. Fade-up 150 ms apart. */}
+      {en && (
+        <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="steps-h">
+          <Reveal><p className="caps-label text-olive text-center mb-3">WHAT HAPPENS, IN FOUR STEPS</p></Reveal>
+          <Reveal delay={150}><h2 id="steps-h" className="sr-only">What happens, in four steps</h2></Reveal>
+          <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5 mt-6">
+            {[
+              ["01", "The quiet", "garden", "In a healthy mouth, bacteria live in balance with you. Nothing bleeds. Nothing aches.", "bg-palesage text-ink"],
+              ["02", "The film you never", "see", "It starts again within hours of brushing. Skip the gum line and the bacteria gather into plaque, a soft film that hugs the edge of the gum.", "bg-khaki text-ink", "8 hours", "In as little as eight hours, plaque left in place can begin to harden into tartar, which only your dentist can remove."],
+              ["03", "The first", "pink", "The gum swells and bleeds when you brush. This is gingivitis, it usually does not hurt, and here is the beautiful part: cleaned away every day, it can go back to healthy.", "bg-samaolive text-cream", "10–21 days", "In a classic study, healthy gums left uncleaned turned inflamed in 10 to 21 days. Cleaned again, they healed in about a week."],
+              ["04", "When it goes", "deeper", "Left for long, in some people it reaches the tissue and bone that hold the tooth. This is periodontitis. Its damage does not undo itself, but treatment and daily care can stop it going further.", "surface-dark tex-dark"],
+            ].map(([n, t1, em, body, cls, stat, statLine], i) => (
+              <li key={n}>
+                <Reveal delay={300 + i * 150} className="h-full">
+                  <div className={`panel h-full p-7 md:p-8 grid content-start gap-4 shadow-[0_10px_30px_rgba(42,35,27,.10)] ${cls}`}>
+                    <span className="font-numeral text-[44px] md:text-[52px] leading-none opacity-80">{n}</span>
+                    <h3 className="font-display text-[26px] md:text-[28px] leading-[1.15]">{t1} <em>{em}</em></h3>
+                    <p className="text-[16px] md:text-[17px] leading-relaxed font-light">{body}</p>
+                    {/* Her order 28 Nov: a number that surprises. 8 hours = her clinical choice (secondary sources give 4–8 h; others 24–72 h).
+                        10–21 days = Löe, Theilade & Jensen, J Periodontol 1965 (experimental gingivitis). */}
+                    {stat && (
+                      <div className="mt-2 pt-4 border-t border-current/25 grid gap-1">
+                        <span className="font-numeral text-[40px] md:text-[44px] leading-none">{stat}</span>
+                        <span className="text-[14px] md:text-[15px] leading-snug font-light opacity-90">{statLine}</span>
+                      </div>
+                    )}
+                  </div>
+                </Reveal>
+              </li>
+            ))}
+          </ol>
         </section>
       )}
 
