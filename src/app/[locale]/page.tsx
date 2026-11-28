@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Locale } from "@/lib/config";
 import { t } from "@/lib/i18n";
-import { img, posters } from "@/content/images";
+import { img } from "@/content/images";
 import { articleBySlug } from "@/content/articles";
 import { Photo, EvidenceMeter } from "@/components/bits";
 import { Reveal } from "@/components/Reveal";
@@ -108,12 +108,12 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       </section>
 
       {/* SECTION 4 · Tonight's step (approved English script PART 3). SAMA "Invisalign" block (SAMA-full-analysis §4 block 5):
-          a full photo + a text column. Image = the existing floss image (prompt §29: poster-between-the-teeth). */}
+          a full photo + a text column. Image (her correction 28 Nov): a woman brushing her teeth, mirror-morning-01 (not the floss image). */}
       <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="step-h">
         <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
           <Reveal>
-            <div className="panel overflow-hidden aspect-[1024/572] md:aspect-[4/3.4]">
-              <Photo image={posters["between-the-teeth"]} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[60%_50%]" />
+            <div className="panel overflow-hidden aspect-[4/5] max-h-[520px] md:max-h-none mx-auto w-full md:w-auto">
+              <Photo image={img.mirror} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_35%]" />
             </div>
           </Reveal>
           {en ? (
