@@ -125,7 +125,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         {en && (
           <div className="relative z-10 -mt-[150px] md:-mt-[130px] mx-auto max-w-[760px] px-4">
             <Reveal delay={150}>
-              <div className="sage-card panel px-7 py-9 md:px-14 md:py-12 text-center" style={{ backgroundImage: `url(${BASE}${img.sagePlaster.src})` }}>
+              <div className="moment-terra panel px-7 py-9 md:px-14 md:py-12 text-center">
                 <p className="text-[17px] md:text-[19px] leading-relaxed">
                   Bleeding gums are often the first sign of gum inflammation, long before any pain. Tonight, brush the gum line gently, then clean between your teeth.
                 </p>
@@ -201,7 +201,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       {/* SECTION 5 · The contrast (approved English script PART 3). SAMA "Normal visit vs Gateway" comparison
           (SAMA-motion-instructions §5): "VS." badge = two rings pulsing to 1.75x, 3.2 s loop, second ring 1.1 s behind;
           "Goal" bar = a light sheen skewed 12°, every 9 s, starting after 1.5 s. No photo. */}
-      <section className="mx-auto max-w-5xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="contrast-h">
+      <section className="c-sage py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="contrast-h"><div className="mx-auto max-w-5xl px-4 md:px-6">
         {en ? (
           <>
             <Reveal>
@@ -211,7 +211,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             </Reveal>
             <div className="relative grid md:grid-cols-2 gap-14 md:gap-8">
               <Reveal delay={150}>
-                <div className="tex-cream panel border hairline h-full p-8 md:p-10 grid gap-6 content-between text-center">
+                <div className="tex-cream text-ink panel h-full p-8 md:p-10 grid gap-6 content-between text-center">
                   <div className="grid gap-3">
                     <h3 className="font-display text-[28px] md:text-[32px]">A usual routine</h3>
                     <p className="text-[17px] text-muted">brush, rinse, done</p>
@@ -221,7 +221,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
               </Reveal>
               <div className="vs-badge" aria-hidden="true"><span>VS.</span></div>
               <Reveal delay={300}>
-                <div className="sage-card panel h-full p-8 md:p-10 grid gap-6 content-between text-center" style={{ backgroundImage: `url(${BASE}${img.sagePlaster.src})` }}>
+                <div className="moment-mocha panel h-full p-8 md:p-10 grid gap-6 content-between text-center">
                   <div className="grid gap-3">
                     <h3 className="font-display text-[28px] md:text-[32px]">The Orarito Ritual</h3>
                     <p className="text-[17px]">the right step, in the right order</p>
@@ -234,7 +234,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         ) : (
           <Reveal><h2 id="contrast-h" className="text-[16px] tracking-wide text-center" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
         )}
-      </section>
+      </div></section>
 
       {/* SECTION 6 · Worth (approved English script PART 3). Same SAMA photo + text column as section 4, mirrored
           (text left, photo right) so the page alternates. Image (prompt): vanity-tray-v3-toothpaste-candlefixed.jpg. */}
@@ -357,26 +357,29 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
               </h2>
             </Reveal>
             {/* SAMA accordion (her order 28 Nov): each beat opens to one line; height slide 0.45 s, arrow turns (public/js/sama.js). Lines approved by her 28 Nov. */}
-            <ol className="grid md:grid-cols-3 border-t border-cream/25 md:border-t-0 text-start md:text-center">
+            <div className="grid md:grid-cols-[minmax(0,340px)_1fr] gap-10 md:gap-12 items-center">
+            <Reveal delay={150}><div className="relative panel overflow-hidden aspect-[4/5] max-w-[340px] mx-auto w-full"><Photo image={img.itsTime} locale={locale} sizes="340px" /></div></Reveal>
+            <ol className="grid border-t border-cream/25 text-start">
               {[
                 ["Notice the signs.", "Bleeding, dryness, a change in breath: a reason to check, not a diagnosis."],
                 ["Do one step tonight.", "One small step each night, shown in under a minute."],
                 ["Keep it for the long run.", "Small nightly steps add up across years, the way skincare does."],
               ].map(([beat, line], i) => (
-                <li key={beat} className={`border-b border-cream/25 md:border-b-0 ${i > 0 ? "md:border-s md:border-cream/25" : ""} py-6 md:py-4 md:px-8`}>
+                <li key={beat} className="border-b border-cream/25 py-6">
                   <Reveal delay={300 + i * 150}>
-                    <button type="button" data-acc aria-expanded="false" aria-controls={`beat-${i}`} className="w-full grid md:justify-items-center gap-3 text-start md:text-center cursor-pointer">
+                    <button type="button" data-acc aria-expanded="false" aria-controls={`beat-${i}`} className="w-full grid grid-cols-[auto_1fr] items-center gap-5 text-start cursor-pointer">
                       <span className="block font-numeral text-[44px] md:text-[56px] leading-none text-palesage">{`0${i + 1}`}</span>
-                      <span className="flex md:justify-center items-center gap-3 font-display text-[24px] md:text-[28px] leading-snug">
+                      <span className="flex items-center justify-between gap-3 font-display text-[24px] md:text-[28px] leading-snug">
                         {beat}
                         <svg className="acc-arrow shrink-0" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.4" /></svg>
                       </span>
                     </button>
-                    <div id={`beat-${i}`} className="acc-panel"><div><p className="pt-3 text-[16px] md:text-[17px] leading-relaxed font-light text-on-olive-muted max-w-[32ch] md:mx-auto">{line}</p></div></div>
+                    <div id={`beat-${i}`} className="acc-panel"><div><p className="pt-3 text-[16px] md:text-[17px] leading-relaxed font-light text-on-olive-muted max-w-[40ch] ps-[72px] md:ps-[84px]">{line}</p></div></div>
                   </Reveal>
                 </li>
               ))}
             </ol>
+            </div>
           </>
         ) : (
           <Reveal><h2 id="protocol-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
@@ -386,7 +389,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
 
       {/* SECTION 10 · Whisper It (approved English script PART 3). Image (prompt): public/img/hijabi-closeup-01.jpg.
           SAMA photo + text column, photo RIGHT (alternates with section 8). Mock form only, no backend. */}
-      <section className="bg-linen py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="whisper-h">
+      <section className="bg-blush py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="whisper-h">
         <div className="mx-auto max-w-6xl px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
           {en ? (
@@ -451,6 +454,12 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             </div>
           </Reveal>
         </div>
+              {/* Her yes 28 Nov: the boutique as a shelf of four real tool photos (gentle zoom on hover). */}
+        <ul className="mt-5 md:mt-6 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-5">
+          {([[img.tOrtho, "Braces kit"], [img.tTongue, "Tongue cleaners"], [img.tHeads, "Brush heads"], [img.tWater, "Water flosser"]] as const).map(([im, label]) => (
+            <li key={label}><Reveal><div className="shelf-photo panel overflow-hidden"><div className="relative aspect-[4/5]"><Photo image={im} locale={locale} sizes="(min-width: 768px) 25vw, 50vw" /></div><p className="caps-label text-center py-3 bg-linen">{label}</p></div></Reveal></li>
+          ))}
+        </ul>
       </section>
 
       {/* THE ORARITO EXPERIENCE = SAMA "The SAMA Experience" carousel (her order 28 Nov): one slide every 2.5 s, arrows + dots,
@@ -511,6 +520,12 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             <Photo image={img.group} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" className="object-[35%_55%]" />
           </div>
         </Reveal>
+              {/* Her yes 28 Nov: every age in faces: teen, mother and daughter, sixties, seventies (mixed sizes). */}
+        <div className="mt-4 md:mt-5 grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-5">
+          {([[img.teen, "50% 25%"], [img.motherDaughter, "50% 40%"], [img.sixties, "50% 25%"], [img.seventies, "50% 30%"]] as const).map(([im, pos], i) => (
+            <Reveal key={i} delay={150 + i * 120}><div className={`panel overflow-hidden relative ${i % 2 ? "aspect-[4/5] md:mt-10" : "aspect-[4/5]"}`}><Photo image={im} locale={locale} sizes="(min-width: 768px) 25vw, 50vw" pos={pos} /></div></Reveal>
+          ))}
+        </div>
       </section>
 
       {/* SECTION 13 · My storyline (approved English script PART 3, her own words). SAMA "Meet Dr. Jaskaren" block:

@@ -298,3 +298,8 @@ header .fx-in { animation-duration: .8s; }
 .moment-terra .text-olive, .moment-mocha .text-olive { color: #E6D9B0; }
 .moment-terra .sig-btn, .moment-mocha .sig-btn { color: var(--color-cream); border-color: rgba(254,252,244,.6); }
 .c-sage .sig-btn, .tex-cream .c-sage .sig-btn, .moment-terra .sig-btn, .moment-mocha .sig-btn { color: var(--color-cream); border-color: rgba(254,252,244,.65); }
+
+/* Home colour table (her yes 28 Nov): blush surface for Whisper It; shelf photo hover zoom. */
+.bg-blush { background-color: #F0E6DB; background-image: url("/img/texture-paper-cream.jpg"); background-size: 352px 352px; background-blend-mode: multiply; color: var(--color-ink); --em: #7F4726; }
+.shelf-photo img { transition: transform .9s cubic-bezier(.2,.7,.2,1); }
+.shelf-photo:hover img { transform: scale(1.06); }
