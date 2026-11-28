@@ -39,3 +39,44 @@ Photograph a weekly injection pen lying on a travertine vanity beside a cup of m
 One photorealistic image, landscape 16:9, at least 2752 x 1536 px. Keep the right half calm (wall and travertine), because the article title may sit there.
 </output_format>
 ```
+
+---
+# Option B · her reference 28 Nov: injection pen wrapped by a measuring tape
+Reference: docs/07-images/references/glp1-pen-tape-reference-28nov.jpg (found online; reference only, not for the site).
+Reverse engineering: one injection pen floating on a diagonal from lower-left to upper-right; a cloth measuring tape spirals around the pen and runs off both frame edges; plain flat warm-grey seamless background; soft, even, shadowless studio light; minimal, graphic, lots of negative space in the centre (the headline sits there in the reference). Change for Orarito: our palette (sage tape, cream pen, linen ground), soft window light, NO brand, NO text except the tape's own numbers.
+
+```xml
+<persona>
+You are a senior still-life photographer with 15 years shooting minimal, graphic editorial images for Vogue health pages and luxury wellness brands. Your images are real photographs with calm light, never 3D renders.
+</persona>
+<context>
+Brand: Orarito, an oral-care platform guided by a dentist. Palette: cream #FEFCF4, linen #F1EFE4, muted sage #969D7D, SAMA olive #606A4D, mocha #6B4E37. The image opens an article about GLP-1 medicines (the weekly weight-loss and diabetes injections) and what they can change in the mouth. Recreate the composition of the attached reference in Orarito's palette.
+</context>
+<task>
+Photograph one weekly injection pen wrapped in a spiralling cloth measuring tape, floating on a diagonal against a calm linen background.
+</task>
+<shot>
+- Keep the reference composition: the pen runs on a diagonal from the lower-left corner towards the upper-right; a soft cloth measuring tape spirals around the pen and flows out of the frame at the top and at the bottom.
+- The pen: a generic, unbranded, matte cream pre-filled pen, cap on at the lower end; no label, no window text, no dose numbers.
+- The tape: muted sage green (#969D7D) cloth tape with fine dark olive tick marks and plain numbers (the tape's own markings are the only numbers allowed).
+- 100 mm lens, f/8, everything sharp; large calm empty space in the centre-left for a headline.
+- Background: smooth seamless warm linen (#F1EFE4) with a very subtle paper texture, no horizon line.
+</shot>
+<lighting>
+- Large soft window light from the upper LEFT, diffused; a white bounce card on the right.
+- Light falls along the left edge of the pen and the tape's curves; very soft, short shadows fall down and to the RIGHT of the tape's loops.
+- Warm tone (about 4500 K), low contrast, matte, no glare.
+</lighting>
+<constraints>
+- NO text, NO logos, NO brand names, NO dose numbers on the pen; the only numbers are the tape markings.
+- No needle, no blood, no hands, nothing clinical or frightening.
+- Real photography, fine grain; keep the palette (no bright green tape, no grey background).
+- If you cannot keep the pen unbranded, simplify it rather than inventing markings.
+</constraints>
+<output_format>
+One photorealistic image, 4:5 portrait, at least 2000 x 2500 px (also make a 16:9 landscape crop-safe version if possible), centre-left kept calm for a headline.
+</output_format>
+<example>
+The attached reference is the composition to follow (pen on a diagonal, measuring tape spiralling around it and out of frame, plain background). Change only the colours to the Orarito palette, the light to soft window light, and remove all branding.
+</example>
+```
