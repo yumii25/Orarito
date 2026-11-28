@@ -53,6 +53,7 @@ Her words: «لازم نمشي بالترتيب مهما كنا فين. لازم
 - REMINDER (founder, 26 Nov): as soon as she approves stage 03 (Brand guide), remind her to (1) write a one-page PLAYBOOK of lessons (what cost time and how to avoid it), and (2) create a TEMPLATE repo/structure for future projects. Details: docs/method/organizer-prompt.md.
 
 ## How to work with the founder
+- **IDEA + WORDS FIRST (her order 28 Nov):** before ANY build, mock, render or video edit, agree the idea and the exact sentence with her in words and get her yes. No building on spec.
 - Reply in simple Egyptian Arabic, short, numbered steps. Direct, no softening.
 - Never change her approved copy or brand direction without asking.
 - Once she decides, execute. Do NOT re-argue settled decisions or repeat cautions (her words, 25 Nov: "don't argue with me on things that aren't up for discussion"). A real risk is said once, in one line, then dropped. She owns the marketing strategy and picks the references (Mouthloob now; another strong-marketing brand coming).
