@@ -94,3 +94,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/content/medical/oral-lab-health-conditions-28nov.md — diabetes, immune, cancer treatment, thyroid, bone medicines, dry-mouth medicines, heart, DRAFT (28 Nov).
 - docs/content/medical/life-pregnancy-28nov.md — pregnancy and the mouth, DRAFT (28 Nov).
 - docs/content/medical/life-mother-daughter-28nov.md — mother & daughter, DRAFT (28 Nov).
+- docs/content/medical/gum-body-links-28nov.md — "Your gums" hub: evidence check of 11 gum–body links (strength, mechanism, what is not proven, sources, on the hub yes/no). DRAFT for her clinical review (28 Nov).
