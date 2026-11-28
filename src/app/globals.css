@@ -291,3 +291,9 @@ header .fx-in { animation-duration: .8s; }
 .c-stone { background-color: var(--color-linen); color: var(--color-ink); box-shadow: inset 0 0 0 1px rgba(42,35,27,.07); --em: #7F4726; }
 .c-stone .sig-btn, .band-khaki .sig-btn, .tex-cream .sig-btn { color: var(--color-ink); border-color: rgba(42,35,27,.55); }
 .band-khaki { background-color: var(--color-khaki); color: var(--color-ink); --em: #7F4726; }
+/* OPTION C (her yes 28 Nov): the SAMA base above + ONE rich textured "moment" per page at the story's turning point
+   (terracotta OR mocha, never two, never adjacent to each other) + Vogue editorial type. */
+.moment-terra { background: linear-gradient(rgba(58,28,12,.28), rgba(58,28,12,.28)), url("/img/texture-terra-shadow.jpg") center / cover; color: var(--color-cream); --em: #F0D9B5; }
+.moment-mocha { background: #6B4E37 url("/img/texture-paper-mocha.jpg") repeat; background-size: 352px 352px; color: var(--color-cream); --em: #E6D9B0; }
+.moment-terra .text-olive, .moment-mocha .text-olive { color: #E6D9B0; }
+.moment-terra .sig-btn, .moment-mocha .sig-btn { color: var(--color-cream); border-color: rgba(254,252,244,.6); }

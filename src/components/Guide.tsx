@@ -15,7 +15,13 @@ export function Rich({ text }: { text: string }) {
   return <>{parts.map((p, i) => (i % 2 ? <em key={i}>{p}</em> : p))}</>;
 }
 
-const SURF = ["tex-cream text-ink border-t hairline"]; // SAMA system: cream page, khaki bridges between blocks
+const SURF = ["tex-cream text-ink border-t hairline"];
+// Option C: ONE rich moment per page at the turning point (block index → class).
+const MOMENT: Record<string, [number, string]> = {
+  "glp1-weight-loss-and-your-mouth": [2, "moment-mocha"], // Reflux, "A sour night"
+  sensitivity: [2, "moment-terra"], // What opened it
+};
+const RITUAL_MOMENT = 1; // the reveal after the opener (02), mocha // SAMA system: cream page, khaki bridges between blocks
 const CARD = ["c-stone", "c-sage"];
 
 function NotProven({ id, text }: { id: string; text: string }) {
@@ -110,7 +116,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
       </section>
 
       {g.blocks.map((b, i) => (
-        <section key={i} className={`${SURF[(i + off) % SURF.length]} py-16 md:py-24 px-6`}>
+        <section key={i} className={`${i === RITUAL_MOMENT && g.blocks.length > 2 ? "moment-mocha" : SURF[(i + off) % SURF.length]} py-16 md:py-24 px-6`}>
           <div className="mx-auto max-w-4xl grid md:grid-cols-[auto_1fr] gap-6 md:gap-12">
             <Reveal><span className="font-numeral text-[64px] md:text-[96px] leading-none opacity-70">{String(i + 1).padStart(2, "0")}</span></Reveal>
             <div>
@@ -254,7 +260,7 @@ export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; local
 
       {a.blocks.map((b, i) => (
         <div key={i}>
-          <section className={`${SURF[i % SURF.length]} py-16 md:py-24 px-6`}>
+          <section className={`${MOMENT[a.slug]?.[0] === i ? MOMENT[a.slug][1] : SURF[i % SURF.length]} py-16 md:py-24 px-6`}>
             <div className={`mx-auto max-w-5xl grid gap-8 md:gap-14 ${b.bigs.length ? "md:grid-cols-[1.3fr_1fr]" : ""}`}>
               <div>
                 {b.q && <Reveal><p className="font-display italic text-[20px] md:text-[22px] opacity-85">&ldquo;{b.q}&rdquo;</p></Reveal>}
@@ -269,8 +275,8 @@ export function LabArticle({ a, locale, chapter, hero }: { a: LabArticleT; local
                 <div className="grid content-start gap-4">
                   {b.bigs.map((g, k) => (
                     <Reveal key={k} delay={300 + k * 150}>
-                      <div className={`panel p-6 md:p-8 ${["c-sage", "c-stone"][i % 2]}`}>
-                        <p className="font-numeral text-[44px] md:text-[60px] leading-[1.02]"><Rich text={g.big} /></p>
+                      <div className={`panel p-6 md:p-8 ${MOMENT[a.slug]?.[0] === i ? "c-stone" : ["c-sage", "c-stone"][i % 2]}`}>
+                        <p className="font-numeral text-[48px] md:text-[68px] leading-[1.02]"><Rich text={g.big} /></p>
                         <p className="mt-3 text-[14px] md:text-[15px] leading-relaxed font-light opacity-95"><Rich text={g.text} /></p>
                       </div>
                     </Reveal>

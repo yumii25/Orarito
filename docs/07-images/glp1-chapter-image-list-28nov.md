@@ -79,3 +79,7 @@ Change only:
 4. Mood: more dramatic: deepen the shadows on the RIGHT side of the room and the wall, keep the moonlight on her face and lips so the dry lips are the brightest detail; slightly cooler overall.
 Do not add text, logos, medicine or a phone. Keep it 4:5, photorealistic, fine grain.
 ```
+
+---
+## Pen still · reverse-engineered from her reference (28 Nov): a hand pinching the belly, a syringe, warm low sun
+Her reference: close-up of a hand holding an insulin-type syringe at a pinched belly, golden side light, deep shadows. Change for Orarito: GLP-1 medicines come in a prefilled PEN (not a syringe), unbranded, our palette, the needle not touching skin (calm, not clinical). Prompt in chat 28 Nov (same text below).

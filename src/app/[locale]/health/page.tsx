@@ -143,7 +143,7 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
       <Bridge>And if I leave it?</Bridge>
 
       {/* BLOCK 3 · Step 04 (APPROVED, moved). Surface: terracotta, the darkest step of the colour story. */}
-      <section className="c-sage py-20 md:py-28" aria-labelledby="deeper-h">
+      <section className="moment-terra py-20 md:py-28" aria-labelledby="deeper-h">
         <div className="mx-auto max-w-4xl px-6 grid md:grid-cols-[auto_1fr] gap-6 md:gap-12 items-start">
           <Reveal><span className="font-numeral text-[72px] md:text-[110px] leading-none opacity-80">04</span></Reveal>
           <div>
