@@ -74,6 +74,15 @@ Arabic: Markazi 500 (titles, lh 1.55), IBM Plex Arabic (body, +1 px). No exclama
   - *papilla* → The small triangle of gum that fills the space between two teeth.
   - *cetylpyridinium chloride* → An antiseptic, often shown as "CPC": a small extra cut in plaque and gum inflammation.
 
+## 5e · Long-article devices (Vogue · Mouth Loob · Allure, 28 Nov)
+Full study, with the screenshot behind every observation: `docs/06-design/long-article-devices-28nov.md` (12 devices + where each goes). Top 6:
+1. **Opener = caps rubric · title with one italic key word · 1-line standfirst · "Reviewed by a dentist · Updated [date]" · photo.** Nothing else above the fold.
+2. **Subheads are her questions, in her order** (What is it? · Is this me? · Tonight · The verdict), never topic labels.
+3. **Three paragraphs of 1–2 lines, then a break**; a captioned photo every 2 blocks, and the caption carries a fact, not only a credit.
+4. **Pages with 4+ parts open with a collapsible "Jump to" list** (Boutique chapters, Oral Lab articles).
+5. **One repeating module per chapter = the benefit card** (photo, "BEST IF YOU…" caps label, name, decision line); depth sits behind "Open" between hairlines, never on the page.
+6. **Every page ends in three beats:** a named Verdict · "How we checked this" behind one link · 2–3 photo "Read next" cards.
+
 ## 6 · Motion (SAMA, measured; nothing else)
 - Text: fade-up from 68 px, 1.25 s ease, once (`.fx` → `.fx-in`); siblings stagger 150 ms; headings 500 ms.
 - Photo banners: curtain wipe (`.curtain`, `background-attachment: fixed`, desktop only), overlay 20–25%.
