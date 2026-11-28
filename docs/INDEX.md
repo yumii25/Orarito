@@ -100,3 +100,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/05-content/ritual-pages-VOGUE-v1-28nov.md — English copy for the 6 Ritual pages (toothpaste, toothbrush + Gum-Line Method, The Space Between, mouthwash + HA, miswak, natural oils), from the approved evidence, 28 Nov.
 - docs/08-build/functionality-gaps-28nov.md — PARKED list of missing functionality (Supabase, Resend, analytics, Vercel, Whisper It inbox, LAMA, admin, Arabic…), to do after the site build.
 - docs/05-content/oral-lab-story-analysis-28nov.md — editorial story director's analysis of the Oral Lab page (sequence, cuts, merges, hooks, 10 questions), 28 Nov.
+- docs/content/medical/oral-lab-numbers-sources-28nov.md — sources of every number on the Oral Lab page (700+, within hours, 8 hours, 10–21 days, about a week, 1B, study counts), 28 Nov.
