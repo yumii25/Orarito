@@ -73,3 +73,52 @@ One photorealistic image, landscape 16:9, at least 2752 × 1536 px, editorial be
 The attached reference photo is the composition to follow (eye behind a water beaker, flask on the right, glass sphere in front, chin resting on the table). Change only: the girl (from the identity photo), the warm cream palette, the warm window light, and no brand text on the glass.
 </example>
 ```
+
+---
+# Option B · petri dishes flat lay (her second reference, 28 Nov)
+Reference: docs/07-images/references/oral-lab-petri-reference-28nov.jpg (found online, "Discover more" mark = a Pinterest save; source and licence UNKNOWN, so it is a reference only, not for the site).
+Reverse engineering: top-down flat lay; overlapping glass petri dishes of different sizes filled with pale liquids (blush pink, sage green, taupe); small clear and golden oil droplets; one glass pipette entering diagonally from the top right, its tip touching the centre dish; soft even top light, almost no shadow, glossy rims; pale warm-white ground; no people, no text.
+
+```xml
+<persona>
+You are a senior still-life photographer with 15 years shooting ingredient and laboratory campaigns for luxury skincare brands (the calm, warm look of Vogue beauty pages). Your images look like real photographs of real glass, never 3D renders.
+</persona>
+
+<context>
+Brand: Orarito, an oral-skincare platform guided by a dentist, for women in the Gulf. Palette: cream #FEFCF4, linen #F1EFE4, mocha brown #6B4E37, muted sage #969D7D, a soft blush pink. The image is for a slide called "The Oral Lab" with the line "The science of your smile, in plain words." Recreate the style and composition of the attached reference, in Orarito's palette.
+</context>
+
+<task>
+Create one top-down still-life photograph of overlapping glass petri dishes holding pale liquids, with a glass pipette dropping into the centre dish.
+</task>
+
+<shot>
+- Camera exactly overhead (flat lay), 100 mm macro lens, f/8, every rim sharp.
+- 7 to 8 clear glass petri dishes of different sizes, overlapping and cut off at the frame edges, like the reference.
+- Liquids: very pale sage green (the centre dish and two others), soft blush pink (two dishes), warm taupe/mocha (one dish), one almost clear.
+- Inside the liquids: small clear bubbles and a few golden oil droplets with bright highlights.
+- One slim clear glass pipette enters diagonally from the top right; its tip just touches the liquid in the centre dish, making a tiny ripple.
+- Ground: warm linen-white surface (#F1EFE4), smooth, no texture pattern.
+</shot>
+
+<lighting>
+- Large soft light from directly above and slightly from the LEFT, diffused; a second soft light from below through the surface glows gently through the liquids.
+- Light falls on the rims as thin bright highlights; very soft, short shadows fall to the lower right of each dish.
+- Warm tone (about 4800 K), high-key, low contrast, gentle colour glow through the liquids.
+</lighting>
+
+<constraints>
+- No people, no hands, no text, no labels, no logos, no numbers.
+- Glass must be physically correct: real refraction, overlapping rims seen through each other, no melted or fused shapes.
+- Nothing that looks like blood, bacteria colonies, mould or a medical sample; the liquids look like clean skincare serums.
+- Keep the palette: sage, blush, taupe, cream; no bright or cold blue colours.
+</constraints>
+
+<output_format>
+One photorealistic image, landscape 16:9, at least 2752 × 1536 px. Keep the lower third calm (fewer droplets, softer detail), because the slide's title and line sit there.
+</output_format>
+
+<example>
+The attached reference is the composition and mood to follow (overlapping petri dishes, pipette from the top right, golden droplets). Change only the colours to the Orarito palette and the frame to landscape 16:9.
+</example>
+```
