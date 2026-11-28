@@ -8,7 +8,7 @@ export function WhisperMock() {
     <form className="grid gap-4 w-full max-w-md" onSubmit={(e) => e.preventDefault()} aria-describedby="whisper-note">
       <label htmlFor="whisper-q" className="text-[14px] text-muted text-start">Your question</label>
       <textarea id="whisper-q" rows={4} className="w-full rounded-[20px] border hairline bg-white px-5 py-4 text-[16px] leading-relaxed resize-none focus:outline-none focus-visible:ring-2 focus-visible:ring-olive" />
-      <button type="submit" className="btn-rect justify-self-center md:justify-self-start">Ask without your name</button>
+      <button type="submit" className="btn-rect justify-self-center md:justify-self-start">Whisper it</button>
       <p id="whisper-note" className="sr-only">Prototype: this form does not send anything yet.</p>
     </form>
   );
