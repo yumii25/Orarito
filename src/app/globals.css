@@ -122,3 +122,5 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
   .btn-hero { background: var(--color-linen); border-color: var(--color-linen); color: var(--color-ink); }
   .btn-hero:hover { background: var(--color-cream); }
 }
+/* Header: cream with the same paper wallpaper texture (B), her decision 27 Nov. */
+.header-tex { background: var(--color-cream) url("/img/texture-paper-cream.jpg") repeat; background-size: 512px 512px; }

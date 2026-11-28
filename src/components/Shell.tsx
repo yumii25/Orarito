@@ -20,17 +20,7 @@ export function Header({ locale }: { locale: Locale }) {
   const path = usePathname() || `/${locale}`;
   const swapped = path.replace(/^\/(en|ar)/, `/${other(locale)}`);
   const [open, setOpen] = useState(false);
-  // SAMA: on the home page the desktop header sits transparent over the hero photo.
-  // [Don't know] what SAMA does after scrolling; we turn it cream once you scroll so the text stays readable.
-  const isHome = /^\/(en|ar)\/?$/.test(path);
-  const [scrolled, setScrolled] = useState(false);
-  useEffect(() => {
-    if (!isHome) return;
-    const f = () => setScrolled(window.scrollY > 40);
-    f(); window.addEventListener("scroll", f, { passive: true });
-    return () => window.removeEventListener("scroll", f);
-  }, [isHome]);
-  const overHero = isHome && !scrolled && !open;
+  // Her decision 27 Nov: the header is CREAM with the paper wallpaper texture (B) on every page, never transparent (keeps the carved ORARITO in the hero free).
   const links: [string, { en: string; ar: string }][] = [
     ["ritual", { en: "21-day ritual", ar: "روتين الـ٢١ يومًا" }],
     ["shelf", { en: "My tools", ar: "My tools" }],
@@ -43,7 +33,7 @@ export function Header({ locale }: { locale: Locale }) {
   const enPath = path.replace(/^\/(en|ar)/, "/en"), arPath = path.replace(/^\/(en|ar)/, "/ar");
   const abs = (p: string) => SITE_URL + (p.endsWith("/") ? p : p + "/");
   return (
-    <header className={`top-0 z-30 transition-colors duration-300 ${isHome ? "sticky md:fixed md:inset-x-0" : "sticky"} ${overHero ? "bg-cream/95 border-b hairline md:border-b-0 md:bg-transparent md:text-cream" : "bg-cream/95 backdrop-blur border-b hairline"}`}>
+    <header className="sticky top-0 z-30 header-tex border-b hairline">
       <link rel="canonical" href={abs(path)} />
       <link rel="alternate" hrefLang="en" href={abs(enPath)} />
       <link rel="alternate" hrefLang="ar" href={abs(arPath)} />
@@ -56,7 +46,7 @@ export function Header({ locale }: { locale: Locale }) {
         <Link href={`/${locale}`} className="font-numeral text-[26px] tracking-wide" lang="en">{BRAND_NAME}</Link>
         <nav className="hidden md:flex gap-6 text-[15px]" aria-label={t(ui.nav.main, locale)}>
           {(["home", "routine", "guide", "health"] as const).map((k) => (
-            <Link key={k} href={k === "home" ? `/${locale}` : `/${locale}/${k}`} className={overHero ? "hover:opacity-80" : "hover:text-olive"}>{t(ui.nav[k], locale)}</Link>
+            <Link key={k} href={k === "home" ? `/${locale}` : `/${locale}/${k}`} className="hover:text-olive">{t(ui.nav[k], locale)}</Link>
           ))}
         </nav>
         <div className="flex items-center gap-2">
