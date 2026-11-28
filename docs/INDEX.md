@@ -97,3 +97,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/content/medical/gum-body-links-28nov.md — "Your gums" hub: evidence check of 11 gum–body links (strength, mechanism, what is not proven, sources, on the hub yes/no). DRAFT for her clinical review (28 Nov).
 - docs/07-images/oral-lab-beakers-prompt-28nov.md — Gemini prompt for The Oral Lab slide (her beaker reference + teen model), 28 Nov.
 - docs/07-images/generated/motion/oral-lab-petri-drop-640x360.gif — her petri-dish drop animation (3 s, 640x360), to use inside Oral Lab related items (28 Nov).
+- docs/05-content/ritual-pages-VOGUE-v1-28nov.md — English copy for the 6 Ritual pages (toothpaste, toothbrush + Gum-Line Method, The Space Between, mouthwash + HA, miswak, natural oils), from the approved evidence, 28 Nov.
