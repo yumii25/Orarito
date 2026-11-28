@@ -143,3 +143,12 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 @media (prefers-reduced-motion: reduce) { .curtain { background-attachment: scroll; } }
 /* Sage card: her plaster texture re-toned to #969D7D (approved supporting green), ink text. */
 .sage-card { background-color: var(--color-sagegreen); background-size: cover; background-position: center; color: var(--color-ink); box-shadow: 0 10px 30px rgba(42,35,27,.12); }
+/* Her standing order (28 Nov): EVERY light cream surface carries the paper wallpaper texture B, never flat cream/white.
+   Applies to cream and linen panels, cards, the footer, the mobile tab bar, dialogs and the cookie card.
+   Form fields (inputs, selects) stay plain for legibility. Multiply keeps each surface's own colour (linen stays linen). */
+.bg-cream, .bg-linen, .tex-cream {
+  background-image: url("/img/texture-paper-cream.jpg");
+  background-size: 352px 352px;
+  background-blend-mode: multiply;
+}
+.tex-cream { background-color: var(--color-cream); }

@@ -52,7 +52,7 @@ export function Shelf({ locale }: { locale: Locale }) {
             const p = it.id ? products.find((x) => x.id === it.id) : undefined;
             const heads: Product[] = p?.heads ? products.filter((x) => x.category === "replacement-heads" && x.heads === p.heads) : [];
             return (
-              <article key={i} className="bg-white panel p-6 grid gap-4 border hairline">
+              <article key={i} className="tex-cream panel p-6 grid gap-4 border hairline">
                 <div className="flex justify-between gap-4">
                   <div><p className="font-display text-[22px]">{it.name}</p><p className="text-[12px] text-muted">{en ? "Saved " : "حُفظت "}{it.added}{!p && (en ? " · waiting for manual review" : " · بانتظار المراجعة")}</p></div>
                   <button onClick={() => setItems(items.filter((_, j) => j !== i))} className="text-sm underline">{en ? "Remove" : "إزالة"}</button>

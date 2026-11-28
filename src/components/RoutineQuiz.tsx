@@ -40,7 +40,7 @@ export function RoutineQuiz({ locale }: { locale: Locale }) {
               setAnswers(next);
               if (i + 1 >= questions.length) { track("routine_quiz_completed"); setSaved(next); setEditing(false); }
               setI(i + 1);
-            }} className="text-start min-h-14 px-5 rounded-[20px] border hairline bg-white hover:border-olive">
+            }} className="text-start min-h-14 px-5 rounded-[20px] border hairline tex-cream hover:border-olive">
               {t(o.label, locale)}
             </button>
           ))}
@@ -57,7 +57,7 @@ export function RoutineQuiz({ locale }: { locale: Locale }) {
         const st = stepBySlug(s)!;
         return (
           <li key={s + n}>
-            <Link href={`/${locale}/show-me-how/${s}`} className="flex gap-4 items-center bg-white panel !rounded-[20px] px-5 min-h-14 hover:bg-palesage">
+            <Link href={`/${locale}/show-me-how/${s}`} className="flex gap-4 items-center tex-cream panel !rounded-[20px] px-5 min-h-14 hover:bg-palesage">
               <span className="font-numeral text-olive text-xl w-5">{n + 1}</span>
               <span>{t(st.title, locale)}</span>
             </Link>
