@@ -56,8 +56,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
 
       {/* SIGNATURE RITUALS CAROUSEL = SAMA "Signature Services" (block 3 on SAMA, right after the hero). Her yes: stage-04 site map v2
           ("Signature rituals cards ✅ her yes"); section title "Our signature rituals" (structure-additions item 3, her yes).
-          Card names = approved signature names. Card descriptions + the button "Step inside" = DRAFTS by the creative director
-          (28 Nov), shown for her approval. Images: existing files (stage-07 mapping, no repeats with other sections). The brushes image is NOT used here: her order 28 Nov, it belongs to 'when to replace your brush'. */}
+          Card names = approved signature names. Card subtitles v2 (her rule 28 Nov: max 2 short sentences with a feeling, SAMA/Vogue voice) + button "Step inside" = DRAFTS by the creative director, shown for her approval. Images: existing files (stage-07 mapping, no repeats with other sections). The brushes image is NOT used here: her order 28 Nov, it belongs to 'when to replace your brush'. */}
       <section className="pt-16 md:pt-24 pb-20 md:pb-28" aria-labelledby="sig-h">
         {en ? (
           <>
@@ -67,13 +66,13 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             <SignatureCarousel
               button="Step inside"
               cards={[
-                { title: "The Morning & Evening Ritual", text: "Your skin gets a morning and an evening. Now your mouth does too: two calm moments, the right step in the right order.", href: L("routine"), img: img.profile.src, alt: t(img.profile.alt, locale), pos: "50% 40%" },
-                { title: "The Space Between", text: "Your brush can’t fully reach the space between your teeth. We show you how, one step at a time.", href: L("show-me-how/between-the-teeth"), img: posters["between-the-teeth"].src, alt: t(posters["between-the-teeth"].alt, locale), pos: "62% 50%" },
-                { title: "Your Smile Profile", text: "Five short questions. Then your priority, why it matters, and your own morning and evening routine, made for you.", href: L("routine"), img: img.closeup.src, alt: t(img.closeup.alt, locale), pos: "50% 40%" },
-                { title: "The 21-Day Smile Ritual", text: "One small step a night, for 21 nights. We check in along the way, and you finish with your Smile Report Card.", href: L("ritual"), img: img.hero.src, alt: t(img.hero.alt, locale), pos: "50% 35%" },
-                { title: "Oral care boutique", text: "Not every product suits every woman. We choose, compare and explain each one by ingredient, for exactly what you need.", href: L("guide"), img: img.tPaste.src, alt: t(img.tPaste.alt, locale), pos: "50% 50%" },
-                { title: "Oral Longevity Lab", text: "Sometimes your mouth shows a change first. We explain the signs, how mouth and body are linked, and the science, sources shown.", href: L("health"), img: img.sixties.src, alt: t(img.sixties.alt, locale), pos: "50% 35%" },
-                { title: "Whisper It", text: "The questions we never ask out loud, answered by our wellness dentist. No name, no login. Just ask.", href: "#whisper-h", img: img.hijabi.src, alt: t(img.hijabi.alt, locale), pos: "40% 40%" },
+                { title: "The Morning & Evening Ritual", text: "Your skin has a morning and an evening. Now your smile does too.", href: L("routine"), img: img.profile.src, alt: t(img.profile.alt, locale), pos: "50% 40%" },
+                { title: "The Space Between", text: "Where your brush stops. Where your ritual *begins*.", href: L("show-me-how/between-the-teeth"), img: posters["between-the-teeth"].src, alt: t(posters["between-the-teeth"].alt, locale), pos: "62% 50%" },
+                { title: "Your Smile Profile", text: "No two smiles are alike. Yours deserves a routine of its *own*.", href: L("routine"), img: img.closeup.src, alt: t(img.closeup.alt, locale), pos: "50% 40%" },
+                { title: "The 21-Day Smile Ritual", text: "One step a night. Twenty-one nights later, it’s simply *you*.", href: L("ritual"), img: img.hero.src, alt: t(img.hero.alt, locale), pos: "50% 35%" },
+                { title: "Oral care boutique", text: "Chosen the way you choose your skincare: by what’s *inside*.", href: L("guide"), img: img.tPaste.src, alt: t(img.tPaste.alt, locale), pos: "50% 50%" },
+                { title: "Oral Longevity Lab", text: "Your smile has a future. Here is the *science* of keeping it.", href: L("health"), img: img.sixties.src, alt: t(img.sixties.alt, locale), pos: "50% 35%" },
+                { title: "Whisper It", text: "Your dentist answers with *love*.", href: "#whisper-h", img: img.hijabi.src, alt: t(img.hijabi.alt, locale), pos: "40% 40%" },
               ]}
             />
           </>
