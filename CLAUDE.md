@@ -53,6 +53,7 @@ Her words: «لازم نمشي بالترتيب مهما كنا فين. لازم
 - REMINDER (founder, 26 Nov): as soon as she approves stage 03 (Brand guide), remind her to (1) write a one-page PLAYBOOK of lessons (what cost time and how to avoid it), and (2) create a TEMPLATE repo/structure for future projects. Details: docs/method/organizer-prompt.md.
 
 ## How to work with the founder
+- **VOGUE SENTENCE TEST (her order 28 Nov):** before writing or organising anything, ask "how would a top creative director writing in the Vogue style reframe this, and what makes it different so she keeps reading, stays and shares?". Every line passes 6 checks: stops the scroll · she can SEE it · only Orarito could say it (beauty + science) · she would screenshot/share it · true and sourced · pulls her to the next line.
 - **IDEA + WORDS FIRST (her order 28 Nov):** before ANY build, mock, render or video edit, agree the idea and the exact sentence with her in words and get her yes. No building on spec.
 - Reply in simple Egyptian Arabic, short, numbered steps. Direct, no softening.
 - Never change her approved copy or brand direction without asking.
