@@ -453,8 +453,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                     Your mouth is your other skin, and it deserves the same devotion. In my chair, women kept asking me the same questions, always in a whisper. So we made Orarito the place that gathers us: the ritual, the boutique, the lab. Come in tonight.
                   </p>
                   <div className="grid gap-0 text-terracotta">
-                    <p className="font-display italic text-[20px]">Until tonight,</p>
-                    <p className="text-[34px] md:text-[38px] leading-[1.1]" style={{ fontFamily: "var(--font-signature)" }}>Yumna Aboughaly</p>
+                    <p className="font-display italic text-[17px]">Until tonight,</p>
+                    <p className="text-[24px] md:text-[26px] leading-[1.1]" style={{ fontFamily: "var(--font-signature)" }}>Yumna Aboughaly</p>
                   </div>
                 </>
               ) : (
