@@ -256,13 +256,13 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
             { ch: "Chapter 3", title: <>That sharp little <em>wince</em> at the first cold sip.</>, dek: "It is a sign that a surface is open. It can often be calmed.", href: L("health/sensitivity"), image: img.glp1, cls: "c-stone" },
           ].map((d, i) => (
             <Reveal key={d.ch} delay={150 + i * 150} className="h-full">
-              <Link href={d.href} className={`group panel overflow-hidden h-full grid shadow-[0_10px_30px_rgba(42,35,27,.14)] ${d.cls}`}>
+              <Link href={d.href} className={`group panel overflow-hidden h-full flex flex-col shadow-[0_10px_30px_rgba(42,35,27,.14)] ${d.cls}`}>
                 {d.image && <div className="relative h-[260px] md:h-[300px]"><Photo image={d.image} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" pos={d.image === img.glp1Pen ? "50% 52%" : "50% 35%"} /></div>}
-                <div className="p-8 md:p-10 grid content-end gap-3 min-h-[260px]">
+                <div className="p-8 md:p-10 flex flex-col items-start gap-3 flex-1">
                   <p className="caps-label opacity-85">{d.ch}</p>
                   <h3 className="font-display text-[28px] md:text-[34px] leading-[1.12]">{d.title}</h3>
                   <p className="text-[16px] md:text-[17px] leading-relaxed font-light opacity-90">{d.dek}</p>
-                  <span className="sig-btn mt-3 justify-self-start">Step inside</span>
+                  <span className="sig-btn mt-auto">Step inside</span>
                 </div>
               </Link>
             </Reveal>

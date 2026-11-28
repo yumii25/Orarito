@@ -1,7 +1,7 @@
 // Self-hosted fonts via next/font (brief §5: font subsetting). Files are downloaded at build
 // time and served from our own domain; no request to Google from the visitor's browser.
 import localFont from "next/font/local";
-import { Source_Sans_3, Markazi_Text, IBM_Plex_Sans_Arabic, Mrs_Saint_Delafield } from "next/font/google";
+import { Markazi_Text, IBM_Plex_Sans_Arabic, Mrs_Saint_Delafield } from "next/font/google";
 
 // Cormorant Garamond self-hosted from src/fonts (28 Nov: Google now serves its italic files
 // through extension-less URLs that next/font/google cannot parse, which broke the build).
@@ -18,8 +18,10 @@ export const serifEn = localFont({
   ],
   display: "swap", variable: "--font-cormorant", fallback: ["Georgia", "serif"],
 });
-export const bodyEn = Source_Sans_3({
-  subsets: ["latin"], weight: ["300", "400", "600"], display: "swap", variable: "--font-source-sans",
+// Source Sans 3 self-hosted too (28 Nov: Google's extension-less URLs broke the build again). One variable file, 300 to 600.
+export const bodyEn = localFont({
+  src: [{ path: "../fonts/source-sans/source-sans-var.woff2", weight: "300 600", style: "normal" }],
+  display: "swap", variable: "--font-source-sans", fallback: ["Helvetica", "Arial", "sans-serif"],
 });
 // Arabic families: not preloaded (the English default page should not pay for them);
 // the browser fetches them only when Arabic glyphs are rendered.
