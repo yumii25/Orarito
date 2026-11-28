@@ -461,15 +461,16 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           <div className="relative overflow-hidden panel" role="region" aria-roledescription="carousel" aria-label="The Orarito Experience" tabIndex={0}>
             <div data-exp-track className="exp-track">
               {[
-                [img.emptyRoom, "The Ritual Room", "Where your evening steps live, one at a time."],
-                [img.tOrtho, "The Boutique", "Shelves edited by a dentist, never by trends."],
-                [img.glp1, "The Oral Lab", "The science of your smile, in plain words."],
+                [img.roomSign, "The Ritual Room", "Where your evening steps live, one at a time."],
+                [img.boothWall, "The Boutique", "Shelves edited by a dentist, never by trends."],
+                [img.seventies, "The Oral Lab", "The science of your smile, in plain words."],
                 [img.hijabi, "Whisper It", "The questions you keep to yourself, finally answered."],
               ].map(([im, title, line], i) => (
                 <div key={i} className="relative h-[440px] md:h-[560px]" role="group" aria-roledescription="slide" aria-label={`${i + 1} of 4`}>
-                  <Photo image={im as typeof img.hijabi} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" />
-                  <div aria-hidden="true" className="absolute inset-0" style={{ background: "rgba(42,35,27,.42)" }} />
-                  <div className="absolute inset-0 grid place-content-center text-center text-cream px-16 gap-3">
+                  <Photo image={im as typeof img.hijabi} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" pos={["50% 12%", "50% 22%", "50% 12%", "50% 30%"][i]} />
+                  {/* Her rule 28 Nov: text never covers a face or the idea of the photo: text sits low, the gradient darkens only the bottom. */}
+                  <div aria-hidden="true" className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(42,35,27,.05) 0%, rgba(42,35,27,.12) 45%, rgba(42,35,27,.68) 78%, rgba(42,35,27,.8) 100%)" }} />
+                  <div className="absolute inset-x-0 bottom-0 grid justify-items-center text-center text-cream px-16 pb-12 md:pb-14 gap-2">
                     <h3 className="font-display text-[34px] md:text-[52px] leading-[1.1]">{title as string}</h3>
                     <p className="text-[17px] md:text-[19px] font-light">{line as string}</p>
                   </div>

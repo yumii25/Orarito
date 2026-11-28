@@ -8,11 +8,11 @@ import type { Evidence } from "@/content/articles";
 import { evidenceLabel } from "@/content/articles";
 import { BASE } from "@/lib/base";
 
-export function Photo({ image, locale, className = "", priority = false, sizes = "(min-width: 768px) 50vw, 100vw" }: { image: Img; locale: Locale; className?: string; priority?: boolean; sizes?: string }) {
+export function Photo({ image, locale, className = "", priority = false, sizes = "(min-width: 768px) 50vw, 100vw", pos }: { image: Img; locale: Locale; className?: string; priority?: boolean; sizes?: string; pos?: string }) {
   // next/image (brief §5): responsive sizes + AVIF/WebP on Vercel. The parent sets the box; the image fills it.
   return (
     <span className="relative block w-full h-full">
-      <Image src={BASE + image.src} alt={t(image.alt, locale)} fill sizes={sizes} priority={priority} className={`object-cover ${className}`} />
+      <Image src={BASE + image.src} alt={t(image.alt, locale)} fill sizes={sizes} priority={priority} className={`object-cover ${className}`} style={pos ? { objectPosition: pos } : undefined} />
     </span>
   );
 }
