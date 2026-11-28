@@ -152,3 +152,11 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
   background-blend-mode: multiply;
 }
 .tex-cream { background-color: var(--color-cream); }
+/* Section button on light backgrounds: same family as the SAMA hero button (rectangle, small caps, wide spacing), ink outline. */
+.btn-rect {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 0 28px;
+  border: 1px solid var(--color-ink); color: var(--color-ink);
+  font-family: var(--font-body-en); font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  transition: background-color .28s ease, color .28s ease;
+}
+.btn-rect:hover { background: var(--color-olive); border-color: var(--color-olive); color: var(--color-cream); }
