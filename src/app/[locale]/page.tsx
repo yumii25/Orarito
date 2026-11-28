@@ -6,6 +6,7 @@ import { articleBySlug } from "@/content/articles";
 import { Photo, EvidenceMeter } from "@/components/bits";
 import { Reveal } from "@/components/Reveal";
 import { HeroMedia } from "@/components/HeroMedia";
+import { SensationMap } from "@/components/SensationMap";
 import { FoundingMembers } from "@/components/Forms";
 
 export default async function Home({ params }: { params: Promise<{ locale: Locale }> }) {
@@ -47,6 +48,27 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             </Reveal>
           )}
         </div>
+      </section>
+
+      {/* SECTION 2 · Seen + sensation map (approved English script PART 3). No photo. SAMA: centred serif title, generous white space, fade-up. */}
+      <section className="mx-auto max-w-4xl px-6 py-20 md:py-28 text-center" aria-labelledby="seen-h">
+        {en ? (
+          <div className="grid gap-6 md:gap-8 justify-items-center">
+            <Reveal>
+              <h2 id="seen-h" className="font-display text-[30px] md:text-[46px] leading-[1.15] max-w-3xl">
+                You track your sleep, your steps and your skincare routine. Your mouth keeps a <em>record</em> too.
+              </h2>
+            </Reveal>
+            <Reveal delay={150}>
+              <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-xl">
+                Tap what you notice today. We&rsquo;ll tell you what it may mean, and what to do tonight.
+              </p>
+            </Reveal>
+            <SensationMap />
+          </div>
+        ) : (
+          <Reveal><h2 id="seen-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
       </section>
 
       {/* 5. The one dark section: evidence */}

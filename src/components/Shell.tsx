@@ -116,8 +116,20 @@ export function LamaButton({ locale }: { locale: Locale }) {
   const [open, setOpen] = useState(false);
   const [sent, setSent] = useState(false);
   const name = GUIDE_NAME[locale];
-  // Her order 27 Nov: Ask LAMA shows on the home page only, removed from every other page.
-  if (!/^\/(en|ar)\/?$/.test(path)) return null;
+  // Her order 28 Nov: Ask LAMA shows ONLY on the first slide (the home hero). Hidden on every other page and once you scroll past the hero.
+  const isHome = /^\/(en|ar)\/?$/.test(path);
+  const [inHero, setInHero] = useState(true);
+  useEffect(() => {
+    if (!isHome) return;
+    const f = () => {
+      const hero = document.querySelector("section[aria-labelledby='hero-h']") as HTMLElement | null;
+      const end = hero ? hero.offsetTop + hero.offsetHeight : window.innerHeight;
+      setInHero(window.scrollY + window.innerHeight * 0.5 < end);
+    };
+    f(); window.addEventListener("scroll", f, { passive: true }); window.addEventListener("resize", f);
+    return () => { window.removeEventListener("scroll", f); window.removeEventListener("resize", f); };
+  }, [isHome]);
+  if (!isHome || (!inHero && !open)) return null;
   return (
     <>
       <button

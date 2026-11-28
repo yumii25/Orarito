@@ -29,9 +29,9 @@
 html { background: var(--color-cream); }
 body {
   /* Cream wallpaper texture = option B, her choice 27 Nov: built from HER reference image (cream paper), re-toned so the mean colour is cream #FEFCF4,
-     grain softened, mirror-tiled. Source licence/origin to confirm before launch. Option A (linen, made in code) kept: scripts/make-linen-texture.py. */
+     grain softened, made seamless WITHOUT mirroring (scripts/make-paper-texture.py). Source licence/origin to confirm before launch. Option A (linen, made in code) kept: scripts/make-linen-texture.py. */
   background: var(--color-cream) url("/img/texture-paper-cream.jpg") repeat;
-  background-size: 512px 512px;
+  background-size: 352px 352px;
   color: var(--color-ink);
   font-family: var(--font-body-en);
   font-weight: 400;
@@ -125,4 +125,14 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
   .btn-hero:hover { background: var(--color-cream); }
 }
 /* Header: cream with the same paper wallpaper texture (B), her decision 27 Nov. */
-.header-tex { background: var(--color-cream) url("/img/texture-paper-cream.jpg") repeat; background-size: 512px 512px; }
+.header-tex { background: var(--color-cream) url("/img/texture-paper-cream.jpg") repeat; background-size: 352px 352px; }
+/* Section 2 sensation chips: sand border (borders only), terracotta icon (small detail), ink text; pressed = mocha with cream text. */
+.sense-chip {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 20px 0 16px;
+  border-radius: 999px; border: 1px solid var(--color-sand); background: rgba(254,252,244,.6); color: var(--color-ink);
+  font-size: 15px; transition: background-color .28s ease, color .28s ease, border-color .28s ease;
+}
+.sense-chip svg { color: var(--color-terracotta); transition: color .28s ease; }
+.sense-chip:hover { background: var(--color-linen); }
+.sense-chip[aria-pressed="true"] { background: var(--color-olive); border-color: var(--color-olive); color: var(--color-cream); }
+.sense-chip[aria-pressed="true"] svg { color: var(--color-cream); }
