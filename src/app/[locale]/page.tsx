@@ -244,25 +244,32 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         )}
       </section>
 
-      {/* SECTION 8 · The mouth speaks first (approved English script PART 3). No photo, no drawing (her order 28 Nov: the lips drawing was not SAMA and is removed).
-          A calm centred text block on cream, like SAMA's quiet text bands. */}
-      <section className="mx-auto max-w-3xl px-6 pb-20 md:pb-28 text-center" aria-labelledby="speaks-h">
-        {en ? (
-          <div className="grid gap-6 justify-items-center">
-            <Reveal>
-              <h2 id="speaks-h" className="font-display text-[34px] md:text-[52px] leading-[1.1]">
-                Sometimes the mouth is the first place a <em>change</em> shows.
-              </h2>
-            </Reveal>
-            <Reveal delay={150}>
-              <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-xl">
-                A sore tongue, a dry mouth or bleeding gums can be linked to something happening elsewhere in the body. A sign in the mouth is a reason to check, not a diagnosis.
-              </p>
-            </Reveal>
-          </div>
-        ) : (
-          <Reveal><h2 id="speaks-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-        )}
+      {/* SECTION 8 · The mouth speaks first (approved English script PART 3). Her image pick 28 Nov: lips + metal brush
+          (lips-metal-brush-v2-flow). SAMA photo + text column, photo LEFT (sections alternate: 4 left, 6 right, 8 left). */}
+      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="speaks-h">
+        <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
+          <Reveal>
+            <div className="panel overflow-hidden aspect-[4/3] md:aspect-[4/4.2]">
+              <Photo image={img.lipsBrush} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[55%_50%]" />
+            </div>
+          </Reveal>
+          {en ? (
+            <div className="grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
+              <Reveal delay={150}>
+                <h2 id="speaks-h" className="font-display text-[34px] md:text-[52px] leading-[1.1]">
+                  Sometimes the mouth is the first place a <em>change</em> shows.
+                </h2>
+              </Reveal>
+              <Reveal delay={300}>
+                <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-md">
+                  A sore tongue, a dry mouth or bleeding gums can be linked to something happening elsewhere in the body. A sign in the mouth is a reason to check, not a diagnosis.
+                </p>
+              </Reveal>
+            </div>
+          ) : (
+            <Reveal><h2 id="speaks-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+          )}
+        </div>
       </section>
 
       {/* THE CAMPAIGN FILM (her choice 28 Nov: the ONLY video on the site; music rejected, audio track removed).
