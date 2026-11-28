@@ -1,4 +1,5 @@
-# ORAL LAB · "Your gums and your body" · page text v1 (Vogue style) · 28 Nov · FOR HER REVIEW (nothing built)
+# ORAL LAB · "Your gums and your body" · page text v1 (Vogue style) · 28 Nov · TEXT APPROVED by her 28 Nov (nothing built yet)
+Her visual direction 28 Nov: the microbiome / Oral Lab section is a GARDEN: an earthy lab, "the lab is in a place which is earthy". She will send reference photos. Images wait for her references; 2 [VERIFY] microbiome lines still need a source before publishing.
 Facts: docs/content/medical/gum-early-signs-draft-27nov.md [1][2][3] and gum-body-links-28nov.md. Every line passed the 6-check Vogue test (stop · see · only us · share · true · next).
 [VERIFY] = evidence writer still to source before publishing.
 
