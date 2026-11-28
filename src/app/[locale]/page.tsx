@@ -465,6 +465,29 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
+      {/* SECTION 14 · Closing (approved English script PART 3). Image = the boutique wall (her order 28 Nov: "maybe the last slide").
+          SAMA rhythm: wide photo banner (curtain wipe on desktop) → a rounded card overlapping its bottom with the closing line.
+          The photo carries its own engraved words, so no text is laid on it. */}
+      <section aria-labelledby="closing-h" className="pb-24 md:pb-32">
+        <div className="curtain relative h-[420px] md:h-[640px]" style={{ backgroundImage: `url(${BASE}${img.boothWall.src})`, backgroundPosition: "50% 35%" }} role="img" aria-label={t(img.boothWall.alt, locale)} />
+        <div className="relative z-10 -mt-[70px] md:-mt-[110px] mx-auto max-w-[820px] px-4">
+          <Reveal>
+            <div className="tex-cream panel border hairline px-7 py-12 md:px-16 md:py-16 text-center grid gap-5 justify-items-center shadow-[0_10px_30px_rgba(42,35,27,.12)]">
+              {en ? (
+                <>
+                  <h2 id="closing-h" className="font-display text-[34px] md:text-[54px] leading-[1.1]">
+                    One small step tonight. <span className="text-terracotta">A vision we complete <em>together.</em></span>
+                  </h2>
+                  <p className="caps-label text-olive">Built for the long run</p>
+                </>
+              ) : (
+                <h2 id="closing-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
+              )}
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       {/* 5. The one dark section: evidence */}
       <section className="mt-14 bg-olive text-cream">
         <div className="mx-auto max-w-5xl px-6 py-12 grid md:grid-cols-[1fr_1.2fr] gap-8">
