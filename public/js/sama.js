@@ -17,10 +17,11 @@
     root.querySelector("[data-exp-prev]").addEventListener("click", function () { go(i - 1); });
     root.querySelector("[data-exp-next]").addEventListener("click", function () { go(i + 1); });
     for (var d = 0; d < dots.length; d++) (function (k) { dots[k].addEventListener("click", function () { go(k); }); })(d);
-    root.addEventListener("mouseenter", function () { paused = true; });
-    root.addEventListener("mouseleave", function () { paused = false; });
-    root.addEventListener("touchstart", function () { paused = true; }, { passive: true });
-    root.addEventListener("touchend", function () { setTimeout(function () { paused = false; }, 1500); });
+    function hold(v) { paused = v; root.classList.toggle("exp-paused", v); } // the dot fill pauses with the slider (motion plan §B8)
+    root.addEventListener("mouseenter", function () { hold(true); });
+    root.addEventListener("mouseleave", function () { hold(false); });
+    root.addEventListener("touchstart", function () { hold(true); }, { passive: true });
+    root.addEventListener("touchend", function () { setTimeout(function () { hold(false); }, 1500); });
     root.addEventListener("keydown", function (e) { if (e.key === "ArrowLeft") go(i - 1); if (e.key === "ArrowRight") go(i + 1); });
     go(0);
     if (!reduce) setInterval(function () { if (!paused && !document.hidden) go(i + 1); }, 2500);
@@ -33,8 +34,17 @@
     });
   }
   // Motion plan 29 Nov (visual director): [data-io] elements get .io-in once on screen (threshold .15); CSS does the rest.
-  var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("io-in"); io.unobserve(e.target); } }); }, { threshold: 0.15 }) : null;
-  function initIo(el) { if (el.__io) return; el.__io = 1; if (!io || window.matchMedia("(prefers-reduced-motion: reduce)").matches) el.classList.add("io-in"); else io.observe(el); }
+  // QA 29 Nov: an element that starts fully clipped (clip-path / scaleX(0)) never "intersects" in Chrome, so it is watched
+  // through its parent (same place on the page) and the class goes on the element itself.
+  var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { (e.target.__ioT || [e.target]).forEach(function (t) { t.classList.add("io-in"); }); io.unobserve(e.target); } }); }, { threshold: 0.15 }) : null;
+  var HIDDEN = ".num-curtain, .num-line, .sig-write";
+  function initIo(el) {
+    if (el.__io) return; el.__io = 1;
+    if (!io || window.matchMedia("(prefers-reduced-motion: reduce)").matches) { el.classList.add("io-in"); return; }
+    var w = el.matches(HIDDEN) && el.parentElement ? el.parentElement : el;
+    if (w !== el) { w.__ioT = (w.__ioT || []).concat(el); }
+    io.observe(w);
+  }
   function run() {
     document.querySelectorAll("[data-io]").forEach(initIo);
     document.querySelectorAll("[data-exp]").forEach(initExp);
