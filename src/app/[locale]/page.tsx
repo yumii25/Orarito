@@ -13,8 +13,6 @@ import { SignatureCarousel } from "@/components/SignatureCarousel";
 import { WhisperMock } from "@/components/WhisperMock";
 import { BoutiqueLockup } from "@/components/BoutiqueLockup";
 
-const PARKED = false; // sections moved off Home 29 Nov (her yes); code kept for their new pages
-
 export default async function Home({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
   const en = locale === "en";
@@ -44,9 +42,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                 </p>
               </Reveal>
               <Reveal delay={300}>
-                <div className="flex flex-col items-center gap-4">
                 <Link href={L("rituals")} className="btn-hero mt-1">Start tonight&rsquo;s step</Link>
-                </div>
               </Reveal>
             </div>
           ) : (
@@ -82,7 +78,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         )}
       </section>
 
-      {/* OUR PHILOSOPHY + LONGEVITY (moved up 29 Nov, her yes; SAMA places Philosophy right after Signature Services). Was SECTION 14 · Closing = "Our Philosophy" (her order 28 Nov: same as SAMA's Philosophy block, reverse-engineered).
+      {/* OUR PHILOSOPHY (moved up 29 Nov, her yes). Was SECTION 14 · Closing = "Our Philosophy" (her order 28 Nov: same as SAMA's Philosophy block, reverse-engineered).
           SAMA: full-bleed SPACE photo (no person), dark overlay, centred title + caps echo line + one-sentence belief + one button.
           Copy = creative-director DRAFT (waits her yes): caps line = her own parked line; paragraph folds in her
           "the aesthetic and wellness duo"; button = the approved hero action. The earlier closing line
@@ -97,10 +93,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           {en ? (
             <>
               <Reveal><h2 id="closing-h" className="font-display text-[48px] md:text-[80px] leading-[1.05]">Our Philosophy</h2></Reveal>
-              <Reveal delay={150}><p className="caps-label !text-[15px] md:!text-[18px] text-cream">One step tonight. Years of it to come.</p></Reveal>
-              {/* Longevity merged in (her yes 29 Nov: longevity clear at the top, inside Our Philosophy); approved lines of the old section 7. */}
-              <Reveal delay={300}><p className="font-display text-[26px] md:text-[34px] leading-[1.15]">Not more years. More years <em>smiling</em>.</p></Reveal>
-              <Reveal delay={300}><p className="font-display text-[20px] md:text-[26px]">Your routine at thirty. Your smile at seventy.</p></Reveal>
+              <Reveal delay={150}><p className="caps-label !text-[15px] md:!text-[18px] phil-caps">One step tonight. Years of it to come.</p></Reveal>
               <Reveal delay={300}>
                 <p className="text-[18px] md:text-[21px] leading-relaxed max-w-2xl !font-normal">
                   At Orarito, the aesthetic and wellness duo, we combine oral skincare with a longevity-minded approach in one calm space of ritual, boutique and lab, supporting your smile, your wellbeing, and the years ahead.
@@ -113,8 +106,31 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           )}
         </div>
       </section>
-      {/* Longevity card (approved copy of the old section 7), under Our Philosophy */}
-      <section aria-label="Longevity" className="pb-20 md:pb-28">
+
+      {/* SECTION 7 · Longevity (approved English script PART 3). Prompt: vanity-stone-sink-v1-flow.jpg as a curtain-wipe banner.
+          SAMA rhythm again: photo banner + centred serif title (curtain wipe, 25% overlay) → a rounded card overlapping its bottom ONLY slightly (her order 28 Nov: never cover the toothpaste and brush, the idea of the photo).
+          The medical line carries its source in small print (BRAND-SOURCE §0 item 14: every medical link has a source + association language). */}
+      <section aria-labelledby="longevity-h" className="pb-20 md:pb-28">
+        <div className="curtain relative h-[560px] md:h-[727px]" style={{ backgroundImage: `url(${BASE}${img.stoneSink.src})`, backgroundPosition: "50% 80%" }} role="img" aria-label={t(img.stoneSink.alt, locale)}>
+          <div aria-hidden="true" className="absolute inset-0 bg-black/25" />
+          <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 80% 55% at 50% 34%, rgba(42,35,27,.62), rgba(42,35,27,0) 100%)" }} />
+          <div className="relative z-10 h-full flex items-start justify-center px-6 pt-20 md:pt-40 text-center">
+            {en ? (
+              <div className="grid gap-4 justify-items-center">
+                <Reveal>
+                  <h2 id="longevity-h" className="font-display text-cream text-[38px] md:text-[64px] leading-[1.1] max-w-3xl">
+                    Not more years. More years <em>smiling</em>.
+                  </h2>
+                </Reveal>
+                <Reveal delay={150}>
+                  <p className="font-display text-cream text-[20px] md:text-[28px]">Your routine at thirty. Your smile at seventy.</p>
+                </Reveal>
+              </div>
+            ) : (
+              <Reveal><h2 id="longevity-h" className="text-cream text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+            )}
+          </div>
+        </div>
         {en && (
           <div className="relative z-10 -mt-[36px] md:-mt-[60px] mx-auto max-w-[760px] px-4">
             <Reveal delay={150}>
@@ -126,7 +142,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                   Large studies have also linked gum disease and tooth loss with memory decline and dementia, including Alzheimer&rsquo;s. A link is not proof. It is one more reason to start <em>tonight</em>.
                 </p>
                 <p className="caps-label text-olive">LONGEVITY STARTS TONIGHT</p>
-                <p className="text-[12px] leading-relaxed text-ink/70">Sources: 2025 umbrella meta-analysis, Clin Exp Dent Res, PMC12606017; association only.</p>
+                <p className="text-[12px] leading-relaxed text-muted">Sources: 2025 umbrella meta-analysis, Clin Exp Dent Res, PMC12606017; association only.</p>
               </div>
             </Reveal>
           </div>
@@ -150,7 +166,6 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           <h2 id="name-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
         )}
       </section>
-
       {/* SECTION 2 · Seen + sensation map (approved English script PART 3). No photo. SAMA: centred serif title, generous white space, fade-up. */}
       <section className="mx-auto max-w-4xl px-6 py-20 md:py-28 text-center" aria-labelledby="seen-h">
         {en ? (
@@ -206,6 +221,68 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         )}
       </section>
 
+      {/* SECTION 3B · Why we care: the 1 billion (her decisions 28 Nov: dark surface, words final, NO drawing, NO image).
+          Source verified at WHO "Oral health" fact sheet (who.int, 17 Mar 2025): "Severe periodontal diseases are estimated to affect
+          more than 1 billion cases worldwide"; her order: write "people". Spec: docs/proposals/gum-bleeding-story-from-sama-carousel-28nov.md */}
+      <section className="surface-dark tex-dark py-20 md:py-28" aria-labelledby="billion-h">
+        <div className="mx-auto max-w-6xl px-6 md:px-10">
+        {en ? (
+          <>
+            <Reveal><p className="caps-label text-on-olive-muted">ACCORDING TO WHO</p></Reveal>
+            <Reveal delay={150}>
+              <p aria-hidden="true" className="font-display leading-[.82] mt-6 mb-6 flex items-start" style={{ fontVariantNumeric: "lining-nums", fontFeatureSettings: '"lnum" 1', fontSize: "clamp(150px, 30vw, 440px)", letterSpacing: "-0.02em" }}>
+                1B<span style={{ color: "#D9A27C", fontSize: ".38em", marginLeft: ".06em", marginTop: ".12em" }}>+</span>
+              </p>
+            </Reveal>
+            <Reveal delay={300}>
+              <div className="h-px w-[min(220px,40vw)] bg-cream/40 mb-8" aria-hidden="true" />
+              <h2 id="billion-h" className="font-display text-[34px] md:text-[54px] leading-[1.12] max-w-[16ch]">
+                <span className="sr-only">More than one billion </span>people live with severe gum <em>disease.</em>
+              </h2>
+              <p className="mt-6 text-[17px] md:text-[19px] leading-relaxed max-w-[40ch] text-on-olive-muted">
+                It often starts quietly.
+              </p>
+            </Reveal>
+          </>
+        ) : (
+          <Reveal><h2 id="billion-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
+        </div>
+      </section>
+
+      {/* SECTION 4 · Tonight's step (approved English script PART 3). SAMA "Invisalign" block (SAMA-full-analysis §4 block 5):
+          a full photo + a text column. Image (her correction 28 Nov): a woman brushing her teeth, mirror-morning-01 (not the floss image). */}
+      <section className="bg-linen py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="step-h">
+        <div className="mx-auto max-w-6xl px-4 md:px-6">
+        <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
+          <Reveal>
+            <div className="panel overflow-hidden aspect-[4/5] max-h-[520px] md:max-h-none mx-auto w-full md:w-auto">
+              <Photo image={img.mirror} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_35%]" />
+            </div>
+          </Reveal>
+          {en ? (
+            <div className="grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
+              <Reveal delay={150}>
+                <h2 id="step-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
+                  Brushed your teeth? <em>Not quite.</em>
+                </h2>
+              </Reveal>
+              <Reveal delay={300}>
+                <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-md">
+                  Your brush can&rsquo;t fully reach the space between your teeth. Tonight, before bed, give it one strand of floss.
+                </p>
+              </Reveal>
+              <Reveal delay={450}>
+                <Link href={L("show-me-how/between-the-teeth")} className="btn-rect">Show me how</Link>
+              </Reveal>
+            </div>
+          ) : (
+            <Reveal><h2 id="step-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+          )}
+        </div>
+        </div>
+      </section>
+
       {/* SECTION 5 · The contrast (approved English script PART 3). SAMA "Normal visit vs Gateway" comparison
           (SAMA-motion-instructions §5): "VS." badge = two rings pulsing to 1.75x, 3.2 s loop, second ring 1.1 s behind;
           "Goal" bar = a light sheen skewed 12°, every 9 s, starting after 1.5 s. No photo. */}
@@ -244,12 +321,40 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         )}
       </div></section>
 
-      {/* AWARENESS QUIZ ENTRY (her yes 29 Nov, ChatGPT structure review): right under the contrast, as an optional next step. */}
+      {/* AWARENESS QUIZ ENTRY (her yes 29 Nov): right under the contrast, as an optional next step. */}
       {en && (
         <div className="-mt-6 md:-mt-10 pb-16 md:pb-24 text-center px-6">
           <Reveal><Link href={L("awareness")} className="text-[16px] md:text-[18px] underline underline-offset-4 decoration-ink/40 hover:decoration-ink">Test what you know: 9 beliefs we were taught</Link></Reveal>
         </div>
       )}
+
+      {/* SECTION 6 · Worth (approved English script PART 3). Same SAMA photo + text column as section 4, mirrored
+          (text left, photo right) so the page alternates. Image (prompt): vanity-tray-v3-toothpaste-candlefixed.jpg. */}
+      <section className="bg-khaki py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="worth-h">
+        <div className="mx-auto max-w-6xl px-4 md:px-6">
+        <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
+          {en ? (
+            <div className="order-2 md:order-1 grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
+              <Reveal>
+                <h2 id="worth-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
+                  Oral care was never a chore. It&rsquo;s <em>time for yourself.</em>
+                </h2>
+              </Reveal>
+              <Reveal delay={150}>
+                <p className="text-[17px] md:text-[19px] leading-relaxed text-ink max-w-md">Two minutes, every night, that are only yours.</p>
+              </Reveal>
+            </div>
+          ) : (
+            <Reveal className="order-2 md:order-1"><h2 id="worth-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+          )}
+          <Reveal className="order-1 md:order-2" delay={150}>
+            <div className="panel overflow-hidden aspect-[4/5] max-h-[520px] md:max-h-none mx-auto w-full">
+              <Photo image={img.vanityTray} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_55%]" />
+            </div>
+          </Reveal>
+        </div>
+        </div>
+      </section>
 
       {/* PRESS-QUOTE STRIP (her order 28 Nov: SAMA khaki strip with a centred italic quote). Line approved 28 Nov:
           the sentence on her boutique wall. */}
@@ -260,6 +365,77 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           </Reveal>
         </section>
       )}
+
+      {/* SECTION 8 · The mouth speaks first (approved English script PART 3). Her image pick 28 Nov: lips + metal brush
+          (lips-metal-brush-v2-flow). SAMA photo + text column, photo LEFT (sections alternate: 4 left, 6 right, 8 left). */}
+      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="speaks-h">
+        <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
+          <Reveal>
+            <div className="panel overflow-hidden aspect-[4/3] md:aspect-[4/4.2]">
+              <Photo image={img.lipsBrush} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[55%_50%]" />
+            </div>
+          </Reveal>
+          {en ? (
+            <div className="grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
+              <Reveal delay={150}>
+                <h2 id="speaks-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
+                  Sometimes the mouth is the first place a <em>change</em> shows.
+                </h2>
+              </Reveal>
+              <Reveal delay={300}>
+                <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-md">
+                  A sore tongue, a dry mouth or bleeding gums can be linked to something happening elsewhere in the body. A sign in the mouth is a reason to check, not a diagnosis.
+                </p>
+              </Reveal>
+            </div>
+          ) : (
+            <Reveal><h2 id="speaks-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+          )}
+        </div>
+      </section>
+
+      {/* SECTION 9 · The Orarito Ritual Protocol (approved English script PART 3). No photo and NO drawing (her rule 28 Nov:
+          no new drawing without her draft yes). Three numbered beats with serif numerals and fine dividers, SAMA "small numbered annotations". */}
+      <section className="surface-dark py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="protocol-h">
+        <div className="mx-auto max-w-5xl px-6  text-center">
+        {en ? (
+          <>
+            <Reveal><p className="caps-label text-on-olive-muted mb-4">WHAT WE FOLLOW, EVERY DAY</p></Reveal>
+            <Reveal delay={150}>
+              <h2 id="protocol-h" className="font-display text-[34px] md:text-[52px] leading-[1.1] mb-12 md:mb-16">
+                The Orarito Ritual <em>Protocol.</em>
+              </h2>
+            </Reveal>
+            {/* SAMA accordion (her order 28 Nov): each beat opens to one line; height slide 0.45 s, arrow turns (public/js/sama.js). Lines approved by her 28 Nov. */}
+            <div className="grid md:grid-cols-[minmax(0,340px)_1fr] gap-10 md:gap-12 items-center">
+            <Reveal delay={150}><div className="relative panel overflow-hidden aspect-[4/5] max-w-[340px] mx-auto w-full"><Photo image={img.itsTime} locale={locale} sizes="340px" /></div></Reveal>
+            <ol className="grid border-t border-cream/25 text-start">
+              {[
+                ["Notice the signs.", "Bleeding, dryness, a change in breath: a reason to check, not a diagnosis."],
+                ["Do one step tonight.", "One small step each night, shown in under a minute."],
+                ["Keep it for the long run.", "Small nightly steps add up across years, the way skincare does."],
+              ].map(([beat, line], i) => (
+                <li key={beat} className="border-b border-cream/25 py-6">
+                  <Reveal delay={300 + i * 150}>
+                    <button type="button" data-acc aria-expanded="false" aria-controls={`beat-${i}`} className="w-full grid grid-cols-[auto_1fr] items-center gap-5 text-start cursor-pointer">
+                      <span className="block font-numeral text-[44px] md:text-[56px] leading-none text-palesage">{`0${i + 1}`}</span>
+                      <span className="flex items-center justify-between gap-3 font-display text-[24px] md:text-[28px] leading-snug">
+                        {beat}
+                        <svg className="acc-arrow shrink-0" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.4" /></svg>
+                      </span>
+                    </button>
+                    <div id={`beat-${i}`} className="acc-panel"><div><p className="pt-3 text-[16px] md:text-[17px] leading-relaxed font-light text-on-olive-muted max-w-[40ch] ps-[72px] md:ps-[84px]">{line}</p></div></div>
+                  </Reveal>
+                </li>
+              ))}
+            </ol>
+            </div>
+          </>
+        ) : (
+          <Reveal><h2 id="protocol-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
+        </div>
+      </section>
 
       {/* THE CAMPAIGN FILM (her choice 28 Nov: the ONLY video on the site; music rejected, audio track removed).
           Her pick 28 Nov: the original film, intro shortened (starts at 2.0 s of the lines-free base so the room shows ~1.4 s), 17.5 s. Its own block, shown the SAMA way (silent autoplay loop, no controls); never the hero (her order: hero unchanged)
@@ -423,173 +599,6 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
         </div>
       </section>
-
-      {/* MOVED OFF HOME (her yes 29 Nov, ChatGPT structure review; kept here, not deleted): 1 billion → bleeding guide · Tonight's step + Protocol → Ritual · Worth · The mouth speaks first → Oral Lab */}
-      {PARKED && (
-        <>
-      {/* SECTION 3B · Why we care: the 1 billion (her decisions 28 Nov: dark surface, words final, NO drawing, NO image).
-          Source verified at WHO "Oral health" fact sheet (who.int, 17 Mar 2025): "Severe periodontal diseases are estimated to affect
-          more than 1 billion cases worldwide"; her order: write "people". Spec: docs/proposals/gum-bleeding-story-from-sama-carousel-28nov.md */}
-      <section className="surface-dark tex-dark py-20 md:py-28" aria-labelledby="billion-h">
-        <div className="mx-auto max-w-6xl px-6 md:px-10">
-        {en ? (
-          <>
-            <Reveal><p className="caps-label text-on-olive-muted">ACCORDING TO WHO</p></Reveal>
-            <Reveal delay={150}>
-              <p aria-hidden="true" className="font-display leading-[.82] mt-6 mb-6 flex items-start" style={{ fontVariantNumeric: "lining-nums", fontFeatureSettings: '"lnum" 1', fontSize: "clamp(150px, 30vw, 440px)", letterSpacing: "-0.02em" }}>
-                1B<span style={{ color: "#D9A27C", fontSize: ".38em", marginLeft: ".06em", marginTop: ".12em" }}>+</span>
-              </p>
-            </Reveal>
-            <Reveal delay={300}>
-              <div className="h-px w-[min(220px,40vw)] bg-cream/40 mb-8" aria-hidden="true" />
-              <h2 id="billion-h" className="font-display text-[34px] md:text-[54px] leading-[1.12] max-w-[16ch]">
-                <span className="sr-only">More than one billion </span>people live with severe gum <em>disease.</em>
-              </h2>
-              <p className="mt-6 text-[17px] md:text-[19px] leading-relaxed max-w-[40ch] text-on-olive-muted">
-                It often starts quietly.
-              </p>
-            </Reveal>
-          </>
-        ) : (
-          <Reveal><h2 id="billion-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-        )}
-        </div>
-      </section>
-
-      {/* SECTION 4 · Tonight's step (approved English script PART 3). SAMA "Invisalign" block (SAMA-full-analysis §4 block 5):
-          a full photo + a text column. Image (her correction 28 Nov): a woman brushing her teeth, mirror-morning-01 (not the floss image). */}
-      <section className="bg-linen py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="step-h">
-        <div className="mx-auto max-w-6xl px-4 md:px-6">
-        <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
-          <Reveal>
-            <div className="panel overflow-hidden aspect-[4/5] max-h-[520px] md:max-h-none mx-auto w-full md:w-auto">
-              <Photo image={img.mirror} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_35%]" />
-            </div>
-          </Reveal>
-          {en ? (
-            <div className="grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
-              <Reveal delay={150}>
-                <h2 id="step-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
-                  Brushed your teeth? <em>Not quite.</em>
-                </h2>
-              </Reveal>
-              <Reveal delay={300}>
-                <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-md">
-                  Your brush can&rsquo;t fully reach the space between your teeth. Tonight, before bed, give it one strand of floss.
-                </p>
-              </Reveal>
-              <Reveal delay={450}>
-                <Link href={L("show-me-how/between-the-teeth")} className="btn-rect">Show me how</Link>
-              </Reveal>
-            </div>
-          ) : (
-            <Reveal><h2 id="step-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-          )}
-        </div>
-        </div>
-      </section>
-
-      {/* SECTION 6 · Worth (approved English script PART 3). Same SAMA photo + text column as section 4, mirrored
-          (text left, photo right) so the page alternates. Image (prompt): vanity-tray-v3-toothpaste-candlefixed.jpg. */}
-      <section className="bg-khaki py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="worth-h">
-        <div className="mx-auto max-w-6xl px-4 md:px-6">
-        <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
-          {en ? (
-            <div className="order-2 md:order-1 grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
-              <Reveal>
-                <h2 id="worth-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
-                  Oral care was never a chore. It&rsquo;s <em>time for yourself.</em>
-                </h2>
-              </Reveal>
-              <Reveal delay={150}>
-                <p className="text-[17px] md:text-[19px] leading-relaxed text-ink max-w-md">Two minutes, every night, that are only yours.</p>
-              </Reveal>
-            </div>
-          ) : (
-            <Reveal className="order-2 md:order-1"><h2 id="worth-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-          )}
-          <Reveal className="order-1 md:order-2" delay={150}>
-            <div className="panel overflow-hidden aspect-[4/5] max-h-[520px] md:max-h-none mx-auto w-full">
-              <Photo image={img.vanityTray} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_55%]" />
-            </div>
-          </Reveal>
-        </div>
-        </div>
-      </section>
-
-      {/* SECTION 8 · The mouth speaks first (approved English script PART 3). Her image pick 28 Nov: lips + metal brush
-          (lips-metal-brush-v2-flow). SAMA photo + text column, photo LEFT (sections alternate: 4 left, 6 right, 8 left). */}
-      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="speaks-h">
-        <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
-          <Reveal>
-            <div className="panel overflow-hidden aspect-[4/3] md:aspect-[4/4.2]">
-              <Photo image={img.lipsBrush} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[55%_50%]" />
-            </div>
-          </Reveal>
-          {en ? (
-            <div className="grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
-              <Reveal delay={150}>
-                <h2 id="speaks-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
-                  Sometimes the mouth is the first place a <em>change</em> shows.
-                </h2>
-              </Reveal>
-              <Reveal delay={300}>
-                <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-md">
-                  A sore tongue, a dry mouth or bleeding gums can be linked to something happening elsewhere in the body. A sign in the mouth is a reason to check, not a diagnosis.
-                </p>
-              </Reveal>
-            </div>
-          ) : (
-            <Reveal><h2 id="speaks-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-          )}
-        </div>
-      </section>
-
-      {/* SECTION 9 · The Orarito Ritual Protocol (approved English script PART 3). No photo and NO drawing (her rule 28 Nov:
-          no new drawing without her draft yes). Three numbered beats with serif numerals and fine dividers, SAMA "small numbered annotations". */}
-      <section className="surface-dark py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="protocol-h">
-        <div className="mx-auto max-w-5xl px-6  text-center">
-        {en ? (
-          <>
-            <Reveal><p className="caps-label text-on-olive-muted mb-4">WHAT WE FOLLOW, EVERY DAY</p></Reveal>
-            <Reveal delay={150}>
-              <h2 id="protocol-h" className="font-display text-[34px] md:text-[52px] leading-[1.1] mb-12 md:mb-16">
-                The Orarito Ritual <em>Protocol.</em>
-              </h2>
-            </Reveal>
-            {/* SAMA accordion (her order 28 Nov): each beat opens to one line; height slide 0.45 s, arrow turns (public/js/sama.js). Lines approved by her 28 Nov. */}
-            <div className="grid md:grid-cols-[minmax(0,340px)_1fr] gap-10 md:gap-12 items-center">
-            <Reveal delay={150}><div className="relative panel overflow-hidden aspect-[4/5] max-w-[340px] mx-auto w-full"><Photo image={img.itsTime} locale={locale} sizes="340px" /></div></Reveal>
-            <ol className="grid border-t border-cream/25 text-start">
-              {[
-                ["Notice the signs.", "Bleeding, dryness, a change in breath: a reason to check, not a diagnosis."],
-                ["Do one step tonight.", "One small step each night, shown in under a minute."],
-                ["Keep it for the long run.", "Small nightly steps add up across years, the way skincare does."],
-              ].map(([beat, line], i) => (
-                <li key={beat} className="border-b border-cream/25 py-6">
-                  <Reveal delay={300 + i * 150}>
-                    <button type="button" data-acc aria-expanded="false" aria-controls={`beat-${i}`} className="w-full grid grid-cols-[auto_1fr] items-center gap-5 text-start cursor-pointer">
-                      <span className="block font-numeral text-[44px] md:text-[56px] leading-none text-palesage">{`0${i + 1}`}</span>
-                      <span className="flex items-center justify-between gap-3 font-display text-[24px] md:text-[28px] leading-snug">
-                        {beat}
-                        <svg className="acc-arrow shrink-0" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.4" /></svg>
-                      </span>
-                    </button>
-                    <div id={`beat-${i}`} className="acc-panel"><div><p className="pt-3 text-[16px] md:text-[17px] leading-relaxed font-light text-on-olive-muted max-w-[40ch] ps-[72px] md:ps-[84px]">{line}</p></div></div>
-                  </Reveal>
-                </li>
-              ))}
-            </ol>
-            </div>
-          </>
-        ) : (
-          <Reveal><h2 id="protocol-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-        )}
-        </div>
-      </section>
-
-        </>
-      )}
 
       <Script src={BASE + "/js/sama.js"} strategy="afterInteractive" />
     </>

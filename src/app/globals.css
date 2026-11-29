@@ -405,3 +405,5 @@ header .fx-in { animation-duration: .8s; }
 .whisper-sent { --em: #F0E6DB; animation: whisperIn 1.25s ease both; }
 @keyframes whisperIn { from { opacity: 0; transform: translateY(68px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .whisper-sent { animation: none; } }
+/* Philosophy: a second colour (her order 29 Nov "not all pale, enter another colour"): the caps line in apricot on the dark photo. */
+.phil-caps { color: #E2B48C; }
