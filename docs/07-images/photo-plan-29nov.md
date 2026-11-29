@@ -130,3 +130,14 @@ Check only (no generation): `group-every-age-01`: are the teen's braces visible?
 9. `ritual-miswak` (live hub card with no photo)
 10. `ritual-oils` (live hub card with no photo)
 Next after these: `boutique-opener-shelves`, then GLP-1 #1/#3/#5, then the 4 guides' openers.
+
+## TOP 20 (her limit 29 Nov: "choose the 20 most important; more is too expensive; the rest later, section by section")
+Generate only these, in this order. Everything else (8 Texture Portraits, the rest of the "___ mouth" moments, between-teeth gap shots, floss/rinse sets, dry-night, Oral Lab extras) waits until its section opens.
+A · Live problems (3): 1 mirror-morning-02 · 2 profile-routine-02 · 3 poster-gum-line-02
+B · Hyaluronic acid hero (6): 4 ha-opener-lips-drop · 5 ha-gel-macro (also the Daily Ritual care step) · 6 ha-still-not-fresh · 7 ha-moment-morning · 8 ha-moment-meeting (confidence) · 9 ha-sting-vs-calm (comparison)
+C · Daily Ritual (3): 10 dr-opener-evening-sink · 11 dr-morning-gumline · 12 dr-space-between-person
+D · Ritual hub cards live without a photo (2): 13 ritual-miswak · 14 ritual-oils
+E · Boutique (1): 15 boutique-opener-shelves
+F · How to deal with, one opener each (4): 16 deal-bleeding-sink · 17 deal-breath-close-talk · 18 deal-dry-lips-glass · 19 deal-sensitivity-cold
+G · Hyaluronic acid moments (1): 20 ha-moment-coffee
+Already available and reused (no cost): poster-tongue, poster-spit-dont-rinse, poster-between-the-teeth, poster-replace-brush-head, engraved-wall, longevity-60s, keep-teeth-70s, mother-daughter-01, space-empty-room, dyson-story-portrait (with the Dyson story).
