@@ -5,7 +5,7 @@
 - Her rule: the new colours are ONLY for transitions between blocks and simple icons. Cards and pages keep their colours.
 - Built (her yes): Boutique teaser on a leaf-shadow wall band · My storyline on a taupe band · sensation-map icons rose · Our Philosophy caps line apricot, bold, bigger (her pick A).
 - QA (visual QA editor, desktop + phone): fixed the Storyline title that turned cream on the taupe band; rose icon line a little firmer.
-- OPEN: leaf-wall texture is only 736 px wide (soft on desktop) → ask her for a bigger file · "coveted" in Storyline is the same colour as its line (key-word rule) → ask her · SAMA transitions plan docs/06-design/sama-transitions-gap-29nov.md waits her yes (top 5: mouth-speaks curtain, Boutique curtain, name khaki strip, full-width Experience, Worth on linen) · the claude.ai preview link is stale (last 12:28 UTC 29 Nov): refresh it.
+- OPEN: leaf-wall texture is only 736 px wide (soft on desktop) → ask her for a bigger file · "coveted" in Storyline is the same colour as its line (key-word rule) → ask her · SAMA transitions plan docs/06-design/sama-transitions-gap-29nov.md waits her yes (top 5: mouth-speaks curtain, Boutique curtain, name khaki strip, full-width Experience, Worth on linen) · claude.ai preview link refreshed 15:36 UTC 29 Nov (same link).
 
 ## VISUAL QA OF THE 29 NOV HOME · DONE (29 Nov, later session)
 Checked on a local production build, desktop 1440 + phone 390, with browser checks and the visual QA editor. All 9 changes are on Home.
