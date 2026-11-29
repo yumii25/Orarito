@@ -9,7 +9,7 @@ THE DAILY RITUAL
 
 Like a night serum, the last thing on your teeth should stay until morning.
 
-**The short answer:** brush twice a day with fluoride toothpaste and spit, no rinse. Then clean between your teeth once a day. A rinse only with a reason, at another time.
+**The short answer:** brush twice a day with fluoride toothpaste and spit, no rinse. Then clean between your teeth twice a day, after each brush. A rinse only with a reason, at another time.
 
 Medically reviewed · Updated [DATE]
 
@@ -21,7 +21,7 @@ Medically reviewed · Updated [DATE]
 |---|---|
 | Rinse until it feels clean | Spit, and let the fluoride stay |
 | Scrub the front teeth, hard | Bristles tilted to the gum, every surface, lightly |
-| Floss sometimes, stop when it bleeds | Every space, every night, gently |
+| Floss sometimes, stop when it bleeds | Every space, morning and night, gently |
 | Mouthwash as the final step | A rinse with a reason, at midday |
 
 ---
@@ -60,6 +60,11 @@ ESTABLISHED AS GUIDANCE
 Why it matters: brushing twice a day instead of once lowers the risk of decay by 14%.
 How: same paste, same route, two minutes. No rinse.
 ESTABLISHED AS GUIDANCE
+
+**2 · The Space Between, again**
+What it does: clears what the night left between the teeth.
+How: floss where teeth sit tight, a tiny interdental brush where it slides in. Gently.
+(Her clinical choice: twice a day. Guidance asks for at least once a day.)
 
 ---
 
