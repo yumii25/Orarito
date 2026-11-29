@@ -46,3 +46,12 @@ Check what your rinse is for before you pour. A healthy mouth can go without a d
 | Today | Seek urgent dental care if your gums are very sore and swollen or an adult tooth feels loose. |
 | Within a week | Arrange a visit if cold leaves a lingering ache in one tooth or you notice a new hole. |
 | At your next check-up | Mention general sensitivity that is easing. Bring your interdental brushes if you're unsure of their sizes. With braces, ask how to clean under the wire. With implants, ask your implant team to show you the tools that suit you. |
+
+If dryness lasts a few weeks despite self-care, or makes eating or talking difficult, speak with your doctor. (ChatGPT: the week and check-up groupings reflect the clinical judgements in the source files and remain for her approval.)
+
+## Tonight's checklist
+1. Brush with fluoride toothpaste for about two minutes. Include the gum line, inside surfaces and back teeth.
+2. Spit out the foam. Skip the water and mouthwash.
+3. Clean both sides of each gap with floss or an interdental brush that fits.
+4. Gently clean your tongue with a scraper or soft brush. Rinse the tool afterwards.
+5. As you put your toothbrush away, look at the bristles. Replace the brush or head if they've spread out. Otherwise, plan to replace it about every three to four months.
