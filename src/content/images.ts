@@ -45,6 +45,7 @@ export const img = {
   seventies: { src: "/img/keep-teeth-70s-01.jpg", alt: { en: "A warm, confident older woman smiling with a glass of tea", ar: "سيدة مسنّة واثقة تبتسم وفي يدها كوب شاي" }, source: "Temporary", note: ai("jUIls9MLD0", "GPT 2.6"), dentistChecked: false },
   glp1: { src: "/img/glp1-water-01.jpg", alt: { en: "A woman sipping water in morning light", ar: "امرأة تشرب الماء في ضوء الصباح" }, source: "Temporary", note: ai("KLdr14pkqp", "GPT 2.6"), dentistChecked: false },
   tBrushes: { src: "/img/tools-brushes-01.jpg", alt: { en: "An electric and a manual toothbrush on travertine", ar: "فرشاة كهربائية وأخرى عادية على حجر الترافرتين" }, source: "Temporary", note: ai("yiF94eyPW9", "GPT 2.6"), dentistChecked: true },
+  tElectric: { src: "/img/tools-electric-01.jpg", alt: { en: "A cream electric toothbrush on its charging base with a spare brush head, on travertine by a mirror", ar: "فرشاة كهربائية كريمية على قاعدة الشحن مع رأس إضافي على حجر الترافرتين" }, source: "Temporary", note: "Founder's image 29 Nov, her pick for the electric brush card", dentistChecked: false },
   tHeads: { src: "/img/tools-heads-01.jpg", alt: { en: "Three replacement brush heads", ar: "ثلاثة رؤوس فرش بديلة" }, source: "Temporary", note: ai("JNuPyXKOq4", "GPT 2.6"), dentistChecked: true },
   tBetween: { src: "/img/tools-between-01.jpg", alt: { en: "A strand of floss and an interdental brush on ceramic", ar: "خيط أسنان وفرشاة بينية على سيراميك" }, source: "Temporary", note: ai("4Rq6Nv39Aa", "GPT 2.6"), dentistChecked: true },
   tWater: { src: "/img/tools-waterflosser-01.jpg", alt: { en: "A water flosser beside a glass of water", ar: "جهاز خيط مائي بجانب كوب ماء" }, source: "Temporary", note: ai("CqWQu2bEEy", "GPT 2.6"), dentistChecked: true },
@@ -63,7 +64,7 @@ export const posters: Record<string, Img> = {
 };
 
 export const categoryImage: Record<string, Img> = {
-  "electric-brushes": img.tBrushes, "manual-brushes": img.tBrushes, "replacement-heads": img.tHeads,
+  "electric-brushes": img.tElectric, "manual-brushes": img.tBrushes, "replacement-heads": img.tHeads,
   floss: posters["between-the-teeth"], "interdental-brushes": img.tBetween, "water-flossers": img.tWater,
   "tongue-cleaners": img.tTongue, toothpaste: img.tPaste, mouthwash: img.tRinse,
   "braces-aligners": img.tOrtho, "dry-mouth": img.glp1, "tool-hygiene": img.tBrushes,

@@ -32,7 +32,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ local
           </dl>
           {c.step && <Link href={`/${locale}/show-me-how/${c.step}`} className="btn-secondary justify-self-start">{en ? "Show me how to use it" : "ورّيني طريقة الاستخدام"}</Link>}
         </div>
-        <div className="h-80 panel overflow-hidden">{categoryImage[c.slug] && <Photo image={categoryImage[c.slug]} locale={locale} />}</div>
+        <div className="h-80 panel overflow-hidden">{categoryImage[c.slug] && <Photo image={categoryImage[c.slug]} locale={locale} pos={c.slug === "electric-brushes" ? "50% 22%" : undefined} />}</div>
       </section>
 
       {compare.length >= 2 && (
