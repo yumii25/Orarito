@@ -1,4 +1,6 @@
-# ChatGPT structure review v1 (29 Nov 2026) · pasted by the founder · REVIEW, not approved
+# ChatGPT structure review v1 (29 Nov 2026) · pasted by the founder
+
+> **STATUS (29 Nov, later): PARTLY SUPERSEDED by her order "get back all the emotions and all the protocols".** Kept from this review: 4 signature rituals; Our Philosophy at the top (boutique wall, also in Experience); quiz entry under the contrast; Whisper It once at the end; hero/first card → the Ritual (Daily Ritual page when built); Smile Profile 4 questions. NOT applied (sections stay on Home): the 10-section cut, Tonight's step + Protocol moving to Ritual, 1 billion moving to the bleeding guide, Worth and The mouth speaks first leaving Home, merging Seen + Pink in the sink. Still OPEN: where the hyaluronic acid Home feature goes (the Boutique teaser stays for now). Current truth = CLAUDE.md "Decisions taken".
 (Saved from her paste. ChatGPT's independent opinion on docs/04-structure/home-structure-plan-v1-29nov.md.)
 
 Verdict: keep the approved hero and fix where its button goes. On main, "Start tonight's step" opens the 21-day programme and "The Morning & Evening Ritual" opens the Smile Profile quiz, so a woman who wants tonight's routine can miss it. Give the Daily Ritual its own page: hero button → the evening steps; first signature card → the full morning and evening routine; no quiz, enrolment or swipe needed.
