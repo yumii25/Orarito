@@ -406,7 +406,7 @@ header .fx-in { animation-duration: .8s; }
 @keyframes whisperIn { from { opacity: 0; transform: translateY(68px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .whisper-sent { animation: none; } }
 /* Philosophy: a second colour (her order 29 Nov "not all pale, enter another colour"): the caps line in apricot on the dark photo. */
-.phil-caps { color: #E2B48C; }
+.phil-caps { color: #E2B48C; font-weight: 700 !important; letter-spacing: .22em !important; } /* her pick A 29 Nov: only this line carries the colour pop, bolder + bigger */
 
 /* ===== MOTION PLAN 29 Nov (visual director, docs/06-design/motion-plan-29nov.md): SAMA moves stretched to our content. All off under reduced motion. */
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }

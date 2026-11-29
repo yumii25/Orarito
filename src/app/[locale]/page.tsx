@@ -93,7 +93,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           {en ? (
             <>
               <Reveal><h2 id="closing-h" className="font-display text-[48px] md:text-[80px] leading-[1.05]">Our Philosophy</h2></Reveal>
-              <Reveal delay={150}><p className="caps-label !text-[15px] md:!text-[18px] phil-caps">One step tonight. Years of it to come.</p></Reveal>
+              <Reveal delay={150}><p className="caps-label !text-[16px] md:!text-[20px] phil-caps">One step tonight. Years of it to come.</p></Reveal>
               <Reveal delay={300}>
                 <p className="text-[18px] md:text-[21px] leading-relaxed max-w-2xl !font-normal">
                   At Orarito, the aesthetic and wellness duo, we combine oral skincare with a longevity-minded approach in one calm space of ritual, boutique and lab, supporting your smile, your wellbeing, and the years ahead.
