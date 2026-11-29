@@ -1,0 +1,16 @@
+# ChatGPT structure review v1 (29 Nov 2026) · pasted by the founder · REVIEW, not approved
+(Saved from her paste. ChatGPT's independent opinion on docs/04-structure/home-structure-plan-v1-29nov.md.)
+
+Verdict: keep the approved hero and fix where its button goes. On main, "Start tonight's step" opens the 21-day programme and "The Morning & Evening Ritual" opens the Smile Profile quiz, so a woman who wants tonight's routine can miss it. Give the Daily Ritual its own page: hero button → the evening steps; first signature card → the full morning and evening routine; no quiz, enrolment or swipe needed.
+
+Answers:
+1. Whisper It: at the END of Home, once. Keep "always in a whisper" in the founder's story.
+2. Philosophy photo: the boutique wall (her decision; the repeat in Experience is intentional).
+3. Boutique twice: remove the generic teaser, keep the Experience slide; use the space for a hyaluronic acid story.
+4. Hyaluronic acid: a short Home feature + a full Boutique page; Ritual shows when the care step fits.
+5. Awareness quiz: right below the usual-vs-Orarito comparison as an optional next action; remove the temporary hero link.
+6. Smile Profile: 4 questions (treatment follow-up inside question 4).
+7. 18 sections: too many; recommends 10.
+
+Recommended Home (10):
+1 Hero (keep words/image; fix button destination) · 2 Our signature rituals (4 cards; Morning & Evening visible without swipe) · 3 Our Philosophy + Longevity, name explanation beneath · 4 Seen + Pink in the sink merged (direct entrances to bleeding, breath, dryness, sensitivity guides; the 1-billion statistic moves to the bleeding guide) · 5 A usual routine / The Orarito Ritual (+ awareness quiz below; Protocol and Tonight's step move into Ritual) · 6 Campaign film (untouched; replaces the quote strip pause) · 7 Hyaluronic acid feature (replaces the Boutique teaser) · 8 The Orarito Experience (3 places, each opens its hub; boutique wall stays) · 9 My storyline + Every age (group portrait closes the story) · 10 Whisper It above the footer (confirm the form works first).
