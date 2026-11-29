@@ -1,4 +1,5 @@
 # Wide curtain-banner prompts · 29 Nov 2026 (her request)
+> **NOT USED (her decision 29 Nov): the stone-sink photo stays as it is ("very good, don't change it"). The issue is the motion, not the photo.**
 Why: the two Home curtain banners (Pink in the sink · Longevity) use fixed backgrounds (SAMA curtain wipe). Our files are portrait and small (1116×1650, 896×1200), so the browser blows them up and crops a slice → blurry, "deformed". These prompts ask for the SAME scenes as wide 16:9 images, 2880 px+ wide. She generates them in Google Flow (her tool, her credits). Attach the current file as the reference image in each case.
 
 ---
