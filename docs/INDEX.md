@@ -116,3 +116,5 @@ If a file is not listed here, add it here in the same commit.
 - docs/08-build/home-after-film-5-cream-blocks-29nov.jpg: screenshot of the 5 cream blocks after the film (desktop, labelled), for her colour decision
 - docs/06-design/motion-plan-29nov.md: the 10 SAMA motion additions inside Home blocks (visual director)
 - docs/06-design/sama-transitions-gap-29nov.md: SAMA transitions BETWEEN blocks vs our Home, boundary by boundary, top 5 changes (waits her yes)
+- docs/06-design/refs/: her palette card (OLIVE/SAND/ROSE/TAUPE/IVORY), leaf-shadow wall + green onyx originals, palette-preview-board-29nov.jpg (measured hex, waits her yes)
+- public/textures/: leaf-shadow-wall.webp, green-onyx.webp (not used on any page yet)
