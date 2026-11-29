@@ -14,3 +14,9 @@ Answers:
 
 Recommended Home (10):
 1 Hero (keep words/image; fix button destination) · 2 Our signature rituals (4 cards; Morning & Evening visible without swipe) · 3 Our Philosophy + Longevity, name explanation beneath · 4 Seen + Pink in the sink merged (direct entrances to bleeding, breath, dryness, sensitivity guides; the 1-billion statistic moves to the bleeding guide) · 5 A usual routine / The Orarito Ritual (+ awareness quiz below; Protocol and Tonight's step move into Ritual) · 6 Campaign film (untouched; replaces the quote strip pause) · 7 Hyaluronic acid feature (replaces the Boutique teaser) · 8 The Orarito Experience (3 places, each opens its hub; boutique wall stays) · 9 My storyline + Every age (group portrait closes the story) · 10 Whisper It above the footer (confirm the form works first).
+
+## Part 2 of her paste: the whole site
+- Ritual = where she learns what to do: Daily Ritual, brushing and flossing methods, tongue scraping, how to use a rinse, the four "how to deal with" guides; Smile Profile, awareness quiz and 21-Day each need a distinct entrance and result; move the practical sensitivity guide here from Oral Lab.
+- Oral boutique = where she chooses what to use: toothpaste, brushes, floss, interdental brushes, water flossers, tongue tools, mouthwash; the hyaluronic acid page lives here (sensation → habit → what it may offer → evidence per use → limits → fair comparison → her decision → link back to the Ritual step).
+- Oral Lab = where she understands the science: two entrances (oral microbiome; mouth and body); each article answers her question early, explains what was studied, association vs cause, limits, reviewer and sources.
+- Check before approving a build (phone): hero → evening steps; first ritual card → morning and evening routine; first-three-screens on the rendered mobile page.
