@@ -170,7 +170,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
           <div className="mx-auto max-w-6xl">
             <Reveal><h2 id="cmp-h" className="font-display font-light text-[32px] md:text-[46px] text-center">Side by <em>side</em></h2></Reveal>
             <Reveal delay={150}><p className="mt-3 text-center text-[14px] text-ink/75">Evidence: <span aria-hidden="true">●●●</span> established · <span aria-hidden="true">●●○</span> moderate · <span aria-hidden="true">●○○</span> still being studied</p></Reveal>
-            <ul className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+            <ul className="mt-10 grid grid-cols-1 sm:grid-cols-2 [&>li]:min-w-0 lg:grid-cols-3 gap-4 md:gap-5">
               {g.compare.rows.map((r, i) => {
                 const ev = (r[2] || "").toLowerCase();
                 const dots = ev.startsWith("established") ? 3 : ev.startsWith("moderate") ? 2 : 1;
@@ -180,7 +180,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
                     <Reveal delay={150 + (i % 3) * 150} className="h-full">
                       <div className={`panel h-full p-6 md:p-7 grid content-start gap-3 shadow-[0_10px_30px_rgba(42,35,27,.10)] ${cls}`}>
                         <h3 className="font-display text-[25px] md:text-[27px] leading-[1.12]"><Rich text={r[0]} /></h3>
-                        <p className="flex items-center gap-2 whitespace-nowrap" aria-label={`Evidence: ${r[2]}`}>
+                        <p className="flex flex-wrap items-center gap-x-2 gap-y-1 sm:flex-nowrap sm:whitespace-nowrap" aria-label={`Evidence: ${r[2]}`}>
                           {[0, 1, 2].map((k) => <span key={k} aria-hidden="true" className={`inline-block shrink-0 w-3 h-3 rounded-full border border-current ${k < dots ? "bg-current" : ""}`} />)}
                           <span className="caps-label opacity-80 ms-1">{(r[2] || "").split(/[(,;]/)[0]}</span>
                         </p>
