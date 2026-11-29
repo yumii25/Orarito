@@ -1,4 +1,12 @@
-# Orarito · STATUS BOARD (the one page to look at) · updated 28 Nov 2026, late
+# Orarito · STATUS BOARD (the one page to look at) · updated 29 Nov 2026
+
+## TODAY 29 Nov (latest)
+- Own repo yumii25/orarito. Team = 10 agents (+ site architect). Writing is shared with ChatGPT (master prompt docs/05-content/CHATGPT-MASTER-PROMPT-writing-tasks-29nov.md; drafts in docs/05-content/chatgpt/).
+- Home PUBLISHED (her yes): 4 signature rituals · Our Philosophy + longevity moved up (boutique-wall photo, also kept in Experience) · Whisper It once · Experience 3 places.
+- Daily Ritual: ChatGPT v1 saved; her decisions recorded in CLAUDE.md; ChatGPT writing v2 (hyaluronic acid as the hero, Mouth Loob way) via docs/05-content/CHATGPT-PROMPT-task1b-daily-ritual-v2-hyaluronic-29nov.md.
+- Structure: ChatGPT review saved (docs/04-structure/chatgpt-structure-review-v1-29nov.md). Found: hero button → 21-Day and first card → Smile Profile quiz, so neither opens her routine. Fix = Daily Ritual page + both links to it: WAITS her yes.
+- Waiting her: yes to the Daily Ritual page + links; the 10-section Home proposal (moves approved sections to Ritual); adult toothpaste amount.
+
 
 Preview link: https://claude.ai/artifact/KWLaKFbcKwEddHqR2cbvfA
 Rule: nothing moves to "Built" without (1) words approved by her, (2) the editorial director, (3) the visual QA editor.
