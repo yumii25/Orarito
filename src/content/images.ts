@@ -64,7 +64,7 @@ export const posters: Record<string, Img> = {
 
 export const categoryImage: Record<string, Img> = {
   "electric-brushes": img.tBrushes, "manual-brushes": img.tBrushes, "replacement-heads": img.tHeads,
-  floss: img.tBetween, "interdental-brushes": img.tBetween, "water-flossers": img.tWater,
+  floss: posters["between-the-teeth"], "interdental-brushes": img.tBetween, "water-flossers": img.tWater,
   "tongue-cleaners": img.tTongue, toothpaste: img.tPaste, mouthwash: img.tRinse,
   "braces-aligners": img.tOrtho, "dry-mouth": img.glp1, "tool-hygiene": img.tBrushes,
 };
