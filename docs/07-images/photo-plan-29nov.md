@@ -15,7 +15,7 @@ House look for every new photo: travertine, cream plaster, olive, soft window li
 | `longevity-60s-01.jpg` | Silver-haired woman, 60s, open laugh, linen shirt, olive tree, arched niche | **Use** (teeth look very even and bright: anatomical check, may need a softer-teeth retouch) | **Oral Lab · Beyond the mouth · P5 Memory** (keeping your mind and your teeth as you age). Replaces the P5 prompt. |
 | `mother-daughter-01.jpg` | Round mirror: teen with braces holding an interdental brush, hijabi mother laughing behind her, arched window, olive | **Use** | **Braces hub · opener** (Pattern A). The only place a teen with braces is allowed; it shows the exact braces moment (interdental brush) plus the parent who reads the hub. |
 | `mother-daughter-braces-v2-tools-flow.jpg` | Same scene + electric brush, aligner case, clear aligner, water flosser, tongue scraper on the counter | **Drop** | Near-duplicate of v1 (never two near each other); the counter shows a clear aligner while the teen wears fixed braces (wrong logic); a tiny logo on the brush. |
-| `dyson-story-portrait-v1-flow.jpg` | Tight portrait, a "dyson camera RFID" camera-brush in the mouth | **Drop** | Readable brand name (rule: no brands), green AI artefact on the teeth, yellowed teeth, product not sold in Kuwait. |
+| `dyson-story-portrait-v1-flow.jpg` | Tight portrait, a Dyson camera-brush in the mouth | **USE (her decision 29 Nov: "I generated it to put it with the Dyson")** | Goes with the Dyson story (awareness quiz "Did you know" Dyson panel / Dyson card). The brand name is intended here (the story is about Dyson). Before launch: retouch the green AI fault on the teeth and the yellow tone; her anatomical check. |
 | `poster-brushing-technique.jpg` | Hands brushing a pearl dental model, bristles on the chewing surface | **Fix (reshoot)** | Ritual · Brush · The Gum-Line Method. Teaches the wrong gesture as it stands: never place it. See B7. |
 | `poster-replace-brush-head.jpg` | Splayed old electric head beside a new one on a travertine slab, a hand reaching | **Use** | **Ritual · Brush page · "When to replace your brush"** (her order 28 Nov: this idea belongs there). Not the Home `its-time` card: different page, no repeat. |
 | `poster-spit-dont-rinse.jpg` | Travertine basin, bamboo brush on the rim, untouched ribbed glass of water, evening lamp | **Use** | **Daily Ritual · The Evening Ritual, the "spit, don't rinse" beat.** The full glass left untouched IS the instruction. |
@@ -130,3 +130,14 @@ Check only (no generation): `group-every-age-01`: are the teen's braces visible?
 9. `ritual-miswak` (live hub card with no photo)
 10. `ritual-oils` (live hub card with no photo)
 Next after these: `boutique-opener-shelves`, then GLP-1 #1/#3/#5, then the 4 guides' openers.
+
+## TOP 20 (her limit 29 Nov: "choose the 20 most important; more is too expensive; the rest later, section by section")
+Generate only these, in this order. Everything else (8 Texture Portraits, the rest of the "___ mouth" moments, between-teeth gap shots, floss/rinse sets, dry-night, Oral Lab extras) waits until its section opens.
+A · Live problems (3): 1 mirror-morning-02 · 2 profile-routine-02 · 3 poster-gum-line-02
+B · Hyaluronic acid hero (6): 4 ha-opener-lips-drop · 5 ha-gel-macro (also the Daily Ritual care step) · 6 ha-still-not-fresh · 7 ha-moment-morning · 8 ha-moment-meeting (confidence) · 9 ha-sting-vs-calm (comparison)
+C · Daily Ritual (3): 10 dr-opener-evening-sink · 11 dr-morning-gumline · 12 dr-space-between-person
+D · Ritual hub cards live without a photo (2): 13 ritual-miswak · 14 ritual-oils
+E · Boutique (1): 15 boutique-opener-shelves
+F · How to deal with, one opener each (4): 16 deal-bleeding-sink · 17 deal-breath-close-talk · 18 deal-dry-lips-glass · 19 deal-sensitivity-cold
+G · Hyaluronic acid moments (1): 20 ha-moment-coffee
+Already available and reused (no cost): poster-tongue, poster-spit-dont-rinse, poster-between-the-teeth, poster-replace-brush-head, engraved-wall, longevity-60s, keep-teeth-70s, mother-daughter-01, space-empty-room, dyson-story-portrait (with the Dyson story).

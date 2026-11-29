@@ -14,7 +14,7 @@ Read first:
 </context>
 
 <task>
-Review the photo plan and give the founder a second opinion: where each unused photo should go, what is missing, and full prompts for the top 10 new photos.
+Review the photo plan and give the founder a second opinion. She can generate ONLY 20 photos now: use the "TOP 20" list at the end of docs/07-images/photo-plan-29nov.md (say if you would swap any, max 3 swaps with why), and write full prompts for those 20.
 </task>
 
 <constraints>
@@ -31,7 +31,7 @@ Save as docs/07-images/chatgpt-photo-review-v1-<date>.md, containing:
 1) Where you agree / disagree with Claude's plan (bullets, with why).
 2) Unused photos: your placement (page · section · why).
 3) Missing photos: your final list, in build order, with priority.
-4) Full prompts for the top 10, ready to paste into Google Flow.
+4) Full prompts for the TOP 20, ready to paste into Google Flow.
 </output_format>
 
 <example>
