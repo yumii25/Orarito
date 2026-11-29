@@ -113,3 +113,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/05-content/awareness-quiz-AUDIT-28nov.md — Awareness Quiz audit by orarito-dental-quiz-auditor: drop q6, rewrite q8, add miswak + children toothpaste (9 questions), answer-position fix, safety flags (proposal, waits her yes), 28 Nov.
 - docs/HANDOFF-NEXT-CHAT-28nov.md — handoff for the next chat: rules, what is built, open decisions, next steps (28 Nov late).
 - docs/05-content/awareness-quiz-AUDIT-28nov.md — Gulf dental quiz auditor's audit of the Awareness Quiz (28 Nov).
+- docs/08-build/home-after-film-5-cream-blocks-29nov.jpg: screenshot of the 5 cream blocks after the film (desktop, labelled), for her colour decision
