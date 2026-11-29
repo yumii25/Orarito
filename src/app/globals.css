@@ -407,3 +407,40 @@ header .fx-in { animation-duration: .8s; }
 @media (prefers-reduced-motion: reduce) { .whisper-sent { animation: none; } }
 /* Philosophy: a second colour (her order 29 Nov "not all pale, enter another colour"): the caps line in apricot on the dark photo. */
 .phil-caps { color: #E2B48C; }
+
+/* ===== MOTION PLAN 29 Nov (visual director, docs/06-design/motion-plan-29nov.md): SAMA moves stretched to our content. All off under reduced motion. */
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.fx.fx-fade { transform: none; }
+.fx-in.fx-fade { animation-name: fadeIn; }                                   /* 1 photos fade, words rise */
+.num-curtain { clip-path: inset(100% 0 0 0); transition: clip-path 1.25s ease; } /* 2 the curtain on 1B */
+.num-curtain.io-in { clip-path: inset(0 0 0 0); }
+.sense-chip { position: relative; }                                          /* 3 one ring answers the tap */
+.sense-chip[aria-pressed="true"]::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 1px solid #B18D6C; animation: chipRing .9s ease-out both; pointer-events: none; }
+@keyframes chipRing { from { transform: scale(1); opacity: .6; } to { transform: scale(1.15); opacity: 0; } }
+.vs-wait { opacity: 0; transition: opacity .6s ease .45s; }                   /* 4 the verdict arrives after both cards */
+.vs-wait.io-in { opacity: 1; }
+.vs-wait:not(.io-in) *, .vs-wait:not(.io-in)::before, .vs-wait:not(.io-in)::after, .sheen-wait:not(.io-in)::after, .sheen-wait:not(.io-in)::before { animation-play-state: paused !important; }
+.line-draw > li { position: relative; }                                      /* 5 the Protocol lines draw */
+.line-draw > li::after { content: ""; position: absolute; inset-inline: 0; bottom: 0; height: 1px; background: rgba(254,252,244,.25); transform: scaleX(0); transform-origin: left; transition: transform .6s ease; }
+[dir="rtl"] .line-draw > li::after { transform-origin: right; }
+.line-draw.io-in > li::after { transform: scaleX(1); }
+.line-draw.io-in > li:nth-child(1)::after { transition-delay: .45s; } .line-draw.io-in > li:nth-child(2)::after { transition-delay: .6s; } .line-draw.io-in > li:nth-child(3)::after { transition-delay: .75s; }
+.frame-open { clip-path: inset(10% 0 10% 0 round 28px); transition: clip-path 1.25s ease; } /* 6 the film opens like a frame */
+.frame-open.io-in { clip-path: inset(0 round 28px); }
+@media (hover: hover) { .shelf-photo img { transition: transform .9s cubic-bezier(.2,.7,.2,1); } .shelf-photo:hover img { transform: scale(1.06); } } /* 7 */
+.exp-dot { transition: width .5s ease; position: relative; overflow: hidden; }   /* 8 the Experience shows its rhythm */
+.exp-dot[aria-current="true"] { width: 28px; border-radius: 999px; }
+.exp-dot[aria-current="true"]::after { content: ""; position: absolute; inset: 0; background: rgba(42,35,27,.55); transform-origin: left; animation: dotFill 2s linear both; }
+@keyframes dotFill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.sig-write { clip-path: inset(0 100% 0 0); transition: clip-path 1.6s ease-out .6s; } /* 9 the signature writes itself */
+[dir="rtl"] .sig-write { clip-path: inset(0 0 0 100%); }
+.sig-write.io-in { clip-path: inset(0 0 0 0); }
+.whisper-btn:not(:disabled) { animation: samaPulse 3.2s ease-out infinite; }  /* 10 the last call breathes */
+@media (prefers-reduced-motion: reduce) {
+  .num-curtain, .frame-open, .sig-write { clip-path: none !important; transition: none; }
+  .vs-wait { opacity: 1; transition: none; }
+  .line-draw > li::after { transform: none; transition: none; }
+  .sense-chip[aria-pressed="true"]::after, .exp-dot[aria-current="true"]::after, .whisper-btn { animation: none !important; }
+}
+.exp-dot[aria-current="true"] { background: var(--color-khaki); }
+.exp-dot[aria-current="true"]::after { background: var(--color-ink); }

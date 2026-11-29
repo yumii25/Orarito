@@ -44,7 +44,7 @@ export function WhisperMock() {
           className={`w-full rounded-[20px] border bg-white px-5 py-4 text-[16px] leading-relaxed resize-none focus:outline-none focus-visible:ring-2 focus-visible:ring-olive ${err ? "border-[#7F4726] border-2" : "hairline"}`} />
       )}
       {err && <p id="whisper-note" role="alert" className="text-[15px] text-[#7F4726] text-start">{state === "off" ? "Not connected yet (setup)." : "It didn't go through. Please try again."}</p>}
-      <button type="submit" disabled={state === "sending" || (state !== "sent" && q.trim().length < 3)} className="btn-rect justify-self-center md:justify-self-start disabled:opacity-50">
+      <button type="submit" disabled={state === "sending" || (state !== "sent" && q.trim().length < 3)} className="btn-rect whisper-btn justify-self-center md:justify-self-start disabled:opacity-50">
         {state === "sent" ? "Ask another" : "Whisper it"}
       </button>
     </form>

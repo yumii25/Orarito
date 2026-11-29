@@ -166,27 +166,6 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           <h2 id="name-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
         )}
       </section>
-      {/* SECTION 2 · Seen + sensation map (approved English script PART 3). No photo. SAMA: centred serif title, generous white space, fade-up. */}
-      <section className="mx-auto max-w-4xl px-6 py-20 md:py-28 text-center" aria-labelledby="seen-h">
-        {en ? (
-          <div className="grid gap-6 md:gap-8 justify-items-center">
-            <Reveal>
-              <h2 id="seen-h" className="font-display title-accent text-[30px] md:text-[46px] leading-[1.15] max-w-3xl">
-                You track your sleep, your steps and your skincare routine. Your mouth keeps a <em>record</em> too.
-              </h2>
-            </Reveal>
-            <Reveal delay={150}>
-              <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-xl">
-                Tap what you notice today. We&rsquo;ll tell you what it may mean, and what to do tonight.
-              </p>
-            </Reveal>
-            <SensationMap />
-          </div>
-        ) : (
-          <Reveal><h2 id="seen-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-        )}
-      </section>
-
       {/* SECTION 3 · The jolt (approved English script PART 3). SAMA page rhythm (SAMA-motion-instructions §1):
           photo banner with a centred serif title + curtain wipe (fixed background, page scrolls over it, 25% dark overlay)
           → a rounded sage card overlaps the bottom of the photo (half over the photo, half over the cream). */}
@@ -221,6 +200,27 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         )}
       </section>
 
+      {/* SECTION 2 · Seen (merged with Pink in the sink, her yes 29 Nov: banner + card first, then the chips) · Seen + sensation map (approved English script PART 3). No photo. SAMA: centred serif title, generous white space, fade-up. */}
+      <section className="mx-auto max-w-4xl px-6 py-20 md:py-28 text-center" aria-labelledby="seen-h">
+        {en ? (
+          <div className="grid gap-6 md:gap-8 justify-items-center">
+            <Reveal>
+              <h2 id="seen-h" className="font-display title-accent text-[30px] md:text-[46px] leading-[1.15] max-w-3xl">
+                You track your sleep, your steps and your skincare routine. Your mouth keeps a <em>record</em> too.
+              </h2>
+            </Reveal>
+            <Reveal delay={150}>
+              <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-xl">
+                Tap what you notice today. We&rsquo;ll tell you what it may mean, and what to do tonight.
+              </p>
+            </Reveal>
+            <SensationMap />
+          </div>
+        ) : (
+          <Reveal><h2 id="seen-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
+      </section>
+
       {/* SECTION 3B · Why we care: the 1 billion (her decisions 28 Nov: dark surface, words final, NO drawing, NO image).
           Source verified at WHO "Oral health" fact sheet (who.int, 17 Mar 2025): "Severe periodontal diseases are estimated to affect
           more than 1 billion cases worldwide"; her order: write "people". Spec: docs/proposals/gum-bleeding-story-from-sama-carousel-28nov.md */}
@@ -230,7 +230,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           <>
             <Reveal><p className="caps-label text-on-olive-muted">ACCORDING TO WHO</p></Reveal>
             <Reveal delay={150}>
-              <p aria-hidden="true" className="font-display leading-[.82] mt-6 mb-6 flex items-start" style={{ fontVariantNumeric: "lining-nums", fontFeatureSettings: '"lnum" 1', fontSize: "clamp(150px, 30vw, 440px)", letterSpacing: "-0.02em" }}>
+              <p aria-hidden="true" data-io className="num-curtain font-display leading-[.82] mt-6 mb-6 flex items-start" style={{ fontVariantNumeric: "lining-nums", fontFeatureSettings: '"lnum" 1', fontSize: "clamp(150px, 30vw, 440px)", letterSpacing: "-0.02em" }}>
                 1B<span style={{ color: "#D9A27C", fontSize: ".38em", marginLeft: ".06em", marginTop: ".12em" }}>+</span>
               </p>
             </Reveal>
@@ -255,7 +255,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       <section className="bg-linen py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="step-h">
         <div className="mx-auto max-w-6xl px-4 md:px-6">
         <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
-          <Reveal>
+          <Reveal className="fx-fade">
             <div className="panel overflow-hidden aspect-[4/5] max-h-[520px] md:max-h-none mx-auto w-full md:w-auto">
               <Photo image={img.mirror} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_35%]" />
             </div>
@@ -304,14 +304,14 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                   <p className="goal-bar">goal: clean for today</p>
                 </div>
               </Reveal>
-              <div className="vs-badge" aria-hidden="true"><span>VS.</span></div>
+              <div className="vs-badge vs-wait" data-io aria-hidden="true"><span>VS.</span></div>
               <Reveal delay={300}>
                 <div className="moment-mocha panel h-full p-8 md:p-10 grid gap-6 content-between text-center">
                   <div className="grid gap-3">
                     <h3 className="font-display text-[28px] md:text-[32px]">The Orarito Ritual</h3>
                     <p className="text-[17px]">the right step, in the right order</p>
                   </div>
-                  <p className="goal-bar goal-bar--shine">goal: a smile that stays healthy for years</p>
+                  <p className="goal-bar goal-bar--shine sheen-wait" data-io>goal: a smile that stays healthy for years</p>
                 </div>
               </Reveal>
             </div>
@@ -347,7 +347,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           ) : (
             <Reveal className="order-2 md:order-1"><h2 id="worth-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
           )}
-          <Reveal className="order-1 md:order-2" delay={150}>
+          <Reveal className="order-1 md:order-2 fx-fade" delay={150}>
             <div className="panel overflow-hidden aspect-[4/5] max-h-[520px] md:max-h-none mx-auto w-full">
               <Photo image={img.vanityTray} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[50%_55%]" />
             </div>
@@ -370,7 +370,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           (lips-metal-brush-v2-flow). SAMA photo + text column, photo LEFT (sections alternate: 4 left, 6 right, 8 left). */}
       <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="speaks-h">
         <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
-          <Reveal>
+          <Reveal className="fx-fade">
             <div className="panel overflow-hidden aspect-[4/3] md:aspect-[4/4.2]">
               <Photo image={img.lipsBrush} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[55%_50%]" />
             </div>
@@ -409,13 +409,13 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             {/* SAMA accordion (her order 28 Nov): each beat opens to one line; height slide 0.45 s, arrow turns (public/js/sama.js). Lines approved by her 28 Nov. */}
             <div className="grid md:grid-cols-[minmax(0,340px)_1fr] gap-10 md:gap-12 items-center">
             <Reveal delay={150}><div className="relative panel overflow-hidden aspect-[4/5] max-w-[340px] mx-auto w-full"><Photo image={img.itsTime} locale={locale} sizes="340px" /></div></Reveal>
-            <ol className="grid border-t border-cream/25 text-start">
+            <ol data-io className="line-draw grid border-t border-cream/25 text-start">
               {[
                 ["Notice the signs.", "Bleeding, dryness, a change in breath: a reason to check, not a diagnosis."],
                 ["Do one step tonight.", "One small step each night, shown in under a minute."],
                 ["Keep it for the long run.", "Small nightly steps add up across years, the way skincare does."],
               ].map(([beat, line], i) => (
-                <li key={beat} className="border-b border-cream/25 py-6">
+                <li key={beat} className="line-beat py-6">
                   <Reveal delay={300 + i * 150}>
                     <button type="button" data-acc aria-expanded="false" aria-controls={`beat-${i}`} className="w-full grid grid-cols-[auto_1fr] items-center gap-5 text-start cursor-pointer">
                       <span className="block font-numeral text-[44px] md:text-[56px] leading-none text-palesage">{`0${i + 1}`}</span>
@@ -442,7 +442,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           (the film has its own burned-in lines and a "Coming soon" end card). Position on the page: her call. */}
       <section className="mx-auto max-w-6xl px-4 md:px-6 pb-16 md:pb-24" aria-label="Orarito film">
         <Reveal>
-          <div className="panel overflow-hidden bg-ink aspect-video shadow-[0_10px_30px_rgba(42,35,27,.12)]">
+          <div data-io className="frame-open panel overflow-hidden bg-ink aspect-video shadow-[0_10px_30px_rgba(42,35,27,.12)]">
             <FilmLoop
               src={`${BASE}/video/orarito-ad-1080p-silent.mp4`}
               poster={`${BASE}/video/orarito-ad-poster-notext.jpg`}
@@ -470,8 +470,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
               )}
             </div>
           </Reveal>
-          <Reveal delay={150}>
-            <div className="panel overflow-hidden h-full min-h-[300px] md:min-h-[520px] relative">
+          <Reveal delay={150} className="fx-fade">
+            <div className="panel overflow-hidden h-full min-h-[300px] md:min-h-[520px] relative shelf-photo">
               <Photo image={img.pouch} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[40%_50%]" />
             </div>
           </Reveal>
@@ -517,7 +517,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           her title idea 'never meant to be dull', Mouth Loob 'other skin' adapted (legal list), her chair, Orarito = the place that gathers us (not a routine). */}
       <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="story-h">
         <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
-          <Reveal>
+          <Reveal className="fx-fade">
             <div className="panel overflow-hidden h-full min-h-[300px] md:min-h-[600px] relative">
               {/* framed on the engraved ORARITO sign, floor cropped (her order 28 Nov) */}
               <div className="absolute inset-0 origin-top scale-[1.35]"><Photo image={img.roomSign} locale={locale} sizes="(min-width: 768px) 60vw, 100vw" className="object-[50%_0%]" /></div>
@@ -536,7 +536,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                   </p>
                   <div className="grid gap-0 text-terracotta">
                     <p className="font-display italic text-[17px]">Until tonight,</p>
-                    <p className="text-[24px] md:text-[26px] leading-[1.1]" style={{ fontFamily: "var(--font-signature)" }}>Yumna Aboughaly</p>
+                    <p data-io className="sig-write text-[24px] md:text-[26px] leading-[1.1]" style={{ fontFamily: "var(--font-signature)" }}>Yumna Aboughaly</p>
                   </div>
                 </>
               ) : (
@@ -565,7 +565,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         ) : (
           <Reveal><h2 id="everyage-h" className="text-[16px] tracking-wide mb-8" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
         )}
-        <Reveal delay={300}>
+        <Reveal delay={300} className="fx-fade">
           <div className="panel overflow-hidden aspect-[1024/579]">
             <Photo image={img.group} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" className="object-[35%_55%]" />
           </div>

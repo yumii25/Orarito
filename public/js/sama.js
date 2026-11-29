@@ -32,7 +32,11 @@
       btn.setAttribute("aria-expanded", open ? "false" : "true");
     });
   }
+  // Motion plan 29 Nov (visual director): [data-io] elements get .io-in once on screen (threshold .15); CSS does the rest.
+  var io = ("IntersectionObserver" in window) ? new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("io-in"); io.unobserve(e.target); } }); }, { threshold: 0.15 }) : null;
+  function initIo(el) { if (el.__io) return; el.__io = 1; if (!io || window.matchMedia("(prefers-reduced-motion: reduce)").matches) el.classList.add("io-in"); else io.observe(el); }
   function run() {
+    document.querySelectorAll("[data-io]").forEach(initIo);
     document.querySelectorAll("[data-exp]").forEach(initExp);
     document.querySelectorAll("[data-acc]").forEach(initAcc);
   }
