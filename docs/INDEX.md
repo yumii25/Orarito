@@ -118,3 +118,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/06-design/sama-transitions-gap-29nov.md: SAMA transitions BETWEEN blocks vs our Home, boundary by boundary, top 5 changes (waits her yes)
 - docs/06-design/refs/: her palette card (OLIVE/SAND/ROSE/TAUPE/IVORY), leaf-shadow wall + green onyx originals, palette-preview-board-29nov.jpg (measured hex, waits her yes)
 - public/textures/: leaf-shadow-wall.webp, green-onyx.webp (not used on any page yet)
+- docs/07-images/prompts-wide-curtain-banners-29nov.md: Flow prompts for wide 16:9 versions of the shadow wall + stone sink curtain banners (her request 29 Nov)
