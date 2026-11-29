@@ -120,3 +120,4 @@ If a file is not listed here, add it here in the same commit.
 - public/textures/: leaf-shadow-wall.webp, green-onyx.webp (not used on any page yet)
 - docs/07-images/prompts-wide-curtain-banners-29nov.md: Flow prompts for wide 16:9 versions of the shadow wall + stone sink curtain banners (her request 29 Nov)
 - docs/07-images/daily-ritual-prompts-29nov.md: 5 photo prompts for the Daily Ritual page (from ChatGPT's v1 + photo plan B1)
+- docs/05-content/CHATGPT-TODAY-delegation-29nov.md: the 9 ChatGPT writing tasks for today, in order (master prompt tasks 6–9 added: how-to-deal ×4, Whisper page, About, legal drafts)

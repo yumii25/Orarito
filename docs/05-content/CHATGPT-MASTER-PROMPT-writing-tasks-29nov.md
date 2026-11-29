@@ -21,6 +21,10 @@ Tasks, in this order (do one at a time, only the one I name):
 3. boutique-toothpaste, boutique-between-teeth, boutique-mouthwash, boutique-tongue: one card per product type in the BENEFIT CARD SHAPE (question · honest answer · is this you · on the label · tonight · see a dentist if · your decision).
 4. smile-profile: rewrite docs/05-content/smile-profile-copy-v2-28nov.md in the voice, same facts.
 5. twenty-one-days: 21 nights, one step each, from the routine files (titles in src/content/challenge.ts).
+6. deal-bleeding, deal-bad-breath, deal-dry-mouth, deal-sensitivity: the four "how to deal with" pages (Ritual tab). Each: the moment she notices it · what it may mean (association language) · tonight · this week · see a dentist if · your decision. Facts from docs/content/medical/gum-early-signs-draft-27nov.md, mouth-first-signs-check-27nov.md, oral-lab-tooth-sensitivity-28nov.md, glp1-dry-mouth-reflux-deep-28nov.md, sensation-map-7-chips-draft-28nov.md and the routine files (tongue step for breath).
+7. whisper-page: the Whisper It page (ask without your name, answered by a dentist): what she can ask, what happens next, what we never do with her question, when not to wait (urgent signs → see a dentist). Button stays "Whisper it".
+8. about: About Orarito + "Who writes and reviews" (voice "we", NO founder portrait, no "dentist in Kuwait", never "independent"; trust = "Written and reviewed by a dentist" + "Medically reviewed · Updated [date]").
+9. legal-drafts: Medical disclaimer, Privacy policy, Terms of use, Cookie policy, Affiliate disclosure, as plain-language DRAFTS for a Kuwait lawyer to review (start each with "[DRAFT · LEGAL REVIEW REQUIRED]"). Facts about data: only what src/content/pages.ts and supabase/schema.sql show (email sign-in, routine, saved tools, challenge check-ins, Whisper It questions saved without a name).
 </task>
 
 <constraints>
