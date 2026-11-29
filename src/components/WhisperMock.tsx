@@ -6,7 +6,7 @@ import { useState } from "react";
  * The thank-you line is a PROPOSAL waiting for her words (see docs/STATUS-BOARD.md).
  */
 const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL;
-const KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+const KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_DEFAULT_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
 export function WhisperMock() {
   const [q, setQ] = useState("");
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
