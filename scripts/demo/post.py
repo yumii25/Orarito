@@ -1,5 +1,5 @@
 import re
-S='/tmp/claude-0/-home-user-Yummi-brand-/d54e6de6-9a77-5872-b89a-92cdccd66abc/scratchpad'; PV='/home/user/Yummi-brand-/pv'
+S='/tmp/claude-0/-home-user-Yummi-brand-/d54e6de6-9a77-5872-b89a-92cdccd66abc/scratchpad'; PV='/home/user/orarito-pv'
 import sys
 h=open(S+'/'+(sys.argv[1] if len(sys.argv)>1 else 'snap.html')).read()
 h=re.sub(r'<script\b[^>]*>.*?</script>','',h,flags=re.S)

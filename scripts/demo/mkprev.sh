@@ -1,4 +1,4 @@
-set -e; S=/tmp/claude-0/-home-user-Yummi-brand-/d54e6de6-9a77-5872-b89a-92cdccd66abc/scratchpad; O=/home/user/Yummi-brand-/orarito-website/out
+set -e; S=/tmp/claude-0/-home-user-Yummi-brand-/d54e6de6-9a77-5872-b89a-92cdccd66abc/scratchpad; O=/home/user/orarito/out
 rm -rf $S/prev; cp -r $O $S/prev; cd $S/prev
 BID=$(ls _next/static | grep -v -E '^(chunks|css|media)$'); N=b${BID#_}
 [ "$BID" != "$N" ] && mv _next/static/$BID _next/static/$N || true; if [ -d _next/$BID ] && [ "$BID" != "$N" ]; then mv _next/$BID _next/$N; fi

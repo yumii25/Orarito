@@ -1,6 +1,6 @@
 # ORARITO — MAIN BRAND SOURCE
 **One file, one truth.** Every agent, session or person working on Orarito reads this first.
-Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/Yummi-brand-`, folder `orarito-website/`, branch `main`.
+Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/orarito` (own repo since 29 Nov 2026; before that `yumii25/Yummi-brand-`, folder `orarito-website/`), branch `main`.
 
 **How this file works**
 - It merges every source:
@@ -407,7 +407,7 @@ Women about 22–40 who already invest in skincare; core 28–40. Every age is s
 - **Paid tools:** NEVER spend credits without her explicit yes (model, cost, count first).
 - **Image prompts with people:** a photographer's brief in her XML order.
 - **References:** full inventory → reference-vs-ours table → proposals → her yes.
-- **Team agents** (repo ROOT `/.claude/agents/`, i.e. `Yummi-brand-/.claude/agents/`, not inside orarito-website/):
+- **Team agents** (repo ROOT `.claude/agents/` of yumii25/orarito):
   - orarito-creative-editor (lead, EN+AR rhythm);
   - orarito-arabic-marketing-copywriter (transcreation, logic check);
   - orarito-arabic-copywriter (idea + words).

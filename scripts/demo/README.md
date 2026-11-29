@@ -8,7 +8,7 @@ The artifact cannot run Next.js, so each page is a **static snapshot**:
 1. `demo2.sh` (copy these scripts to a scratch dir `S` and set `S=` at the top; paths inside point to the old scratch dir):
    - `scripts/build-preview.sh` (static export, moves `src/middleware.ts` aside during the build; it comes back after: never commit its deletion),
    - `mkprev.sh` renames `_next` → `nx` (paths starting with `_` are reserved on artifacts) and bracket folders,
-   - copies the export to `/home/user/Yummi-brand-/pv` (git-excluded) and serves it on :3300,
+   - copies the export to `/home/user/orarito-pv` (git-excluded) and serves it on :3300,
    - `snap.js` (Playwright) snapshots each page listed in the LIST block, `post.py` strips Next scripts, inlines CSS, makes paths relative and appends `demo-tail.html` (vanilla JS: carousels, fade-up, accordions `js/sama.js`, quiz `js/quiz.js`),
    - rewrites internal links to the snapshot file names (`mp` map); every other `/en/...` or `/ar/...` link → `coming-soon.html`.
 2. Publish the changed `pv/*.html` (+ any new `nx/static/media/*` font files they reference) with `publish_files`.

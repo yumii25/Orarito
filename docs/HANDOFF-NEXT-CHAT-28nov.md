@@ -1,7 +1,7 @@
 # Orarito · handoff for the next chat (28 Nov 2026, late)
 Branch with all work: `claude/sleepy-allen-3i3yq5` (NOT merged to main yet: main needs her yes). Preview link: https://claude.ai/artifact/KWLaKFbcKwEddHqR2cbvfA (how to rebuild/publish: `scripts/demo/README.md`).
 
-## Her standing rules from this session (also in orarito-website/CLAUDE.md "How to work with the founder")
+## Her standing rules from this session (also in CLAUDE.md "How to work with the founder")
 1. **Dentist's brain, Vogue delivery, a benefit in every click.** Substance = clinical, evidence-based, the DIFFERENCE between products and steps (which, for whom, when, combinations, myths vs facts, everyday vs high-end). Vogue = only the delivery. Every tap gives a comparison, a decision ("If you…, choose…, because…") or a corrected myth. Always say WHY.
 2. **The vision (her words + mine, agreed):** "Most women think oral care is just brushing. Orarito explains the difference: how to brush, which tool, which toothpaste, which mouthwash, when and how to combine them, from what's really on the market, with a dentist behind every choice."
 3. **Colour:** inner pages = SAMA system (cream base, `c-sage`/`c-stone` cards, `band-khaki` bridges) + ONE rich moment per page (`moment-terra` or `moment-mocha`) + Vogue type ("option C"). She finds all-green pages monotone: she will re-do inner-page visuals herself later. **Home stays as it is** (her decision), except what she approved today (terracotta jolt card, sage comparison band, "It's time" photo next to the Protocol, blush Whisper; tool shelf and faces mosaic were REMOVED by her).
@@ -32,6 +32,6 @@ Branch with all work: `claude/sleepy-allen-3i3yq5` (NOT merged to main yet: main
 5. Push to `main` (her ok), then the parked technical list `docs/08-build/functionality-gaps-28nov.md` (Vercel, Supabase, Resend, analytics…) and Arabic.
 
 ## Next steps, in order
-1. Read this file, `orarito-website/CLAUDE.md`, `scripts/demo/README.md`.
+1. Read this file, `CLAUDE.md`, `scripts/demo/README.md`.
 2. Ask her ONE thing at a time from OPEN; she wants to edit visuals on the structure now.
 3. Build Smile Profile + 21-Day Ritual pages properly (structure first), run the QA editor, publish.
