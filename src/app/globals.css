@@ -401,3 +401,7 @@ header .fx-in { animation-duration: .8s; }
 /* Philosophy legibility (QA 29 Nov): balanced lines, key word readable on the photo. */
 .phil-text h2, .phil-text p { text-wrap: balance; }
 .phil-text em { color: #E8C4B8; }
+/* Whisper It confirmation (visual director 29 Nov): sage card in place of the textarea, blush key word, SAMA fade-up once. */
+.whisper-sent { --em: #F0E6DB; animation: whisperIn 1.25s ease both; }
+@keyframes whisperIn { from { opacity: 0; transform: translateY(68px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .whisper-sent { animation: none; } }
