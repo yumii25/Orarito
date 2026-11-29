@@ -18,4 +18,4 @@ export function middleware(req: NextRequest) {
   return new NextResponse("Orarito prototype", { status: 401, headers: { "WWW-Authenticate": 'Basic realm="Orarito"' } });
 }
 
-export const config = { matcher: ["/((?!_next/static|_next/image|img/).*)"] };
+export const config = { matcher: ["/((?!_next/static|_next/image|img/|textures/).*)"] };

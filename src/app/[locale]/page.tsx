@@ -456,8 +456,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       {/* SECTION 11 · Oral care boutique teaser (approved English script PART 3). Prompt: on-the-go-pouch-v2-orarito.jpg + the lockup
           "LONGEVITY (curved above) · Orarito · ORAL CARE BOUTIQUE". SAMA "Meet the doctor" pattern: photo + a solid colour card side by side.
           Lockup card = mocha (her mock, right option). No button in the approved script. */}
-      {/* Her yes 29 Nov: after the film the ground changes colour (SAMA transition): Boutique on textured sage (plaster), Storyline on textured khaki. */}
-      <div className="c-sage py-20 md:py-28 mb-20 md:mb-28">
+      {/* Her yes 29 Nov: after the film the ground changes colour (SAMA transition): Boutique on the leaf-shadow wall, Storyline on taupe (new palette, transitions only). */}
+      <div className="band-leaf py-20 md:py-28 mb-20 md:mb-28">
       <section className="mx-auto max-w-6xl px-4 md:px-6" aria-labelledby="boutique-h">
         <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
           <Reveal>
@@ -519,7 +519,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       {/* SECTION 13 · My storyline (approved English script PART 3, her own words). SAMA "Meet Dr. Jaskaren" block:
           a portrait + a stone-coloured text card (SAMA stone = our linen). Her order 28 Nov: NO founder face → image = the empty room (option C; her order: boutique wall not here, maybe section 14). Copy = creative-director Vogue rewrite (DRAFT, her final yes pending):
           her title idea 'never meant to be dull', Mouth Loob 'other skin' adapted (legal list), her chair, Orarito = the place that gathers us (not a routine). */}
-      <div className="bg-khaki py-20 md:py-28 mb-20 md:mb-28">
+      <div className="band-taupe py-20 md:py-28 mb-20 md:mb-28">
       <section className="mx-auto max-w-6xl px-4 md:px-6" aria-labelledby="story-h">
         <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
           <Reveal className="fx-fade">

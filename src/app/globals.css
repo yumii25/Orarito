@@ -12,6 +12,11 @@
   --color-samaolive: #606A4D; /* SAMA olive, supporting (approx.) */
   --color-terracotta: #7F4726; /* 2nd accent, small details; text OK (7.2:1 on cream) */
   --color-sand: #B18D6C; /* surfaces, borders, props only; NEVER text (2.96:1) */
+  --color-rose: #AF837A;      /* NEW 29 Nov (her card, measured): simple icons + small details; icons on cream 3.2:1; never body text, never on ivory */
+  --color-taupe: #765744;     /* NEW 29 Nov: transition bands; cream text 6.4:1 */
+  --color-ivory: #E7D5C3;     /* NEW 29 Nov: transition bands; ink text 10.9:1 */
+  --color-sandlight: #D4BBA4; /* NEW 29 Nov (her card "SAND"): transition bands; ink text 8.5:1; never text on cream */
+  --color-oliveaccent: #6F6B57; /* NEW 29 Nov (her card "OLIVE"): one accent only */
   --color-ink: #2A231B;
   --color-muted: #6B6058;
   --color-palesage: #E3E6D6;
@@ -132,7 +137,7 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
   border-radius: 999px; border: 1px solid var(--color-sand); background: rgba(254,252,244,.6); color: var(--color-ink);
   font-size: 15px; transition: background-color .28s ease, color .28s ease, border-color .28s ease;
 }
-.sense-chip svg { color: var(--color-terracotta); transition: color .28s ease; }
+.sense-chip svg { color: var(--color-rose); transition: color .28s ease; }
 .sense-chip:hover { background: var(--color-linen); }
 .sense-chip[aria-pressed="true"] { background: var(--color-olive); border-color: var(--color-olive); color: var(--color-cream); }
 .sense-chip[aria-pressed="true"] svg { color: var(--color-cream); }
@@ -451,3 +456,11 @@ header .fx-in { animation-duration: .8s; }
 }
 .exp-dot[aria-current="true"] { background: var(--color-khaki); }
 .exp-dot[aria-current="true"]::after { background: var(--color-ink); }
+
+/* NEW PALETTE 29 Nov (her yes): the new colours and textures are ONLY for transitions between blocks and for simple icons.
+   Cards and pages keep their colours. Textures: public/textures/ (from her images, docs/06-design/refs/). */
+.band-leaf { background: var(--color-ivory) url("/textures/leaf-shadow-wall.webp") center / cover no-repeat; color: var(--color-ink); --em: #765744; }
+.band-taupe { background-color: var(--color-taupe); color: var(--color-cream); --em: #D4BBA4; }
+.band-onyx { background: #C0C9AF url("/textures/green-onyx.webp") center / cover no-repeat; color: var(--color-ink); --em: #765744; }
+.band-taupe .bg-linen { color: var(--color-ink); --em: #7F4726; } /* QA 29 Nov: the linen card keeps ink text on the taupe band */
+.sense-chip svg { stroke-width: 1.6; } /* QA 29 Nov: rose icons need a slightly firmer line to read on cream */

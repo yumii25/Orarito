@@ -1,5 +1,12 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 29 Nov 2026
 
+## NEW PALETTE + HOME TRANSITIONS · LIVE (29 Nov, late)
+- Her decision ("too much green, dull"): NEW colours measured from her card (docs/06-design/refs/): olive #6F6B57 · sand #D4BBA4 · rose #AF837A · taupe #765744 · ivory #E7D5C3 + 2 textures (leaf-shadow wall, green onyx; public/textures/).
+- Her rule: the new colours are ONLY for transitions between blocks and simple icons. Cards and pages keep their colours.
+- Built (her yes): Boutique teaser on a leaf-shadow wall band · My storyline on a taupe band · sensation-map icons rose · Our Philosophy caps line apricot, bold, bigger (her pick A).
+- QA (visual QA editor, desktop + phone): fixed the Storyline title that turned cream on the taupe band; rose icon line a little firmer.
+- OPEN: leaf-wall texture is only 736 px wide (soft on desktop) → ask her for a bigger file · "coveted" in Storyline is the same colour as its line (key-word rule) → ask her · SAMA transitions plan docs/06-design/sama-transitions-gap-29nov.md waits her yes (top 5: mouth-speaks curtain, Boutique curtain, name khaki strip, full-width Experience, Worth on linen) · the claude.ai preview link is stale (last 12:28 UTC 29 Nov): refresh it.
+
 ## VISUAL QA OF THE 29 NOV HOME · DONE (29 Nov, later session)
 Checked on a local production build, desktop 1440 + phone 390, with browser checks and the visual QA editor. All 9 changes are on Home.
 - FIXED (bug): the "1B" number and the signature "Yumna Aboughaly" never appeared. Fully clipped elements never count as "on screen", so they are now watched through their parent (public/js/sama.js).

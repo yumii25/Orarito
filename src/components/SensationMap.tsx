@@ -4,7 +4,7 @@ import { Reveal } from "@/components/Reveal";
 
 /**
  * Section 2 · sensation map (approved English script PART 3, section 2).
- * 7 tappable chips with fine-line icons drawn in code (1.25 line, round ends; terracotta = small-detail accent, BRAND-SOURCE 27 Nov).
+ * 7 tappable chips with fine-line icons drawn in code (1.25 line, round ends; rose #AF837A since 29 Nov, her new palette for simple icons).
  * Tapping toggles the chip (aria-pressed). No result text yet: the "what it may mean" copy is not written/approved (missing).
  */
 const s = { fill: "none", stroke: "currentColor", strokeWidth: 1.25, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
