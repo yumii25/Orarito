@@ -465,3 +465,4 @@ header .fx-in { animation-duration: .8s; }
 .band-taupe .bg-linen { color: var(--color-ink); --em: #7F4726; } /* QA 29 Nov: the linen card keeps ink text on the taupe band */
 .sense-chip svg { stroke-width: 1.6; } /* QA 29 Nov: rose icons need a slightly firmer line to read on cream */
 section[aria-labelledby="speaks-h"] .c-sage { --em: #E8C4B8; } /* QA 29 Nov: key word "change" in blush on the sage card (her rule: blush on sage) */
+.pink-sink { background-position: 16% 50%; } @media (min-width: 768px) { .pink-sink { background-position: 50% 50%; } } /* her pink-sink photo (29 Nov): phones show the gold brush side, desktop the whole basin */

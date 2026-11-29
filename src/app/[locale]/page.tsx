@@ -173,7 +173,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           photo banner with a centred serif title + curtain wipe (fixed background, page scrolls over it, 25% dark overlay)
           → a rounded sage card overlaps the bottom of the photo (half over the photo, half over the cream). */}
       <section aria-labelledby="jolt-h" className="pb-16 md:pb-24">
-        <div className="curtain relative h-[460px] md:h-[727px]" style={{ backgroundImage: `url(${BASE}${img.shadowWall.src})` }}>
+        <div className="curtain pink-sink relative h-[460px] md:h-[727px]" style={{ backgroundImage: `url(${BASE}${img.pinkSink.src})` }} role="img" aria-label={t(img.pinkSink.alt, locale)}>
           <div aria-hidden="true" className="absolute inset-0 bg-black/25" />
           {/* extra soft scrim behind the title only: our wall is lighter than SAMA's photos, 25% alone gave 2.6:1 (needs 3:1) */}
           <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 70% 42% at 50% 30%, rgba(42,35,27,.38), rgba(42,35,27,0) 100%)" }} />
