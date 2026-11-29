@@ -1,10 +1,18 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 29 Nov 2026
 
+## VISUAL QA OF THE 29 NOV HOME · DONE (29 Nov, later session)
+Checked on a local production build, desktop 1440 + phone 390, with browser checks and the visual QA editor. All 9 changes are on Home.
+- FIXED (bug): the "1B" number and the signature "Yumna Aboughaly" never appeared. Fully clipped elements never count as "on screen", so they are now watched through their parent (public/js/sama.js).
+- FIXED (motion plan gaps): the "+" arrives 0.5 s after the 1B curtain · the 1B hairline draws · Protocol numerals turn cream when their line ends · the film starts playing when its frame has opened · the Experience dot fill pauses on hover/touch.
+- FIXED (her key-word rule): "between us" in the Whisper sent card is now blush #E8C4B8 (it was almost the same as the line) · "tonight" in the Longevity card is now terracotta.
+- CHANGED (timing): the 1B heading comes in at 0.7 s (the plan said 1.6 s, which left an empty dark band while people scroll).
+- WAITS HER: Film → Boutique → Experience → Storyline → Every age are 5 cream blocks in a row (her Home colours, so not touched). Also: "Ask another" words.
+
 ## NEXT CHAT · START HERE (29 Nov, end of session)
 Live: https://orarito.vercel.app (auto-deploys from main). Read CLAUDE.md "Decisions taken" (29 Nov entries) first.
 DONE today on Home (all pushed): every section back · 4 rituals in a seamless loop · Our Philosophy at the top (caps line apricot) + Longevity banner · Pink in the sink + Seen merged (banner first, chips after, old animations kept) · quiz entry under the contrast · Whisper It once, last, WORKING (Supabase) with a sage confirmation card · 10 SAMA motion additions (docs/06-design/motion-plan-29nov.md) · buttons → Ritual hub.
 NOT DONE / NEXT, in order:
-1. Visual QA of the whole new Home on desktop + phone (not run after the restore + motions). Fix what the QA editor finds.
+1. ✅ Visual QA done (see the block above). Open: the 5 cream blocks in a row (her decision).
 2. Photo plan (docs/07-images/photo-plan-29nov.md, visual director) → she sends docs/07-images/CHATGPT-PROMPT-photo-plan-review-29nov.md to ChatGPT → prompts → she generates in Flow.
 3. Daily Ritual v2 from ChatGPT (prompt docs/05-content/CHATGPT-PROMPT-task1b-daily-ritual-v2-hyaluronic-29nov.md) → fact-check → her yes → build page → hero + first card link to it.
 4. Hyaluronic acid Home section (after the Boutique teaser) + Boutique HA page (copy from ChatGPT).

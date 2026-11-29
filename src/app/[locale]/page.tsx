@@ -139,7 +139,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                   Gum health is linked to how well we age. So we care for the mouth the way we care for our skin: daily, gently, for the long run.
                 </p>
                 <p className="text-[17px] md:text-[19px] leading-relaxed">
-                  Large studies have also linked gum disease and tooth loss with memory decline and dementia, including Alzheimer&rsquo;s. A link is not proof. It is one more reason to start <em>tonight</em>.
+                  Large studies have also linked gum disease and tooth loss with memory decline and dementia, including Alzheimer&rsquo;s. A link is not proof. It is one more reason to start <em className="text-terracotta">tonight</em>.
                 </p>
                 <p className="caps-label text-olive">LONGEVITY STARTS TONIGHT</p>
                 <p className="text-[12px] leading-relaxed text-muted">Sources: 2025 umbrella meta-analysis, Clin Exp Dent Res, PMC12606017; association only.</p>
@@ -231,11 +231,11 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             <Reveal><p className="caps-label text-on-olive-muted">ACCORDING TO WHO</p></Reveal>
             <Reveal delay={150}>
               <p aria-hidden="true" data-io className="num-curtain font-display leading-[.82] mt-6 mb-6 flex items-start" style={{ fontVariantNumeric: "lining-nums", fontFeatureSettings: '"lnum" 1', fontSize: "clamp(150px, 30vw, 440px)", letterSpacing: "-0.02em" }}>
-                1B<span style={{ color: "#D9A27C", fontSize: ".38em", marginLeft: ".06em", marginTop: ".12em" }}>+</span>
+                1B<span className="num-plus" style={{ color: "#D9A27C", fontSize: ".38em", marginLeft: ".06em", marginTop: ".12em" }}>+</span>
               </p>
             </Reveal>
-            <Reveal delay={300}>
-              <div className="h-px w-[min(220px,40vw)] bg-cream/40 mb-8" aria-hidden="true" />
+            <div data-io className="num-line h-px w-[min(220px,40vw)] bg-cream/40 mb-8" aria-hidden="true" />
+            <Reveal delay={700}>
               <h2 id="billion-h" className="font-display text-[34px] md:text-[54px] leading-[1.12] max-w-[16ch]">
                 <span className="sr-only">More than one billion </span>people live with severe gum <em>disease.</em>
               </h2>
@@ -418,7 +418,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                 <li key={beat} className="line-beat py-6">
                   <Reveal delay={300 + i * 150}>
                     <button type="button" data-acc aria-expanded="false" aria-controls={`beat-${i}`} className="w-full grid grid-cols-[auto_1fr] items-center gap-5 text-start cursor-pointer">
-                      <span className="block font-numeral text-[44px] md:text-[56px] leading-none text-palesage">{`0${i + 1}`}</span>
+                      <span className="line-num block font-numeral text-[44px] md:text-[56px] leading-none text-palesage">{`0${i + 1}`}</span>
                       <span className="flex items-center justify-between gap-3 font-display text-[24px] md:text-[28px] leading-snug">
                         {beat}
                         <svg className="acc-arrow shrink-0" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.4" /></svg>
@@ -447,6 +447,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
               src={`${BASE}/video/orarito-ad-1080p-silent.mp4`}
               poster={`${BASE}/video/orarito-ad-poster-notext.jpg`}
               label="Orarito film, no sound"
+              startDelay={1250}
             />
           </div>
         </Reveal>

@@ -402,7 +402,7 @@ header .fx-in { animation-duration: .8s; }
 .phil-text h2, .phil-text p { text-wrap: balance; }
 .phil-text em { color: #E8C4B8; }
 /* Whisper It confirmation (visual director 29 Nov): sage card in place of the textarea, blush key word, SAMA fade-up once. */
-.whisper-sent { --em: #F0E6DB; animation: whisperIn 1.25s ease both; }
+.whisper-sent { --em: #E8C4B8; animation: whisperIn 1.25s ease both; }
 @keyframes whisperIn { from { opacity: 0; transform: translateY(68px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .whisper-sent { animation: none; } }
 /* Philosophy: a second colour (her order 29 Nov "not all pale, enter another colour"): the caps line in apricot on the dark photo. */
@@ -414,6 +414,8 @@ header .fx-in { animation-duration: .8s; }
 .fx-in.fx-fade { animation-name: fadeIn; }                                   /* 1 photos fade, words rise */
 .num-curtain { clip-path: inset(100% 0 0 0); transition: clip-path 1.25s ease; } /* 2 the curtain on 1B */
 .num-curtain.io-in { clip-path: inset(0 0 0 0); }
+.num-plus { opacity: 0; transition: opacity .6s ease 1.75s; } .num-curtain.io-in .num-plus { opacity: 1; }   /* the "+" 500 ms after the curtain */
+.num-line { transform: scaleX(0); transform-origin: left; transition: transform .6s ease 1.4s; } [dir="rtl"] .num-line { transform-origin: right; } .num-line.io-in { transform: scaleX(1); }
 .sense-chip { position: relative; }                                          /* 3 one ring answers the tap */
 .sense-chip[aria-pressed="true"]::after { content: ""; position: absolute; inset: 0; border-radius: inherit; border: 1px solid #B18D6C; animation: chipRing .9s ease-out both; pointer-events: none; }
 @keyframes chipRing { from { transform: scale(1); opacity: .6; } to { transform: scale(1.15); opacity: 0; } }
@@ -424,6 +426,9 @@ header .fx-in { animation-duration: .8s; }
 .line-draw > li::after { content: ""; position: absolute; inset-inline: 0; bottom: 0; height: 1px; background: rgba(254,252,244,.25); transform: scaleX(0); transform-origin: left; transition: transform .6s ease; }
 [dir="rtl"] .line-draw > li::after { transform-origin: right; }
 .line-draw.io-in > li::after { transform: scaleX(1); }
+.line-draw .line-num { transition: color .6s ease; }                          /* numerals palesage → cream when their line ends */
+.line-draw.io-in .line-num { color: var(--color-cream); }
+.line-draw.io-in > li:nth-child(1) .line-num { transition-delay: 1.05s; } .line-draw.io-in > li:nth-child(2) .line-num { transition-delay: 1.2s; } .line-draw.io-in > li:nth-child(3) .line-num { transition-delay: 1.35s; }
 .line-draw.io-in > li:nth-child(1)::after { transition-delay: .45s; } .line-draw.io-in > li:nth-child(2)::after { transition-delay: .6s; } .line-draw.io-in > li:nth-child(3)::after { transition-delay: .75s; }
 .frame-open { clip-path: inset(10% 0 10% 0 round 28px); transition: clip-path 1.25s ease; } /* 6 the film opens like a frame */
 .frame-open.io-in { clip-path: inset(0 round 28px); }
@@ -431,6 +436,7 @@ header .fx-in { animation-duration: .8s; }
 .exp-dot { transition: width .5s ease; position: relative; overflow: hidden; }   /* 8 the Experience shows its rhythm */
 .exp-dot[aria-current="true"] { width: 28px; border-radius: 999px; }
 .exp-dot[aria-current="true"]::after { content: ""; position: absolute; inset: 0; background: rgba(42,35,27,.55); transform-origin: left; animation: dotFill 2s linear both; }
+[data-exp].exp-paused .exp-dot::after { animation-play-state: paused; }
 @keyframes dotFill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .sig-write { clip-path: inset(0 100% 0 0); transition: clip-path 1.6s ease-out .6s; } /* 9 the signature writes itself */
 [dir="rtl"] .sig-write { clip-path: inset(0 0 0 100%); }
@@ -439,6 +445,7 @@ header .fx-in { animation-duration: .8s; }
 @media (prefers-reduced-motion: reduce) {
   .num-curtain, .frame-open, .sig-write { clip-path: none !important; transition: none; }
   .vs-wait { opacity: 1; transition: none; }
+  .num-plus { opacity: 1; transition: none; } .num-line { transform: none; transition: none; } .line-draw .line-num { transition: none; }
   .line-draw > li::after { transform: none; transition: none; }
   .sense-chip[aria-pressed="true"]::after, .exp-dot[aria-current="true"]::after, .whisper-btn { animation: none !important; }
 }
