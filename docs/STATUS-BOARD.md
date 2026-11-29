@@ -1,5 +1,16 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 29 Nov 2026
 
+## NEXT CHAT (TECHNICAL) · START HERE (29 Nov, late)
+Her plan: a new chat finishes the app's technical side; images continue in parallel (all prompts: docs/07-images/ALL-PROMPTS-29nov.md).
+Done today (all on main, Vercel deploys by itself on push): Home QA fixes · new palette (transitions + rose icons) · 2 SAMA transitions (name khaki strip, lips curtain) · Pink-in-the-sink banner = her pink-sink photo · ritual cards fit phones · preview link matches the site (hero still on phones).
+Technical list, in order:
+1. Hide pages that show [VERIFY]/[DRAFT]/[PLACEHOLDER] behind a clean "Coming soon" (39 pages: old Guide, show-me-how, legal drafts) · ASK HER FIRST (asked 3×, no answer yet).
+2. Experience slide "The Boutique" links to the old /guide: point it to /boutique once she says yes.
+3. /go/ store-redirect page is wider than a phone (minor).
+4. docs/08-build/functionality-gaps-28nov.md: Resend (Whisper It → email), analytics, admin, Arabic.
+5. Writing comes from ChatGPT: docs/05-content/CHATGPT-TODAY-delegation-29nov.md → fact-check → her yes → build.
+Open with her: My storyline ground (taupe now; sand / onyx / ivory?) · SAMA motion on the big photos (she says it's wrong; asked her for a SAMA screen recording) · "Ask another" words.
+
 ## SAMA TRANSITIONS · 2 BUILT (29 Nov, late, her yes from mock frames)
 - Name block on a full-width khaki strip between Longevity and Pink in the sink.
 - The mouth speaks first = full-width lips curtain banner (fixed on desktop) + sage card overlapping its bottom (key word "change" in blush).

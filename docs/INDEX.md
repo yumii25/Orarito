@@ -123,3 +123,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/05-content/CHATGPT-TODAY-delegation-29nov.md: the 9 ChatGPT writing tasks for today, in order (master prompt tasks 6–9 added: how-to-deal ×4, Whisper page, About, legal drafts)
 - docs/07-images/reverse-engineering-oralcare-flatlay-29nov.md: reverse engineering of her Pinterest lineup reference (measured colours, camera, light) + Orarito prompt
 - docs/07-images/reverse-engineering-moodboard-collage-29nov.md: reverse engineering of her silver moodboard collage + Orarito collage prompt
+- docs/07-images/ALL-PROMPTS-29nov.md: EVERY remaining image prompt in one file, in order, one line each (her order 29 Nov)
