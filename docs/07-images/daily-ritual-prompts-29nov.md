@@ -85,3 +85,13 @@ Her clinical order: brushing FIRST, then between the teeth (the wet brush is alr
 <constraints>No drills in focus, no needles, no blood, no instrument trays, no monitors with text, no brand, no logo. The room must feel like a spa, not a hospital.</constraints>
 <output_format>Photorealistic editorial photograph, 16:9 landscape, at least 2880 px wide, warm neutral grade.</output_format>
 ```
+
+---
+## Pinterest first (her method, 29 Nov): she finds a reference she likes → we reverse-engineer it → the final prompt
+| # | What we want (one line) | Pinterest search (copy as is) |
+|---|---|---|
+| P1 | Evening sink, oral-care tools laid out in order, dusk + lamp light, empty wall above | `travertine bathroom sink evening still life` · `aesop bathroom vanity dusk` · `minimal stone sink toothbrush still life` |
+| P2 | Woman brushing her teeth properly by a window, soft morning light, calm | `woman brushing teeth editorial` · `morning routine brushing teeth aesthetic` · `oral care campaign photography` |
+| P3 | Close crop of lips + hand using an interdental brush between front teeth | `interdental brush close up mouth` · `flossing close up editorial` · `oral care close up lips hand` |
+| P4 | Clear gel stretching between two fingertips, back-lit | `serum texture between fingers` · `gel texture swatch fingers macro` · `skincare texture stretch photography` |
+| P5 | Calm luxury dental room, spa feeling, dentist's hands only | `luxury dental clinic interior` · `aesthetic dental office travertine` · `spa like dentist room design` |
