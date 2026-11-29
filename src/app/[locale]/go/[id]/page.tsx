@@ -14,10 +14,10 @@ export default async function Go({ params }: { params: Promise<{ locale: Locale;
   const offer = p?.offers[Number(id.slice(cut + 1))];
   const url = offer?.url ?? "/";
   return (
-    <div className="mx-auto max-w-xl px-6 pt-16 grid gap-3">
+    <div className="mx-auto max-w-xl px-6 pt-16 grid gap-3 min-w-0">
       <meta httpEquiv="refresh" content={`1; url=${url}`} />
       <p>Leaving Orarito for {offer?.store}…</p>
-      <a href={url} rel={p?.commission ? "sponsored nofollow" : "nofollow"} className="underline">{url}</a>
+      <a href={url} rel={p?.commission ? "sponsored nofollow" : "nofollow"} className="underline break-all">{url}</a>
     </div>
   );
 }

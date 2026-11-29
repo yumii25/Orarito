@@ -1,5 +1,11 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 29 Nov 2026
 
+## SESSION 30 NOV (technical chat) · START
+- FIXED + pushed: /go/ store-redirect page fits phones (long store link wraps). Measured all 19 /go pages: 390 px at phone 390, 1440 at desktop (was 509 px). Not in the claude.ai preview (store links there open Coming soon), so no preview refresh needed.
+- Visual QA agent orarito-visual-qa-editor is NOT loaded in this cloud session; screenshots checked by me only.
+- WAITING HER (asked 30 Nov): the 39 marker pages → "Coming soon" or remove markers. Then: Experience "The Boutique" → /boutique.
+- WAITING HER PHOTOS: manual brush, electric brush, tool hygiene, braces fix, Magnific mirror (full size).
+
 ## LATEST (29 Nov, end of this chat) · read with the block below
 - Photos placed (visual director's final decision, her delegation): docs/07-images/photo-distribution-FINAL-29nov.md. Home Protocol = Orarito ritual lineup; "It's time" 3-brushes = brush page; Pink in the sink = her pink-sink photo; Oral boutique guide floss card = hands-flossing photo.
 - WAITING her photos (she makes them in a separate image chat with docs/07-images/MASTER-PROMPT-for-new-chat-image-prompts.md): manual brush (own photo), electric brush (her flat lay, unbranded), tool hygiene, braces card fix (first brush head is distorted), Magnific mirror photo for Home §4 (full-size file needed: https://www.magnific.com/app/creation/KLXdtj4kqp).
