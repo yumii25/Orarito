@@ -1,0 +1,111 @@
+{
+  "fps": 24,
+  "dissolve": 48,
+  "segs": [
+    {
+      "id": "room",
+      "kind": "video",
+      "src": "orarito/clip1.mp4",
+      "parts": [
+        [
+          0,
+          4.2,
+          1
+        ]
+      ],
+      "grade": "brightness(0.86) contrast(1.03)",
+      "in": "cut"
+    },
+    {
+      "id": "mirror",
+      "kind": "video",
+      "src": "orarito/clip2.mp4",
+      "parts": [
+        [
+          2,
+          7.2,
+          1
+        ]
+      ],
+      "in": "dissolve"
+    },
+    {
+      "id": "tray",
+      "kind": "still",
+      "src": "orarito/insert-tray.jpg",
+      "len": 32,
+      "push": [
+        1.0,
+        1.06
+      ],
+      "grade": "sepia(0.18) saturate(1.05) brightness(1.02)",
+      "in": "cut"
+    },
+    {
+      "id": "women",
+      "kind": "video",
+      "src": "orarito/clip3.mp4",
+      "parts": [
+        [
+          0.5,
+          4.4,
+          1
+        ],
+        [
+          "orarito/clip3-zoom-slow.mp4",
+          0,
+          3.0,
+          1
+        ],
+        [
+          5.6,
+          7.6,
+          1
+        ],
+        [
+          "orarito/clip3-tail-slow.mp4",
+          0,
+          2.2,
+          1
+        ]
+      ],
+      "in": "cut"
+    },
+    {
+      "id": "booth",
+      "kind": "video",
+      "src": "orarito/clip4-booth.mp4",
+      "parts": [
+        [
+          0,
+          5.9,
+          1
+        ],
+        [
+          "orarito/clip4-tail-slow.mp4",
+          0,
+          2.0,
+          1
+        ]
+      ],
+      "in": "dissolve"
+    },
+    {
+      "id": "pouch",
+      "kind": "still",
+      "src": "orarito/insert-pouch.jpg",
+      "len": 72,
+      "push": [
+        1.0,
+        1.05
+      ],
+      "in": "cut"
+    },
+    {
+      "id": "card",
+      "kind": "card",
+      "len": 108,
+      "in": "dissolve"
+    }
+  ]
+}
