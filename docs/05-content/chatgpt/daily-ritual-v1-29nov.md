@@ -41,4 +41,8 @@ Check what your rinse is for before you pour. A healthy mouth can go without a d
 - Adult toothpaste amount. The approved source files did not establish a specific adult measure. Left open for her clinical review.
 
 ## When to speak with your dental team
-(cut off in the paste)
+| When | What you notice |
+|---|---|
+| Today | Seek urgent dental care if your gums are very sore and swollen or an adult tooth feels loose. |
+| Within a week | Arrange a visit if cold leaves a lingering ache in one tooth or you notice a new hole. |
+| At your next check-up | Mention general sensitivity that is easing. Bring your interdental brushes if you're unsure of their sizes. With braces, ask how to clean under the wire. With implants, ask your implant team to show you the tools that suit you. |
