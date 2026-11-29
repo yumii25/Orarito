@@ -1,6 +1,15 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 29 Nov 2026
 
-## TODAY 29 Nov (latest)
+## NEXT CHAT · START HERE (29 Nov, end of session)
+Live: https://orarito.vercel.app (auto-deploys from main). Read CLAUDE.md "Decisions taken" (29 Nov entries) first.
+DONE today on Home (all pushed): every section back · 4 rituals in a seamless loop · Our Philosophy at the top (caps line apricot) + Longevity banner · Pink in the sink + Seen merged (banner first, chips after, old animations kept) · quiz entry under the contrast · Whisper It once, last, WORKING (Supabase) with a sage confirmation card · 10 SAMA motion additions (docs/06-design/motion-plan-29nov.md) · buttons → Ritual hub.
+NOT DONE / NEXT, in order:
+1. Visual QA of the whole new Home on desktop + phone (not run after the restore + motions). Fix what the QA editor finds.
+2. Photo plan (docs/07-images/photo-plan-29nov.md, visual director) → she sends docs/07-images/CHATGPT-PROMPT-photo-plan-review-29nov.md to ChatGPT → prompts → she generates in Flow.
+3. Daily Ritual v2 from ChatGPT (prompt docs/05-content/CHATGPT-PROMPT-task1b-daily-ritual-v2-hyaluronic-29nov.md) → fact-check → her yes → build page → hero + first card link to it.
+4. Hyaluronic acid Home section (after the Boutique teaser) + Boutique HA page (copy from ChatGPT).
+5. Waiting her yes: email boxes → Supabase with "Saved. We'll be in touch." · "Ask another" button words · Make automation (Whisper → email) · domain (orarito.com taken; buy via Vercel → Domains).
+
 - LIVE: https://orarito.vercel.app (Vercel, Prototype Mode, password = PROTOTYPE_PASSWORD in Vercel env; she holds it). Auto-deploys on every push to main.
 - Supabase project (Mumbai, free) with table whisper_questions (insert-only for visitors, grant insert to anon added). Whisper It form WORKS on the live site (tested by her 29 Nov). She reads questions in Supabase → Table Editor → whisper_questions. Email notification (Resend) not done yet. Thank-you line "Received. It stays between us." APPROVED by her 29 Nov (shown in a sage card in place of the box).
 - Own repo yumii25/orarito. Team = 10 agents (+ site architect). Writing is shared with ChatGPT (master prompt docs/05-content/CHATGPT-MASTER-PROMPT-writing-tasks-29nov.md; drafts in docs/05-content/chatgpt/).
