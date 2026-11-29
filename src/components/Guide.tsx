@@ -65,7 +65,7 @@ function When({ items, title = "When to see your dentist" }: { items: { level: s
 
 export type RitualGuideT = {
   slug: string; tab: string; name: string; title: string; dek: string; routine: string[];
-  blocks: { q: string; title: string; body: string[]; strength: string; np: string; source: string }[];
+  blocks: { q: string; title: string; body: string[]; strength: string; np: string; source: string; img?: string; imgAlt?: string }[];
   extras: { heading: string; items: string[] }[]; compare: { head: string[]; rows: string[][] } | null;
   myths: { myth: string; know: string }[]; tonight: string; when: { level: string; text: string }[]; method: { name: string; text: string }[];
 };
@@ -128,6 +128,12 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
                 <NotProven id={`np-${g.slug}-${i}`} text={b.np} />
                 {b.source && <p className="mt-4 text-[13px] opacity-90">Source: {b.source}</p>}
               </Reveal>
+              {b.img && (
+                <Reveal delay={300} className="fx-fade">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={BASE + b.img} alt={b.imgAlt || ""} loading="lazy" className="mt-8 panel w-full max-w-[420px] aspect-[4/5] object-cover" />
+                </Reveal>
+              )}
             </div>
           </div>
         </section>

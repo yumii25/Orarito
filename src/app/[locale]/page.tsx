@@ -409,7 +409,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             </Reveal>
             {/* SAMA accordion (her order 28 Nov): each beat opens to one line; height slide 0.45 s, arrow turns (public/js/sama.js). Lines approved by her 28 Nov. */}
             <div className="grid md:grid-cols-[minmax(0,340px)_1fr] gap-10 md:gap-12 items-center">
-            <Reveal delay={150}><div className="relative panel overflow-hidden aspect-[4/5] max-w-[340px] mx-auto w-full"><Photo image={img.itsTime} locale={locale} sizes="340px" /></div></Reveal>
+            <Reveal delay={150}><div className="relative panel overflow-hidden aspect-[4/5] max-w-[340px] mx-auto w-full"><Photo image={img.ritualLineup} locale={locale} sizes="340px" /></div></Reveal>
             <ol data-io className="line-draw grid border-t border-cream/25 text-start">
               {[
                 ["Notice the signs.", "Bleeding, dryness, a change in breath: a reason to check, not a diagnosis."],
