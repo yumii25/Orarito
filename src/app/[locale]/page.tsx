@@ -456,7 +456,9 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       {/* SECTION 11 · Oral care boutique teaser (approved English script PART 3). Prompt: on-the-go-pouch-v2-orarito.jpg + the lockup
           "LONGEVITY (curved above) · Orarito · ORAL CARE BOUTIQUE". SAMA "Meet the doctor" pattern: photo + a solid colour card side by side.
           Lockup card = mocha (her mock, right option). No button in the approved script. */}
-      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="boutique-h">
+      {/* Her yes 29 Nov: after the film the ground changes colour (SAMA transition): Boutique on textured sage (plaster), Storyline on textured khaki. */}
+      <div className="c-sage py-20 md:py-28 mb-20 md:mb-28">
+      <section className="mx-auto max-w-6xl px-4 md:px-6" aria-labelledby="boutique-h">
         <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
           <Reveal>
             <div className="surface-dark panel h-full px-7 py-14 md:p-14 grid content-center justify-items-center text-center gap-8">
@@ -477,7 +479,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             </div>
           </Reveal>
         </div>
-            </section>
+      </section>
+      </div>
 
       {/* THE ORARITO EXPERIENCE = SAMA "The SAMA Experience" carousel (her order 28 Nov): one slide every 2.5 s, arrows + dots,
           photo + dark overlay + centred serif title + one sans line. Lines approved by her 28 Nov. Behaviour: public/js/sama.js. */}
@@ -516,7 +519,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       {/* SECTION 13 · My storyline (approved English script PART 3, her own words). SAMA "Meet Dr. Jaskaren" block:
           a portrait + a stone-coloured text card (SAMA stone = our linen). Her order 28 Nov: NO founder face → image = the empty room (option C; her order: boutique wall not here, maybe section 14). Copy = creative-director Vogue rewrite (DRAFT, her final yes pending):
           her title idea 'never meant to be dull', Mouth Loob 'other skin' adapted (legal list), her chair, Orarito = the place that gathers us (not a routine). */}
-      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="story-h">
+      <div className="bg-khaki py-20 md:py-28 mb-20 md:mb-28">
+      <section className="mx-auto max-w-6xl px-4 md:px-6" aria-labelledby="story-h">
         <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
           <Reveal className="fx-fade">
             <div className="panel overflow-hidden h-full min-h-[300px] md:min-h-[600px] relative">
@@ -547,6 +551,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           </Reveal>
         </div>
       </section>
+      </div>
 
       {/* SECTION 12 · Every age (approved English script PART 3). Her correction 28 Nov: this section takes the GROUP photo
           (all ages, "Every age. One ritual."), not the engraved wall; khaki rejected here ("I didn't like the colours") → cream.
