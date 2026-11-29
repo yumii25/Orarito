@@ -1,5 +1,11 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 29 Nov 2026
 
+## LATEST (29 Nov, end of this chat) · read with the block below
+- Photos placed (visual director's final decision, her delegation): docs/07-images/photo-distribution-FINAL-29nov.md. Home Protocol = Orarito ritual lineup; "It's time" 3-brushes = brush page; Pink in the sink = her pink-sink photo; Oral boutique guide floss card = hands-flossing photo.
+- WAITING her photos (she makes them in a separate image chat with docs/07-images/MASTER-PROMPT-for-new-chat-image-prompts.md): manual brush (own photo), electric brush (her flat lay, unbranded), tool hygiene, braces card fix (first brush head is distorted), Magnific mirror photo for Home §4 (full-size file needed: https://www.magnific.com/app/creation/KLXdtj4kqp).
+- Rule learned today: paid generation only after her explicit "yes" to the quoted cost.
+- claude.ai preview link not refreshed since the photo distribution: refresh it (scripts/demo/README.md).
+
 ## NEXT CHAT (TECHNICAL) · START HERE (29 Nov, late)
 Her plan: a new chat finishes the app's technical side; images continue in parallel (all prompts: docs/07-images/ALL-PROMPTS-29nov.md).
 Done today (all on main, Vercel deploys by itself on push): Home QA fixes · new palette (transitions + rose icons) · 2 SAMA transitions (name khaki strip, lips curtain) · Pink-in-the-sink banner = her pink-sink photo · ritual cards fit phones · preview link matches the site (hero still on phones).
