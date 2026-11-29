@@ -18,7 +18,7 @@ export function WhisperMock() {
     try {
       const r = await fetch(`${URL_}/rest/v1/whisper_questions`, {
         method: "POST",
-        headers: { apikey: KEY!, Authorization: `Bearer ${KEY}`, "Content-Type": "application/json", Prefer: "return=minimal" },
+        headers: { apikey: KEY!, ...(KEY!.startsWith("sb_") ? {} : { Authorization: `Bearer ${KEY}` }), "Content-Type": "application/json", Prefer: "return=minimal" }, // new "sb_publishable_" keys go in apikey only
         body: JSON.stringify({ question: q.trim(), locale: document.documentElement.lang || "en" }),
       });
       setState(r.ok ? "sent" : "error");
