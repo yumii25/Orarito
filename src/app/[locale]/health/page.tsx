@@ -187,6 +187,8 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
                     <p className="caps-label opacity-85">{c.k}</p>
                     <p className="mt-3 font-display italic text-[19px] md:text-[21px] opacity-85">&ldquo;{c.q}&rdquo;</p>
                     <h3 className="mt-2 font-display text-[28px] md:text-[34px] leading-[1.12]">{c.t1} <em>{c.em}</em></h3>
+                    {c.k.startsWith("MEMORY") && <div className="relative mt-5 md:mt-4 md:float-right md:ms-6 md:mb-3 panel overflow-hidden aspect-[4/5] w-full max-w-[320px] md:w-[38%]"><Photo image={img.sixties} locale={locale} sizes="320px" pos="50% 30%" /></div>}
+
                     <div className={c.stat ? "mt-4 grid md:grid-cols-[1fr_auto] gap-6 items-start" : "mt-4"}>
                       <p className="text-[16px] md:text-[17px] leading-relaxed font-light">{c.body}</p>
                       {c.stat && (

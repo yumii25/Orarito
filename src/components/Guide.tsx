@@ -123,17 +123,15 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
               <Reveal delay={150}><p className="font-display italic text-[20px] md:text-[22px] opacity-85">&ldquo;{b.q}&rdquo;</p></Reveal>
               <Reveal delay={300}><h2 className="mt-2 font-display font-light text-[32px] md:text-[46px] leading-[1.1]"><Rich text={b.title} /></h2></Reveal>
               <Reveal delay={450}>
+                {b.img && (
+                  /* eslint-disable-next-line @next/next/no-img-element */
+                  <img src={BASE + b.img} alt={b.imgAlt || ""} loading="lazy" style={{ objectPosition: "60% 40%" }} className="mt-6 md:mt-4 md:float-right md:ms-8 md:mb-4 panel w-full max-w-[420px] md:w-[40%] aspect-[4/5] object-cover" />
+                )}
                 {b.body.map((p, k) => <p key={k} className="mt-4 text-[17px] md:text-[19px] leading-relaxed font-light"><Rich text={p} /></p>)}
                 {b.strength && <p className="mt-5 caps-label text-olive">Strength · {b.strength}</p>}
                 <NotProven id={`np-${g.slug}-${i}`} text={b.np} />
                 {b.source && <p className="mt-4 text-[13px] opacity-90">Source: {b.source}</p>}
               </Reveal>
-              {b.img && (
-                <Reveal delay={300} className="fx-fade">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={BASE + b.img} alt={b.imgAlt || ""} loading="lazy" className="mt-8 panel w-full max-w-[420px] aspect-[4/5] object-cover" />
-                </Reveal>
-              )}
             </div>
           </div>
         </section>

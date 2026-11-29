@@ -21,6 +21,8 @@ export default async function Rituals({ params }: { params: Promise<{ locale: Lo
         <Reveal delay={150}><h1 className="mt-4 font-display font-light text-[38px] md:text-[64px] leading-[1.06] max-w-4xl mx-auto">Your skin has a daily routine. Now your smile does <em>too</em>.</h1></Reveal>
         <Reveal delay={300}><div className="mt-8 flex flex-wrap justify-center gap-3"><Link href={L("ritual")} className="btn-closing btn-sama">Start the 21-Day Smile Ritual</Link><Link href={L("routine")} className="sig-btn">Find your routine</Link></div></Reveal>
       </header>
+      {/* visual director 29 Nov: full-width photo banner under the header */}
+      <div className="relative h-[300px] md:h-[520px]"><Photo image={img.profileWide} locale={locale} sizes="100vw" pos="60% 30%" /></div>
       <section className="tex-cream py-16 md:py-24 px-4 md:px-6">
         <ul className="mx-auto max-w-6xl grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {all.map((g, i) => (

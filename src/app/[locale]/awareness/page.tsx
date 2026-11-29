@@ -1,5 +1,7 @@
 import Script from "next/script";
 import Link from "next/link";
+import { img } from "@/content/images";
+import { Photo } from "@/components/bits";
 import type { Locale } from "@/lib/config";
 import { BASE } from "@/lib/base";
 import quiz from "@/content/awareness-quiz.json";
@@ -77,10 +79,13 @@ export default async function Awareness({ params }: { params: Promise<{ locale: 
                 {q.dyson && (
                   <div className="grid md:grid-cols-[130px_1fr] gap-1 md:gap-6 border-t hairline pt-5">
                     <p className="caps-label text-terracotta pt-1">Did you know</p>
-                    <div className="quiz-dyson rounded-[18px] px-6 py-6 md:px-8 md:py-7 grid gap-3">
+                    <div className="quiz-dyson rounded-[18px] px-6 py-6 md:px-8 md:py-7 grid md:grid-cols-[220px_1fr] gap-5 md:gap-7 items-start">
+                      <div className="relative overflow-hidden rounded-[14px] aspect-[4/5] w-full max-w-[220px]"><Photo image={img.dyson} locale={locale} sizes="220px" pos="50% 40%" /></div>
+                      <div className="grid gap-3">
                       <p className="quiz-dyson-tag">DYSON</p>
                       <p className="font-display text-[26px] md:text-[32px] leading-[1.1]">Even Dyson went after the <em>gap</em>.</p>
                       <p className="text-[16px] md:text-[17px] leading-relaxed opacity-95"><Rich text={q.dyson} /></p>
+                      </div>
                     </div>
                   </div>
                 )}

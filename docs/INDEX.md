@@ -125,3 +125,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/07-images/reverse-engineering-moodboard-collage-29nov.md: reverse engineering of her silver moodboard collage + Orarito collage prompt
 - docs/07-images/ALL-PROMPTS-29nov.md: EVERY remaining image prompt in one file, in order, one line each (her order 29 Nov)
 - docs/07-images/MASTER-PROMPT-model-plus-reference.md: her reusable prompt: image 1 = our model, image 2 = reference style
+- docs/07-images/photo-distribution-FINAL-29nov.md: visual director's final photo distribution (8 built 29 Nov, parked, dropped)

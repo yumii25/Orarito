@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { img } from "@/content/images";
+import { Photo } from "@/components/bits";
 import type { Locale } from "@/lib/config";
 import index from "@/content/core/index.json";
 import { Reveal } from "@/components/Reveal";
@@ -20,6 +22,8 @@ export default async function Boutique({ params }: { params: Promise<{ locale: L
         <Reveal delay={150}><h1 className="mt-4 font-display font-light text-[38px] md:text-[64px] leading-[1.06] max-w-4xl mx-auto">Chosen the way you choose your skincare: by what&rsquo;s <em>inside</em>.</h1></Reveal>
         <Reveal delay={300}><p className="mt-5 font-display text-[18px] md:text-[23px] leading-snug max-w-2xl mx-auto">Know the difference first. Then choose.</p></Reveal>
       </header>
+      {/* visual director 29 Nov: the ritual lineup as the boutique banner */}
+      <div className="relative h-[300px] md:h-[560px]"><Photo image={img.lineupWide} locale={locale} sizes="100vw" pos="50% 60%" /></div>
       <section className="tex-cream py-16 md:py-24 px-4 md:px-6">
         <ol className="mx-auto max-w-6xl grid md:grid-cols-3 gap-5">
           {index.map((c, i) => (

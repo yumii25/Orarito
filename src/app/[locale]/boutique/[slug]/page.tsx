@@ -8,6 +8,13 @@ import c3 from "@/content/core/mouthwash.json";
 import Script from "next/script";
 import { BASE } from "@/lib/base";
 import { TheEdit } from "@/components/TheEdit";
+import { img } from "@/content/images";
+import { Photo } from "@/components/bits";
+// visual director 29 Nov: one photo per chosen section (slug → section id)
+const SECTION_PHOTO: Record<string, Record<string, { image: (typeof img)[keyof typeof img]; pos: string }>> = {
+  "toothpaste-fluoride": { "the-story": { image: img.wetHair, pos: "50% 25%" } },
+  "between-teeth-brushes": { "water-flossers-in-the-market-everyday-vs": { image: img.tWater, pos: "50% 50%" } },
+};
 import { Reveal } from "@/components/Reveal";
 
 // One core chapter (structure first; she edits the visuals after). Content = the evidence writer's chapter, converted
@@ -53,9 +60,13 @@ export default async function Chapter({ params }: { params: Promise<{ locale: Lo
         <section key={s.id} id={s.id} className={`${i === 0 ? "moment-terra" : i % 2 ? "tex-cream" : "c-stone"} py-14 md:py-20 px-5 md:px-6 scroll-mt-20`}>
           <div className="mx-auto max-w-4xl">
             <p className={i === 0 ? "chapter-eyebrow !text-cream" : "chapter-eyebrow"}>{String(i + 1).padStart(2, "0")}</p>
-            <Reveal><h2 className="mt-2 font-display font-light text-[30px] md:text-[44px] leading-[1.1]"><Rich text={s.title} /></h2></Reveal>
+            <Reveal><h2 className={`mt-2 font-display font-light text-[30px] md:text-[44px] leading-[1.1] ${i === 0 ? "[&_em]:!text-[#E8C4B8]" : ""}`}><Rich text={s.title} /></h2></Reveal>
+            {SECTION_PHOTO[slug]?.[s.id] && (
+              <Reveal className="fx-fade"><div className="relative mt-8 md:float-right md:ms-8 md:mb-4 panel overflow-hidden aspect-[4/5] w-full max-w-[420px] md:w-[40%]"><Photo image={SECTION_PHOTO[slug][s.id].image} locale={locale} sizes="420px" pos={SECTION_PHOTO[slug][s.id].pos} /></div></Reveal>
+            )}
             {s.edit && <div className="mt-8"><TheEdit /></div>}
             <div className="core-prose mt-6" dangerouslySetInnerHTML={{ __html: s.html }} />
+            <div className="clear-both" />
           </div>
         </section>
       ))}

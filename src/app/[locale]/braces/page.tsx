@@ -32,7 +32,7 @@ export default async function Braces({ params }: { params: Promise<{ locale: Loc
           <h1 className="font-display text-[42px] leading-tight">{en ? "Your teeth are moving. Let's keep them healthy on the way." : "أسنانك تتحرك. لنحافظ على صحتها في الطريق."}</h1>
           <Byline locale={locale} minutes={6} />
         </div>
-        <div className="h-80 panel overflow-hidden"><Photo image={img.teen} locale={locale} /></div>
+        <div className="h-80 panel overflow-hidden"><Photo image={img.motherDaughter} locale={locale} pos="50% 40%" /></div>
       </section>
 
       <section className="grid gap-5">
