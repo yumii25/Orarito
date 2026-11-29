@@ -86,3 +86,14 @@ create view returns_split as select date_trunc('week', at) wk,
   count(*) filter (where name = 'unprompted_return') unprompted,
   count(*) filter (where name = 'referral_landing' or source is not null) prompted
   from events group by 1;
+
+-- Whisper It (29 Nov 2026, her yes to Supabase): anonymous questions. Visitors may only INSERT; only the owner reads them (Supabase dashboard / admin later).
+create table if not exists public.whisper_questions (
+  id uuid primary key default gen_random_uuid(),
+  question text not null check (char_length(question) between 3 and 2000),
+  locale text not null default 'en',
+  created_at timestamptz not null default now()
+);
+alter table public.whisper_questions enable row level security;
+drop policy if exists "anyone can whisper" on public.whisper_questions;
+create policy "anyone can whisper" on public.whisper_questions for insert to anon with check (true);
