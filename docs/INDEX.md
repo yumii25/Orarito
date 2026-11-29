@@ -122,3 +122,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/07-images/daily-ritual-prompts-29nov.md: 5 photo prompts for the Daily Ritual page (from ChatGPT's v1 + photo plan B1)
 - docs/05-content/CHATGPT-TODAY-delegation-29nov.md: the 9 ChatGPT writing tasks for today, in order (master prompt tasks 6–9 added: how-to-deal ×4, Whisper page, About, legal drafts)
 - docs/07-images/reverse-engineering-oralcare-flatlay-29nov.md: reverse engineering of her Pinterest lineup reference (measured colours, camera, light) + Orarito prompt
+- docs/07-images/reverse-engineering-moodboard-collage-29nov.md: reverse engineering of her silver moodboard collage + Orarito collage prompt
