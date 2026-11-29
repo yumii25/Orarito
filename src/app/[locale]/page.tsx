@@ -151,7 +151,9 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
 
       {/* THE NAME (her pick C, 28 Nov; approved idea "one line explaining the name"). Ora = mouth (Latin os, oris) and "now" (Italian);
           rito = rite / ritual (Italian). Small, calm, centred: one place only, right under "Our Philosophy". */}
-      <section className="mx-auto max-w-3xl px-6 py-20 md:py-24 text-center grid gap-4 justify-items-center" aria-labelledby="name-h">
+      {/* Her yes 29 Nov (SAMA transition): the name sits on a full-width khaki strip between the Longevity and Pink banners. */}
+      <div className="bg-khaki">
+      <section className="mx-auto max-w-3xl px-6 py-14 md:py-[72px] text-center grid gap-4 justify-items-center" aria-labelledby="name-h">
         {en ? (
           <>
             <Reveal><p id="name-h" className="caps-label text-terracotta !tracking-[.3em]">Or·a·ri·to · Oral + Rito</p></Reveal>
@@ -166,6 +168,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           <h2 id="name-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
         )}
       </section>
+      </div>
       {/* SECTION 3 · The jolt (approved English script PART 3). SAMA page rhythm (SAMA-motion-instructions §1):
           photo banner with a centred serif title + curtain wipe (fixed background, page scrolls over it, 25% dark overlay)
           → a rounded sage card overlaps the bottom of the photo (half over the photo, half over the cream). */}
@@ -368,29 +371,27 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
 
       {/* SECTION 8 · The mouth speaks first (approved English script PART 3). Her image pick 28 Nov: lips + metal brush
           (lips-metal-brush-v2-flow). SAMA photo + text column, photo LEFT (sections alternate: 4 left, 6 right, 8 left). */}
-      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="speaks-h">
-        <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
-          <Reveal className="fx-fade">
-            <div className="panel overflow-hidden aspect-[4/3] md:aspect-[4/4.2]">
-              <Photo image={img.lipsBrush} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[55%_50%]" />
+      {/* Her yes 29 Nov (SAMA transition): the lips photo becomes a full-width curtain banner (fixed on desktop, normal scroll on phones)
+          and the approved title + line sit in a sage card that slides onto its lower edge. Words unchanged. */}
+      <section className="pb-20 md:pb-28" aria-labelledby="speaks-h">
+        <div className="curtain relative h-[460px] md:h-[727px]" style={{ backgroundImage: `url(${BASE}${img.lipsBrush.src})`, backgroundPosition: "50% 30%" }} role="img" aria-label={t(img.lipsBrush.alt, locale)} />
+        <div className="relative z-10 -mt-[36px] md:-mt-[60px] mx-auto max-w-[760px] px-4">
+          <Reveal delay={150}>
+            <div className="c-sage panel px-7 py-9 md:px-14 md:py-12 text-center grid gap-5 shadow-[0_10px_30px_rgba(42,35,27,.12)]">
+              {en ? (
+                <>
+                  <h2 id="speaks-h" className="font-display text-[30px] md:text-[40px] leading-[1.15]">
+                    Sometimes the mouth is the first place a <em>change</em> shows.
+                  </h2>
+                  <p className="text-[17px] md:text-[19px] leading-relaxed">
+                    A sore tongue, a dry mouth or bleeding gums can be linked to something happening elsewhere in the body. A sign in the mouth is a reason to check, not a diagnosis.
+                  </p>
+                </>
+              ) : (
+                <h2 id="speaks-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
+              )}
             </div>
           </Reveal>
-          {en ? (
-            <div className="grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
-              <Reveal delay={150}>
-                <h2 id="speaks-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
-                  Sometimes the mouth is the first place a <em>change</em> shows.
-                </h2>
-              </Reveal>
-              <Reveal delay={300}>
-                <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-md">
-                  A sore tongue, a dry mouth or bleeding gums can be linked to something happening elsewhere in the body. A sign in the mouth is a reason to check, not a diagnosis.
-                </p>
-              </Reveal>
-            </div>
-          ) : (
-            <Reveal><h2 id="speaks-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-          )}
         </div>
       </section>
 

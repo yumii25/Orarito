@@ -1,5 +1,11 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 29 Nov 2026
 
+## SAMA TRANSITIONS · 2 BUILT (29 Nov, late, her yes from mock frames)
+- Name block on a full-width khaki strip between Longevity and Pink in the sink.
+- The mouth speaks first = full-width lips curtain banner (fixed on desktop) + sage card overlapping its bottom (key word "change" in blush).
+- Kept as they are (her pick): Worth stays khaki; Experience stays boxed. Storyline ground (taupe now) waits her pick: sand / onyx / ivory.
+- Deploys need her approval in Vercel → Deployments (commits are by Claude).
+
 ## NEW PALETTE + HOME TRANSITIONS · LIVE (29 Nov, late)
 - Her decision ("too much green, dull"): NEW colours measured from her card (docs/06-design/refs/): olive #6F6B57 · sand #D4BBA4 · rose #AF837A · taupe #765744 · ivory #E7D5C3 + 2 textures (leaf-shadow wall, green onyx; public/textures/).
 - Her rule: the new colours are ONLY for transitions between blocks and simple icons. Cards and pages keep their colours.

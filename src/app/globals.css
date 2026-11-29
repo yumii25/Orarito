@@ -464,3 +464,4 @@ header .fx-in { animation-duration: .8s; }
 .band-onyx { background: #C0C9AF url("/textures/green-onyx.webp") center / cover no-repeat; color: var(--color-ink); --em: #765744; }
 .band-taupe .bg-linen { color: var(--color-ink); --em: #7F4726; } /* QA 29 Nov: the linen card keeps ink text on the taupe band */
 .sense-chip svg { stroke-width: 1.6; } /* QA 29 Nov: rose icons need a slightly firmer line to read on cream */
+section[aria-labelledby="speaks-h"] .c-sage { --em: #E8C4B8; } /* QA 29 Nov: key word "change" in blush on the sage card (her rule: blush on sage) */
