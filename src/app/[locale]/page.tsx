@@ -61,7 +61,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           ("Signature rituals cards ✅ her yes"); section title "Our signature rituals" (structure-additions item 3, her yes).
           Card names = approved signature names. Card subtitles v2 (her rule 28 Nov: max 2 short sentences with a feeling, SAMA/Vogue voice) + button "Step inside" = DRAFTS by the creative director, shown for her approval. Images: existing files (stage-07 mapping, no repeats with other sections). The brushes image is NOT used here: her order 28 Nov, it belongs to 'when to replace your brush'. */}
       {/* Spacing measured on SAMA 1440: hero → title ≈ 130 px, title → cards ≈ 20 px, cards → dots 12 px, then the next block. */}
-      <section className="pt-14 md:pt-[110px] pb-6 md:pb-8" aria-labelledby="sig-h">
+      <section className="pt-14 md:pt-[110px] pb-14 md:pb-16" aria-labelledby="sig-h">
         {en ? (
           <>
             <Reveal>
@@ -74,14 +74,80 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                 { title: "The Space Between", text: "Where your brush stops. Where your ritual *begins*.", href: L("show-me-how/between-the-teeth"), img: posters["between-the-teeth"].src, alt: t(posters["between-the-teeth"].alt, locale), pos: "62% 50%" },
                 { title: "Your Smile Profile", text: "No two smiles are alike. Yours deserves a routine of its *own*.", href: L("routine"), img: img.closeup.src, alt: t(img.closeup.alt, locale), pos: "50% 40%" },
                 { title: "The 21-Day Smile Ritual", text: "One step a night. Twenty-one nights later, it’s simply *you*.", href: L("ritual"), img: img.hero.src, alt: t(img.hero.alt, locale), pos: "45% 22%", lift: 1.4 },
-                { title: "Oral care boutique", text: "Chosen the way you choose your skincare: by what’s *inside*.", href: L("guide"), img: img.tPaste.src, alt: t(img.tPaste.alt, locale), pos: "50% 50%" },
-                { title: "The Oral Lab", text: "Your smile has a future. Here is the *science* of keeping it.", href: L("health"), img: img.labGlass.src, alt: t(img.labGlass.alt, locale), pos: "50% 30%" },
-                { title: "Whisper It", text: "Ask what you never say out loud. We answer with *love*.", href: "#whisper-h", img: img.hijabi.src, alt: t(img.hijabi.alt, locale), pos: "76% 18%", lift: 1.45 },
               ]}
             />
           </>
         ) : (
           <Reveal><h2 id="sig-h" className="text-center text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
+      </section>
+
+      {/* OUR PHILOSOPHY + LONGEVITY (moved up 29 Nov, her yes; SAMA places Philosophy right after Signature Services). Was SECTION 14 · Closing = "Our Philosophy" (her order 28 Nov: same as SAMA's Philosophy block, reverse-engineered).
+          SAMA: full-bleed SPACE photo (no person), dark overlay, centred title + caps echo line + one-sentence belief + one button.
+          Copy = creative-director DRAFT (waits her yes): caps line = her own parked line; paragraph folds in her
+          "the aesthetic and wellness duo"; button = the approved hero action. The earlier closing line
+          "One small step tonight. A vision we complete together." + "BUILT FOR THE LONG RUN" are parked (footer candidate). */}
+      <section aria-labelledby="closing-h" className="curtain phil-bg relative min-h-[700px] md:min-h-[860px] flex items-end" style={{ backgroundImage: `url(${BASE}${img.boothWall.src})`, backgroundPosition: "50% 0%" }}>
+        <div aria-hidden="true" className="absolute inset-0 hidden md:block" style={{ background: "rgba(42,35,27,.52)" }} />
+        <div aria-hidden="true" className="absolute inset-0 md:hidden" style={{ background: "rgba(42,35,27,.15)" }} />
+        {/* phones: the whole photo shows at the top (zoomed out, her order 28 Nov) and fades into the dark ground under the text */}
+        <div aria-hidden="true" className="absolute inset-0 md:hidden" style={{ background: "linear-gradient(to bottom, rgba(58,46,36,0) 0, rgba(58,46,36,0) 150px, rgba(58,46,36,1) 230px)" }} />
+        <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 62% 58% at 50% 62%, rgba(30,20,12,.55), rgba(30,20,12,.25) 100%)" }} />
+        <div className="phil-text relative z-10 mx-auto max-w-3xl px-6 pt-[250px] pb-20 md:pt-0 md:pb-24 text-center text-cream grid gap-6 md:gap-7 justify-items-center">
+          {en ? (
+            <>
+              <Reveal><h2 id="closing-h" className="font-display text-[48px] md:text-[80px] leading-[1.05]">Our Philosophy</h2></Reveal>
+              <Reveal delay={150}><p className="caps-label !text-[15px] md:!text-[18px] text-cream">One step tonight. Years of it to come.</p></Reveal>
+              {/* Longevity merged in (her yes 29 Nov: longevity clear at the top, inside Our Philosophy); approved lines of the old section 7. */}
+              <Reveal delay={300}><p className="font-display text-[26px] md:text-[34px] leading-[1.15]">Not more years. More years <em>smiling</em>.</p></Reveal>
+              <Reveal delay={300}><p className="font-display text-[20px] md:text-[26px]">Your routine at thirty. Your smile at seventy.</p></Reveal>
+              <Reveal delay={300}>
+                <p className="text-[18px] md:text-[21px] leading-relaxed max-w-2xl !font-normal">
+                  At Orarito, the aesthetic and wellness duo, we combine oral skincare with a longevity-minded approach in one calm space of ritual, boutique and lab, supporting your smile, your wellbeing, and the years ahead.
+                </p>
+              </Reveal>
+              <Reveal delay={450}><Link href={L("ritual")} className="btn-closing btn-sama mt-2">Start tonight&rsquo;s step</Link></Reveal>
+            </>
+          ) : (
+            <h2 id="closing-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
+          )}
+        </div>
+      </section>
+      {/* Longevity card (approved copy of the old section 7), under Our Philosophy */}
+      <section aria-label="Longevity" className="pb-20 md:pb-28">
+        {en && (
+          <div className="relative z-10 -mt-[36px] md:-mt-[60px] mx-auto max-w-[760px] px-4">
+            <Reveal delay={150}>
+              <div className="bg-linen panel border hairline px-7 py-9 md:px-14 md:py-12 text-center grid gap-5 shadow-[0_10px_30px_rgba(42,35,27,.12)]">
+                <p className="text-[17px] md:text-[19px] leading-relaxed">
+                  Gum health is linked to how well we age. So we care for the mouth the way we care for our skin: daily, gently, for the long run.
+                </p>
+                <p className="text-[17px] md:text-[19px] leading-relaxed">
+                  Large studies have also linked gum disease and tooth loss with memory decline and dementia, including Alzheimer&rsquo;s. A link is not proof. It is one more reason to start <em>tonight</em>.
+                </p>
+                <p className="caps-label text-olive">LONGEVITY STARTS TONIGHT</p>
+                <p className="text-[12px] leading-relaxed text-ink/70">Sources: 2025 umbrella meta-analysis, Clin Exp Dent Res, PMC12606017; association only.</p>
+              </div>
+            </Reveal>
+          </div>
+        )}
+      </section>
+
+      {/* THE NAME (her pick C, 28 Nov; approved idea "one line explaining the name"). Ora = mouth (Latin os, oris) and "now" (Italian);
+          rito = rite / ritual (Italian). Small, calm, centred: one place only, right under "Our Philosophy". */}
+      <section className="mx-auto max-w-3xl px-6 py-20 md:py-24 text-center grid gap-4 justify-items-center" aria-labelledby="name-h">
+        {en ? (
+          <>
+            <Reveal><p id="name-h" className="caps-label text-terracotta !tracking-[.3em]">Or·a·ri·to · Oral + Rito</p></Reveal>
+            <Reveal delay={150}>
+              <p className="font-display text-[28px] md:text-[40px] leading-[1.25]">
+                <em>Ora</em>: the mouth in Latin, <em className="text-terracotta">now</em> in Italian.<br className="hidden md:block" />{" "}
+                <em>Rito</em>: the ritual we gather for, tonight.
+              </p>
+            </Reveal>
+          </>
+        ) : (
+          <h2 id="name-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
         )}
       </section>
 
@@ -268,48 +334,6 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
-      {/* SECTION 7 · Longevity (approved English script PART 3). Prompt: vanity-stone-sink-v1-flow.jpg as a curtain-wipe banner.
-          SAMA rhythm again: photo banner + centred serif title (curtain wipe, 25% overlay) → a rounded card overlapping its bottom ONLY slightly (her order 28 Nov: never cover the toothpaste and brush, the idea of the photo).
-          The medical line carries its source in small print (BRAND-SOURCE §0 item 14: every medical link has a source + association language). */}
-      <section aria-labelledby="longevity-h" className="pb-20 md:pb-28">
-        <div className="curtain relative h-[560px] md:h-[727px]" style={{ backgroundImage: `url(${BASE}${img.stoneSink.src})`, backgroundPosition: "50% 80%" }} role="img" aria-label={t(img.stoneSink.alt, locale)}>
-          <div aria-hidden="true" className="absolute inset-0 bg-black/25" />
-          <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 80% 55% at 50% 34%, rgba(42,35,27,.62), rgba(42,35,27,0) 100%)" }} />
-          <div className="relative z-10 h-full flex items-start justify-center px-6 pt-20 md:pt-40 text-center">
-            {en ? (
-              <div className="grid gap-4 justify-items-center">
-                <Reveal>
-                  <h2 id="longevity-h" className="font-display text-cream text-[38px] md:text-[64px] leading-[1.1] max-w-3xl">
-                    Not more years. More years <em>smiling</em>.
-                  </h2>
-                </Reveal>
-                <Reveal delay={150}>
-                  <p className="font-display text-cream text-[20px] md:text-[28px]">Your routine at thirty. Your smile at seventy.</p>
-                </Reveal>
-              </div>
-            ) : (
-              <Reveal><h2 id="longevity-h" className="text-cream text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-            )}
-          </div>
-        </div>
-        {en && (
-          <div className="relative z-10 -mt-[36px] md:-mt-[60px] mx-auto max-w-[760px] px-4">
-            <Reveal delay={150}>
-              <div className="bg-linen panel border hairline px-7 py-9 md:px-14 md:py-12 text-center grid gap-5 shadow-[0_10px_30px_rgba(42,35,27,.12)]">
-                <p className="text-[17px] md:text-[19px] leading-relaxed">
-                  Gum health is linked to how well we age. So we care for the mouth the way we care for our skin: daily, gently, for the long run.
-                </p>
-                <p className="text-[17px] md:text-[19px] leading-relaxed">
-                  Large studies have also linked gum disease and tooth loss with memory decline and dementia, including Alzheimer&rsquo;s. A link is not proof. It is one more reason to start <em>tonight</em>.
-                </p>
-                <p className="caps-label text-olive">LONGEVITY STARTS TONIGHT</p>
-                <p className="text-[12px] leading-relaxed text-muted">Sources: 2025 umbrella meta-analysis, Clin Exp Dent Res, PMC12606017; association only.</p>
-              </div>
-            </Reveal>
-          </div>
-        )}
-      </section>
-
       {/* PRESS-QUOTE STRIP (her order 28 Nov: SAMA khaki strip with a centred italic quote). Line approved 28 Nov:
           the sentence on her boutique wall. */}
       {en && (
@@ -471,9 +495,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                 [img.roomSign, "The Ritual Room", "Where your evening steps live, one at a time.", L("routine")],
                 [img.boothWall, "The Boutique", "Shelves edited by a dentist, never by trends.", L("guide")],
                 [img.labGlass, "The Oral Lab", "The science of your smile, in plain words.", L("health")],
-                [img.hijabi, "Whisper It", "The questions you keep to yourself, finally answered.", "#whisper-h"],
               ].map(([im, title, line, href], i) => (
-                <div key={i} className="relative h-[400px] md:h-[560px]" role="group" aria-roledescription="slide" aria-label={`${i + 1} of 4`}>
+                <div key={i} className="relative h-[400px] md:h-[560px]" role="group" aria-roledescription="slide" aria-label={`${i + 1} of 3`}>
                   <Photo image={im as typeof img.hijabi} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" pos={["50% 12%", "56% 22%", "50% 30%", "50% 30%"][i]} /> {/* boutique x 56%: the whole wall sign stays in frame on phones */}
                   {/* Her rule 28 Nov: text never covers a face or the idea of the photo: text sits low, the gradient darkens only the bottom. */}
                   <div aria-hidden="true" className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(42,35,27,.05) 0%, rgba(42,35,27,.12) 45%, rgba(42,35,27,.68) 78%, rgba(42,35,27,.8) 100%)" }} />
@@ -490,7 +513,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             <button type="button" data-exp-next aria-label="Next slide" className="exp-arrow absolute right-3 md:right-5 top-1/2 -translate-y-1/2"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" strokeWidth="1.5" /></svg></button>
           </div>
           <div className="flex justify-center gap-2.5 mt-4" role="group" aria-label="Slides">
-            {[0, 1, 2, 3].map((i) => <button key={i} type="button" data-exp-dot aria-label={`Go to slide ${i + 1}`} className="exp-dot" />)}
+            {[0, 1, 2].map((i) => <button key={i} type="button" data-exp-dot aria-label={`Go to slide ${i + 1}`} className="exp-dot" />)}
           </div>
         </section>
       )}
@@ -555,51 +578,6 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
-      {/* SECTION 14 · Closing = "Our Philosophy" (her order 28 Nov: same as SAMA's Philosophy block, reverse-engineered).
-          SAMA: full-bleed SPACE photo (no person), dark overlay, centred title + caps echo line + one-sentence belief + one button.
-          Copy = creative-director DRAFT (waits her yes): caps line = her own parked line; paragraph folds in her
-          "the aesthetic and wellness duo"; button = the approved hero action. The earlier closing line
-          "One small step tonight. A vision we complete together." + "BUILT FOR THE LONG RUN" are parked (footer candidate). */}
-      <section aria-labelledby="closing-h" className="curtain phil-bg relative min-h-[700px] md:min-h-[860px] flex items-end" style={{ backgroundImage: `url(${BASE}${img.boothWall.src})`, backgroundPosition: "50% 0%" }}>
-        <div aria-hidden="true" className="absolute inset-0" style={{ background: "rgba(42,35,27,.52)" }} />
-        {/* phones: the whole photo shows at the top (zoomed out, her order 28 Nov) and fades into the dark ground under the text */}
-        <div aria-hidden="true" className="absolute inset-0 md:hidden" style={{ background: "linear-gradient(to bottom, rgba(58,46,36,0) 0, rgba(58,46,36,0) 150px, rgba(58,46,36,1) 230px)" }} />
-        <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 60% 50% at 50% 68%, rgba(42,35,27,.46), rgba(42,35,27,0) 100%)" }} />
-        <div className="relative z-10 mx-auto max-w-3xl px-6 pt-[250px] pb-20 md:pt-0 md:pb-24 text-center text-cream grid gap-6 md:gap-7 justify-items-center">
-          {en ? (
-            <>
-              <Reveal><h2 id="closing-h" className="font-display text-[48px] md:text-[80px] leading-[1.05]">Our Philosophy</h2></Reveal>
-              <Reveal delay={150}><p className="caps-label !text-[15px] md:!text-[18px] text-cream">One step tonight. Years of it to come.</p></Reveal>
-              <Reveal delay={300}>
-                <p className="text-[18px] md:text-[21px] leading-relaxed max-w-2xl">
-                  At Orarito, the aesthetic and wellness duo, we combine oral skincare with a longevity-minded approach in one calm space of ritual, boutique and lab, supporting your smile, your wellbeing, and the years ahead.
-                </p>
-              </Reveal>
-              <Reveal delay={450}><Link href={L("ritual")} className="btn-closing btn-sama mt-2">Start tonight&rsquo;s step</Link></Reveal>
-            </>
-          ) : (
-            <h2 id="closing-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
-          )}
-        </div>
-      </section>
-
-      {/* THE NAME (her pick C, 28 Nov; approved idea "one line explaining the name"). Ora = mouth (Latin os, oris) and "now" (Italian);
-          rito = rite / ritual (Italian). Small, calm, centred: one place only, right under "Our Philosophy". */}
-      <section className="mx-auto max-w-3xl px-6 py-20 md:py-24 text-center grid gap-4 justify-items-center" aria-labelledby="name-h">
-        {en ? (
-          <>
-            <Reveal><p id="name-h" className="caps-label text-terracotta !tracking-[.3em]">Or·a·ri·to · Oral + Rito</p></Reveal>
-            <Reveal delay={150}>
-              <p className="font-display text-[28px] md:text-[40px] leading-[1.25]">
-                <em>Ora</em>: the mouth in Latin, <em className="text-terracotta">now</em> in Italian.<br className="hidden md:block" />{" "}
-                <em>Rito</em>: the ritual we gather for, tonight.
-              </p>
-            </Reveal>
-          </>
-        ) : (
-          <h2 id="name-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
-        )}
-      </section>
       <Script src={BASE + "/js/sama.js"} strategy="afterInteractive" />
     </>
   );

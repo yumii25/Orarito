@@ -23,13 +23,14 @@ Audit Claude's structure (the Home plan and the whole site map) and give the fou
 <constraints>
 - Judge against: SAMA's order and calm; her routine reachable within the first 3 screens; longevity clear at the top; every section has ONE job; no idea repeated on a page; the three tabs exactly as she defined them; hyaluronic acid as the hero (Mouth Loob strategy).
 - Answer these points Claude is NOT sure about, one recommendation each:
-  1. Whisper It: keep it at section 10 (middle) or move it to the very end (like SAMA's "Let's Stay in Touch")?
-  2. "Our Philosophy" photo: the stone-sink photo or the boutique-wall photo (the boutique wall is also in the Experience carousel)?
+  1. Whisper It appears ONCE (her yes). Keep it at section 10 (middle) or move it to the very end (like SAMA's "Let's Stay in Touch")?
+  2. (DECIDED by her, no need to answer: Our Philosophy moves up with the boutique-wall photo, and the same photo stays in the Experience.)
   3. The Boutique appears twice lower on Home (teaser section + Experience slide): keep both or remove one?
   4. Where should the hyaluronic acid hero live: its own section on Home, its own page in the Boutique, or both?
   5. The awareness quiz entry: a line under the hero button, a carousel card, or somewhere else?
   6. Smile Profile: 4 questions (current copy v2) or 6–7 questions (an older proposal)?
   7. Are 18 sections on Home too many? Which would you merge or cut?
+  8. The top "Our signature rituals" carousel now has 4 cards only (her yes 29 Nov): The Morning & Evening Ritual · The Space Between · Your Smile Profile · The 21-Day Smile Ritual. Are these the right 4 (what she DOES), in the right order, with the routine first? Would you change any card?
 - Never change approved lines; if you propose a change to an approved section, mark it PROPOSAL and give the reason.
 - If you don't know something, say you don't know. Do not invent data or research.
 - Do not edit any file except the one you save.
