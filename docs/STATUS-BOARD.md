@@ -1,6 +1,8 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 29 Nov 2026
 
 ## TODAY 29 Nov (latest)
+- LIVE: https://orarito.vercel.app (Vercel, Prototype Mode, password = PROTOTYPE_PASSWORD in Vercel env; she holds it). Auto-deploys on every push to main.
+- Supabase project (Mumbai, free) with table whisper_questions (insert-only for visitors, grant insert to anon added). Whisper It form WORKS on the live site (tested by her 29 Nov). She reads questions in Supabase → Table Editor → whisper_questions. Email notification (Resend) not done yet. Thank-you line "Received. It stays between us." is live, still waits her final words.
 - Own repo yumii25/orarito. Team = 10 agents (+ site architect). Writing is shared with ChatGPT (master prompt docs/05-content/CHATGPT-MASTER-PROMPT-writing-tasks-29nov.md; drafts in docs/05-content/chatgpt/).
 - Home PUBLISHED (her yes): 4 signature rituals · Our Philosophy + longevity moved up (boutique-wall photo, also kept in Experience) · Whisper It once · Experience 3 places.
 - Daily Ritual: ChatGPT v1 saved; her decisions recorded in CLAUDE.md; ChatGPT writing v2 (hyaluronic acid as the hero, Mouth Loob way) via docs/05-content/CHATGPT-PROMPT-task1b-daily-ritual-v2-hyaluronic-29nov.md.
