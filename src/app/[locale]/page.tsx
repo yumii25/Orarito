@@ -13,6 +13,8 @@ import { SignatureCarousel } from "@/components/SignatureCarousel";
 import { WhisperMock } from "@/components/WhisperMock";
 import { BoutiqueLockup } from "@/components/BoutiqueLockup";
 
+const PARKED = false; // sections moved off Home 29 Nov (her yes); code kept for their new pages
+
 export default async function Home({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
   const en = locale === "en";
@@ -43,9 +45,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
               </Reveal>
               <Reveal delay={300}>
                 <div className="flex flex-col items-center gap-4">
-                <Link href={L("ritual")} className="btn-hero mt-1">Start tonight&rsquo;s step</Link>
-                {/* TEMPORARY entry to the Awareness Quiz (28 Nov) so she can open it; final placement waits her entry-flow decision. */}
-                <Link href={L("awareness")} className="text-[15px] md:text-[16px] underline underline-offset-4 decoration-cream/60 hover:decoration-cream">Test what you know: 9 beliefs we were taught</Link>
+                <Link href={L("rituals")} className="btn-hero mt-1">Start tonight&rsquo;s step</Link>
                 </div>
               </Reveal>
             </div>
@@ -70,7 +70,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             <SignatureCarousel
               button="Step inside"
               cards={[
-                { title: "The Morning & Evening Ritual", text: "Your skin has a daily routine. Now your smile does too.", href: L("routine"), img: img.profile.src, alt: t(img.profile.alt, locale), pos: "50% 40%" },
+                { title: "The Morning & Evening Ritual", text: "Your skin has a daily routine. Now your smile does too.", href: L("rituals"), img: img.profile.src, alt: t(img.profile.alt, locale), pos: "50% 40%" },
                 { title: "The Space Between", text: "Where your brush stops. Where your ritual *begins*.", href: L("show-me-how/between-the-teeth"), img: posters["between-the-teeth"].src, alt: t(posters["between-the-teeth"].alt, locale), pos: "62% 50%" },
                 { title: "Your Smile Profile", text: "No two smiles are alike. Yours deserves a routine of its *own*.", href: L("routine"), img: img.closeup.src, alt: t(img.closeup.alt, locale), pos: "50% 40%" },
                 { title: "The 21-Day Smile Ritual", text: "One step a night. Twenty-one nights later, it’s simply *you*.", href: L("ritual"), img: img.hero.src, alt: t(img.hero.alt, locale), pos: "45% 22%", lift: 1.4 },
@@ -106,7 +106,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                   At Orarito, the aesthetic and wellness duo, we combine oral skincare with a longevity-minded approach in one calm space of ritual, boutique and lab, supporting your smile, your wellbeing, and the years ahead.
                 </p>
               </Reveal>
-              <Reveal delay={450}><Link href={L("ritual")} className="btn-closing btn-sama mt-2">Start tonight&rsquo;s step</Link></Reveal>
+              <Reveal delay={450}><Link href={L("rituals")} className="btn-closing btn-sama mt-2">Start tonight&rsquo;s step</Link></Reveal>
             </>
           ) : (
             <h2 id="closing-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
@@ -206,6 +206,227 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         )}
       </section>
 
+      {/* SECTION 5 · The contrast (approved English script PART 3). SAMA "Normal visit vs Gateway" comparison
+          (SAMA-motion-instructions §5): "VS." badge = two rings pulsing to 1.75x, 3.2 s loop, second ring 1.1 s behind;
+          "Goal" bar = a light sheen skewed 12°, every 9 s, starting after 1.5 s. No photo. */}
+      <section className="c-sage py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="contrast-h"><div className="mx-auto max-w-5xl px-4 md:px-6">
+        {en ? (
+          <>
+            <Reveal>
+              <h2 id="contrast-h" className="font-display title-accent text-center text-[34px] md:text-[52px] leading-[1.1] mb-10 md:mb-14">
+                Same brush. A very different <em>routine.</em>
+              </h2>
+            </Reveal>
+            <div className="relative grid md:grid-cols-2 gap-14 md:gap-8">
+              <Reveal delay={150}>
+                <div className="tex-cream panel h-full p-8 md:p-10 grid gap-6 content-between text-center" style={{ color: "#2A231B" }}>
+                  <div className="grid gap-3">
+                    <h3 className="font-display text-[28px] md:text-[32px]">A usual routine</h3>
+                    <p className="text-[17px] text-muted">brush, rinse, done</p>
+                  </div>
+                  <p className="goal-bar">goal: clean for today</p>
+                </div>
+              </Reveal>
+              <div className="vs-badge" aria-hidden="true"><span>VS.</span></div>
+              <Reveal delay={300}>
+                <div className="moment-mocha panel h-full p-8 md:p-10 grid gap-6 content-between text-center">
+                  <div className="grid gap-3">
+                    <h3 className="font-display text-[28px] md:text-[32px]">The Orarito Ritual</h3>
+                    <p className="text-[17px]">the right step, in the right order</p>
+                  </div>
+                  <p className="goal-bar goal-bar--shine">goal: a smile that stays healthy for years</p>
+                </div>
+              </Reveal>
+            </div>
+          </>
+        ) : (
+          <Reveal><h2 id="contrast-h" className="text-[16px] tracking-wide text-center" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
+      </div></section>
+
+      {/* AWARENESS QUIZ ENTRY (her yes 29 Nov, ChatGPT structure review): right under the contrast, as an optional next step. */}
+      {en && (
+        <div className="-mt-6 md:-mt-10 pb-16 md:pb-24 text-center px-6">
+          <Reveal><Link href={L("awareness")} className="text-[16px] md:text-[18px] underline underline-offset-4 decoration-ink/40 hover:decoration-ink">Test what you know: 9 beliefs we were taught</Link></Reveal>
+        </div>
+      )}
+
+      {/* PRESS-QUOTE STRIP (her order 28 Nov: SAMA khaki strip with a centred italic quote). Line approved 28 Nov:
+          the sentence on her boutique wall. */}
+      {en && (
+        <section className="bg-khaki quote-strip py-14 md:py-20 mb-20 md:mb-28" aria-label="Quote">
+          <Reveal>
+            <p className="font-display italic text-[30px] md:text-[46px] leading-[1.15] px-6 text-ink">&ldquo;Oral care is the new skincare.&rdquo;</p>
+          </Reveal>
+        </section>
+      )}
+
+      {/* THE CAMPAIGN FILM (her choice 28 Nov: the ONLY video on the site; music rejected, audio track removed).
+          Her pick 28 Nov: the original film, intro shortened (starts at 2.0 s of the lines-free base so the room shows ~1.4 s), 17.5 s. Its own block, shown the SAMA way (silent autoplay loop, no controls); never the hero (her order: hero unchanged)
+          (the film has its own burned-in lines and a "Coming soon" end card). Position on the page: her call. */}
+      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-16 md:pb-24" aria-label="Orarito film">
+        <Reveal>
+          <div className="panel overflow-hidden bg-ink aspect-video shadow-[0_10px_30px_rgba(42,35,27,.12)]">
+            <FilmLoop
+              src={`${BASE}/video/orarito-ad-1080p-silent.mp4`}
+              poster={`${BASE}/video/orarito-ad-poster-notext.jpg`}
+              label="Orarito film, no sound"
+            />
+          </div>
+        </Reveal>
+      </section>
+
+      {/* SECTION 11 · Oral care boutique teaser (approved English script PART 3). Prompt: on-the-go-pouch-v2-orarito.jpg + the lockup
+          "LONGEVITY (curved above) · Orarito · ORAL CARE BOUTIQUE". SAMA "Meet the doctor" pattern: photo + a solid colour card side by side.
+          Lockup card = mocha (her mock, right option). No button in the approved script. */}
+      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="boutique-h">
+        <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
+          <Reveal>
+            <div className="surface-dark panel h-full px-7 py-14 md:p-14 grid content-center justify-items-center text-center gap-8">
+              <h2 id="boutique-h" className="sr-only">Oral care boutique</h2>
+              <BoutiqueLockup />
+              {en ? (
+                <p className="text-[17px] md:text-[19px] leading-relaxed max-w-sm">
+                  Not every product suits every woman. Here we choose, compare and explain each ingredient, for exactly what you need.
+                </p>
+              ) : (
+                <p className="text-[16px]" lang="en" dir="ltr">Arabic copy pending approval</p>
+              )}
+            </div>
+          </Reveal>
+          <Reveal delay={150}>
+            <div className="panel overflow-hidden h-full min-h-[300px] md:min-h-[520px] relative">
+              <Photo image={img.pouch} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[40%_50%]" />
+            </div>
+          </Reveal>
+        </div>
+            </section>
+
+      {/* THE ORARITO EXPERIENCE = SAMA "The SAMA Experience" carousel (her order 28 Nov): one slide every 2.5 s, arrows + dots,
+          photo + dark overlay + centred serif title + one sans line. Lines approved by her 28 Nov. Behaviour: public/js/sama.js. */}
+      {en && (
+        <section data-exp className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="exp-h">
+          <Reveal><h2 id="exp-h" className="font-display text-[34px] md:text-[52px] leading-[1.1] text-center mb-8 md:mb-10">The Orarito <em>Experience.</em></h2></Reveal>
+          <div className="relative overflow-hidden panel" role="region" aria-roledescription="carousel" aria-label="The Orarito Experience" tabIndex={0}>
+            <div data-exp-track className="exp-track">
+              {[
+                [img.roomSign, "The Ritual Room", "Where your evening steps live, one at a time.", L("rituals")],
+                [img.boothWall, "The Boutique", "Shelves edited by a dentist, never by trends.", L("guide")],
+                [img.labGlass, "The Oral Lab", "The science of your smile, in plain words.", L("health")],
+              ].map(([im, title, line, href], i) => (
+                <div key={i} className="relative h-[400px] md:h-[560px]" role="group" aria-roledescription="slide" aria-label={`${i + 1} of 3`}>
+                  <Photo image={im as typeof img.hijabi} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" pos={["50% 12%", "56% 22%", "50% 30%", "50% 30%"][i]} /> {/* boutique x 56%: the whole wall sign stays in frame on phones */}
+                  {/* Her rule 28 Nov: text never covers a face or the idea of the photo: text sits low, the gradient darkens only the bottom. */}
+                  <div aria-hidden="true" className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(42,35,27,.05) 0%, rgba(42,35,27,.12) 45%, rgba(42,35,27,.68) 78%, rgba(42,35,27,.8) 100%)" }} />
+                  <div className="absolute inset-x-0 bottom-0 grid justify-items-center text-center text-cream px-16 pb-12 md:pb-14 gap-2">
+                    <h3 className="font-display text-[34px] md:text-[52px] leading-[1.1]">{title as string}</h3>
+                    <p className="text-[17px] md:text-[19px] font-light">{line as string}</p>
+                    {/* Her yes 28 Nov: each slide opens its page (same button as the signature carousel). */}
+                    <Link href={href as string} className="sig-btn mt-2" tabIndex={i === 0 ? 0 : -1}>Step inside</Link>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <button type="button" data-exp-prev aria-label="Previous slide" className="exp-arrow absolute left-3 md:left-5 top-1/2 -translate-y-1/2"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" strokeWidth="1.5" /></svg></button>
+            <button type="button" data-exp-next aria-label="Next slide" className="exp-arrow absolute right-3 md:right-5 top-1/2 -translate-y-1/2"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" strokeWidth="1.5" /></svg></button>
+          </div>
+          <div className="flex justify-center gap-2.5 mt-4" role="group" aria-label="Slides">
+            {[0, 1, 2].map((i) => <button key={i} type="button" data-exp-dot aria-label={`Go to slide ${i + 1}`} className="exp-dot" />)}
+          </div>
+        </section>
+      )}
+
+      {/* SECTION 13 · My storyline (approved English script PART 3, her own words). SAMA "Meet Dr. Jaskaren" block:
+          a portrait + a stone-coloured text card (SAMA stone = our linen). Her order 28 Nov: NO founder face → image = the empty room (option C; her order: boutique wall not here, maybe section 14). Copy = creative-director Vogue rewrite (DRAFT, her final yes pending):
+          her title idea 'never meant to be dull', Mouth Loob 'other skin' adapted (legal list), her chair, Orarito = the place that gathers us (not a routine). */}
+      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="story-h">
+        <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
+          <Reveal>
+            <div className="panel overflow-hidden h-full min-h-[300px] md:min-h-[600px] relative">
+              {/* framed on the engraved ORARITO sign, floor cropped (her order 28 Nov) */}
+              <div className="absolute inset-0 origin-top scale-[1.35]"><Photo image={img.roomSign} locale={locale} sizes="(min-width: 768px) 60vw, 100vw" className="object-[50%_0%]" /></div>
+            </div>
+          </Reveal>
+          <Reveal delay={150}>
+            <div className="bg-linen panel h-full px-7 py-12 md:p-14 grid content-center gap-6">
+              {en ? (
+                <>
+                  <p className="caps-label text-terracotta">My storyline</p>
+                  <h2 id="story-h" className="font-display text-[34px] md:text-[46px] leading-[1.1]">
+                    Oral care was never meant to be dull. <span className="text-terracotta">I wanted it to feel <em>coveted</em>.</span>
+                  </h2>
+                  <p className="text-[17px] md:text-[19px] leading-relaxed text-ink">
+                    Your mouth is your other skin, and it deserves the same devotion. In my chair, women kept asking me the same questions, always in a whisper. So we made Orarito the place that gathers us: the ritual, the boutique, the lab. Come in tonight.
+                  </p>
+                  <div className="grid gap-0 text-terracotta">
+                    <p className="font-display italic text-[17px]">Until tonight,</p>
+                    <p className="text-[24px] md:text-[26px] leading-[1.1]" style={{ fontFamily: "var(--font-signature)" }}>Yumna Aboughaly</p>
+                  </div>
+                </>
+              ) : (
+                <h2 id="story-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
+              )}
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* SECTION 12 · Every age (approved English script PART 3). Her correction 28 Nov: this section takes the GROUP photo
+          (all ages, "Every age. One ritual."), not the engraved wall; khaki rejected here ("I didn't like the colours") → cream.
+          Centred serif title + line, then the wide photo (faces never covered by text). */}
+      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28 text-center" aria-labelledby="everyage-h">
+        {en ? (
+          <div className="grid gap-4 md:gap-5 justify-items-center mb-8 md:mb-12">
+            <Reveal>
+              <h2 id="everyage-h" className="font-display title-accent text-[40px] md:text-[64px] leading-[1.08]">
+                For you. For her. For&nbsp;<em>us.</em>
+              </h2>
+            </Reveal>
+            <Reveal delay={150}>
+              <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-md">Guided by a dentist who cares how your smile ages.</p>
+            </Reveal>
+          </div>
+        ) : (
+          <Reveal><h2 id="everyage-h" className="text-[16px] tracking-wide mb-8" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+        )}
+        <Reveal delay={300}>
+          <div className="panel overflow-hidden aspect-[1024/579]">
+            <Photo image={img.group} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" className="object-[35%_55%]" />
+          </div>
+        </Reveal>
+            </section>
+
+      {/* SECTION 10 · Whisper It (approved English script PART 3). Image (prompt): public/img/hijabi-closeup-01.jpg.
+          SAMA photo + text column, photo RIGHT (alternates with section 8). Mock form only, no backend. */}
+      <section className="bg-blush py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="whisper-h">
+        <div className="mx-auto max-w-6xl px-4 md:px-6">
+        <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
+          {en ? (
+            <div className="order-2 md:order-1 grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
+              <Reveal><p className="font-display italic text-[26px] md:text-[30px] text-olive leading-none">Whisper It</p></Reveal>
+              <Reveal delay={100}><p className="caps-label text-olive">NO NAME · NO LOGIN · ANSWERED BY A DENTIST</p></Reveal>
+              <Reveal delay={150}>
+                <h2 id="whisper-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
+                  The questions we never ask out loud. A dentist <em>answers</em> them here.
+                </h2>
+              </Reveal>
+              <Reveal delay={300} className="w-full flex justify-center md:justify-start"><WhisperMock /></Reveal>
+            </div>
+          ) : (
+            <Reveal className="order-2 md:order-1"><h2 id="whisper-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
+          )}
+          <Reveal className="order-1 md:order-2" delay={150}>
+            <div className="panel overflow-hidden aspect-[4/3] md:aspect-[4/4.6]">
+              <Photo image={img.hijabiClose} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[62%_35%]" />
+            </div>
+          </Reveal>
+        </div>
+        </div>
+      </section>
+
+      {/* MOVED OFF HOME (her yes 29 Nov, ChatGPT structure review; kept here, not deleted): 1 billion → bleeding guide · Tonight's step + Protocol → Ritual · Worth · The mouth speaks first → Oral Lab */}
+      {PARKED && (
+        <>
       {/* SECTION 3B · Why we care: the 1 billion (her decisions 28 Nov: dark surface, words final, NO drawing, NO image).
           Source verified at WHO "Oral health" fact sheet (who.int, 17 Mar 2025): "Severe periodontal diseases are estimated to affect
           more than 1 billion cases worldwide"; her order: write "people". Spec: docs/proposals/gum-bleeding-story-from-sama-carousel-28nov.md */}
@@ -268,44 +489,6 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
-      {/* SECTION 5 · The contrast (approved English script PART 3). SAMA "Normal visit vs Gateway" comparison
-          (SAMA-motion-instructions §5): "VS." badge = two rings pulsing to 1.75x, 3.2 s loop, second ring 1.1 s behind;
-          "Goal" bar = a light sheen skewed 12°, every 9 s, starting after 1.5 s. No photo. */}
-      <section className="c-sage py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="contrast-h"><div className="mx-auto max-w-5xl px-4 md:px-6">
-        {en ? (
-          <>
-            <Reveal>
-              <h2 id="contrast-h" className="font-display title-accent text-center text-[34px] md:text-[52px] leading-[1.1] mb-10 md:mb-14">
-                Same brush. A very different <em>routine.</em>
-              </h2>
-            </Reveal>
-            <div className="relative grid md:grid-cols-2 gap-14 md:gap-8">
-              <Reveal delay={150}>
-                <div className="tex-cream panel h-full p-8 md:p-10 grid gap-6 content-between text-center" style={{ color: "#2A231B" }}>
-                  <div className="grid gap-3">
-                    <h3 className="font-display text-[28px] md:text-[32px]">A usual routine</h3>
-                    <p className="text-[17px] text-muted">brush, rinse, done</p>
-                  </div>
-                  <p className="goal-bar">goal: clean for today</p>
-                </div>
-              </Reveal>
-              <div className="vs-badge" aria-hidden="true"><span>VS.</span></div>
-              <Reveal delay={300}>
-                <div className="moment-mocha panel h-full p-8 md:p-10 grid gap-6 content-between text-center">
-                  <div className="grid gap-3">
-                    <h3 className="font-display text-[28px] md:text-[32px]">The Orarito Ritual</h3>
-                    <p className="text-[17px]">the right step, in the right order</p>
-                  </div>
-                  <p className="goal-bar goal-bar--shine">goal: a smile that stays healthy for years</p>
-                </div>
-              </Reveal>
-            </div>
-          </>
-        ) : (
-          <Reveal><h2 id="contrast-h" className="text-[16px] tracking-wide text-center" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-        )}
-      </div></section>
-
       {/* SECTION 6 · Worth (approved English script PART 3). Same SAMA photo + text column as section 4, mirrored
           (text left, photo right) so the page alternates. Image (prompt): vanity-tray-v3-toothpaste-candlefixed.jpg. */}
       <section className="bg-khaki py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="worth-h">
@@ -333,16 +516,6 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
         </div>
       </section>
-
-      {/* PRESS-QUOTE STRIP (her order 28 Nov: SAMA khaki strip with a centred italic quote). Line approved 28 Nov:
-          the sentence on her boutique wall. */}
-      {en && (
-        <section className="bg-khaki quote-strip py-14 md:py-20 mb-20 md:mb-28" aria-label="Quote">
-          <Reveal>
-            <p className="font-display italic text-[30px] md:text-[46px] leading-[1.15] px-6 text-ink">&ldquo;Oral care is the new skincare.&rdquo;</p>
-          </Reveal>
-        </section>
-      )}
 
       {/* SECTION 8 · The mouth speaks first (approved English script PART 3). Her image pick 28 Nov: lips + metal brush
           (lips-metal-brush-v2-flow). SAMA photo + text column, photo LEFT (sections alternate: 4 left, 6 right, 8 left). */}
@@ -415,168 +588,8 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
         </div>
       </section>
 
-      {/* SECTION 10 · Whisper It (approved English script PART 3). Image (prompt): public/img/hijabi-closeup-01.jpg.
-          SAMA photo + text column, photo RIGHT (alternates with section 8). Mock form only, no backend. */}
-      <section className="bg-blush py-20 md:py-28 mb-20 md:mb-28" aria-labelledby="whisper-h">
-        <div className="mx-auto max-w-6xl px-4 md:px-6">
-        <div className="grid md:grid-cols-2 gap-8 md:gap-14 items-center">
-          {en ? (
-            <div className="order-2 md:order-1 grid gap-5 md:gap-6 text-center md:text-start justify-items-center md:justify-items-start">
-              <Reveal><p className="font-display italic text-[26px] md:text-[30px] text-olive leading-none">Whisper It</p></Reveal>
-              <Reveal delay={100}><p className="caps-label text-olive">NO NAME · NO LOGIN · ANSWERED BY A DENTIST</p></Reveal>
-              <Reveal delay={150}>
-                <h2 id="whisper-h" className="font-display title-accent text-[34px] md:text-[52px] leading-[1.1]">
-                  The questions we never ask out loud. A dentist <em>answers</em> them here.
-                </h2>
-              </Reveal>
-              <Reveal delay={300} className="w-full flex justify-center md:justify-start"><WhisperMock /></Reveal>
-            </div>
-          ) : (
-            <Reveal className="order-2 md:order-1"><h2 id="whisper-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-          )}
-          <Reveal className="order-1 md:order-2" delay={150}>
-            <div className="panel overflow-hidden aspect-[4/3] md:aspect-[4/4.6]">
-              <Photo image={img.hijabiClose} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[62%_35%]" />
-            </div>
-          </Reveal>
-        </div>
-        </div>
-      </section>
-
-      {/* THE CAMPAIGN FILM (her choice 28 Nov: the ONLY video on the site; music rejected, audio track removed).
-          Her pick 28 Nov: the original film, intro shortened (starts at 2.0 s of the lines-free base so the room shows ~1.4 s), 17.5 s. Its own block, shown the SAMA way (silent autoplay loop, no controls); never the hero (her order: hero unchanged)
-          (the film has its own burned-in lines and a "Coming soon" end card). Position on the page: her call. */}
-      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-16 md:pb-24" aria-label="Orarito film">
-        <Reveal>
-          <div className="panel overflow-hidden bg-ink aspect-video shadow-[0_10px_30px_rgba(42,35,27,.12)]">
-            <FilmLoop
-              src={`${BASE}/video/orarito-ad-1080p-silent.mp4`}
-              poster={`${BASE}/video/orarito-ad-poster-notext.jpg`}
-              label="Orarito film, no sound"
-            />
-          </div>
-        </Reveal>
-      </section>
-
-      {/* SECTION 11 · Oral care boutique teaser (approved English script PART 3). Prompt: on-the-go-pouch-v2-orarito.jpg + the lockup
-          "LONGEVITY (curved above) · Orarito · ORAL CARE BOUTIQUE". SAMA "Meet the doctor" pattern: photo + a solid colour card side by side.
-          Lockup card = mocha (her mock, right option). No button in the approved script. */}
-      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="boutique-h">
-        <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
-          <Reveal>
-            <div className="surface-dark panel h-full px-7 py-14 md:p-14 grid content-center justify-items-center text-center gap-8">
-              <h2 id="boutique-h" className="sr-only">Oral care boutique</h2>
-              <BoutiqueLockup />
-              {en ? (
-                <p className="text-[17px] md:text-[19px] leading-relaxed max-w-sm">
-                  Not every product suits every woman. Here we choose, compare and explain each ingredient, for exactly what you need.
-                </p>
-              ) : (
-                <p className="text-[16px]" lang="en" dir="ltr">Arabic copy pending approval</p>
-              )}
-            </div>
-          </Reveal>
-          <Reveal delay={150}>
-            <div className="panel overflow-hidden h-full min-h-[300px] md:min-h-[520px] relative">
-              <Photo image={img.pouch} locale={locale} sizes="(min-width: 768px) 50vw, 100vw" className="object-[40%_50%]" />
-            </div>
-          </Reveal>
-        </div>
-            </section>
-
-      {/* THE ORARITO EXPERIENCE = SAMA "The SAMA Experience" carousel (her order 28 Nov): one slide every 2.5 s, arrows + dots,
-          photo + dark overlay + centred serif title + one sans line. Lines approved by her 28 Nov. Behaviour: public/js/sama.js. */}
-      {en && (
-        <section data-exp className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="exp-h">
-          <Reveal><h2 id="exp-h" className="font-display text-[34px] md:text-[52px] leading-[1.1] text-center mb-8 md:mb-10">The Orarito <em>Experience.</em></h2></Reveal>
-          <div className="relative overflow-hidden panel" role="region" aria-roledescription="carousel" aria-label="The Orarito Experience" tabIndex={0}>
-            <div data-exp-track className="exp-track">
-              {[
-                [img.roomSign, "The Ritual Room", "Where your evening steps live, one at a time.", L("routine")],
-                [img.boothWall, "The Boutique", "Shelves edited by a dentist, never by trends.", L("guide")],
-                [img.labGlass, "The Oral Lab", "The science of your smile, in plain words.", L("health")],
-              ].map(([im, title, line, href], i) => (
-                <div key={i} className="relative h-[400px] md:h-[560px]" role="group" aria-roledescription="slide" aria-label={`${i + 1} of 3`}>
-                  <Photo image={im as typeof img.hijabi} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" pos={["50% 12%", "56% 22%", "50% 30%", "50% 30%"][i]} /> {/* boutique x 56%: the whole wall sign stays in frame on phones */}
-                  {/* Her rule 28 Nov: text never covers a face or the idea of the photo: text sits low, the gradient darkens only the bottom. */}
-                  <div aria-hidden="true" className="absolute inset-0" style={{ background: "linear-gradient(to bottom, rgba(42,35,27,.05) 0%, rgba(42,35,27,.12) 45%, rgba(42,35,27,.68) 78%, rgba(42,35,27,.8) 100%)" }} />
-                  <div className="absolute inset-x-0 bottom-0 grid justify-items-center text-center text-cream px-16 pb-12 md:pb-14 gap-2">
-                    <h3 className="font-display text-[34px] md:text-[52px] leading-[1.1]">{title as string}</h3>
-                    <p className="text-[17px] md:text-[19px] font-light">{line as string}</p>
-                    {/* Her yes 28 Nov: each slide opens its page (same button as the signature carousel). */}
-                    <Link href={href as string} className="sig-btn mt-2" tabIndex={i === 0 ? 0 : -1}>Step inside</Link>
-                  </div>
-                </div>
-              ))}
-            </div>
-            <button type="button" data-exp-prev aria-label="Previous slide" className="exp-arrow absolute left-3 md:left-5 top-1/2 -translate-y-1/2"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" strokeWidth="1.5" /></svg></button>
-            <button type="button" data-exp-next aria-label="Next slide" className="exp-arrow absolute right-3 md:right-5 top-1/2 -translate-y-1/2"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" strokeWidth="1.5" /></svg></button>
-          </div>
-          <div className="flex justify-center gap-2.5 mt-4" role="group" aria-label="Slides">
-            {[0, 1, 2].map((i) => <button key={i} type="button" data-exp-dot aria-label={`Go to slide ${i + 1}`} className="exp-dot" />)}
-          </div>
-        </section>
+        </>
       )}
-
-      {/* SECTION 12 · Every age (approved English script PART 3). Her correction 28 Nov: this section takes the GROUP photo
-          (all ages, "Every age. One ritual."), not the engraved wall; khaki rejected here ("I didn't like the colours") → cream.
-          Centred serif title + line, then the wide photo (faces never covered by text). */}
-      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28 text-center" aria-labelledby="everyage-h">
-        {en ? (
-          <div className="grid gap-4 md:gap-5 justify-items-center mb-8 md:mb-12">
-            <Reveal>
-              <h2 id="everyage-h" className="font-display title-accent text-[40px] md:text-[64px] leading-[1.08]">
-                For you. For her. For&nbsp;<em>us.</em>
-              </h2>
-            </Reveal>
-            <Reveal delay={150}>
-              <p className="text-[17px] md:text-[19px] leading-relaxed text-muted max-w-md">Guided by a dentist who cares how your smile ages.</p>
-            </Reveal>
-          </div>
-        ) : (
-          <Reveal><h2 id="everyage-h" className="text-[16px] tracking-wide mb-8" lang="en" dir="ltr">Arabic copy pending approval</h2></Reveal>
-        )}
-        <Reveal delay={300}>
-          <div className="panel overflow-hidden aspect-[1024/579]">
-            <Photo image={img.group} locale={locale} sizes="(min-width: 1152px) 1152px, 100vw" className="object-[35%_55%]" />
-          </div>
-        </Reveal>
-            </section>
-
-      {/* SECTION 13 · My storyline (approved English script PART 3, her own words). SAMA "Meet Dr. Jaskaren" block:
-          a portrait + a stone-coloured text card (SAMA stone = our linen). Her order 28 Nov: NO founder face → image = the empty room (option C; her order: boutique wall not here, maybe section 14). Copy = creative-director Vogue rewrite (DRAFT, her final yes pending):
-          her title idea 'never meant to be dull', Mouth Loob 'other skin' adapted (legal list), her chair, Orarito = the place that gathers us (not a routine). */}
-      <section className="mx-auto max-w-6xl px-4 md:px-6 pb-20 md:pb-28" aria-labelledby="story-h">
-        <div className="grid md:grid-cols-2 gap-5 md:gap-6 items-stretch">
-          <Reveal>
-            <div className="panel overflow-hidden h-full min-h-[300px] md:min-h-[600px] relative">
-              {/* framed on the engraved ORARITO sign, floor cropped (her order 28 Nov) */}
-              <div className="absolute inset-0 origin-top scale-[1.35]"><Photo image={img.roomSign} locale={locale} sizes="(min-width: 768px) 60vw, 100vw" className="object-[50%_0%]" /></div>
-            </div>
-          </Reveal>
-          <Reveal delay={150}>
-            <div className="bg-linen panel h-full px-7 py-12 md:p-14 grid content-center gap-6">
-              {en ? (
-                <>
-                  <p className="caps-label text-terracotta">My storyline</p>
-                  <h2 id="story-h" className="font-display text-[34px] md:text-[46px] leading-[1.1]">
-                    Oral care was never meant to be dull. <span className="text-terracotta">I wanted it to feel <em>coveted</em>.</span>
-                  </h2>
-                  <p className="text-[17px] md:text-[19px] leading-relaxed text-ink">
-                    Your mouth is your other skin, and it deserves the same devotion. In my chair, women kept asking me the same questions, always in a whisper. So we made Orarito the place that gathers us: the ritual, the boutique, the lab. Come in tonight.
-                  </p>
-                  <div className="grid gap-0 text-terracotta">
-                    <p className="font-display italic text-[17px]">Until tonight,</p>
-                    <p className="text-[24px] md:text-[26px] leading-[1.1]" style={{ fontFamily: "var(--font-signature)" }}>Yumna Aboughaly</p>
-                  </div>
-                </>
-              ) : (
-                <h2 id="story-h" className="text-[16px] tracking-wide" lang="en" dir="ltr">Arabic copy pending approval</h2>
-              )}
-            </div>
-          </Reveal>
-        </div>
-      </section>
 
       <Script src={BASE + "/js/sama.js"} strategy="afterInteractive" />
     </>
