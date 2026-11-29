@@ -114,3 +114,5 @@ If a file is not listed here, add it here in the same commit.
 - docs/HANDOFF-NEXT-CHAT-28nov.md — handoff for the next chat: rules, what is built, open decisions, next steps (28 Nov late).
 - docs/05-content/awareness-quiz-AUDIT-28nov.md — Gulf dental quiz auditor's audit of the Awareness Quiz (28 Nov).
 - docs/08-build/home-after-film-5-cream-blocks-29nov.jpg: screenshot of the 5 cream blocks after the film (desktop, labelled), for her colour decision
+- docs/06-design/motion-plan-29nov.md: the 10 SAMA motion additions inside Home blocks (visual director)
+- docs/06-design/sama-transitions-gap-29nov.md: SAMA transitions BETWEEN blocks vs our Home, boundary by boundary, top 5 changes (waits her yes)
