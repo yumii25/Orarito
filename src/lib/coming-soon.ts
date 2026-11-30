@@ -20,8 +20,6 @@ export const COMING_SOON = new Set<string>([
   "/en/health/bad-breath",
   "/en/health/keep-your-teeth-as-you-age",
   "/en/health/stains",
-  "/en/p/privacy",
-  "/ar/p/privacy",
   "/en/p/affiliate-disclosure",
   "/en/p/contact",
   "/en/p/cookies",

@@ -32,14 +32,6 @@ We believe your smile deserves the ritual your skin already has. So we gathered 
 You are worth that certainty. Your trust gets the same care.
 *Last updated: 30 November 2026*
 
-We have a confession: for years, our skin got the whole evening, and our smile got the last minute of it.
-
-We are women first, and the dentist among us saw that gap in every mirror, hers included.
-
-We believe your smile deserves the ritual your skin already has. So we gathered everything, the method, the tools, the science, and placed it in one calm room. A dentist's knowledge. Your ritual. Finally together.
-
-Because you are worth that care. And so is your trust.
-
 This page is how we care for it: what we keep, why we keep it, and the choices that stay yours.
 
 ### What we keep, and why
