@@ -8,7 +8,7 @@ import { Photo } from "@/components/bits";
 
 /** RITUAL tab landing (28 Nov): her six routine guides in her content order + the 21-day ritual and the routine quiz. */
 const all = guides as RitualGuideT[];
-const pics = [img.tPaste, img.tBrushes, img.tBetween, img.tRinse, null, null];
+const pics = [img.tPaste, img.tBrushes, img.tBetween, img.tRinse, img.miswak, null];
 const surf = ["c-stone", "c-sage", "c-stone", "c-sage", "c-stone", "c-sage"]; // SAMA system: two card colours, checkerboard
 export default async function Rituals({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
