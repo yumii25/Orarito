@@ -14,6 +14,7 @@ VERCEL RULE: deploys pushed by Claude may land as Preview / wait; she must Promo
 OPEN: she sees lag + late photos (Boutique, Oral Lab) after the speed batch; suspected cause = lazy loading + 1.25 s photo fade in SiteMotion.tsx. Handed to a new agent "orarito-launch-qa-editor" (prompt given to her for the code chat).
 DECIDED 30 Nov: cookie banner stays as is · 404 page later (writer) · Whisper It spam guard later · Arabic postponed (credit until Wednesday; ChatGPT subscription ended, Claude writes from now on) · automation parked (which one: ask her).
 PHOTOS (her picks 30 Nov, not placed yet, item 5): docs/07-images/generated/tongue-scraper-mirror-v1.jpg -> BAD BREATH page (stray apostrophe on the lying tube removed) · breath-check-hand-v1.jpg -> TONGUE section (the hand looks AI: show it SMALL or crop the hand). Her rule: weak-quality photos are used small.
+PHOTO 1 Dec (her upload): docs/07-images/generated/friends-electric-brushes-v1.jpg (two friends laughing on the sofa, gold electric brushes, no visible text). Placement: ask her (not said yet).
 NEXT in order: launch QA editor fixes -> 2 How we compare (her 14 clinical answers) -> 3 Arabic (after Wednesday) -> 4 contrast brief to Claude Design -> 5 photos.
 
 ## OLDER HANDOFF (30 Nov night) · read this block first, nothing else is needed
