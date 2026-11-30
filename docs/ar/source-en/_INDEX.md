@@ -1,0 +1,71 @@
+# English source text, page by page (exported 30 Nov 2026 from the built site)
+
+- /en · en.md · 747 words
+- /en/rituals · en__rituals.md · 434 words
+- /en/guide · en__guide.md · 155 words
+- /en/health · en__health.md · 2157 words
+- /en/daily-ritual · en__daily-ritual.md · 1123 words
+- /en/show-me-how/between-the-teeth · en__show-me-how__between-the-teeth.md · 188 words
+- /en/routine · en__routine.md · 16 words
+- /en/ritual · en__ritual.md · 114 words
+- /en/awareness · en__awareness.md · 1489 words
+- /en/p/about · en__p__about.md · 496 words
+- /en/p/how-we-compare · COMING SOON (nothing to translate yet)
+- /en/p/privacy · en__p__privacy.md · 800 words
+- /en/p/terms · COMING SOON (nothing to translate yet)
+- /en/p/affiliate-disclosure · COMING SOON (nothing to translate yet)
+- /en/p/medical-disclaimer · COMING SOON (nothing to translate yet)
+- /en/p/cookies · COMING SOON (nothing to translate yet)
+- /en/p/contact · COMING SOON (nothing to translate yet)
+- /en/rituals/toothpaste · en__rituals__toothpaste.md · 1357 words
+- /en/rituals/toothbrush-gum-line-method · en__rituals__toothbrush-gum-line-method.md · 1500 words
+- /en/rituals/the-space-between · en__rituals__the-space-between.md · 1210 words
+- /en/rituals/tongue · en__rituals__tongue.md · 396 words
+- /en/rituals/mouthwash-and-hyaluronic-acid · en__rituals__mouthwash-and-hyaluronic-acid.md · 1456 words
+- /en/rituals/miswak · en__rituals__miswak.md · 986 words
+- /en/rituals/natural-oils · en__rituals__natural-oils.md · 969 words
+- /en/guide/manual-brushes · en__guide__manual-brushes.md · 44 words
+- /en/guide/electric-brushes · en__guide__electric-brushes.md · 114 words
+- /en/guide/replacement-heads · en__guide__replacement-heads.md · 96 words
+- /en/guide/floss · en__guide__floss.md · 6 words
+- /en/guide/interdental-brushes · en__guide__interdental-brushes.md · 44 words
+- /en/guide/water-flossers · en__guide__water-flossers.md · 78 words
+- /en/guide/tongue-cleaners · en__guide__tongue-cleaners.md · 43 words
+- /en/guide/toothpaste · en__guide__toothpaste.md · 127 words
+- /en/guide/mouthwash · en__guide__mouthwash.md · 230 words
+- /en/guide/braces-aligners · en__guide__braces-aligners.md · 6 words
+- /en/guide/dry-mouth · en__guide__dry-mouth.md · 43 words
+- /en/guide/tool-hygiene · COMING SOON (nothing to translate yet)
+- /en/guide/hyaluronic-acid · en__guide__hyaluronic-acid.md · 51 words
+- /en/guide/compare/toothpaste-mouthwash-floss · en__guide__compare__toothpaste-mouthwash-floss.md · 62 words
+- /en/guide/compare/manual-vs-electric · en__guide__compare__manual-vs-electric.md · 52 words
+- /en/guide/compare/floss-vs-interdental-vs-water · en__guide__compare__floss-vs-interdental-vs-water.md · 47 words
+- /en/guide/compare/daily-vs-therapeutic-mouthwash · en__guide__compare__daily-vs-therapeutic-mouthwash.md · 43 words
+- /en/guide/ingredients/fluoride · en__guide__ingredients__fluoride.md · 11 words
+- /en/guide/ingredients/nano-hydroxyapatite · en__guide__ingredients__nano-hydroxyapatite.md · 11 words
+- /en/guide/ingredients/hyaluronic-acid · en__guide__ingredients__hyaluronic-acid.md · 12 words
+- /en/guide/ingredients/xylitol · en__guide__ingredients__xylitol.md · 11 words
+- /en/guide/ingredients/cpc · en__guide__ingredients__cpc.md · 13 words
+- /en/guide/product/arta-copper · en__guide__product__arta-copper.md · 23 words
+- /en/guide/product/biotene-rinse · en__guide__product__biotene-rinse.md · 24 words
+- /en/guide/product/curaprox-1560 · en__guide__product__curaprox-1560.md · 31 words
+- /en/guide/product/dyson-camerajet · en__guide__product__dyson-camerajet.md · 36 words
+- /en/guide/product/gengigel-rinse · en__guide__product__gengigel-rinse.md · 27 words
+- /en/guide/product/marvis-sensitive-gums · en__guide__product__marvis-sensitive-gums.md · 70 words
+- /en/guide/product/marvis-whitening-mint · en__guide__product__marvis-whitening-mint.md · 39 words
+- /en/guide/product/oralb-io2 · en__guide__product__oralb-io2.md · 37 words
+- /en/guide/product/oralb-pro1000 · en__guide__product__oralb-pro1000.md · 53 words
+- /en/guide/product/oralb-io-ultimate · en__guide__product__oralb-io-ultimate.md · 36 words
+- /en/guide/product/oralb-crossaction · en__guide__product__oralb-crossaction.md · 40 words
+- /en/guide/product/sonicare-2100 · en__guide__product__sonicare-2100.md · 34 words
+- /en/guide/product/sonicare-5300 · en__guide__product__sonicare-5300.md · 45 words
+- /en/guide/product/sonicare-c2 · en__guide__product__sonicare-c2.md · 36 words
+- /en/guide/product/sonicare-flosser-1000 · en__guide__product__sonicare-flosser-1000.md · 22 words
+- /en/guide/product/tepe-red-05 · en__guide__product__tepe-red-05.md · 28 words
+- /en/guide/product/waterpik-express · en__guide__product__waterpik-express.md · 32 words
+- /en/health/glp1-weight-loss-and-your-mouth · en__health__glp1-weight-loss-and-your-mouth.md · 1945 words
+- /en/health/sensitivity · en__health__sensitivity.md · 1519 words
+- /en/show-me-how/tongue · en__show-me-how__tongue.md · 132 words
+- /en/show-me-how/brushing-technique · en__show-me-how__brushing-technique.md · 167 words
+- /en/show-me-how/replace-brush-head · en__show-me-how__replace-brush-head.md · 150 words
+- /en/show-me-how/spit-dont-rinse · en__show-me-how__spit-dont-rinse.md · 119 words
