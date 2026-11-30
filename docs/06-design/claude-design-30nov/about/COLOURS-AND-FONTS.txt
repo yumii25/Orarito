@@ -1,0 +1,15 @@
+ORARITO · ABOUT PAGE · which colour and font each part uses
+Fonts everywhere: titles Cormorant Garamond 300 (key word italic) · body Source Sans 3 300, 17px, line height 1.65 · small caps labels Cormorant Garamond 600, 15px, CAPS, .14em · buttons Source Sans 3 600 caps.
+Every light section has a soft paper grain on top of its colour.
+
+Top menu ............ cream #FEFCF4 · ORARITO short logo in mocha
+1 Hero .............. room photo with a dark ink overlay · text cream · key word "ritual" blush #E8C4B8 · round photo 64px · buttons: cream solid + cream outline
+2 My storyline (01) . cream #FEFCF4 · key words terracotta #7F4726
+3 Heard in my chair . khaki #D2CEAB band · three cream cards · quotes Cormorant italic
+4 The gap (02) ...... linen #F1EFE4 · key words terracotta
+5 What we believe (03) sage #7C8466 · cream text · "skin" + label in blush · three cards cream / linen / cream · thin line icons in mocha
+6 How it works (04) . cream #FEFCF4 · three linen cards · numbers terracotta
+7 Who writes it (05)  soft linen-pink #F1DCD2 · key words terracotta · trust line in mocha caps
+8 Whisper it ........ linen #F1EFE4 · "her" terracotta · mocha button
+9 Longevity (close) . mocha #6B4E37 · cream text · key words blush · signature Mrs Saint Delafield in blush · cream button
+Footer .............. ink #2A231B · main logo in cream

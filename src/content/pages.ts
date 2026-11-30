@@ -4,14 +4,6 @@ import type { L } from "@/lib/i18n";
 export type Page = { slug: string; title: L; body: L[]; draft: true };
 
 export const pages: Page[] = [
-  { slug: "about", title: { en: "About Orarito", ar: "من نحن" }, draft: true, body: [
-    { en: "Orarito is an oral-care platform, led by a dentist and shaped by her vision.", ar: "Orarito منصة للعناية بالفم، تقودها طبيبة أسنان، وتنطلق من رؤيتها." },
-    { en: "Why we exist: she saw a real gap. People, including her own patients, keep asking the same questions about their mouth and can't find clear, trustworthy answers in their language. So she built a place that gives them the information they always ask for, and helps them act on it tonight.", ar: "لماذا نحن هنا: رأت فجوة حقيقية. الناس، ومنهم مرضاها، يسألون الأسئلة نفسها عن أفواههم ولا يجدون إجابات واضحة وموثوقة بلغتهم. فبنت مكانًا يقدّم لهم المعلومة التي يسألون عنها دائمًا، ويساعدهم على تطبيقها الليلة." },
-    { en: "What we believe: oral care is a daily ritual. The mouth is a gateway to beauty, health and healthy ageing. Evidence comes before hype.", ar: "ما نؤمن به: العناية بالفم طقس يومي. والفم بوابة إلى الجمال والصحة والتقدّم الصحي في العمر. والدليل قبل الضجيج." },
-    { en: "Our values: scientific honesty · simplicity · beauty from health.", ar: "قيمنا: الأمانة العلمية · البساطة · الجمال من الصحة." },
-    { en: "Independence: no company can pay to change a comparison. If we earn a commission on a link, we say so, and it never changes the order or the wording.", ar: "الاستقلالية: لا تستطيع أي شركة أن تدفع لتغيير مقارنة. وإذا حصلنا على عمولة من رابط، نقول ذلك، ولا يغيّر ذلك الترتيب ولا الصياغة." },
-    { en: "Who reviews the content: a dentist. Every article shows its sources.", ar: "من يراجع المحتوى: طبيبة أسنان. كل مقال يحمل تاريخ مراجعته ومصادره." },
-  ] },
   { slug: "how-we-compare", title: { en: "How we compare", ar: "كيف نقارن" }, draft: true, body: [
     { en: "We compare only differences you can verify: head motion, pressure sensor, compatible heads and their local price, battery, ingredients on the label.", ar: "نقارن فقط الفروق التي يمكن التحقق منها: حركة الرأس، حسّاس الضغط، الرؤوس المتوافقة وسعرها المحلي، البطارية، المكوّنات على الملصق." },
     { en: "We never give 'worth it' verdicts on brands. We say who a tool may suit, and the decision is yours.", ar: "لا نحكم على العلامات بأنها «تستحق» أو «لا تستحق». نقول لمن قد تناسب الأداة، والقرار لكِ." },

@@ -18,6 +18,18 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       ? "اعرفي فمكِ كما تعرفين بشرتك: خطوة واحدة صحيحة الليلة، بشرح طبيبة أسنان، بلغتك."
       : "Understand your mouth the way you understand your skin: one correct step tonight, explained by a dentist, in your language.",
     robots: PROTOTYPE_MODE ? { index: false, follow: false } : undefined,
+    // Approved logo set (Claude Design, 30 Nov): files in public/brand, favicon.ico in public/
+    icons: {
+      icon: [
+        { url: "/favicon.ico", sizes: "any" },
+        { url: "/brand/favicon-32.png", sizes: "32x32", type: "image/png" },
+        { url: "/brand/favicon-16.png", sizes: "16x16", type: "image/png" },
+        { url: "/brand/icon-192.png", sizes: "192x192", type: "image/png" },
+      ],
+      apple: [{ url: "/brand/apple-touch-icon.png", sizes: "180x180" }],
+    },
+    openGraph: { title: BRAND_NAME, siteName: BRAND_NAME, type: "website", images: [{ url: "/brand/orarito-share-1200x630.jpg", width: 1200, height: 630, alt: "ORARITO · Oral care is the new skincare." }] },
+    twitter: { card: "summary_large_image", title: BRAND_NAME, images: ["/brand/orarito-share-1200x630.jpg"] },
   };
 }
 
