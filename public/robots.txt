@@ -1,3 +1,6 @@
-# Prototype Mode: no indexing. Replace at launch.
+# Orarito public launch (30 Nov 2026). Real blocking of the preview is done by the password (Prototype Mode) until it is turned off.
 User-agent: *
-Disallow: /
+Disallow: /en/admin
+Disallow: /ar/
+Disallow: /en/go/
+Sitemap: https://orarito.vercel.app/sitemap.xml
