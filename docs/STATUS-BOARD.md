@@ -1,5 +1,10 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 30 Nov 2026
 
+## LIVE FOR EVERYONE (1 Dec 2026, ~00:58 Kuwait) · read first
+www.orarito.app is OPEN: no password, no brown strip (Vercel env NEXT_PUBLIC_PROTOTYPE_MODE=off + NEXT_PUBLIC_SITE_URL=https://www.orarito.app, Production). Live build = main 747583f (launch QA fixes) redeployed by her. Google still kept out (noindex) until NEXT_PUBLIC_ALLOW_INDEX=on.
+Launch QA audit #1: docs/qa/launch-audit-30nov/REPORT.md (agent orarito-launch-qa-editor). Done: cards no longer animate twice, photos load 1,500 px early and start their fade at the first pixel (same 1.25 s), Daily Ritual hero compressed + first, Home film poster when near.
+OPEN: (1) "Prototype · content under medical review" line still on 6 spots (her yes to remove?) · (2) her 4 new photos on branch claude/affectionate-pasteur-hcp6ao (friends electric brushes, aligner counter, dry mouth at night, miswak flat lay): placement waits her · (3) Vercel "Update Address" billing warning · (4) audit finding 5 (first-screen text waits for the page code): needs her yes · (5) site-snapshot baseline not re-saved (2 expected diffs: Home film src loads when near; toothpaste GIF -> MP4).
+
 ## OPEN THE SITE TO FRIENDS (her order 30 Nov, before the public announcement)
 In Vercel (Settings → Environment Variables) she adds: NEXT_PUBLIC_PROTOTYPE_MODE=off (removes password + brown strip) · NEXT_PUBLIC_SITE_URL=https://orarito.app · and NOTHING for ALLOW_INDEX (pages stay noindex so Google keeps out). Then Claude merges the branch to main ONCE (one deploy). On announcement day: add NEXT_PUBLIC_ALLOW_INDEX=on and redeploy.
 
