@@ -74,7 +74,7 @@ export const categoryImage: Record<string, Img> = {
   "electric-brushes": img.tElectric, "manual-brushes": img.tManual, "replacement-heads": img.tHeads,
   floss: posters["between-the-teeth"], "interdental-brushes": img.tBetween, "water-flossers": img.tWater,
   "tongue-cleaners": img.tTongue, toothpaste: img.tPaste, mouthwash: img.tMouthwashAmber,
-  "braces-aligners": img.teen, "dry-mouth": img.glp1, "tool-hygiene": img.tHygiene,
+  "braces-aligners": img.tOrtho, "dry-mouth": img.glp1, "tool-hygiene": img.tHygiene,
 };
 
 export const allImages: Img[] = [...Object.values(img), ...Object.values(posters)];

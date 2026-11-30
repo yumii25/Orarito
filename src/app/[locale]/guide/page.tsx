@@ -22,7 +22,7 @@ export default async function Guide({ params }: { params: Promise<{ locale: Loca
           {categories.map((c) => (
             <li key={c.slug}>
               <Link href={`/${locale}/guide/${c.slug}`} className="grid bg-linen panel overflow-hidden hover:bg-palesage h-full">
-                <div className="aspect-[3/4]">{categoryImage[c.slug] && <Photo image={categoryImage[c.slug]} locale={locale} pos={c.slug === "tool-hygiene" ? "66% 50%" : c.slug === "braces-aligners" ? "50% 30%" : undefined} />}</div>
+                <div className="aspect-[3/4]">{categoryImage[c.slug] && <Photo image={categoryImage[c.slug]} locale={locale} pos={c.slug === "tool-hygiene" ? "66% 50%" : undefined} />}</div>
                 <span className="p-4 text-[15px]">{t(c.name, locale)}</span>
               </Link>
             </li>
