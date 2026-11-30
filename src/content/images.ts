@@ -64,7 +64,7 @@ export const img = {
   dryNight: { src: "/img/dry-mouth-night-01.jpg", alt: { en: "A woman awake at night in bed, a glass of water on the bedside table", ar: "امرأة مستيقظة ليلًا في سريرها وكوب ماء على الطاولة بجانبها" }, source: "Temporary", note: "Founder-approved AI image 1 Dec (dry-mouth-night-v1)", dentistChecked: false },
   breathCheck: { src: "/img/breath-check-hand-01.jpg", alt: { en: "A woman checking her breath against her hand", ar: "امرأة تتحقق من رائحة نفَسها على يدها" }, source: "Temporary", note: "Founder-approved AI image 1 Dec (breath-check-hand-v1) · AI hand: shown cropped", dentistChecked: false },
   tongueMirror: { src: "/img/tongue-scraper-mirror-01.jpg", alt: { en: "A woman using a tongue scraper at the bathroom mirror", ar: "امرأة تستخدم منظّف اللسان أمام مرآة الحمّام" }, source: "Temporary", note: "Founder-approved AI image 1 Dec (tongue-scraper-mirror-v1) · for the Bad breath page (Coming soon): not placed yet", dentistChecked: false },
-  alignerCounter: { src: "/img/tools-aligner-counter-01.jpg", alt: { en: "An electric brush, an aligner case, a cleaning box and a water flosser on a stone counter", ar: "فرشاة كهربائية وعلبة شفافات وعلبة تنظيف وجهاز خيط مائي على سطح حجري" }, source: "Temporary", note: "Founder-approved AI image 1 Dec (tools-aligner-counter-v1) · for braces & aligners / tool hygiene (both Coming soon): not placed yet", dentistChecked: false },
+  alignerCounter: { src: "/img/tools-aligner-counter-01.jpg", alt: { en: "An electric brush, an aligner case, a cleaning box and a water flosser on a stone counter", ar: "فرشاة كهربائية وعلبة شفافات وعلبة تنظيف وجهاز خيط مائي على سطح حجري" }, source: "Temporary", note: "Founder-approved AI image 1 Dec (tools-aligner-counter-v1) · her order 1 Dec: replaces tools-ortho-01 (wrong brush) as the braces & aligners kit photo", dentistChecked: false },
   friendsBrushes: { src: "/img/friends-electric-brushes-01.jpg", alt: { en: "Two friends laughing on a sofa, each holding an electric toothbrush", ar: "صديقتان تضحكان على أريكة وكلٌّ منهما تمسك فرشاة كهربائية" }, source: "Temporary", note: "Founder-approved AI image 1 Dec (friends-electric-brushes-v1) · slot waits her pick", dentistChecked: false },
   tOrtho: { src: "/img/tools-ortho-01.jpg", alt: { en: "Braces and aligner care tools laid out like a set", ar: "أدوات العناية بالتقويم والشفافات مرتبة كمجموعة" }, source: "Temporary", note: ai("WDUT0PKcXe", "GPT 2.6"), dentistChecked: true },
 } satisfies Record<string, Img>;
@@ -81,7 +81,7 @@ export const categoryImage: Record<string, Img> = {
   "electric-brushes": img.tElectric, "manual-brushes": img.tManual, "replacement-heads": img.tHeads,
   floss: posters["between-the-teeth"], "interdental-brushes": img.tBetween, "water-flossers": img.tWater,
   "tongue-cleaners": img.tTongue, toothpaste: img.tPaste, mouthwash: img.tMouthwashAmber,
-  "braces-aligners": img.tOrtho, "dry-mouth": img.dryNight, "tool-hygiene": img.tHygiene,
+  "braces-aligners": img.alignerCounter, "dry-mouth": img.dryNight, "tool-hygiene": img.tHygiene,
 };
 
 export const allImages: Img[] = [...Object.values(img), ...Object.values(posters)];

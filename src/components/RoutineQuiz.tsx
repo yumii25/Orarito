@@ -75,7 +75,7 @@ export function RoutineQuiz({ locale }: { locale: Locale }) {
           <p className="text-[17px] leading-relaxed text-muted">{t(r.why, locale)}</p>
           {r.hub && <Link href={`/${locale}/braces`} className="underline underline-offset-4">{en ? "Open the braces & aligners guide" : "افتحي دليل التقويم والشفافات"}</Link>}
         </div>
-        <div className="panel h-64 overflow-hidden"><Photo image={img.profile} locale={locale} sizes="(min-width: 768px) 220px, 100vw" /></div>
+        <div className="panel h-64 overflow-hidden"><Photo image={img.mirrorNew} locale={locale} sizes="(min-width: 768px) 220px, 100vw" pos="50% 35%" />{/* her order 1 Dec: the Home girl (img.profile) removed from here */}</div>
       </section>
       <section className="grid gap-3"><h2 className="font-display text-[26px]">{en ? "Morning" : "الصباح"}</h2><StepList slugs={r.morning} /></section>
       <section className="grid gap-3"><h2 className="font-display text-[26px]">{en ? "Evening" : "المساء"}</h2><StepList slugs={r.evening} /></section>

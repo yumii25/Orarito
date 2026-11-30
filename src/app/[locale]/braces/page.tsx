@@ -66,7 +66,7 @@ export default async function Braces({ params }: { params: Promise<{ locale: Loc
           <ol className="grid gap-2">{tools.map(([e, a], i) => <li key={e} className="flex gap-3 border-t hairline pt-2"><Num n={i + 1} /><span>{en ? e : a}</span></li>)}</ol>
           <Link href={`/${locale}/guide/braces-aligners`} className="underline">{en ? "Compare tools and find them in Kuwait" : "قارني الأدوات واعرفي أين تجدينها في الكويت"}</Link>
         </div>
-        <div className="h-80 panel overflow-hidden"><Photo image={img.tOrtho} locale={locale} /></div>
+        <div className="h-80 panel overflow-hidden"><Photo image={img.alignerCounter} locale={locale} /></div>
       </section>
 
       <section className="grid gap-3">
