@@ -14,7 +14,7 @@ Must be done before the password comes off (her yes needed for that last step):
 
 ## TOMORROW (1 Dec) · MUST DO (her order 30 Nov)
 1. PRIVACY POLICY: send ChatGPT task 9 (legal-drafts, privacy first) → she pastes the answer here → check facts against src/content/pages.ts + supabase/schema.sql → her yes → build /p/privacy (remove it from src/lib/coming-soon.ts). No lawyer review (her decision).
-2. SIGN-UP: the magic-link form only LOOKS like it works (says "Check your email" but sends and saves nothing: src/components/Forms.tsx MagicLink). Connect Supabase auth when she says yes; she adds the site URL in Supabase (send her the steps with screenshots).
+2. SIGN-UP = LATER (her decision 30 Nov: 'soon' if it is a lot of work). DONE 30 Nov: the fake boxes are REMOVED (21-Day start, routine quiz 'Save my routine', LAMA 'Notify me'): they said 'check your email / we'll let you know' but saved nothing. 21-Day now starts on the device for everyone (button 'Take my starting self-check' no longer prototype-only; AR label 'ابدئي التقييم الأول' = my placeholder for the Arabic team). Only Whisper It sends data. Old note: the magic-link form only LOOKS like it works (says "Check your email" but sends and saves nothing: src/components/Forms.tsx MagicLink). Connect Supabase auth when she says yes; she adds the site URL in Supabase (send her the steps with screenshots).
 
 ## SESSION 30 NOV (technical chat) · START
 - FIXED + pushed: /go/ store-redirect page fits phones (long store link wraps). Measured all 19 /go pages: 390 px at phone 390, 1440 at desktop (was 509 px). Not in the claude.ai preview (store links there open Coming soon), so no preview refresh needed.

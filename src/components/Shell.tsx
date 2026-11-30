@@ -114,7 +114,6 @@ export function Footer({ locale }: { locale: Locale }) {
 export function LamaButton({ locale }: { locale: Locale }) {
   const path = usePathname() || "";
   const [open, setOpen] = useState(false);
-  const [sent, setSent] = useState(false);
   const name = GUIDE_NAME[locale];
   // Her order 28 Nov: Ask LAMA shows ONLY on the first slide (the home hero). Hidden on every other page and once you scroll past the hero.
   const isHome = /^\/(en|ar)\/?$/.test(path);
@@ -144,16 +143,7 @@ export function LamaButton({ locale }: { locale: Locale }) {
           <div className="bg-cream w-full md:max-w-md panel rounded-b-none md:rounded-b-[28px] p-7 grid gap-4" onClick={(e) => e.stopPropagation()}>
             <h2 id="lama-title" className="font-display text-3xl">{locale === "en" ? <><span className="lama-mark">{name}</span> is coming soon</> : `${name} قريبًا`}</h2>
             <p className="text-muted leading-relaxed">{locale === "en" ? "Your guide for the questions you always ask about your mouth." : "دليلكِ للأسئلة التي تسألينها دائمًا عن فمك."}</p>
-            {sent ? (
-              <p className="text-olive">{locale === "en" ? "We'll let you know. Check your inbox to confirm." : "سنخبرك. تحققي من بريدك للتأكيد."}</p>
-            ) : (
-              <form className="grid gap-3" onSubmit={(e) => { e.preventDefault(); setSent(true); track("lama_notify_signup"); }}>
-                <label className="grid gap-1 text-sm">{locale === "en" ? "Email" : "البريد الإلكتروني"}
-                  <input required type="email" className="min-h-12 rounded-full border hairline bg-white px-4" />
-                </label>
-                <button className="btn-primary">{locale === "en" ? "Notify me" : "أخبريني"}</button>
-              </form>
-            )}
+            {/* Notify-me email box removed 30 Nov: it said "we'll let you know" but saved nothing (her: LAMA stays coming soon). */}
             <button onClick={() => setOpen(false)} className="text-sm underline justify-self-start">{locale === "en" ? "Close" : "إغلاق"}</button>
           </div>
         </div>

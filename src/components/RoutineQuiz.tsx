@@ -8,7 +8,6 @@ import { stepBySlug } from "@/content/steps";
 import { img } from "@/content/images";
 import { track } from "@/lib/track";
 import { useStored } from "@/lib/store";
-import { MagicLink } from "./Forms";
 import { Photo } from "./bits";
 
 export function RoutineQuiz({ locale }: { locale: Locale }) {
@@ -84,10 +83,8 @@ export function RoutineQuiz({ locale }: { locale: Locale }) {
         <p className="font-display text-[22px]">{en ? "Every 3 months: replace your brush head" : "كل ٣ أشهر: غيّري رأس الفرشاة"}</p>
         <Link href={`/${locale}/show-me-how/replace-brush-head`} className="underline underline-offset-4 text-[15px]">{en ? "Show me how" : "ورّيني الطريقة"}</Link>
       </section>
-      <section className="bg-linen panel p-6 grid gap-4">
-        <h2 className="font-display text-[26px]">{en ? "Save my routine" : "احفظي روتيني"}</h2>
-        <p className="text-muted text-[15px]">{en ? "We'll email you a sign-in link. Come back and edit it any time." : "سنرسل لكِ رابط دخول بالبريد. عودي وعدّليه متى شئتِ."}</p>
-        <MagicLink locale={locale} purpose="routine" />
+      {/* "Save my routine" sign-in box removed 30 Nov: it sent nothing (her: sign-in = soon). */}
+      <section className="grid gap-4">
         <button onClick={() => { setEditing(true); setI(0); setAnswers({}); }} className="justify-self-start text-sm underline">{en ? "Edit my answers" : "عدّلي إجاباتي"}</button>
       </section>
     </div>
