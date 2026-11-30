@@ -74,3 +74,9 @@ Files checked: CLAUDE.md "Decisions taken" + "How to work with the founder" · r
 Self-check · Nights 2, 3, 4, 5, 7, 8, 10, 12, 13, 14, 16, 19, 21 · the "Cut" decision on fixed dates. Night 17 is correct as it stands; the alcohol-free line is optional.
 Minor wording only: Night 1 (electric brush line), Night 11 (morning line), Night 16 (explain "antiseptic").
 Needs her decision before build: header, Night 6, Night 9, Night 15, Night 18, Night 20, Report card.
+
+## HER DECISIONS (30 Nov, chat)
+- Nights 6, 15, 18, 20: OUR version wins (soft or medium never hard; HA mouthwash in the daily routine; HA as the hero, not a "trend"; tongue scraper in the evening set-up).
+- She LIKES ChatGPT's presentation (Before night one → self-check → weekly → each night = headline / subtitle / body / decision / button → report card): keep it.
+- Night 9 (interdental size): open, explained to her, waits her wording.
+- day 7/14/21 timeline lines: shown to her, waits her keep/remove.
