@@ -8,7 +8,7 @@ import { Photo } from "@/components/bits";
 
 /** RITUAL tab landing (28 Nov): her six routine guides in her content order + the 21-day ritual and the routine quiz. */
 const all = guides as RitualGuideT[];
-const pics = [img.tPaste, img.tBrushes, img.tBetween, img.tRinse, img.miswak, null];
+const pics = [img.tPaste, img.tBrushes, img.tBetween, img.tRinse, img.miswak, img.oil];
 const surf = ["c-stone", "c-sage", "c-stone", "c-sage", "c-stone", "c-sage"]; // SAMA system: two card colours, checkerboard
 export default async function Rituals({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
@@ -29,7 +29,7 @@ export default async function Rituals({ params }: { params: Promise<{ locale: Lo
             <li key={g.slug}>
               <Reveal delay={150 + (i % 3) * 150} className="h-full">
                 <Link href={L(`rituals/${g.slug}`)} className={`panel overflow-hidden h-full flex flex-col shadow-[0_10px_30px_rgba(42,35,27,.12)] ${surf[i]}`}>
-                  {pics[i] ? <div className="relative aspect-square"><Photo image={pics[i]!} locale={locale} sizes="(min-width: 1024px) 33vw, 100vw" pos={pics[i] === img.tBrushes ? "50% 42%" : "50% 50%"} /></div> : <div className="aspect-square tex-weave" aria-hidden="true" /> /* same height as a photo so every row lines up; her photo for miswak and oils still to come */}
+                  {pics[i] ? <div className="relative aspect-square"><Photo image={pics[i]!} locale={locale} sizes="(min-width: 1024px) 33vw, 100vw" pos={pics[i] === img.tBrushes ? "50% 42%" : "50% 50%"} /></div> : <div className="aspect-square tex-weave" aria-hidden="true" /> /* same height as a photo so every row lines up */}
                   <div className="p-7 flex flex-col items-start gap-2 flex-1 min-h-[220px]">
                     <p className="caps-label opacity-80">{String(i + 1).padStart(2, "0")} · {g.tab}</p>
                     <h2 className="font-display text-[26px] md:text-[28px] leading-[1.15]"><Rich text={g.title} /></h2>

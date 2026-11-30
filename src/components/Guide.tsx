@@ -178,16 +178,25 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
               {g.compare.rows.map((r, i) => {
                 const ev = (r[2] || "").toLowerCase();
                 const dots = ev.startsWith("established") ? 3 : ev.startsWith("moderate") ? 2 : 1;
+                // Her fix 30 Nov: the level word stays short in caps; the rest of the sentence shows in full below (never cut, never overflowing).
+                const em = (r[2] || "").match(/^(established|moderate to low|moderate|still being studied)\s*(.*)$/i);
+                const level = em ? em[1] : r[2] || "";
+                let detail = em ? em[2].trim() : "";
+                detail = detail.replace(/^\((.*)\)$/, "$1").replace(/^that\s+/i, "");
+                if (detail) detail = detail.charAt(0).toUpperCase() + detail.slice(1);
                 const cls = ["c-stone", "c-sage"][i % 2];
                 return (
                   <li key={i}>
                     <Reveal delay={150 + (i % 3) * 150} className="h-full">
                       <div className={`panel h-full p-6 md:p-7 grid content-start gap-3 shadow-[0_10px_30px_rgba(42,35,27,.10)] ${cls}`}>
                         <h3 className="font-display text-[25px] md:text-[27px] leading-[1.12]"><Rich text={r[0]} /></h3>
-                        <p className="flex flex-wrap items-center gap-x-2 gap-y-1 sm:flex-nowrap sm:whitespace-nowrap" aria-label={`Evidence: ${r[2]}`}>
-                          {[0, 1, 2].map((k) => <span key={k} aria-hidden="true" className={`inline-block shrink-0 w-3 h-3 rounded-full border border-current ${k < dots ? "bg-current" : ""}`} />)}
-                          <span className="caps-label opacity-80 ms-1">{(r[2] || "").split(/[(,;]/)[0]}</span>
-                        </p>
+                        <div aria-label={`Evidence: ${r[2]}`}>
+                          <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                            {[0, 1, 2].map((k) => <span key={k} aria-hidden="true" className={`inline-block shrink-0 w-3 h-3 rounded-full border border-current ${k < dots ? "bg-current" : ""}`} />)}
+                            <span className="caps-label opacity-80 ms-1">{level}</span>
+                          </p>
+                          {detail && <p className="mt-1 text-[13px] md:text-[14px] leading-snug font-light opacity-80 break-words">{detail}</p>}
+                        </div>
                         <p className="text-[15px] md:text-[16px] leading-relaxed font-light"><span className="caps-label opacity-75 me-1">Best for</span> <Rich text={r[1]} /></p>
                         {r[3] && <p className="mt-1 pt-3 border-t border-current/20 text-[14px] leading-snug font-light opacity-90"><span className="caps-label opacity-75 me-1">Watch out</span> <Rich text={r[3]} /></p>}
                       </div>
@@ -209,7 +218,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
                 <Reveal key={i} delay={150 + i * 150} className="h-full">
                   <div className="panel h-full overflow-hidden flex flex-col shadow-[0_10px_30px_rgba(42,35,27,.08)]">
                     <div className="c-sage p-5"><p className="caps-label opacity-80">Myth</p><p className="mt-1 font-display text-[21px] leading-snug">&ldquo;{m.myth}&rdquo;</p></div>
-                    <div className="c-stone p-5 flex-1"><p className="caps-label text-olive">What we know</p><p className="mt-1 text-[15px] leading-relaxed font-light"><Rich text={m.know} /></p></div>
+                    <div className="c-stone p-5 flex-1"><p className="caps-label text-olive">What we know</p><p className="mt-1 text-[15px] leading-relaxed font-light"><Rich text={m.know ? m.know.charAt(0).toUpperCase() + m.know.slice(1) : m.know} /></p></div>
                   </div>
                 </Reveal>
               ))}
