@@ -5,6 +5,7 @@
 - Rinse GIF (toothpaste slide 02): APPROVED by her 30 Nov (v3: smaller beside the text, full ORARITO name, no hand at all). Goes to main with the next batch.
 - Privacy page v3 by the creative director (docs/05-content/legal/privacy-policy-v3-creative-director-30nov.md): 3 openings (A recommended), full page, new cookie-banner line. WAITS her pick + contact email.
 - About page is LIVE (/en/p/about, not in Coming soon) and still says "oral-care platform" and "Independence:" (both rejected by her): next writer task.
+- 30 Nov LIVE batch: rinse GIF v3 · Oral Lab + Joints and Cancer cards (writer; cancer card carries "ulcer or patch three weeks → dentist within the week", her yes) · privacy page stays Coming soon until the Claude Design version.
 - Tongue page: in the repo and Vercel says published; she cannot see it → waiting what her screen shows.
 
 ## SESSION 30 NOV (Ritual + photos chat) · what was done, what still waits her
