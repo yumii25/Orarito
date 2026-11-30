@@ -129,3 +129,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/07-images/MASTER-PROMPT-for-new-chat-image-prompts.md: her XML prompt to start a new Claude chat that writes Gemini image prompts
 - docs/NEXT-CHAT-PROMPT-finish-site-29nov.md: detailed prompt of everything left (A clean-up · B decisions · C ChatGPT content · D technical · E before launch)
 - docs/05-content/21day-nights-6-15-18-20-v1-30nov.md: 21-Day Ritual Nights 6, 15, 18, 20 rewritten in ChatGPT's format to follow her decisions (soft or medium; HA mouthwash in the daily ritual; HA as the hero; tongue scraper in the evening), EN, DRAFT for her yes (30 Nov)
+- docs/05-content/CHATGPT-TASK-10-whitening-30nov.md: ChatGPT brief, teeth whitening page (her order 30 Nov), facts from whitening-methods-30nov.md.

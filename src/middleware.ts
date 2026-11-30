@@ -1,16 +1,27 @@
 import { NextResponse, type NextRequest } from "next/server";
+import { COMING_SOON } from "@/lib/coming-soon";
 
 // Prototype Mode (brief §8): password-protected, noindex. Only active in the server build (Vercel).
 // Set PROTOTYPE_PASSWORD in Vercel env. Turn off with NEXT_PUBLIC_PROTOTYPE_MODE=off once the launch checklist passes.
+// Pages with unfinished content open the clean "Coming soon" page (her decision 30 Nov; list in src/lib/coming-soon.ts).
+function pass_(req: NextRequest) {
+  const path = req.nextUrl.pathname.replace(/\/$/, "");
+  if (COMING_SOON.has(path)) {
+    const loc = path.startsWith("/ar") ? "ar" : "en";
+    return NextResponse.rewrite(new URL(`/${loc}/coming-soon`, req.url));
+  }
+  return NextResponse.next();
+}
+
 export function middleware(req: NextRequest) {
   const on = process.env.NEXT_PUBLIC_PROTOTYPE_MODE !== "off";
   const pass = process.env.PROTOTYPE_PASSWORD;
-  if (!on || !pass) return NextResponse.next();
+  if (!on || !pass) return pass_(req);
   const auth = req.headers.get("authorization");
   if (auth?.startsWith("Basic ")) {
     const [, pw] = atob(auth.slice(6)).split(":");
     if (pw === pass) {
-      const res = NextResponse.next();
+      const res = pass_(req);
       res.headers.set("X-Robots-Tag", "noindex, nofollow");
       return res;
     }
