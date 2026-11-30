@@ -176,15 +176,14 @@
   "dek": "You read every serum label twice. One line on your toothpaste matters more than all the others.",
   "routinePhotos": [
    [
-    "/img/tools-toothpaste-01.jpg",
-    "50% 50%",
-    "Toothpaste"
-   ],
-   [
     "/img/ritual-lineup-vertical.jpg",
     "40% 55%",
     "Orarito toothpaste"
    ]
+  ],
+  "heroImg": [
+   "/img/tools-toothpaste-01.jpg",
+   "50% 50%"
   ]
  },
  {
@@ -378,6 +377,10 @@
     "50% 50%",
     "Replacement heads"
    ]
+  ],
+  "heroImg": [
+   "/img/profile-routine-02-wide.jpg",
+   "60% 30%"
   ]
  },
  {
@@ -544,6 +547,10 @@
     "50% 55%",
     "Water flosser"
    ]
+  ],
+  "heroImg": [
+   "/img/banner-pink-sink.jpg",
+   "30% 50%"
   ]
  },
  {
@@ -564,11 +571,6 @@
     "/img/tools-tongue-01.jpg",
     "50% 50%",
     "Copper and steel tongue scrapers"
-   ],
-   [
-    "/img/poster-tongue.jpg",
-    "50% 50%",
-    "The tongue scraper at the basin"
    ]
   ],
   "blocks": [
@@ -611,7 +613,11 @@
   "myths": [],
   "tonight": "Tonight, after the brush and the floss: two or three gentle strokes on your tongue.",
   "when": [],
-  "method": []
+  "method": [],
+  "heroImg": [
+   "/img/poster-tongue.jpg",
+   "50% 45%"
+  ]
  },
  {
   "name": "Mouthwash and hyaluronic acid",
@@ -786,12 +792,10 @@
   "tab": "Rinse & Care",
   "title": "Not every mouth step should *sting*.",
   "dek": "The burn always felt like proof. Your mouth deserves a step that feels like care.",
-  "routinePhotos": [
-   [
-    "/img/tools-mouthwash-amber.jpg",
-    "45% 50%",
-    "Hyaluronic acid mouthwash"
-   ]
+  "routinePhotos": [],
+  "heroImg": [
+   "/img/tools-mouthwash-amber.jpg",
+   "45% 55%"
   ]
  },
  {
@@ -927,12 +931,10 @@
   "tab": "The Miswak",
   "title": "Keep your miswak. Add the *fluoride*.",
   "dek": "It lives in your handbag, by the prayer mat, in your father's pocket. It counts, and it has limits.",
-  "routinePhotos": [
-   [
-    "/img/ritual-miswak.jpg",
-    "50% 50%",
-    "Miswak"
-   ]
+  "routinePhotos": [],
+  "heroImg": [
+   "/img/ritual-miswak.jpg",
+   "50% 50%"
   ]
  },
  {
@@ -1059,12 +1061,10 @@
   "tab": "Natural Oils",
   "title": "Oil pulling: an extra, never a *swap*.",
   "dek": "A spoon of coconut oil and ten slow minutes feel like care. Keep it if you love it, never in place of the brush.",
-  "routinePhotos": [
-   [
-    "/img/ritual-oil.jpg",
-    "55% 55%",
-    "Natural oil"
-   ]
+  "routinePhotos": [],
+  "heroImg": [
+   "/img/ritual-oil.jpg",
+   "50% 55%"
   ]
  }
 ]

@@ -77,7 +77,7 @@ export type RitualGuideT = {
   slug: string; tab: string; name: string; title: string; dek: string; routine: string[];
   blocks: { q: string; title: string; body: string[]; strength: string; np: string; source: string; img?: string; imgAlt?: string; imgPos?: string; imgWide?: boolean; hero?: boolean }[];
   extras: { heading: string; items: string[] }[]; compare: { head: string[]; rows: string[][] } | null;
-  myths: { myth: string; know: string }[]; tonight: string; routinePhotos?: string[][]; when: { level: string; text: string }[]; method: { name: string; text: string }[];
+  myths: { myth: string; know: string }[]; tonight: string; routinePhotos?: string[][]; heroImg?: string[]; when: { level: string; text: string }[]; method: { name: string; text: string }[];
 };
 
 
@@ -98,6 +98,13 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
         <Reveal delay={300}><p className="mt-5 font-display text-[18px] md:text-[23px] leading-snug max-w-2xl mx-auto"><Rich text={g.dek} /></p></Reveal>
         <Reveal delay={450}><p className="text-[12px] opacity-90 mt-6">Prototype · content under medical review</p></Reveal>
       </header>
+      {/* Her order 30 Nov: each Ritual chapter opens with its main photo (full-width banner under the title, like the Ritual hub). */}
+      {g.heroImg && (
+        <div className="relative h-[300px] md:h-[560px] overflow-hidden">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={BASE + g.heroImg[0]} alt="" className="absolute inset-0 w-full h-full object-cover" style={{ objectPosition: g.heroImg[1] }} />
+        </div>
+      )}
 
       {g.extras.filter((e) => /skincare order/i.test(e.heading)).map((e) => (
         <section key={e.heading} className="tex-cream py-16 md:py-20 px-6">
