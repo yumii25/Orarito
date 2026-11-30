@@ -11,6 +11,7 @@ import { track } from "@/lib/track";
 import { useStored } from "@/lib/store";
 import { MagicLink } from "./Forms";
 import { serifEn, serifAr, bodyEn, bodyAr } from "@/lib/fonts";
+import { Reveal } from "./Reveal";
 
 type Check = Record<string, number>;
 type State = { started: string | null; day: number; checkins: Record<number, { did: boolean; bleed: boolean }>; day1?: Check; day21?: Check; track: "standard" | "ortho" };
@@ -20,7 +21,7 @@ const initial: State = { started: null, day: 1, checkins: {}, track: "standard" 
 // *word* → italic key word (colour from the surface's --em); **x** → bold.
 function Inline({ text }: { text: string }) {
   const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
-  return <>{parts.map((p, i) => p.startsWith("**") ? <strong key={i} className="font-semibold">{p.slice(2, -2)}</strong> : p.startsWith("*") && p.length > 2 ? <em key={i}>{p.slice(1, -1)}</em> : <span key={i}>{p}</span>)}</>;
+  return <>{parts.map((p, i) => p.startsWith("**") ? <strong key={i} className="font-semibold">{p.slice(2, -2)}</strong> : p.startsWith("*") && p.length > 2 ? <em key={i} className="text-[color:var(--em)]">{p.slice(1, -1)}</em> : <span key={i}>{p}</span>)}</>;
 }
 function Body({ text }: { text: string }) {
   const blocks: { list: boolean; lines: string[] }[] = [];
@@ -178,9 +179,9 @@ export function Ritual({ locale }: { locale: Locale }) {
                 <p className="font-display text-[21px] leading-snug text-ink/75">{night.subtitle}</p>
               </div>
               <Body text={night.body} />
-              <div className="c-sage panel p-6 sm:p-8 grid gap-2">
+              <div className="c-sage panel p-6 sm:p-8 grid gap-2" style={{ ["--em" as string]: "#E8C4B8" }}>
                 <p className="caps-label">{"Your decision"}</p>
-                <p className="text-[18px] leading-relaxed font-light">{night.decision}</p>
+                <p className="text-[18px] leading-relaxed font-light"><Inline text={night.decision} /></p>
               </div>
               <a href="#checkin" className="btn-primary justify-self-start">{night.button}</a>
             </article>
@@ -221,9 +222,17 @@ export function Ritual({ locale }: { locale: Locale }) {
         </section>
       )}
 
-      <section className="grid gap-3">
-        <h2 className="font-display text-[24px]">{en ? "What some people may notice" : "ما قد يلاحظه البعض"}</h2>
-        <ol className="grid gap-2">{timeline.map((x, i) => <li key={i} className="flex gap-3"><span className="font-numeral text-olive text-xl w-8">{[7, 14, 21][i]}</span><span className="text-muted">{t(x, locale)}</span></li>)}</ol>
+      {/* 7 / 14 / 21 milestones (her direction 30 Nov: "very aesthetic", numbers big and in colour). Built to SEE; she changes what she wants. */}
+      <section className="border-y hairline py-12 sm:py-14 grid gap-8" aria-labelledby="miles-h">
+        <Reveal><h2 id="miles-h" className="font-display font-light text-[28px] sm:text-[34px] text-center leading-tight">{en ? <>What some people may <em>notice</em></> : "ما قد يلاحظه البعض"}</h2></Reveal>
+        <ol className="grid gap-8 sm:grid-cols-3 sm:gap-6">{timeline.map((x, i) => (
+          <li key={i}><Reveal delay={i * 150} className="grid gap-3 text-center justify-items-center">
+            <span className="caps-label text-ink/70">{en ? "Day" : "اليوم"}</span>
+            <span className="font-display font-light leading-none text-[88px] sm:text-[104px]" style={{ color: ["#AF837A", "#765744", "#6F6B57"][i] }}>{[7, 14, 21][i]}</span>
+            <span className="block h-px w-12" style={{ background: ["#AF837A", "#765744", "#6F6B57"][i] }} />
+            <span className="text-[16px] leading-relaxed max-w-[26ch]">{t(x, locale)}</span>
+          </Reveal></li>
+        ))}</ol>
       </section>
 
       <details className="text-[15px]">
