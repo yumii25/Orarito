@@ -1,5 +1,10 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 30 Nov 2026
 
+## SESSION 30 NOV (evening) · method chat · on branch claude/affectionate-pasteur-hcp6ao, NOT on main
+- Work loop + branch rule written in CLAUDE.md; site check scripts/qa/site-snapshot.js (baseline 70 pages).
+- Rinse GIF (toothpaste slide 02): no hand (already), now SMALLER beside the text (528 px max, 16:9), no longer a full-width banner. WAITS her yes on the screenshot, then goes to main with the next batch.
+- Tongue page: in the repo and Vercel says published; she cannot see it → waiting what her screen shows.
+
 ## SESSION 30 NOV (Ritual + photos chat) · what was done, what still waits her
 DONE (on main + preview https://claude.ai/artifact/KWLaKFbcKwEddHqR2cbvfA):
 - Ritual chapter tones + colour bars + light-to-dark step cards + mocha closing (rule in CLAUDE.md / BRAND-SOURCE).

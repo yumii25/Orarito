@@ -5,18 +5,26 @@ grid.gap-3
 ## MEDIA
 ## WORDS
 Electric brushes
-Oral-B iO2
+Oral-B
+iO2
 Sample data · verify before publishing
 Product photo: our own shoot or official media kit (pending)
 Verifiable specs
 1
-Head motion: Oscillating-rotating (round head)
+Head motion
+:
+Oscillating-rotating (round head)
 2
-Modes: 3 (per listing)
+Modes
+:
+3 (per listing)
 Oral-B iO handles → iO heads only
 How to use it
 Local availability
-Lulu Hypermarket KW · Listed
+Lulu Hypermarket KW
+·
+Listed
 23.990 KWD
 View
-Last checked 2026-11-25
+Last checked
+2026-11-25

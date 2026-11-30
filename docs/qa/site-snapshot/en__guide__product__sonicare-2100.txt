@@ -5,16 +5,22 @@ grid.gap-3
 ## MEDIA
 ## WORDS
 Electric brushes
-Philips Sonicare 2100 Series (HX3651/12)
+Philips Sonicare
+2100 Series (HX3651/12)
 Sample data · verify before publishing
 Product photo: our own shoot or official media kit (pending)
 Verifiable specs
 1
-Head motion: Sonic (side-to-side)
+Head motion
+:
+Sonic (side-to-side)
 Philips Sonicare click-on handles → click-on heads
 How to use it
 Local availability
-Lulu Hypermarket KW · Listed
+Lulu Hypermarket KW
+·
+Listed
 16.900 KWD
 View
-Last checked 2026-11-25
+Last checked
+2026-11-25

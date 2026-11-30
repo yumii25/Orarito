@@ -27,7 +27,9 @@ const fileFor = (p) => path.join(DIR, (p.replace(/^\//, "").replace(/\//g, "__")
         return `${m.tagName.toLowerCase()} ${real}${m.alt ? " | alt: " + m.alt : ""}`;
       }).filter(l => !/ $/.test(l));
       const sections = [...document.querySelectorAll("main section, main > div > section")].map(s => (s.className || "").toString().split(" ").slice(0, 3).join("."));
-      const text = (document.querySelector("main") || document.body).innerText.split("\n").map(t => t.trim()).filter(Boolean);
+      // text nodes, not innerText: innerText changes with layout/animation timing and gave false alarms
+      const root = document.querySelector("main") || document.body, tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), text = [];
+      for (let n; (n = tw.nextNode());) { const p = n.parentElement; if (p && /^(SCRIPT|STYLE|NOSCRIPT)$/.test(p.tagName)) continue; const t = n.textContent.replace(/\s+/g, " ").trim(); if (t) text.push(t); }
       return { links, media, sections, text };
     });
     data.links.forEach(l => { if (l && !seen.has(l) && !l.startsWith("/en/go/")) queue.push(l); });

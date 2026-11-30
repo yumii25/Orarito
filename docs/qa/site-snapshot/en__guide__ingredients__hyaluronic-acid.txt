@@ -5,7 +5,8 @@ grid.gap-2
 ## WORDS
 Ingredient
 Hyaluronic acid
-Evidence: Still being studied
+Evidence:
+Still being studied
 Written and reviewed by a dentist
 What it does
 Familiar from skincare; used in oral gels and rinses for comfort and hydration of soft tissue.

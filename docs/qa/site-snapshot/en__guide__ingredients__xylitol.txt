@@ -5,7 +5,8 @@ grid.gap-2
 ## WORDS
 Ingredient
 Xylitol
-Evidence: Moderate
+Evidence:
+Moderate
 Written and reviewed by a dentist
 What it does
 A sugar alcohol that decay bacteria cannot use for energy.

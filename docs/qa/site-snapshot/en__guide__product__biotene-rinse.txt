@@ -5,14 +5,20 @@ grid.gap-3
 ## MEDIA
 ## WORDS
 Dry mouth products
-Biotene Gentle Oral Rinse
+Biotene
+Gentle Oral Rinse
 Sample data · verify before publishing
 Product photo: our own shoot or official media kit (pending)
 Verifiable specs
 1
-Alcohol: Alcohol-free (per listing)
+Alcohol
+:
+Alcohol-free (per listing)
 Local availability
-Tilga · Listed
+Tilga
+·
+Listed
 5.500 KWD
 View
-Last checked 2026-11-25
+Last checked
+2026-11-25

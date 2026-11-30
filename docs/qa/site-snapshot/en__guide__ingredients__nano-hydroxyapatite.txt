@@ -5,7 +5,8 @@ grid.gap-2
 ## WORDS
 Ingredient
 Nano-hydroxyapatite
-Evidence: Moderate
+Evidence:
+Moderate
 Written and reviewed by a dentist
 What it does
 A mineral similar to enamel; studied for remineralisation and sensitivity.

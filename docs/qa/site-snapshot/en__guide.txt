@@ -50,13 +50,47 @@ Hyaluronic acid
 Xylitol
 CPC (cetylpyridinium chloride)
 By brand
-Arta: Copper tongue scraper
-Biotene: Gentle Oral Rinse
-Curaprox: CS 1560 Soft
-Dyson: CameraJet
-Gengigel: Mouthrinse 150 ml
-Marvis: Sensitive Gums Gentle Mint 75 ml, Whitening Mint 85 ml
-Oral-B: iO2, Pro 1000, iO Ultimate Clean heads (2), Cross Action EB50-4
-Philips Sonicare: 2100 Series (HX3651/12), ProtectiveClean 5300 (HX6423/34), C2 Optimal Plaque Control (HX9023/65), Compact Flosser 1000 (HX3333)
-TePe: Original Red 0.5 mm (6)
-Waterpik: Cordless Express (WF-02)
+Arta
+:
+Copper tongue scraper
+Biotene
+:
+Gentle Oral Rinse
+Curaprox
+:
+CS 1560 Soft
+Dyson
+:
+CameraJet
+Gengigel
+:
+Mouthrinse 150 ml
+Marvis
+:
+Sensitive Gums Gentle Mint 75 ml
+,
+Whitening Mint 85 ml
+Oral-B
+:
+iO2
+,
+Pro 1000
+,
+iO Ultimate Clean heads (2)
+,
+Cross Action EB50-4
+Philips Sonicare
+:
+2100 Series (HX3651/12)
+,
+ProtectiveClean 5300 (HX6423/34)
+,
+C2 Optimal Plaque Control (HX9023/65)
+,
+Compact Flosser 1000 (HX3333)
+TePe
+:
+Original Red 0.5 mm (6)
+Waterpik
+:
+Cordless Express (WF-02)

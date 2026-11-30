@@ -4,7 +4,7 @@ c-sage.panel.p-6
 grid.gap-4
 ## MEDIA
 ## WORDS
-THE 21-DAY SMILE RITUAL · BEFORE NIGHT ONE
+The 21-Day Smile Ritual · Before night one
 Your face is washed. Your brush is waiting.
 One detail to practise at the sink each night.
 Brush morning and night with fluoride toothpaste. Spit, then clean between your teeth. Keep that rhythm from the start. Each night, we’ll look a little closer at one part of it.

@@ -5,14 +5,19 @@ grid.gap-3
 ## MEDIA
 ## WORDS
 Electric brushes
-Dyson CameraJet
+Dyson
+CameraJet
 Sample data · verify before publishing
 Product photo: our own shoot or official media kit (pending)
 Verifiable specs
 1
-Head motion: Variable sonic oscillation (per Dyson)
+Head motion
+:
+Variable sonic oscillation (per Dyson)
 2
-Between-teeth: Camera targets gaps; jet of mouthrinse (per Dyson)
+Between-teeth
+:
+Camera targets gaps; jet of mouthrinse (per Dyson)
 How to use it
 Local availability
 Not found in Kuwait in our last check.

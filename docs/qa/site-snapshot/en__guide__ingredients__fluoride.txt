@@ -5,7 +5,8 @@ grid.gap-2
 ## WORDS
 Ingredient
 Fluoride
-Evidence: Established
+Evidence:
+Established
 Written and reviewed by a dentist
 What it does
 Strengthens enamel and helps prevent decay.

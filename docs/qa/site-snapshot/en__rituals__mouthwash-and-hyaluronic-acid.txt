@@ -13,21 +13,25 @@ moment-mocha.py-16.md:py-24
 img /img/tools-mouthwash-amber.jpg
 img /img/tools-mouthwash-amber.jpg | alt: An amber mouthwash bottle with a dosing cup on a stone bathroom counter
 ## WORDS
-YOUR TOOTHPASTE
-YOUR BRUSH
-THE SPACE BETWEEN
-THE TONGUE
+Your Toothpaste
+Your Brush
+The Space Between
+The Tongue
+Rinse & Care
+The Miswak
+Natural Oils
+THE RITUAL ·
 RINSE & CARE
-THE MISWAK
-NATURAL OILS
-THE RITUAL · RINSE & CARE
-Not every mouth step should sting.
+Not every mouth step should
+sting
+.
 The burn always felt like proof. Your mouth deserves a step that feels like care.
 Prototype · content under medical review
 THE ORAL SKINCARE ORDER
 Cleanse. Brush twice a day. Clean between your teeth.
 Protect. Fluoride toothpaste morning and night. Spit, do not rinse.
-The routine
+The
+routine
 01
 At night: brush, spit, and do not rinse.
 02
@@ -39,9 +43,13 @@ Choose alcohol-free: no sting, no dry mouth.
 05
 After a fluoride rinse, no food or drink for 30 minutes.
 01
-OUR HERO
-“Hyaluronic acid works on my face. Will it work in my mouth?”
-The serum step your mouth was missing.
+Our hero
+“
+Hyaluronic acid works on my face. Will it work in my mouth?
+”
+The serum step your mouth was
+missing
+.
 You already trust it on your face. Hyaluronic acid is the molecule that holds water: the reason a serum leaves skin plump, calm and comfortable. Now it comes as a mouthwash. Hydrating, pH-balanced, alcohol-free. Oral care designed like skincare.
 Old oral care was built to kill, burn, strip and mask. Not to hydrate, balance, or make your mouth feel good for more than ten minty minutes. A hyaluronic acid rinse is the opposite: no sting, no burn, just a fresh, hydrated mouth.
 You brushed, you flossed, and your mouth still does not feel fresh? That is dryness and the bacteria that love it. A moist mouth is a fresh mouth, and hyaluronic acid keeps the moisture in.
@@ -52,90 +60,142 @@ Soothing where the gums are sore or healing: in trials it eased pain after wisdo
 A gentle extra your dentist can add after a deep gum cleaning.
 Alcohol-free and pH-balanced, so it suits a dry or sensitive mouth.
 Recommended by our dentist. You will feel the difference.
-Source: Mouth Loob (oral skincare concept, adapted) · meta-analysis, 22 studies (2023) · randomised trial, 32 people (2023) · meta-analysis, 16 trials (2025)
+Source:
+Mouth Loob (oral skincare concept, adapted) · meta-analysis, 22 studies (2023) · randomised trial, 32 people (2023) · meta-analysis, 16 trials (2025)
 02
-“Isn't mouthwash the last step after brushing?”
-Meet the midday rinse.
+“
+Isn't mouthwash the last step after brushing?
+”
+Meet the
+midday
+rinse.
 For years, the last step undid the one before it. A rinse straight after brushing, even a fluoride one, washes away the fluoride your toothpaste left behind. So the rinse moves: after lunch, or in the afternoon. After a fluoride rinse, nothing to eat or drink for thirty minutes.
-STRENGTH · ESTABLISHED
-Source: NHS, the UK National Health Service (2025) · UK Delivering Better Oral Health (2025)
+Strength ·
+Established
+Source:
+NHS, the UK National Health Service (2025) · UK Delivering Better Oral Health (2025)
 03
-“If it stings, it must be working, right?”
-The burn was never the active.
+“
+If it stings, it must be working, right?
+”
+The burn was never the
+active
+.
 In many rinses the burn comes from alcohol, the liquid that carries the ingredients. In essential-oil rinses, trials that compared the oils with the same liquid without them found the oils did the work; the alcohol liquid alone did no better than the control. Alcohol-free rinses exist, and the NHS suggests them for a dry mouth.
-STRENGTH · MODERATE
-NOT PROVEN
+Strength ·
+Moderate
+Not proven
 That the trials are independent. Most were linked to the maker.
-Source: umbrella review, 62 trials (2026) · NHS (2023)
+Source:
+umbrella review, 62 trials (2026) · NHS (2023)
 04
-“So which mouthwash, if any?”
-Decay or gums: know your why.
+“
+So which mouthwash, if any?
+”
+Decay or gums: know your
+why
+.
 A fluoride rinse is for decay: for people at higher risk, from age 8, or on your dentist's advice. Cetylpyridinium chloride, an antiseptic, and essential-oil rinses are for plaque and gums: a modest extra on top of brushing. Chlorhexidine is the strongest antiseptic: it controls plaque and gum inflammation for a short period, after gum treatment, after surgery such as a wisdom tooth removal (it lowers the risk of a painful dry socket), or when you cannot brush properly. Use it only on your dentist's advice. Four weeks or more stains teeth.
-STRENGTH · MODERATE
-NOT PROVEN
+Strength ·
+Moderate
+Not proven
 A long-term benefit from daily antiseptic rinses in a healthy mouth.
-Source: Cochrane, 37 trials (2016) · Cochrane, 51 trials (2017) · meta-analysis, 14 papers (2025)
-Side by side
-Evidence: ●●● established · ●●○ moderate · ●○○ still being studied
+Source:
+Cochrane, 37 trials (2016) · Cochrane, 51 trials (2017) · meta-analysis, 14 papers (2025)
+Side by
+side
+Evidence:
+●●●
+established ·
+●●○
+moderate ·
+●○○
+still being studied
 Hyaluronic acid rinse or gel
-MODERATE
+Moderate
 For healing after wisdom tooth surgery · our hero
-BEST FOR A fresh, hydrated mouth without the sting; dry or sensitive mouths
-WATCH OUT Use it alongside your fluoride toothpaste, at its own moment of the day
+Best for
+A fresh, hydrated mouth without the sting; dry or sensitive mouths
+Watch out
+Use it alongside your fluoride toothpaste, at its own moment of the day
 Fluoride rinse
-MODERATE
-BEST FOR Higher decay risk from age 8; braces; a dry mouth
-WATCH OUT Never straight after brushing; 30 minutes without food or drink; not under 6
+Moderate
+Best for
+Higher decay risk from age 8; braces; a dry mouth
+Watch out
+Never straight after brushing; 30 minutes without food or drink; not under 6
 Cetylpyridinium chloride (an antiseptic)
-MODERATE
+Moderate
 Short term
-BEST FOR An optional daily extra for plaque and gums
-WATCH OUT Brown stain is possible
+Best for
+An optional daily extra for plaque and gums
+Watch out
+Brown stain is possible
 Essential oils
-MODERATE
+Moderate
 Six-month trials, mostly linked to the maker
-BEST FOR An optional daily extra for plaque and gums
-WATCH OUT Often contains alcohol; the sting is not the active
+Best for
+An optional daily extra for plaque and gums
+Watch out
+Often contains alcohol; the sting is not the active
 Chlorhexidine
-ESTABLISHED
-BEST FOR Plaque and gum inflammation for a short period: after gum treatment, after surgery (lowers dry-socket risk after a wisdom tooth removal), or when you cannot brush
-WATCH OUT Stains at four weeks or more; taste change; for a period only
+Established
+Best for
+Plaque and gum inflammation for a short period: after gum treatment, after surgery (lowers dry-socket risk after a wisdom tooth removal), or when you cannot brush
+Watch out
+Stains at four weeks or more; taste change; for a period only
 Alcohol-free versions
-ESTABLISHED
+Established
 Dry mouth
-BEST FOR A dry or sore mouth; anyone who prefers no alcohol
-WATCH OUT "Alcohol-free" says nothing about what the rinse does
+Best for
+A dry or sore mouth; anyone who prefers no alcohol
+Watch out
+"Alcohol-free" says nothing about what the rinse does
 Whitening or hydrogen peroxide rinse
-STILL BEING STUDIED
-BEST FOR Not recommended for whitening on current evidence
-WATCH OUT Sensitivity; irritation
+Still being studied
+Best for
+Not recommended for whitening on current evidence
+Watch out
+Sensitivity; irritation
 Dry-mouth (saliva-like) rinse
-STILL BEING STUDIED
-BEST FOR Comfort for a dry mouth
-WATCH OUT Comfort only
+Still being studied
+Best for
+Comfort for a dry mouth
+Watch out
+Comfort only
 Probiotic
-STILL BEING STUDIED
+Still being studied
 Very low certainty
-BEST FOR Interest in "balance"
-WATCH OUT Strain and dose unknown
+Best for
+Interest in "balance"
+Watch out
+Strain and dose unknown
 Herbal
-STILL BEING STUDIED
+Still being studied
 Short trials
-BEST FOR Preference
-WATCH OUT "Herbal" names the source, not the effect
-What you heard. What we know.
-MYTH
-“Mouthwash is the last step after brushing.”
-WHAT WE KNOW
+Best for
+Preference
+Watch out
+"Herbal" names the source, not the effect
+What you heard. What we
+know
+.
+Myth
+“
+Mouthwash is the last step after brushing.
+”
+What we know
 It washes the toothpaste fluoride away; use it at another time of day.
-MYTH
-“Chlorhexidine is the strongest, so use it every day.”
-WHAT WE KNOW
+Myth
+“
+Chlorhexidine is the strongest, so use it every day.
+”
+What we know
 Four weeks or more stains teeth; it is meant for a period, on your dentist's advice.
 TONIGHT
 End on the brush. Let the rinse wait for tomorrow's lunch.
-START TONIGHT’S STEP
-WHEN TO SEE YOUR DENTIST
+Start tonight’s step
+When to see your dentist
 Today
 swelling of the lips, tongue or throat, or trouble swallowing, while using a rinse (call emergency services if your throat feels tight); gums that are very sore and swollen, or a loose tooth.
 Within a week

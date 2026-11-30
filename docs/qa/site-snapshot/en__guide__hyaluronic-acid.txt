@@ -6,7 +6,8 @@ img /img/tools-mouthwash-01.jpg | alt: A ribbed glass of pale mouthwash
 ## WORDS
 Featured explainer
 Hyaluronic acid in your mouth: what it can and can't do
-Written and reviewed by a dentist · 4 min
+Written and reviewed by a dentist
+· 4 min
 What it is
 A molecule your body makes, familiar from skincare serums for holding water.
 Why it's in oral care
@@ -18,7 +19,8 @@ People with irritated gums or a dry, sore mouth, after talking to their dentist.
 What it does not replace
 Brushing, cleaning between teeth, or treatment by a dentist.
 What the evidence says
-Evidence: Still being studied
+Evidence:
+Still being studied
 Some studies suggest benefits for gum comfort and soft-tissue healing; evidence is still developing.
 Not yet settled: whether daily use prevents gum disease.
 The mouthwash guide
