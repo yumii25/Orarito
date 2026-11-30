@@ -115,11 +115,11 @@ Title: Come with a concern. *Leave with tonight's step.*
 
 Title: Every guide, written and reviewed by me. *Every source, shown.* (her words 30 Nov: "reviewed by me and written by me")
 
-I write and review the guides myself, from my years in dentistry and from the evidence. Each one shows its sources and the date I last reviewed it.
+I write and review the guides myself, from my years in dentistry and from the evidence. Each one shows its sources.
 
 No brand can pay to change a comparison. If a link ever earns us a commission, we will say so.
 
-Trust line (small caps, under every guide too): WRITTEN AND REVIEWED BY DR. YUMNA ABOUGHALY · UPDATED [DATE]
+Trust line (small caps, under every guide too): WRITTEN AND REVIEWED BY DR. YUMNA ABOUGHALY
 
 - Idea: SAMA's calm fact-first trust, signed by a name instead of "a dentist".
 - Job: answers "why should I believe this?" before she asks. ("No company can pay…" principle kept; the word "independent" is not used.)
