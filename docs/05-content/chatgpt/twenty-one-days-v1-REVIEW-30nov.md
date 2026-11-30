@@ -81,3 +81,4 @@ Needs her decision before build: header, Night 6, Night 9, Night 15, Night 18, N
 - Night 9 (interdental size): open, explained to her, waits her wording.
 - day 7/14/21 timeline lines: shown to her, waits her keep/remove.
 - 30 Nov: HA = every good thing, from Mouth Loob (her final word). Night 18 not a 'trend'.
+- 30 Nov: day 7/14/21 timeline lines in challenge.ts STAY as they are (her decision: small studies exist).
