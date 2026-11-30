@@ -1,5 +1,17 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 29 Nov 2026
 
+## PUBLIC LAUNCH · MINIMUM LIST (her goal 30 Nov: publish for people)
+Must be done before the password comes off (her yes needed for that last step):
+1. Privacy policy + terms + medical disclaimer + cookie policy (ChatGPT task 9 → her yes → build). [tomorrow: privacy first]
+2. Sign-up really works (Supabase magic link; routine / 21-day saved to the account). [tomorrow]
+3. Emails that reach people at volume: Resend (needs her account) — Supabase's free sender is only for testing.
+4. Language decision: launch English only (hide the Arabic switch) OR finish Arabic for the main pages first.
+5. Main pages written + approved + built: Daily Ritual, Hyaluronic acid hero, 4 "how to deal with", About, Contact (ChatGPT queue).
+6. Waiting photos placed (manual brush, tool hygiene, braces fix, mirror).
+7. Domain bought (orarito.com taken; pick another).
+8. Full-site check (phone + desktop, visual QA) + speed fix (/ritual, /routine, /shelf).
+9. Her yes → turn off the password (Prototype Mode).
+
 ## TOMORROW (1 Dec) · MUST DO (her order 30 Nov)
 1. PRIVACY POLICY: send ChatGPT task 9 (legal-drafts, privacy first) → she pastes the answer here → check facts against src/content/pages.ts + supabase/schema.sql → her yes → build /p/privacy (remove it from src/lib/coming-soon.ts). No lawyer review (her decision).
 2. SIGN-UP: the magic-link form only LOOKS like it works (says "Check your email" but sends and saves nothing: src/components/Forms.tsx MagicLink). Connect Supabase auth when she says yes; she adds the site URL in Supabase (send her the steps with screenshots).
