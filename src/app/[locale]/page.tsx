@@ -42,7 +42,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
                 </p>
               </Reveal>
               <Reveal delay={300}>
-                <Link href={L("rituals")} className="btn-hero mt-1">Start tonight&rsquo;s step</Link>
+                <Link href={L("daily-ritual") + "#evening"} className="btn-hero mt-1">Start tonight&rsquo;s step</Link>
               </Reveal>
             </div>
           ) : (
@@ -66,7 +66,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
             <SignatureCarousel
               button="Step inside"
               cards={[
-                { title: "The Morning & Evening Ritual", text: "Your skin has a daily routine. Now your smile does too.", href: L("rituals"), img: img.profile.src, alt: t(img.profile.alt, locale), pos: "50% 40%" },
+                { title: "The Morning & Evening Ritual", text: "Your skin has a daily routine. Now your smile does too.", href: L("daily-ritual"), img: img.profile.src, alt: t(img.profile.alt, locale), pos: "50% 40%" },
                 { title: "The Space Between", text: "Where your brush stops. Where your ritual *begins*.", href: L("show-me-how/between-the-teeth"), img: posters["between-the-teeth"].src, alt: t(posters["between-the-teeth"].alt, locale), pos: "62% 50%" },
                 { title: "Your Smile Profile", text: "No two smiles are alike. Yours deserves a routine of its *own*.", href: L("routine"), img: img.closeup.src, alt: t(img.closeup.alt, locale), pos: "50% 40%" },
                 { title: "The 21-Day Smile Ritual", text: "One step a night. Twenty-one nights later, it’s simply *you*.", href: L("ritual"), img: img.hero.src, alt: t(img.hero.alt, locale), pos: "45% 22%", lift: 1.4 },

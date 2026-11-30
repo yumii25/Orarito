@@ -496,3 +496,4 @@ section[aria-labelledby="speaks-h"] .c-sage { --em: #E8C4B8; } /* QA 29 Nov: key
 @media (prefers-reduced-motion: reduce) { .ms-line { transform: none; } .fx-in .ms-line { animation: none; } }
 .rt-hero .rt-dot { border-color: #FEFCF4 !important; }
 .rt-hero .rt-dot.on { background: #FEFCF4; }
+.rt-daily { --rt-base:#FEFCF4; --rt-main:#E7D5C3; --rt-acc:#D4BBA4; --rt-em:#7F4726; }
