@@ -59,7 +59,7 @@ const SECS: Sec[] = [
   },
   {
     id: "hyaluronic-acid", name: "The care step · Hyaluronic acid", head: "You brushed. Why doesn’t your mouth feel *fresh*?", hero: true,
-    sub: "You notice it as you lean in for a kiss on the cheek, or move closer to be heard in a meeting.",
+    sub: "",
     body: [
       "Brushing and flossing clean your teeth. Bacteria also live on your tongue and the soft surfaces of your mouth. A coating on your tongue can affect how fresh your breath feels. If dryness is what stays with you, give comfort its own step.",
       "You may know hyaluronic acid from your serum. Your body makes it too, and it holds water. For a dry mouth, our dentist’s preferred care step is a rinse made for the mouth with hyaluronic acid. In one small study, people with a dry mouth after head and neck radiotherapy reported more relief with this rinse than with a comparison rinse.",
@@ -150,7 +150,7 @@ export default async function DailyRitualPage({ params }: { params: Promise<{ lo
               <Reveal>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={BASE + s.img} alt={s.alt} loading="lazy" style={{ objectPosition: s.pos || "50% 50%" }} className="mb-6 md:mb-4 md:float-right md:ms-10 panel w-full max-w-[420px] md:w-[40%] aspect-[4/5] object-cover" />
-                <p className="font-display italic text-[20px] md:text-[24px] leading-snug opacity-90">{s.sub}</p>
+                {s.sub && <p className="font-display italic text-[20px] md:text-[24px] leading-snug opacity-90">{s.sub}</p>}
                 {s.body.map((p, k) => <p key={k} className="mt-4 text-[17px] md:text-[19px] leading-relaxed font-light"><Rich text={p} /></p>)}
                 <Decision text={s.decision} />
                 <div className="mt-6"><Link href={L(s.button[1])} className="btn-rect">{s.button[0]}</Link></div>
