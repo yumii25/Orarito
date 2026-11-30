@@ -10,11 +10,21 @@ Your GitHub connection can READ this repo but cannot SAVE to it. So: give the fo
 - Daily Ritual v1 (her decisions recorded in CLAUDE.md, "29 Nov her decisions on Daily Ritual v1"). The Daily Ritual PAGE was built on 30 Nov from v1 + her decisions; write v2 only if the founder asks.
 
 ## To write now, in this order (deadline: today)
-1. ~~Daily Ritual v2~~ DONE: she pasted it 30 Nov, built on /en/daily-ritual. Start with task 2.
-2. **Hyaluronic acid hero page** — master prompt task 2. Every evidence point from docs/content/medical/routine-04 Part 8. Her decision 30 Nov: write every good thing about it, taken from Mouth Loob (docs/research/desktop-comparison/evidence/mouthloob-source/). No "your mouth needs it most", no "for hours".
-3. **Four "how to deal with" pages** — master prompt task 6: bleeding gums · bad breath · dry mouth · sensitivity.
-4. **About** — master prompt task 8. Voice "we". No founder portrait, never "a dentist in Kuwait", never "independent".
-5. **Privacy policy + Terms + Cookie policy + Medical disclaimer + Affiliate disclosure** — master prompt task 9, plain language. Her decision 30 Nov: NO lawyer review, so do NOT write "[DRAFT · LEGAL REVIEW REQUIRED]". Data facts only from src/content/pages.ts and supabase/schema.sql.
+1. ~~Daily Ritual v2~~ DONE: she pasted it 30 Nov, built on /en/daily-ritual.
+2. **PRIVACY POLICY FIRST, then Terms + Cookie policy + Medical disclaimer + Affiliate disclosure** (her order 30 Nov: this is the first task now) — master prompt task 9, plain language, warm Orarito voice, short sections with headings. Her decision 30 Nov: NO lawyer review, so do NOT write "[DRAFT · LEGAL REVIEW REQUIRED]".
+   WHAT THE SITE REALLY COLLECTS TODAY (checked in the code by Claude, 30 Nov). Write ONLY this; do not use supabase/schema.sql (it lists tables for the future, not what is collected now):
+   - Whisper It: the question she types + the site language. No name, no email. Stored in Supabase (database company; project region: Mumbai, India). Read only by the Orarito team.
+   - On her own phone/browser only (localStorage, never sent to us): her routine and Smile Profile answers, her 21-Day Smile Ritual progress and check-ins, her shelf, and her cookie choice ("orarito_consent").
+   - Cookie banner: essential only; analytics are OFF (no analytics provider is connected). If one is added later, it starts only after she says yes.
+   - No account, no sign-in, no email list, no payments today. (An email sign-up is planned: write one short line "If you choose to give us your email in the future, we will tell you here what we keep and why" — no more.)
+   - Hosting: Vercel (the company that serves the website), which keeps standard technical logs.
+   - Store links (/go/…) open the store's site; some links may earn a commission later; the store's own privacy policy applies there.
+   - Age: content for everyone; any future account is 18+ only.
+   - Contact for privacy requests: write [CONTACT EMAIL] (she will give it).
+   - Country of the business: Kuwait. Do not cite laws by name unless you are sure; if unsure, say you don't know.
+3. **Hyaluronic acid hero page** — master prompt task 2. Every evidence point from docs/content/medical/routine-04 Part 8. Her decision 30 Nov: write every good thing about it, taken from Mouth Loob (docs/research/desktop-comparison/evidence/mouthloob-source/). No "your mouth needs it most", no "for hours".
+4. **Four "how to deal with" pages** — master prompt task 6: bleeding gums · bad breath · dry mouth · sensitivity.
+5. **About** — master prompt task 8. Voice "we". No founder portrait, never "a dentist in Kuwait", never "independent".
 6. **Tool hygiene page** (Oral boutique): what it does · who needs it · what it cannot replace · how to clean a toothbrush, a brush head, a retainer/aligner and its case, a tongue scraper · when to replace each. Same Benefit Card shape as the master prompt.
 7. **Teeth whitening** — docs/05-content/CHATGPT-TASK-10-whitening-30nov.md. WAIT: its facts file docs/content/medical/whitening-methods-30nov.md is not in the repo yet; Claude will say when it is.
 
