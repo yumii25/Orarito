@@ -159,7 +159,7 @@ export function ConsentBanner({ locale }: { locale: Locale }) {
   const choose = (v: boolean) => { setConsent(v); setShow(false); };
   return (
     <div role="region" aria-label="Cookies" className="fixed z-50 inset-x-3 bottom-24 md:bottom-6 md:start-auto md:end-6 md:max-w-sm tex-cream panel p-5 shadow-xl grid gap-3 text-sm">
-      <p>{locale === "en" ? "We use privacy-friendly analytics only if you agree. It helps us learn which steps help." : "نستخدم تحليلات تحترم خصوصيتك فقط إذا وافقتِ، لنعرف أي الخطوات تفيد."}</p>
+      <p>{locale === "en" ? "Your ritual stays saved on your device, so it is here tonight. We run no analytics today, and we will only add them with your yes." : "نستخدم تحليلات تحترم خصوصيتك فقط إذا وافقتِ، لنعرف أي الخطوات تفيد."}</p>
       <div className="flex gap-2">
         <button className="btn-secondary !min-h-11 flex-1" onClick={() => choose(false)}>{locale === "en" ? "Essential only" : "الضروري فقط"}</button>
         <button className="btn-primary !min-h-11 flex-1" onClick={() => choose(true)}>{locale === "en" ? "Accept" : "موافقة"}</button>
