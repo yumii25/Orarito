@@ -113,7 +113,7 @@ Title: Come with a concern. *Leave with tonight's step.*
 
 ## 7. WHO WRITES IT
 
-Title: Every guide, written by me. *Every source, shown.*
+Title: Every guide, written and reviewed by me. *Every source, shown.* (her words 30 Nov: "reviewed by me and written by me")
 
 I write and review the guides myself, from my years in dentistry and from the evidence. Each one shows its sources and the date I last reviewed it.
 
