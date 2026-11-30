@@ -1078,7 +1078,8 @@
   "routinePhotos": [],
   "heroImg": [
    "/img/ritual-oil.jpg",
-   "50% 55%"
+   "50% 55%",
+   "contain"
   ]
  }
 ]

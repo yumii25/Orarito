@@ -104,8 +104,18 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
       {/* Her order 30 Nov: each Ritual chapter opens with its main photo (full-width banner under the title, like the Ritual hub). */}
       {g.heroImg && (
         <div className="relative h-[300px] md:h-[560px] overflow-hidden">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={BASE + g.heroImg[0]} alt="" className="absolute inset-0 w-full h-full object-cover" style={{ objectPosition: g.heroImg[1] }} />
+          {g.heroImg[2] === "contain" ? (
+            /* her order 1 Dec: a tall photo was cut in the wide desktop banner: on desktop the whole photo sits on a soft blurred copy of itself; phones keep the normal fill */
+            <>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={BASE + g.heroImg[0]} alt="" aria-hidden className="hidden md:block absolute inset-0 w-full h-full object-cover scale-110 blur-2xl opacity-80" />
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={BASE + g.heroImg[0]} alt="" className="absolute inset-0 w-full h-full object-cover md:object-contain" style={{ objectPosition: g.heroImg[1] }} />
+            </>
+          ) : (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img src={BASE + g.heroImg[0]} alt="" className="absolute inset-0 w-full h-full object-cover" style={{ objectPosition: g.heroImg[1] }} />
+          )}
         </div>
       )}
 

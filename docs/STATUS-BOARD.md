@@ -12,6 +12,7 @@ Same batch as the redirect fix 8455888 (already on this branch). Site check: onl
 - Phone screenshots: docs/qa/photo-batch-1dec/.
 - 1 Dec (her order): My routine result (/en/routine) photo: the Home girl profile-routine-01 REMOVED there → mirror-morning-02 (not on Home). Braces & aligners kit photo: tools-ortho-01 (wrong brush) → tools-aligner-counter-01 (guide card + braces page). Screenshot docs/qa/photo-batch-1dec/routine-and-ortho.jpg.
 - 1 Dec (her order): the aligner kit card on /en/guide shows the WHOLE photo (brush, case, cleaning box, water flosser) inside the card, on a soft blurred copy of itself (object-contain). Screens: ortho-full-frame.jpg, guide-ortho-phone.jpg.
+- 1 Dec (her order): Natural oils banner was cut on desktop (tall photo in a wide frame) → desktop shows the WHOLE photo on a soft blurred copy of itself (heroImg 3rd value "contain"); phones unchanged. Screen: oil-frame.jpg. My routine photo mirror-morning-02 CONFIRMED by her ("the left is the one").
 - HER ORDER 1 Dec: do NOT merge to main until she has collected ALL the changes for this batch. Keep adding here; merge only when she says the list is complete.
 
 ## HANDOFF 1 Dec (launch QA chat closed: too long) · read first
