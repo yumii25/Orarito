@@ -485,3 +485,9 @@ section[aria-labelledby="speaks-h"] .c-sage { --em: #E8C4B8; } /* QA 29 Nov: key
 .rt-dot.on { background: var(--rt-em); }
 .rt-bar { min-height: 120px; }
 @media (min-width: 768px) { .rt-bar { min-height: 150px; } }
+
+/* 21-Day milestones (30 Nov): the hairline under each number draws after the number rises (Protocol line-draw family). */
+.ms-line { transform: scaleX(0); transform-origin: center; }
+.fx-in .ms-line { animation: msDraw .6s ease .9s both; }
+@keyframes msDraw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .ms-line { transform: none; } .fx-in .ms-line { animation: none; } }
