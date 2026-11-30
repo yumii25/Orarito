@@ -466,3 +466,22 @@ header .fx-in { animation-duration: .8s; }
 .sense-chip svg { stroke-width: 1.6; } /* QA 29 Nov: rose icons need a slightly firmer line to read on cream */
 section[aria-labelledby="speaks-h"] .c-sage { --em: #E8C4B8; } /* QA 29 Nov: key word "change" in blush on the sage card (her rule: blush on sage) */
 .pink-sink { background-position: 16% 50%; } @media (min-width: 768px) { .pink-sink { background-position: 50% 50%; } } /* her pink-sink photo (29 Nov): phones show the gold brush side, desktop the whole basin */
+
+/* ===== RITUAL CHAPTER TONES (her yes 30 Nov, board v3): each chapter = 3 close light tones + mocha closing ===== */
+.rt { --rt-base:#FEFCF4; --rt-main:#E7D5C3; --rt-acc:#D4BBA4; --rt-em:#7F4726; --rt-tex:url("/img/texture-linen-cream.jpg"); }
+.rt-toothpaste { --rt-base:#FEFCF4; --rt-main:#E7D5C3; --rt-acc:#D4BBA4; --rt-em:#7F4726; }
+.rt-toothbrush-gum-line-method { --rt-base:#F1EFE4; --rt-main:#D2CEAB; --rt-acc:#B9BC9C; --rt-em:#606A4D; }
+.rt-the-space-between { --rt-base:#F6EBE6; --rt-main:#E8CFC4; --rt-acc:#D3AFA6; --rt-em:#8A5F57; }
+.rt-mouthwash-and-hyaluronic-acid { --rt-base:#FEFCF4; --rt-main:#C9D2C0; --rt-acc:#F3E4DF; --rt-em:#7F4726; }
+.rt-miswak { --rt-base:#F3E9DE; --rt-main:#D4BBA4; --rt-acc:#BE9F86; --rt-em:#7F4726; }
+.rt-natural-oils { --rt-base:#F1EFE4; --rt-main:#E3DFC4; --rt-acc:#D2CEAB; --rt-em:#6F6B57; }
+.rt-base, .rt-main, .rt-acc { color: var(--color-ink); --em: var(--rt-em); background-image: var(--rt-tex); background-size: 420px 420px; background-blend-mode: multiply; }
+.rt-base { background-color: var(--rt-base); }
+.rt-main { background-color: var(--rt-main); }
+.rt-acc { background-color: var(--rt-acc); }
+.rt-mouthwash-and-hyaluronic-acid .rt-main { background: var(--rt-main) url("/textures/green-onyx.webp") center / cover; }
+.rt .rt-base .text-olive, .rt .rt-main .text-olive, .rt .rt-acc .text-olive { color: var(--rt-em); }
+.rt-dot { border-color: var(--rt-em) !important; }
+.rt-dot.on { background: var(--rt-em); }
+.rt-bar { min-height: 120px; }
+@media (min-width: 768px) { .rt-bar { min-height: 150px; } }
