@@ -45,9 +45,9 @@ export function Header({ locale }: { locale: Locale }) {
         {/* Approved logo (Claude Design, her pick 30 Nov: ORARITO in capitals + ORAL SKINCARE · LONGEVITY; name alone on phones). Latin letters on both sites. */}
         <Link href={`/${locale}`} aria-label={BRAND_NAME} lang="en" className="flex items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/orarito-logo-main-mocha.svg" alt={BRAND_NAME} width={120} height={36} className="hidden md:block h-9 w-auto" />
+          <img src="/brand/orarito-logo-main-mocha.svg" alt={BRAND_NAME} width={120} height={36} className="hidden md:block h-[26px] w-auto" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/orarito-logo-short-mocha.svg" alt={BRAND_NAME} width={105} height={22} className="md:hidden h-[22px] w-auto" />
+          <img src="/brand/orarito-logo-short-mocha.svg" alt={BRAND_NAME} width={105} height={22} className="md:hidden h-[17px] w-auto" />
         </Link>
         <nav className="hidden md:flex gap-6 text-[15px]" aria-label={t(ui.nav.main, locale)}>
           {(["home", "routine", "guide", "health"] as const).map((k) => (
@@ -105,7 +105,7 @@ export function Footer({ locale }: { locale: Locale }) {
     <footer className="bg-linen mt-16 pb-28 md:pb-10">
       <div className="mx-auto max-w-5xl px-6 py-10 grid gap-6">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/brand/orarito-logo-main-mocha.svg" alt={BRAND_NAME} width={190} height={57} lang="en" className="h-14 w-auto" />
+        <img src="/brand/orarito-logo-main-mocha.svg" alt={BRAND_NAME} width={190} height={57} lang="en" className="h-10 w-auto" />
         <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
           {legal.map(([s, l]) => <li key={s}><Link className="underline-offset-4 hover:underline" href={`/${locale}/p/${s}`}>{t(l, locale)}</Link></li>)}
         </ul>
