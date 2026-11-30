@@ -1,5 +1,8 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 30 Nov 2026
 
+## OPEN THE SITE TO FRIENDS (her order 30 Nov, before the public announcement)
+In Vercel (Settings → Environment Variables) she adds: NEXT_PUBLIC_PROTOTYPE_MODE=off (removes password + brown strip) · NEXT_PUBLIC_SITE_URL=https://orarito.app · and NOTHING for ALLOW_INDEX (pages stay noindex so Google keeps out). Then Claude merges the branch to main ONCE (one deploy). On announcement day: add NEXT_PUBLIC_ALLOW_INDEX=on and redeploy.
+
 ## HOW WE COMPARE (her order 30 Nov): rewrite from scratch
 The old page is hidden behind Coming soon. The writer is producing v1 (benefits + key ingredients per case + evidence levels): docs/05-content/how-we-compare-v1-30nov.md. Waits her yes, then Claude Design, then build.
 

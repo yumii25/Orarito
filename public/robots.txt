@@ -1,4 +1,4 @@
-# Orarito public launch (30 Nov 2026). Real blocking of the preview is done by the password (Prototype Mode) until it is turned off.
+# Orarito. While friends preview the site, every page carries a noindex tag (src/app/[locale]/layout.tsx) until NEXT_PUBLIC_ALLOW_INDEX=on.
 User-agent: *
 Disallow: /en/admin
 Disallow: /ar/

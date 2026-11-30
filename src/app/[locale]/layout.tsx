@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import "../globals.css";
-import { LOCALES, type Locale, PROTOTYPE_MODE, BRAND_NAME, SITE_URL } from "@/lib/config";
+import { LOCALES, type Locale, ALLOW_INDEX, BRAND_NAME, SITE_URL } from "@/lib/config";
 import { dir } from "@/lib/i18n";
 import { fontVars } from "@/lib/fonts";
 import { Header, BottomNav, Footer, LamaButton, ConsentBanner } from "@/components/Shell";
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: locale === "ar"
       ? "اعرفي فمكِ كما تعرفين بشرتك: خطوة واحدة صحيحة الليلة، بشرح طبيبة أسنان، بلغتك."
       : "Understand your mouth the way you understand your skin: one correct step tonight, explained by a dentist, in your language.",
-    robots: PROTOTYPE_MODE ? { index: false, follow: false } : undefined,
+    robots: ALLOW_INDEX ? undefined : { index: false, follow: false },
     // Approved logo set (Claude Design, 30 Nov): files in public/brand, favicon.ico in public/
     icons: {
       icon: [

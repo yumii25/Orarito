@@ -8,6 +8,10 @@ export const COUNTRY = { code: "KW", currency: "KWD" }; // multi-country ready: 
 // Prototype Mode (brief §8): on by default. Turn off only when the launch checklist passes.
 export const PROTOTYPE_MODE = process.env.NEXT_PUBLIC_PROTOTYPE_MODE !== "off";
 
+// Search engines (her order 30 Nov: friends can see the site before the public launch). Even with Prototype Mode off,
+// pages stay "noindex" (Google keeps out) until NEXT_PUBLIC_ALLOW_INDEX=on is set on the day she announces.
+export const ALLOW_INDEX = process.env.NEXT_PUBLIC_ALLOW_INDEX === "on";
+
 // Arabic is HIDDEN until it is written and approved (her decision 30 Nov). false = no language switch, /ar/* redirects to /en/*.
 // Set to true (or NEXT_PUBLIC_ARABIC=on in Vercel) when the Arabic pages are ready.
 export const ARABIC_LIVE = process.env.NEXT_PUBLIC_ARABIC === "on";
