@@ -1,5 +1,13 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 30 Nov 2026
 
+## LAUNCH · WHERE WE STOPPED (30 Nov, evening) · read first
+LIVE on orarito.vercel.app (production = main d90c0c1): rinse GIF v3, Oral Lab Joints + Cancer cards, privacy page = her design, About = Coming soon, robots open + sitemap. Domain orarito.app BOUGHT (Vercel), not yet attached to the project (was "pending nameserver propagation").
+To open the site (one deploy only, Hobby limit): 1) she adds env NEXT_PUBLIC_PROTOTYPE_MODE=off and NEXT_PUBLIC_SITE_URL=https://orarito.app (Save, no redeploy) · 2) she attaches orarito.app (project → Domains ⊕) · 3) Claude pushes the branch to main once (this deploy turns the password off).
+On the branch, NOT on main, waiting her yes: temporary tab icon (O) + share picture (room + ORARITO caps). Removed: the 404 page (its text was written by Claude without the writer; redo with the writer later).
+Waiting Claude Design (she sent the all-in-one brief docs/06-design/CLAUDE-DESIGN-BRIEF-ALL-IN-ONE-30nov.md): logo set + About page → Claude builds exactly.
+After launch, in order: visitor counter (then fix privacy line "We do not run analytics today") · email to her for each Whisper It question · About build · Vercel Pro (commercial use) · parked list docs/proposals/PARKED.md.
+Rules learned today: CLAUDE.md WORK LOOP 1–7 (one task at a time, branch first, one push per approved batch, writer writes all copy, design via Claude Design).
+
 ## SESSION 30 NOV (evening) · method chat · on branch claude/affectionate-pasteur-hcp6ao, NOT on main
 - Work loop + branch rule written in CLAUDE.md; site check scripts/qa/site-snapshot.js (baseline 70 pages).
 - Rinse GIF (toothpaste slide 02): APPROVED by her 30 Nov (v3: smaller beside the text, full ORARITO name, no hand at all). Goes to main with the next batch.
