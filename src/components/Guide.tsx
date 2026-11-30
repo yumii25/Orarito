@@ -57,6 +57,7 @@ function Bridge({ text }: { text: string }) {
 
 function When({ items, title = "When to see your dentist" }: { items: { level: string; text: string }[]; title?: string }) {
   const cls = ["c-stone"];
+  if (!items.length) return null;
   return (
     <div className="mt-12">
       <p className="caps-label text-center text-on-olive-muted mb-5">{title}</p>

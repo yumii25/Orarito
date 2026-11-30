@@ -497,3 +497,5 @@ section[aria-labelledby="speaks-h"] .c-sage { --em: #E8C4B8; } /* QA 29 Nov: key
 .rt-hero .rt-dot { border-color: #FEFCF4 !important; }
 .rt-hero .rt-dot.on { background: #FEFCF4; }
 .rt-daily { --rt-base:#FEFCF4; --rt-main:#E7D5C3; --rt-acc:#D4BBA4; --rt-em:#7F4726; }
+
+.rt-tongue { --rt-base:#F7EEE6; --rt-main:#E9D3C0; --rt-acc:#D7B49A; --rt-em:#7F4726; } /* the Tongue Edit (30 Nov): copper-clay close tones, like the copper scraper */

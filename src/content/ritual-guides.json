@@ -547,6 +547,73 @@
   ]
  },
  {
+  "name": "The Tongue Edit",
+  "slug": "tongue",
+  "tab": "The Tongue",
+  "title": "Teeth feel clean. Tongue still feels *coated*?",
+  "dek": "Give your tongue its own moment, after the brush and the floss.",
+  "routine": [
+   "After you brush and clean between your teeth: your tongue.",
+   "Place the scraper as far back as is comfortable.",
+   "Draw it forward gently, with light pressure, two or three times.",
+   "Rinse the scraper between strokes.",
+   "Morning and evening. Prefer a brush? A clean, soft one, no extra paste, back to front."
+  ],
+  "routinePhotos": [
+   [
+    "/img/tools-tongue-01.jpg",
+    "50% 50%",
+    "Copper and steel tongue scrapers"
+   ],
+   [
+    "/img/poster-tongue.jpg",
+    "50% 50%",
+    "The tongue scraper at the basin"
+   ]
+  ],
+  "blocks": [
+   {
+    "q": "Teeth feel clean. Tongue still feels coated?",
+    "title": "The coating your brush *misses*.",
+    "body": [
+     "Brushing and flossing clean your teeth. Bacteria also live on your tongue and the soft surfaces of your mouth. A coating on your tongue can affect how fresh your mouth and your breath feel.",
+     "That is why the tongue gets its own step: after the brush and the floss, before you put everything away."
+    ],
+    "strength": "",
+    "np": "",
+    "source": "NHS (bad breath: clean your tongue once a day)"
+   },
+   {
+    "q": "Scraper or toothbrush?",
+    "title": "Choose the tool you will use *gently*.",
+    "body": [
+     "A tongue scraper: place it as far back as feels comfortable. Draw it gently towards the tip two or three times. Rinse the scraper between strokes.",
+     "Prefer a brush? Use a clean, soft one with no extra paste. Sweep lightly from back to front a few times, then rinse the brush.",
+     "Start tonight with the tool you find comfortable. The same gentle step joins your morning ritual too."
+    ],
+    "strength": "",
+    "np": "",
+    "source": "Orarito tongue method (Show me how)"
+   },
+   {
+    "q": "Still not fresh after a few weeks?",
+    "title": "When it is more than the *tongue*.",
+    "body": [
+     "If bad breath does not go away after a few weeks of cleaning your tongue and between your teeth, see your dentist. The cause can sit between the teeth or under the gum."
+    ],
+    "strength": "",
+    "np": "",
+    "source": "NHS (bad breath)"
+   }
+  ],
+  "extras": [],
+  "compare": null,
+  "myths": [],
+  "tonight": "Tonight, after the brush and the floss: two or three gentle strokes on your tongue.",
+  "when": [],
+  "method": []
+ },
+ {
   "name": "Mouthwash and hyaluronic acid",
   "routine": [
    "At night: brush, spit, and do not rinse.",

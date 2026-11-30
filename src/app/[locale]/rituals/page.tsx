@@ -8,8 +8,8 @@ import { Photo } from "@/components/bits";
 
 /** RITUAL tab landing (28 Nov): her six routine guides in her content order + the 21-day ritual and the routine quiz. */
 const all = guides as RitualGuideT[];
-const pics = [img.tPaste, img.tBrushes, img.tBetween, img.tRinse, img.miswak, img.oil];
-const surf = ["c-stone", "c-sage", "c-stone", "c-sage", "c-stone", "c-sage"]; // SAMA system: two card colours, checkerboard
+const pics = [img.tPaste, img.tBrushes, img.tBetween, img.tTongue, img.tMouthwashAmber, img.miswak, img.oil]; // her order 30 Nov: the Tongue Edit added after the Space Between
+const surf = ["c-stone", "c-sage", "c-stone", "c-sage", "c-stone", "c-sage", "c-stone"]; // SAMA system: two card colours, checkerboard
 export default async function Rituals({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
   const L = (p: string) => `/${locale}/${p}`;
