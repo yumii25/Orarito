@@ -4,6 +4,7 @@
 - FIXED + pushed: /go/ store-redirect page fits phones (long store link wraps). Measured all 19 /go pages: 390 px at phone 390, 1440 at desktop (was 509 px). Not in the claude.ai preview (store links there open Coming soon), so no preview refresh needed.
 - Visual QA agent orarito-visual-qa-editor is NOT loaded in this cloud session; screenshots checked by me only.
 - WAITING HER (asked 30 Nov): the 39 marker pages → "Coming soon" or remove markers. Then: Experience "The Boutique" → /boutique.
+- ChatGPT 21-Day text (her paste) saved: docs/05-content/chatgpt/twenty-one-days-v1-29nov.md. Evidence-writer review: twenty-one-days-v1-REVIEW-30nov.md. NOT approved (header claim has no record). Conflicts: Night 18 HA as 'trend', Night 15 no HA mouthwash, Night 20 no tongue scraper, Night 6 soft-only, Night 9 [VERIFY] lines. Daily Ritual v2 not in any repo yet (ChatGPT did not commit; asked her to paste).
 - WAITING HER PHOTOS: manual brush, electric brush, tool hygiene, braces fix, Magnific mirror (full size).
 
 ## LATEST (29 Nov, end of this chat) · read with the block below
