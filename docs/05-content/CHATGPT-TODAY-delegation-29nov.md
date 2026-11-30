@@ -13,3 +13,7 @@ Order (most visible first):
 9. `Do task 4: smile-profile` (only if you want v3; v2 already waits your yes)
 
 Until a page is written and approved, the site shows it as "Coming soon" (no empty or broken pages).
+
+10. (added 30 Nov, her order) `Do task 10: whitening` → paste the whole `docs/05-content/CHATGPT-TASK-10-whitening-30nov.md`. Wait until Claude says the evidence file docs/content/medical/whitening-methods-30nov.md is on GitHub.
+
+NOTE 30 Nov: ChatGPT did NOT save any file to GitHub (its connector reads only, as far as we can tell). Paste each answer to Claude in the chat; Claude saves it in docs/05-content/chatgpt/.
