@@ -224,7 +224,10 @@
     ],
     "strength": "Moderate",
     "np": "that the small difference changes gum health in the long run, or prevents decay.",
-    "source": "Cochrane, 56 trials (2014) · network meta-analysis (2022) · NHS (2025)"
+    "source": "Cochrane, 56 trials (2014) · network meta-analysis (2022) · NHS (2025)",
+    "img": "/img/friends-electric-brushes-01.jpg",
+    "imgAlt": "Two friends laughing on a sofa, each holding an electric toothbrush",
+    "imgPos": "50% 40%"
    },
    {
     "q": "Is one minute really not enough?",
@@ -571,6 +574,11 @@
     "/img/tools-tongue-01.jpg",
     "50% 50%",
     "Copper and steel tongue scrapers"
+   ],
+   [
+    "/img/breath-check-hand-01.jpg",
+    "35% 40%",
+    "The breath check"
    ]
   ],
   "blocks": [
@@ -931,7 +939,13 @@
   "tab": "The Miswak",
   "title": "Keep your miswak. Add the *fluoride*.",
   "dek": "It lives in your handbag, by the prayer mat, in your father's pocket. It counts, and it has limits.",
-  "routinePhotos": [],
+  "routinePhotos": [
+   [
+    "/img/miswak-natural-flatlay-01.jpg",
+    "50% 50%",
+    "Miswak"
+   ]
+  ],
   "heroImg": [
    "/img/ritual-miswak.jpg",
    "50% 50%"
