@@ -18,20 +18,12 @@ function pass_(req: NextRequest) {
   return NextResponse.next();
 }
 
+// 30 Nov 2026 (her order): password REMOVED so friends can open the link. Still noindex (hidden from Google).
+// To bring the password back: restore the Basic Auth check from the previous commit.
 export function middleware(req: NextRequest) {
-  const on = process.env.NEXT_PUBLIC_PROTOTYPE_MODE !== "off";
-  const pass = process.env.PROTOTYPE_PASSWORD;
-  if (!on || !pass) return pass_(req);
-  const auth = req.headers.get("authorization");
-  if (auth?.startsWith("Basic ")) {
-    const [, pw] = atob(auth.slice(6)).split(":");
-    if (pw === pass) {
-      const res = pass_(req);
-      res.headers.set("X-Robots-Tag", "noindex, nofollow");
-      return res;
-    }
-  }
-  return new NextResponse("Orarito prototype", { status: 401, headers: { "WWW-Authenticate": 'Basic realm="Orarito"' } });
+  const res = pass_(req);
+  res.headers.set("X-Robots-Tag", "noindex, nofollow");
+  return res;
 }
 
 export const config = { matcher: ["/((?!_next/static|_next/image|img/|textures/).*)"] };
