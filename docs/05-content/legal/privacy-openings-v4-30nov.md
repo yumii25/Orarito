@@ -55,3 +55,11 @@ We kept hearing one line: "No one ever told me that."
 The dentist among us is one of us: she stands at the same shelf and asks the same questions. For years, she heard them in her chair too. Which toothpaste? Is this normal? Women wished for one place to feel as sure about their smile as they do about their skin.
 [her C text]
 You are worth that certainty. Your trust gets the same care.
+
+---
+## MERGED (30 Nov, her pick: A2 + "We have a confession") · waits her final yes
+We have a confession: for years, our skin got the whole evening, and our smile got the last minute of it.
+And we kept hearing one line: "No one ever told me that."
+The dentist among us is one of us: she stands at the same shelf and asks the same questions. For years, she heard them in her chair too. Which toothpaste? Is this normal? Women wished for one place to feel as sure about their smile as they do about their skin.
+We believe your smile deserves the ritual your skin already has. So we gathered everything, the method, the tools, the science, and placed it in one calm room. A dentist's knowledge. Your ritual. Finally together.
+You are worth that certainty. Your trust gets the same care.
