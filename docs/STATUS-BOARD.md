@@ -3,7 +3,7 @@
 ## LAUNCH BATCH READY ON THE BRANCH (30 Nov, late) · waits her go + 2 Vercel settings
 On claude/affectionate-pasteur-hcp6ao (NOT on main): About page (her yes) built from Claude Design · approved logo in header (full on desktop, name only on phone) and footer (her pick: ORARITO caps + ORAL SKINCARE · LONGEVITY; name alone allowed where small) · favicon + app icons + share picture (approved set) · privacy page (her design) is already live.
 Baseline of the site check updated (70 pages). Next: she confirms; Claude merges to main ONCE; she adds NEXT_PUBLIC_PROTOTYPE_MODE=off and NEXT_PUBLIC_SITE_URL=https://orarito.app in Vercel and attaches orarito.app.
-Asked, no answer yet: remove the typed word ORARITO + ghost "In" from ritual-miswak.jpg (free crop/retouch).
+DECIDED: the typed ORARITO on ritual-miswak.jpg STAYS (her order 30 Nov). Logo size = the small one (approved).
 
 ## LAUNCH · WHERE WE STOPPED (30 Nov, evening) · read first
 LIVE on orarito.vercel.app (production = main d90c0c1): rinse GIF v3, Oral Lab Joints + Cancer cards, privacy page = her design, About = Coming soon, robots open + sitemap. Domain orarito.app BOUGHT (Vercel), not yet attached to the project (was "pending nameserver propagation").
