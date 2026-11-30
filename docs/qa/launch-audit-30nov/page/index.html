@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orarito launch audit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, clinical QA report for a luxury oral-care site
+   IDEA: a pre-launch inspection sheet
+   PICTURE: phone frames over time showing late cards and photos
+   COLOUR and TYPE: Orarito mocha + linen, olive accent; Cormorant titles, Source Sans body
+   LAYOUT: verdict first, frames, findings table, speed table, healthy list */
+:root{color-scheme:light dark;--bg:light-dark(#faf6ee,#1f1914);--ink:light-dark(#2a231b,#efe7dc);--muted:light-dark(#6d6155,#b9ab9b);--band:light-dark(#6b4e37,#3a2c20);--line:light-dark(#e3d9cb,#3c3228);--ok:light-dark(#5f6b4b,#a9b78f);--warn:light-dark(#a24b35,#e19a83);--card:light-dark(#fffdf8,#28211a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0 0 12px}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(26px,3.4vw,36px);margin-top:8px}
+.top{background:var(--band);color:#f6eee3}
+.top p{max-width:62ch;margin:0;color:#e9dccb}
+.verdict{display:inline-block;margin:18px 0 6px;padding:8px 14px;border:1px solid #e9dccb;font-weight:600}
+.small{font-size:14px;color:var(--muted)}
+.top .small{color:#d8c8b4}
+figure{margin:0 0 28px}
+figure img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px}
+figcaption{font-size:15px;color:var(--muted);margin-top:8px;max-width:75ch}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:600;font-size:14px;color:var(--muted)}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tag{white-space:nowrap;font-weight:600;font-size:14px}
+.tag.ok{color:var(--ok)}.tag.ask{color:var(--warn)}
+ul.ok{padding-left:20px;max-width:75ch}ul.ok li{margin:4px 0}
+pre,.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--muted)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body>
+<header class="band top"><div class="wrap">
+  <h1>Orarito: pre-launch audit of the live site</h1>
+  <p>Speed, late photos, motion against the reference site (SAMA Oral Health) and technical health. Audit only: nothing on the site was changed.</p>
+  <div class="verdict">Verdict: not ready yet, but close</div>
+  <p class="small">30 Nov 2026 · www.orarito.app · Lighthouse 12 mobile + a scroll test on phone (390 px) and desktop (1440 px) on a slowed network</p>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <h2>What the visitor sees: cards and photos arrive late</h2>
+  <figure><img src="boutique.jpg" alt="Five phone screenshots of the Boutique chapters page taken 0.1 to 3 seconds after scrolling: empty at 0.1 s, pale cards at 0.6 s, settled at 1.2 s" width="1372" height="663">
+    <figcaption>Boutique chapters, phone. At 0.1 s after scrolling the screen is empty; the cards are still pale at 0.6 s and settle at 1.2 s. Each card is animated twice (two motion systems on the same card).</figcaption></figure>
+  <figure><img src="guide.jpg" alt="Five phone screenshots of the Oral boutique page: the lower product photos are missing at 0.1 s and fully visible only after about 1.2 to 2 seconds" width="1372" height="663">
+    <figcaption>Oral boutique, phone. Photos that just entered the screen are blank at 0.1 s and need 1.2 to 2 s to show fully: each photo waits until part of it is on screen, then fades in over 1.25 s.</figcaption></figure>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Findings and proposed fixes</h2>
+  <table class="stack">
+    <thead><tr><th>#</th><th>Where</th><th>Problem (measured)</th><th>Cause</th><th>Proposed fix</th><th>Changes the look?</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Ritual hub, Boutique chapters, Toothpaste chapter</td><td>Cards rise twice; the screen is empty for a moment after scrolling</td><td>Two motion systems on the same card</td><td>Keep one rise only</td><td><span class="tag ok">No</span></td></tr>
+      <tr><td>2</td><td>All photos, most on Oral boutique</td><td>Each photo waits 1.5 to 3.6 s after entering the screen</td><td>Waits until partly visible, then fades over 1.25 s; the reference fades text, not photos</td><td>Photos show at once; text keeps its fade-up</td><td><span class="tag ask">Founder's yes</span></td></tr>
+      <tr><td>3</td><td>Daily Ritual (and Boutique on desktop)</td><td>Wide line-up photo 3.6 s late</td><td>Full-size file, no compressed version, no set size</td><td>Compressed, right-size version, loaded early</td><td><span class="tag ok">No</span></td></tr>
+      <tr><td>4</td><td>Home</td><td>Boutique-wall photo (328 KB) and film poster (193 KB) download at page start though they sit far below</td><td>Background photos skip compression; the poster always loads</td><td>Compress them; load when the visitor gets near</td><td><span class="tag ok">No</span></td></tr>
+      <tr><td>5</td><td>Every page</td><td>First title stays hidden until the page code has loaded (inferred, not measured)</td><td>The fade waits for the JavaScript</td><td>First screen shows at once; motion stays further down</td><td><span class="tag ask">Founder's yes</span></td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Speed per page (Lighthouse mobile, live site)</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Page</th><th style="text-align:right">Score</th><th style="text-align:right">Largest element shown</th><th style="text-align:right">Blocking time</th><th style="text-align:right">Weight</th></tr></thead>
+    <tbody>
+      <tr><td>Home</td><td class="n">75</td><td class="n">6.2 s</td><td class="n">178 ms</td><td class="n">1.54 MB</td></tr>
+      <tr><td>About</td><td class="n">92</td><td class="n">3.3 s</td><td class="n">69 ms</td><td class="n">0.57 MB</td></tr>
+      <tr><td>Ritual hub</td><td class="n">92</td><td class="n">3.3 s</td><td class="n">121 ms</td><td class="n">0.71 MB</td></tr>
+      <tr><td>Ritual: Toothpaste</td><td class="n">88</td><td class="n">3.2 s</td><td class="n">254 ms</td><td class="n">1.06 MB</td></tr>
+      <tr><td>Daily Ritual</td><td class="n">93</td><td class="n">3.2 s</td><td class="n">81 ms</td><td class="n">0.95 MB</td></tr>
+      <tr><td>Oral boutique</td><td class="n">95</td><td class="n">2.7 s</td><td class="n">150 ms</td><td class="n">0.76 MB</td></tr>
+      <tr><td>Boutique chapters</td><td class="n">91</td><td class="n">3.3 s</td><td class="n">126 ms</td><td class="n">0.55 MB</td></tr>
+      <tr><td>Boutique: Toothpaste &amp; fluoride</td><td class="n">91</td><td class="n">3.4 s</td><td class="n">116 ms</td><td class="n">0.69 MB</td></tr>
+      <tr><td>Oral Lab</td><td class="n">93</td><td class="n">2.9 s</td><td class="n">151 ms</td><td class="n">0.97 MB</td></tr>
+      <tr><td>Oral Lab: Bleeding gums</td><td class="n">95</td><td class="n">2.7 s</td><td class="n">138 ms</td><td class="n">0.42 MB</td></tr>
+    </tbody>
+  </table></div>
+  <p class="small">Lab numbers from a cloud test machine through a proxy, not a real phone in Kuwait. Layout shift was 0 on every page.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>What is healthy</h2>
+  <ul class="ok">
+    <li>All 70 English pages open; no broken internal links.</li>
+    <li>No missing photo, video or font; no console errors on the 10 pages tested (phone and desktop).</li>
+    <li>No layout jumps (0 to 0.028; good is under 0.1). Fonts load everywhere; the phone tab bar shows on every page.</li>
+    <li>Videos play on their own on phones when on screen.</li>
+    <li>Motion timings match the reference: fade-up 1.25 s, pulse 3.2 s, shine 4.5 s, sheen 9 s.</li>
+  </ul>
+  <p class="small">Not checked yet: the routine quiz page, Arabic pages (hidden for now), keyboard use.</p>
+</div></section>
+</body>
+</html>
