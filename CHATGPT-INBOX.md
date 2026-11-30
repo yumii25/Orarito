@@ -18,6 +18,8 @@ Your GitHub connection can READ this repo but cannot SAVE to it. So: give the fo
 6. **Tool hygiene page** (Oral boutique): what it does · who needs it · what it cannot replace · how to clean a toothbrush, a brush head, a retainer/aligner and its case, a tongue scraper · when to replace each. Same Benefit Card shape as the master prompt.
 7. **Teeth whitening** — docs/05-content/CHATGPT-TASK-10-whitening-30nov.md. WAIT: its facts file docs/content/medical/whitening-methods-30nov.md is not in the repo yet; Claude will say when it is.
 
+8. **Doctor Saliva quiz, reverse-engineered → Orarito email sign-up** — docs/05-content/CHATGPT-TASK-11-doctorsaliva-quiz-reverse-30nov.md (you browse her quiz; Claude cannot).
+
 ## How the founder starts each one (one line to ChatGPT)
 "Read CHATGPT-INBOX.md in yumii25/orarito and do task 2. Give me the full text."
 (then task 2, 3 … one at a time)
