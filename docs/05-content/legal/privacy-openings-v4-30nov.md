@@ -41,3 +41,17 @@ Weaker than A: the gap arrives in the second paragraph, not the first line.
 - A "The questions": "We know the questions by heart: Is this normal? Which one is right? Am I doing it wrong? …" / close "You are worth clear answers. And your trust is worth the same care."
 - B "The shift": "We are entering the age of the informed smile: no more guessing at the shelf. …"
 - C "The wish": "We are women before we are anything else, and we wanted what so many women ask for: someone to simply tell us what is right. …"
+
+---
+## v5 (30 Nov, her note: "Woman first? I don't understand, I don't like it") · "We are women first" REMOVED
+A1 (no Reem line):
+We kept hearing one line: "No one ever told me that."
+For years, the dentist among us heard the same questions in her chair. Which toothpaste? Is this normal? Women who knew every serum on their shelf wished for one place to feel that sure about their smile.
+[her C text]
+You are worth that certainty. Your trust gets the same care.
+
+A2 (Reem's idea said plainly):
+We kept hearing one line: "No one ever told me that."
+The dentist among us is one of us: she stands at the same shelf and asks the same questions. For years, she heard them in her chair too. Which toothpaste? Is this normal? Women wished for one place to feel as sure about their smile as they do about their skin.
+[her C text]
+You are worth that certainty. Your trust gets the same care.
