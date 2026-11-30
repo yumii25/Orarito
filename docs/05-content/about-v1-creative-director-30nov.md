@@ -16,8 +16,8 @@ Headline (two short sentences, one italic key word): Your smile. Your *ritual*.
 
 Hero sentence v2 (her feedback 30 Nov: as simple as Doctor Saliva; credentials "aesthetic dentist and orthodontist"; must say "founder of Orarito"; no explaining of the specialties). Structure: I'm [name], [credentials] — founder of Orarito, [what it is]. [Explore sentence].
 
-### Option 1 (PICK) · 33 words
-I'm Dr. Yumna Aboughaly, aesthetic dentist and orthodontist — founder of Orarito, where oral care becomes a ritual, as considered as your skincare. Explore the method, the tools and the science behind your smile.
+### Option 1 · HER PICK 30 Nov (capital A, her order)
+I'm Dr. Yumna Aboughaly, Aesthetic dentist and orthodontist — founder of Orarito, where oral care becomes a ritual, as considered as your skincare. Explore the method, the tools and the science behind your smile.
 - Idea: the brand idea (oral care as skincare) in one short phrase, then three things she can explore, like Doctor Saliva's list.
 - Job: she knows who, what and why in one breath; "your skincare" makes it hers.
 
@@ -178,7 +178,7 @@ Button: [Start tonight's step]
 ---
 
 ## OPEN for her
-- Hero sentence: her pick of Option 1, 2 or 3.
+- Hero sentence: Option 1 CHOSEN by her 30 Nov ("Aesthetic" with capital A).
 - Her small photo file.
 - Eyebrow "DENTIST-LED · EVIDENCE-INFORMED": "dentist" here is a compound, not plain "a dentist"; say if it reads too plain.
 - "at seventy" stays from her own draft; it is an image, not a claim.
