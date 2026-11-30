@@ -137,3 +137,4 @@ If a file is not listed here, add it here in the same commit.
 - `docs/qa/site-snapshot/` + `scripts/qa/site-snapshot.js`: the approved baseline of every English page (words, photos, sections); `--check` before every push.
 - `docs/proposals/PARKED.md`: ideas parked during another task.
 - `docs/05-content/legal/privacy-policy-v2-30nov.md`: privacy policy v2 (brand voice, future-ready), waits her yes.
+- `docs/05-content/legal/privacy-intro-hook-v1-30nov.md`: privacy page intro hook (Vogue + L'Oréal reverse-engineered), waits her yes.
