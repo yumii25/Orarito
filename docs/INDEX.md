@@ -145,3 +145,4 @@ If a file is not listed here, add it here in the same commit.
 - `docs/ar/ARABIC-WORKPLAN-30nov.md` + `docs/ar/source-en/`: Arabic plan, ChatGPT prompt and the English text of every live page.
 - `docs/06-design/CLAUDE-DESIGN-BRIEF-contrast-readability-30nov.md` + ref-home-*/ref-oral-lab-* screenshots: brief for Claude Design to fix the pale / low-contrast look (friends feedback).
 - `docs/method/LESSONS-save-your-limit-30nov.md`: mistakes to avoid so the usage limit lasts.
+- `docs/method/GUARDIAN-RULES.md`: portable editor rules (copy into any project); summary also in CLAUDE.md.
