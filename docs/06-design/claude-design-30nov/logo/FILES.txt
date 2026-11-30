@@ -1,0 +1,12 @@
+orarito-logo-main-mocha.svg / .png  - main logo, mocha, clear background: website header on light pages, documents.
+orarito-logo-main-cream.svg / .png  - main logo, cream, clear background: on mocha or sage blocks, on photos, footer.
+orarito-logo-short-mocha.svg / .png - name only, mocha: small spaces (top menu on phone, labels).
+orarito-logo-short-cream.svg / .png - name only, cream: small spaces on dark backgrounds.
+orarito-icon.svg + orarito-icon-512.png - small mark "O": app icon, profile picture.
+favicon.ico, favicon-16.png, favicon-32.png - browser tab icon.
+apple-touch-icon.png (180) - icon when someone saves the site to the iPhone home screen.
+icon-192.png - icon when someone saves the site on Android.
+orarito-share-1200x630.jpg - picture that shows when the link is sent on WhatsApp / Instagram.
+Fonts used: ORARITO = Cormorant Garamond Light (300), letters narrowed to 90% and spaced tightly to match the wall. Small line = Jost 500. Share line = Cormorant Garamond Light + Light Italic.
+orarito-logo-on-plaster-B-engraved.jpg (1600x900) - APPROVED: logo engraved into cream plaster, like the wall: profile, story, presentation cover.
+orarito-plaster-texture.jpg (1600x900) - the plaster texture alone, for any background.

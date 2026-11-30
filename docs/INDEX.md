@@ -25,6 +25,7 @@ Updated 26 Nov 2026. Read in this order, then open the rest only when the task n
 | `stage-03-brand-guide-v1.md` | Stage 03 brand guide v1 (voice + visual), 26 Nov, WAITS her yes |
 | `stage-04-investor-demo-path-v1.md` | Stage 04 investor demo path + business one-pager outline, 26 Nov, WAITS her yes |
 | `stage-04-site-structure-v1.md` | Stage 04 site structure from the existing research (sections, tree, 7 templates, changes), 26 Nov, WAITS her yes |
+| `06-design/claude-design-30nov/README.md` | APPROVED 30 Nov: logo set (engraved ORARITO, favicons, share picture) + About page HTML and screenshots |
 | `stage-04-site-map-v2-audit.md` | Site map v2: every element with its source, name source, missing items and research gaps, 27 Nov, WAITS her yes |
 | `content/medical/gum-early-signs-draft-27nov.md` | DRAFT medical page: early signs of gum inflammation (sources found by search, [VERIFY] open), for her clinical review |
 | `content/medical/new-angles-scout-27nov.md` | DRAFT 15 new evidence-backed angles to be first in Arabic, [VERIFY] open |
