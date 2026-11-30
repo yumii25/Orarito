@@ -3,3 +3,4 @@ Ideas that come up in the middle of another task wait here. They are picked up o
 
 - 30 Nov · Hyaluronic acid hero page (standalone): her decision "later"; Claude writes it (she delegated the writing to Claude). Stage 05.
 - 30 Nov · Cookie banner says "privacy-friendly analytics" but the site has no analytics: fix the wording with the privacy page.
+- 30 Nov · FIRST AFTER LAUNCH (her decision): add a visitor counter (analytics) so the cookie box sentence becomes true; then update the privacy page line "We do not run analytics today".
