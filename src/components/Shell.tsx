@@ -3,7 +3,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import type { Locale } from "@/lib/config";
-import { BRAND_NAME, GUIDE_NAME, PROTOTYPE_MODE, SITE_URL } from "@/lib/config";
+import { BRAND_NAME, GUIDE_NAME, PROTOTYPE_MODE, SITE_URL, ARABIC_LIVE } from "@/lib/config";
 import { ui, t, other } from "@/lib/i18n";
 import { track, hasConsent, setConsent } from "@/lib/track";
 
@@ -36,7 +36,7 @@ export function Header({ locale }: { locale: Locale }) {
     <header className="sticky top-0 z-30 header-tex border-b hairline">
       <link rel="canonical" href={abs(path)} />
       <link rel="alternate" hrefLang="en" href={abs(enPath)} />
-      <link rel="alternate" hrefLang="ar" href={abs(arPath)} />
+      {ARABIC_LIVE && <link rel="alternate" hrefLang="ar" href={abs(arPath)} />}
       <link rel="alternate" hrefLang="x-default" href={abs(enPath)} />
       {PROTOTYPE_MODE && (
         <p className="bg-olive text-cream text-center text-xs py-1">{t(ui.prototype, locale)}</p>
@@ -50,9 +50,9 @@ export function Header({ locale }: { locale: Locale }) {
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <Link href={swapped} hrefLang={other(locale)} lang={other(locale)} className="px-3 min-h-11 inline-flex items-center text-[15px] hover:text-olive">
+          {ARABIC_LIVE && <Link href={swapped} hrefLang={other(locale)} lang={other(locale)} className="px-3 min-h-11 inline-flex items-center text-[15px] hover:text-olive">
             {t(ui.switchTo, locale)}
-          </Link>
+          </Link>}
           <button aria-label={t(ui.nav.menu, locale)} aria-expanded={open} onClick={() => setOpen(!open)} className="w-11 h-11 flex items-center justify-center">
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true"><path d="M4 8h16M4 16h16" /></svg>
           </button>

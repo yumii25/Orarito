@@ -8,6 +8,10 @@ export const COUNTRY = { code: "KW", currency: "KWD" }; // multi-country ready: 
 // Prototype Mode (brief §8): on by default. Turn off only when the launch checklist passes.
 export const PROTOTYPE_MODE = process.env.NEXT_PUBLIC_PROTOTYPE_MODE !== "off";
 
+// Arabic is HIDDEN until it is written and approved (her decision 30 Nov). false = no language switch, /ar/* redirects to /en/*.
+// Set to true (or NEXT_PUBLIC_ARABIC=on in Vercel) when the Arabic pages are ready.
+export const ARABIC_LIVE = process.env.NEXT_PUBLIC_ARABIC === "on";
+
 export const LOCALES = ["en", "ar"] as const;
 export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = "en";
