@@ -6,7 +6,17 @@ In Vercel (Settings → Environment Variables) she adds: NEXT_PUBLIC_PROTOTYPE_M
 ## HOW WE COMPARE (her order 30 Nov): rewrite from scratch
 The old page is hidden behind Coming soon. The writer is producing v1 (benefits + key ingredients per case + evidence levels): docs/05-content/how-we-compare-v1-30nov.md. Waits her yes, then Claude Design, then build.
 
-## START HERE IN THE NEXT CHAT (handoff, 30 Nov night) · read this block first, nothing else is needed
+## START HERE IN THE NEXT CHAT (handoff, 30 Nov late night) · read this block first
+Start line for her: "Read docs/STATUS-BOARD.md, CLAUDE.md and docs/method/GUARDIAN-RULES.md. Task: [ONE task]."
+LIVE (main 393d1bc, she PROMOTED it in Vercel; password on): About (Claude Design), small logo, identity line = khaki box with paper texture + SAMA fade-up, About hero text clearer, speed batch (lighter photos, lazy banners, GIF -> mp4), SAMA fade-up on all pages (src/components/SiteMotion.tsx).
+DOMAIN DONE: orarito.app -> 308 -> www.orarito.app (Production), all blue in Vercel. When opening the site: NEXT_PUBLIC_SITE_URL=https://www.orarito.app (with www).
+VERCEL RULE: deploys pushed by Claude may land as Preview / wait; she must Promote to Production (Deployments -> ... -> Promote).
+OPEN: she sees lag + late photos (Boutique, Oral Lab) after the speed batch; suspected cause = lazy loading + 1.25 s photo fade in SiteMotion.tsx. Handed to a new agent "orarito-launch-qa-editor" (prompt given to her for the code chat).
+DECIDED 30 Nov: cookie banner stays as is · 404 page later (writer) · Whisper It spam guard later · Arabic postponed (credit until Wednesday; ChatGPT subscription ended, Claude writes from now on) · automation parked (which one: ask her).
+PHOTOS (her picks 30 Nov, not placed yet, item 5): docs/07-images/generated/tongue-scraper-mirror-v1.jpg -> BAD BREATH page (stray apostrophe on the lying tube removed) · breath-check-hand-v1.jpg -> TONGUE section (the hand looks AI: show it SMALL or crop the hand). Her rule: weak-quality photos are used small.
+NEXT in order: launch QA editor fixes -> 2 How we compare (her 14 clinical answers) -> 3 Arabic (after Wednesday) -> 4 contrast brief to Claude Design -> 5 photos.
+
+## OLDER HANDOFF (30 Nov night) · read this block first, nothing else is needed
 Start line for her: "Read docs/STATUS-BOARD.md, CLAUDE.md and docs/method/GUARDIAN-RULES.md. Task: [ONE task]."
 LIVE (main d90c0c1, password on): older version. READY BUT NOT LIVE, on branch claude/affectionate-pasteur-hcp6ao (all approved by her): About page, approved logo (small) in header/footer, tab icon + share picture, prices hidden, identity line under the Home hero ("Orarito is the oral care guide for every chapter of a woman's life."), How we compare = Coming soon, Google kept out (noindex until NEXT_PUBLIC_ALLOW_INDEX=on), guardian rules.
 BLOCKER: pushing the branch to main was DENIED by the permission system. She must either approve it or merge herself on GitHub (Pull requests → New → this branch → Merge). Then Vercel → Deployments (approve if waiting). Domain orarito.app is bought; attach it in Vercel (project → Settings → Domains; the direct URL gave 404, use the menu). To open the site to everyone later: env NEXT_PUBLIC_PROTOTYPE_MODE=off + NEXT_PUBLIC_SITE_URL=https://orarito.app, then redeploy.
