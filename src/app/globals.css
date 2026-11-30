@@ -472,14 +472,17 @@ section[aria-labelledby="speaks-h"] .c-sage { --em: #E8C4B8; } /* QA 29 Nov: key
 .rt-toothpaste { --rt-base:#FEFCF4; --rt-main:#E7D5C3; --rt-acc:#D4BBA4; --rt-em:#7F4726; }
 .rt-toothbrush-gum-line-method { --rt-base:#F1EFE4; --rt-main:#D2CEAB; --rt-acc:#B9BC9C; --rt-em:#606A4D; }
 .rt-the-space-between { --rt-base:#F6EBE6; --rt-main:#E8CFC4; --rt-acc:#D3AFA6; --rt-em:#8A5F57; }
-.rt-mouthwash-and-hyaluronic-acid { --rt-base:#FEFCF4; --rt-main:#C9D2C0; --rt-acc:#F3E4DF; --rt-em:#7F4726; }
+.rt-mouthwash-and-hyaluronic-acid { --rt-base:#FEFCF4; --rt-main:#EFE6DA; --rt-acc:#DCCFC0; --rt-em:#7F4726; } /* her order 30 Nov: no green start; the colour moment is the hyaluronic acid hero */
 .rt-miswak { --rt-base:#F3E9DE; --rt-main:#D4BBA4; --rt-acc:#BE9F86; --rt-em:#7F4726; }
 .rt-natural-oils { --rt-base:#F1EFE4; --rt-main:#E3DFC4; --rt-acc:#D2CEAB; --rt-em:#6F6B57; }
 .rt-base, .rt-main, .rt-acc { color: var(--color-ink); --em: var(--rt-em); background-image: var(--rt-tex); background-size: 420px 420px; background-blend-mode: multiply; }
 .rt-base { background-color: var(--rt-base); }
 .rt-main { background-color: var(--rt-main); }
 .rt-acc { background-color: var(--rt-acc); }
-.rt-mouthwash-and-hyaluronic-acid .rt-main { background: var(--rt-main) url("/textures/green-onyx.webp") center / cover; }
+/* HYALURONIC ACID = THE HERO (her order 30 Nov): rose bar + green onyx body + rose card in the comparison */
+.rt-hero { background: #AF837A url("/img/texture-linen-cream.jpg"); background-size: 420px 420px; background-blend-mode: multiply; color: #FEFCF4; --em: #F3E4DF; }
+.rt-hero-body { background: #C9D2C0 url("/textures/green-onyx.webp") center / cover; color: var(--color-ink); --em: #7F4726; }
+.rt-hero-body .text-olive { color: #7F4726; }
 .rt .rt-base .text-olive, .rt .rt-main .text-olive, .rt .rt-acc .text-olive { color: var(--rt-em); }
 .rt-dot { border-color: var(--rt-em) !important; }
 .rt-dot.on { background: var(--rt-em); }
@@ -491,3 +494,5 @@ section[aria-labelledby="speaks-h"] .c-sage { --em: #E8C4B8; } /* QA 29 Nov: key
 .fx-in .ms-line { animation: msDraw .6s ease .9s both; }
 @keyframes msDraw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @media (prefers-reduced-motion: reduce) { .ms-line { transform: none; } .fx-in .ms-line { animation: none; } }
+.rt-hero .rt-dot { border-color: #FEFCF4 !important; }
+.rt-hero .rt-dot.on { background: #FEFCF4; }

@@ -74,7 +74,7 @@ function When({ items, title = "When to see your dentist" }: { items: { level: s
 
 export type RitualGuideT = {
   slug: string; tab: string; name: string; title: string; dek: string; routine: string[];
-  blocks: { q: string; title: string; body: string[]; strength: string; np: string; source: string; img?: string; imgAlt?: string; imgPos?: string; imgWide?: boolean }[];
+  blocks: { q: string; title: string; body: string[]; strength: string; np: string; source: string; img?: string; imgAlt?: string; imgPos?: string; imgWide?: boolean; hero?: boolean }[];
   extras: { heading: string; items: string[] }[]; compare: { head: string[]; rows: string[][] } | null;
   myths: { myth: string; know: string }[]; tonight: string; when: { level: string; text: string }[]; method: { name: string; text: string }[];
 };
@@ -133,13 +133,13 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
       {g.blocks.map((b, i) => (
         <div key={i}>
         {/* colour bar = the slide divider (her board v3): number + her question, in the chapter's main tone */}
-        <div className={`${i % 2 ? "rt-acc" : "rt-main"} rt-bar px-6 flex items-center`}>
+        <div className={`${b.hero ? "rt-hero" : i % 2 ? "rt-acc" : "rt-main"} rt-bar px-6 flex items-center`}>
           <div className="mx-auto max-w-4xl w-full flex items-center gap-5 md:gap-8 py-6">
-            <span className="font-numeral text-[48px] md:text-[72px] leading-none" style={{ color: "var(--rt-em)" }}>{String(i + 1).padStart(2, "0")}</span>
-            <p className="font-display italic text-[21px] md:text-[28px] leading-snug">&ldquo;{b.q}&rdquo;</p>
+            <span className="font-numeral text-[48px] md:text-[72px] leading-none" style={{ color: b.hero ? "#FEFCF4" : "var(--rt-em)" }}>{String(i + 1).padStart(2, "0")}</span>
+            <div>{b.hero && <p className="caps-label mb-1">Our hero</p>}<p className="font-display italic text-[21px] md:text-[28px] leading-snug">&ldquo;{b.q}&rdquo;</p></div>
           </div>
         </div>
-        <section className={`${i % 2 ? "tex-cream" : "rt-base"} py-14 md:py-20 px-6`}>
+        <section className={`${b.hero ? "rt-hero-body" : i % 2 ? "tex-cream" : "rt-base"} py-14 md:py-20 px-6`}>
           <div className="mx-auto max-w-4xl">
             <div>
               <Reveal delay={150}><h2 className="mt-2 font-display font-light text-[32px] md:text-[46px] leading-[1.1]"><Rich text={b.title} /></h2></Reveal>
@@ -207,7 +207,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
                 let detail = em ? em[2].trim() : "";
                 detail = detail.replace(/^\((.*)\)$/, "$1").replace(/^that\s+/i, "");
                 if (detail) detail = detail.charAt(0).toUpperCase() + detail.slice(1);
-                const cls = ["rt-base", "rt-acc", "rt-main"][dots - 1]; // colour = evidence: established main · moderate accent · studied base
+                const cls = /our hero/i.test(r[2] || "") ? "rt-hero" : ["rt-base", "rt-acc", "rt-main"][dots - 1]; // colour = evidence: established main · moderate accent · studied base
                 return (
                   <li key={i}>
                     <Reveal delay={150 + (i % 3) * 150} className="h-full">
