@@ -9,7 +9,6 @@ import { nightsEn } from "@/content/challenge-nights";
 import { stepBySlug } from "@/content/steps";
 import { track } from "@/lib/track";
 import { useStored } from "@/lib/store";
-import { MagicLink } from "./Forms";
 import { serifEn, serifAr, bodyEn, bodyAr } from "@/lib/fonts";
 import { Reveal } from "./Reveal";
 
@@ -129,12 +128,11 @@ export function Ritual({ locale }: { locale: Locale }) {
           <button aria-pressed={s.track === "standard"} onClick={() => setS({ ...s, track: "standard" })} className="chip">{en ? "Standard" : "المسار العادي"}</button>
           <button aria-pressed={s.track === "ortho"} onClick={() => setS({ ...s, track: "ortho" })} className="chip">{en ? "I wear braces or aligners" : "أضع تقويمًا أو شفافات"}</button>
         </div>
-        <section className="bg-linen panel p-6 grid gap-4">
-          <p className="font-display text-[22px]">{en ? "Sign up with your email" : "سجّلي ببريدك"}</p>
-          <MagicLink locale={locale} purpose="ritual" />
-          {PROTOTYPE_MODE && (
-            <button disabled={!agreed} onClick={() => { setS({ ...s, started: new Date().toISOString(), day: 1 }); track("challenge_started", { track: s.track }); }} className="btn-secondary btn-sama disabled:opacity-70 disabled:bg-[#B9AE9E] disabled:text-ink">
-              {en ? "Take my starting self-check" : "نسخة تجريبية: ابدئي دون تسجيل"}
+        <section className="grid gap-4">
+          {/* Sign-in box removed 30 Nov: it said "check your email" but sent nothing (her: sign-in = soon). The ritual saves on this device. */}
+          {(
+            <button disabled={!agreed} onClick={() => { setS({ ...s, started: new Date().toISOString(), day: 1 }); track("challenge_started", { track: s.track }); }} className="btn-primary btn-sama disabled:opacity-70 disabled:bg-[#B9AE9E] disabled:text-ink">
+              {en ? "Take my starting self-check" : "ابدئي التقييم الأول"}
             </button>
           )}
         </section>

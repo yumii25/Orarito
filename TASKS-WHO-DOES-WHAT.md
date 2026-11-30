@@ -18,7 +18,7 @@ Daily Ritual v2 (if still wanted) · Hyaluronic acid hero page · 4 "how to deal
 One line to start each: "Read CHATGPT-INBOX.md in yumii25/orarito and do task 1. Give me the full text."
 
 ## CLAUDE (technical + building)
-1. Sign-in really works (Supabase magic link) + saving her routine and 21-Day progress to her account.
+1. LATER (her decision 30 Nov): sign-in (Supabase magic link) + saving to an account. For now everything saves on the visitor's phone; the fake sign-in boxes were removed.
 2. Emails through Resend (sign-in link, welcome) once the domain and account exist.
 3. Whisper It: an email to Yumna with every new question + a simple page to read and answer them.
 4. Build every page Yumna approves; take it off the "Coming soon" list (src/lib/coming-soon.ts).

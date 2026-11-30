@@ -12,9 +12,12 @@ Must be done before the password comes off (her yes needed for that last step):
 8. Full-site check (phone + desktop, visual QA) + speed fix (/ritual, /routine, /shelf).
 9. Her yes → turn off the password (Prototype Mode).
 
+## ARABIC HIDDEN (her decision 30 Nov) until written + approved
+Scan 30 Nov: Home AR, Rituals, new Boutique, Oral Lab, quiz show only "Arabic copy pending approval"; 52 pages have OLD unreviewed Arabic (written before the Arabic team); /go pages English. Done: no language switch, /ar/* redirects to /en/* (src/lib/config.ts ARABIC_LIVE; turn on with NEXT_PUBLIC_ARABIC=on in Vercel when ready). Next for Arabic: after English is final, the Arabic creative director writes Home first → her yes → the rest.
+
 ## TOMORROW (1 Dec) · MUST DO (her order 30 Nov)
 1. PRIVACY POLICY: send ChatGPT task 9 (legal-drafts, privacy first) → she pastes the answer here → check facts against src/content/pages.ts + supabase/schema.sql → her yes → build /p/privacy (remove it from src/lib/coming-soon.ts). No lawyer review (her decision).
-2. SIGN-UP: the magic-link form only LOOKS like it works (says "Check your email" but sends and saves nothing: src/components/Forms.tsx MagicLink). Connect Supabase auth when she says yes; she adds the site URL in Supabase (send her the steps with screenshots).
+2. SIGN-UP = LATER (her decision 30 Nov: 'soon' if it is a lot of work). DONE 30 Nov: the fake boxes are REMOVED (21-Day start, routine quiz 'Save my routine', LAMA 'Notify me'): they said 'check your email / we'll let you know' but saved nothing. 21-Day now starts on the device for everyone (button 'Take my starting self-check' no longer prototype-only; AR label 'ابدئي التقييم الأول' = my placeholder for the Arabic team). Only Whisper It sends data. Old note: the magic-link form only LOOKS like it works (says "Check your email" but sends and saves nothing: src/components/Forms.tsx MagicLink). Connect Supabase auth when she says yes; she adds the site URL in Supabase (send her the steps with screenshots).
 
 ## SESSION 30 NOV (technical chat) · START
 - FIXED + pushed: /go/ store-redirect page fits phones (long store link wraps). Measured all 19 /go pages: 390 px at phone 390, 1440 at desktop (was 509 px). Not in the claude.ai preview (store links there open Coming soon), so no preview refresh needed.
