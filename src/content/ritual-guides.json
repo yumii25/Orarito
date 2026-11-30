@@ -3,7 +3,7 @@
   "name": "Toothpaste",
   "routine": [
    "Turn the tube over and find the fluoride line (\"ppm F\": parts per million of fluoride). For adults: 1,350 to 1,500.",
-   "Brush last thing at night, and once more during the day.",
+   "Brush twice a day, morning and night, with fluoride toothpaste.",
    "About two minutes.",
    "Spit. Do not rinse: no water, and no mouthwash.",
    "Go to bed with it on."
@@ -762,7 +762,7 @@
  {
   "name": "Miswak",
   "routine": [
-   "Last thing at night: brush with fluoride toothpaste. Spit, do not rinse.",
+   "Morning and night: brush with fluoride toothpaste. Spit, do not rinse.",
    "Use the miswak at another time of day.",
    "Light pressure, gentle up-and-down strokes, no hard side-to-side scrubbing.",
    "Reach the inside surfaces and the back teeth, not only the front.",
