@@ -456,6 +456,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
               poster={`${BASE}/video/orarito-ad-poster-notext.jpg`}
               label="Orarito film, no sound"
               startDelay={1250}
+              lazy
             />
           </div>
         </Reveal>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import Script from "next/script";
 import { Reveal } from "@/components/Reveal";
 import { Rich } from "@/components/Guide";
@@ -115,8 +116,8 @@ export default async function DailyRitualPage({ params }: { params: Promise<{ lo
   return (
     <div className="rt rt-daily">
       <header className="relative min-h-[62vh] md:min-h-[78vh] flex items-end text-center overflow-hidden">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={BASE + "/img/ritual-lineup-wide.jpg"} alt="The Orarito ritual laid out in order on travertine" className="absolute inset-0 w-full h-full object-cover" style={{ objectPosition: "50% 60%" }} />
+        {/* 30 Nov launch QA: same photo, same crop; served compressed + sized for the screen and loaded first (was 3.6 s late on phones) */}
+        <Image src={BASE + "/img/ritual-lineup-wide.jpg"} alt="The Orarito ritual laid out in order on travertine" fill priority sizes="100vw" className="object-cover" style={{ objectPosition: "50% 60%" }} />
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" aria-hidden="true" />
         <div className="relative w-full px-6 pb-14 md:pb-20 text-cream">
           <Reveal><p className="caps-label">THE DAILY RITUAL</p></Reveal>
