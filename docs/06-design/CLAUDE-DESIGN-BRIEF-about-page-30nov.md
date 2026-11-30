@@ -33,7 +33,7 @@ I'm Dr. Yumna Aboughaly, Aesthetic dentist and orthodontist — founder of Orari
 Buttons: Start tonight's step · Whisper it
 Small links: THE RITUAL · ORAL BOUTIQUE · ORAL LAB · WHISPER IT
 
-MY STORYLINE (approved eyebrow label)
+MY STORYLINE
 
 Title: It began in my chair. *With the questions women ask quietly.*
 
@@ -53,7 +53,7 @@ Caps: HEARD IN MY CHAIR
 
 Line under: So I started writing them down. That list is where Orarito began.
 
-THE GAP (Dr. Reem Nouman's idea, her words)
+THE GAP
 
 Title: The questions were never the problem. *The answers were scattered.*
 
@@ -61,7 +61,7 @@ Over the years, I saw a gap between what women asked me and what they could find
 
 WHAT WE BELIEVE
 
-Caps: THE AESTHETIC AND WELLNESS DUO (her own phrase)
+Caps: THE AESTHETIC AND WELLNESS DUO
 Title: Your smile deserves the ritual your *skin* already has.
 
 So we gathered everything, the method, the tools, the science, and placed it in one calm room. A dentist's knowledge. Your ritual. Finally together.
@@ -71,7 +71,7 @@ Three doors (three cards, cream/stone, each with its tab icon):
 - **Oral boutique** · The things. Every tool in a routine, explained: which one, for whom, and when.
 - **Oral Lab** · The why. Your mouth's microbiome, and what your mouth shares with the rest of your body, each link with its source.
 
-HOW IT WORKS FOR YOU (Doctor Saliva short commands)
+HOW IT WORKS FOR YOU
 
 Title: Come with a concern. *Leave with tonight's step.*
 
@@ -81,7 +81,7 @@ Title: Come with a concern. *Leave with tonight's step.*
 
 WHO WRITES IT
 
-Title: Every guide, written and reviewed by me. *Every source, shown.* (her words 30 Nov: "reviewed by me and written by me")
+Title: Every guide, written and reviewed by me. *Every source, shown.*
 
 I write and review the guides myself, from my years in dentistry and from the evidence. Each one shows its sources.
 
@@ -98,7 +98,7 @@ The question you are shy to ask is rarely yours alone. What you ask through Whis
 
 Button: [Whisper it]
 
-LONGEVITY, PERSONAL (closing)
+LONGEVITY, PERSONAL (closing block)
 
 Title: Longevity is not a number. *It is a moment.*
 
