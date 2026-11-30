@@ -5,7 +5,7 @@ Senior art director and UX designer, 15 years designing luxury beauty and wellne
 <context>
 Orarito is a complete, dentist-led oral care guide for women in the Gulf: "Orarito is the oral care guide for every chapter of a woman's life." The site is built and live in a password-protected preview. The founder (a dentist, Dr. Yumna Aboughaly) showed it to friends and the feedback was clear: the site is TOO PALE. "The monotone colour of white on very light backgrounds makes it not readable and not attractive to the eye, and it makes you feel lost." She does not want this.
 
-Attached screenshots (current site): ref-home-desktop-full, ref-home-phone-full (the Home page, top to bottom), ref-oral-lab-desktop-full (a content page), ref-ritual-page-for-claude-design and ref-daily-ritual-for-claude-design (two Ritual pages).
+Attached screenshots (current site): ref-home-desktop-full-part1 and part2, ref-home-phone-full-part1, part2 and part3 (the Home page, top to bottom, cut into parts), ref-oral-lab-desktop-full (a content page), ref-ritual-page-for-claude-design and ref-daily-ritual-for-claude-design (two Ritual pages).
 
 What I measured on the current code (facts, not opinions):
 - Surfaces are almost all near-white: cream #FEFCF4, linen #F1EFE4, ivory #E7D5C3, sand light #D4BBA4, khaki #D2CEAB; many neighbouring sections are within a few percent of each other, so the page reads as one pale field.
