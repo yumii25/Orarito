@@ -3,6 +3,9 @@ import Script from "next/script";
 import { Reveal } from "@/components/Reveal";
 import { BASE } from "@/lib/base";
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const GIF_CLS = (b: any) => (b.imgSmall ? "mt-6 md:mt-4 md:float-right md:ms-8 md:mb-4 panel w-full max-w-[528px] md:w-[44%] aspect-[16/9] object-cover" : b.imgWide ? "mt-6 mb-2 panel w-full aspect-[16/9] object-cover" : "mt-6 md:mt-4 md:float-right md:ms-8 md:mb-4 panel w-full max-w-[420px] md:w-[40%] aspect-[4/5] object-cover");
+
 /**
  * Guide renderers for the Ritual pages and the Oral Lab chapters (her 4-hour finish, 28 Nov).
  * Content comes from the approved copy docs via scripts/md-to-guides.py (src/content/*.json).
@@ -171,7 +174,10 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
             <div>
               <Reveal delay={150}><h2 className="mt-2 font-display font-light text-[32px] md:text-[46px] leading-[1.1]"><Rich text={b.title} /></h2></Reveal>
               <Reveal delay={450}>
-                {b.img && (
+                {b.img && b.img.endsWith(".gif") ? (
+                  /* 30 Nov (speed): an animated GIF (1.6 MB) is played as the same loop in a tiny silent video (60 KB). Same picture, same motion. */
+                  <video src={BASE + b.img.replace(/\.gif$/, ".mp4")} aria-label={b.imgAlt || undefined} autoPlay muted loop playsInline preload="metadata" style={{ objectPosition: b.imgPos || "60% 40%" }} className={GIF_CLS(b)} />
+                ) : b.img && (
                   /* eslint-disable-next-line @next/next/no-img-element */
                   <img src={BASE + b.img} alt={b.imgAlt || ""} loading="lazy" style={{ objectPosition: b.imgPos || "60% 40%" }} className={b.imgSmall ? "mt-6 md:mt-4 md:float-right md:ms-8 md:mb-4 panel w-full max-w-[528px] md:w-[44%] aspect-[16/9] object-cover" : b.imgWide ? "mt-6 mb-2 panel w-full aspect-[16/9] object-cover" : "mt-6 md:mt-4 md:float-right md:ms-8 md:mb-4 panel w-full max-w-[420px] md:w-[40%] aspect-[4/5] object-cover"} />
                 )}

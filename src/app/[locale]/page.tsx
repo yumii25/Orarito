@@ -90,7 +90,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           Copy = creative-director DRAFT (waits her yes): caps line = her own parked line; paragraph folds in her
           "the aesthetic and wellness duo"; button = the approved hero action. The earlier closing line
           "One small step tonight. A vision we complete together." + "BUILT FOR THE LONG RUN" are parked (footer candidate). */}
-      <section aria-labelledby="closing-h" className="curtain phil-bg relative min-h-[700px] md:min-h-[860px] flex items-end" style={{ backgroundImage: `url(${BASE}${img.boothWall.src})`, backgroundPosition: "50% 0%" }}>
+      <section aria-labelledby="closing-h" className="curtain phil-bg relative min-h-[700px] md:min-h-[860px] flex items-end" data-bg={`${BASE}${img.boothWall.src}`} style={{ backgroundPosition: "50% 0%" }}>
         <div aria-hidden="true" className="absolute inset-0 hidden md:block" style={{ background: "rgba(42,35,27,.52)" }} />
         <div aria-hidden="true" className="absolute inset-0 md:hidden" style={{ background: "rgba(42,35,27,.15)" }} />
         {/* phones: the whole photo shows at the top (zoomed out, her order 28 Nov) and fades into the dark ground under the text */}
@@ -118,7 +118,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           SAMA rhythm again: photo banner + centred serif title (curtain wipe, 25% overlay) → a rounded card overlapping its bottom ONLY slightly (her order 28 Nov: never cover the toothpaste and brush, the idea of the photo).
           The medical line carries its source in small print (BRAND-SOURCE §0 item 14: every medical link has a source + association language). */}
       <section aria-labelledby="longevity-h" className="pb-20 md:pb-28">
-        <div className="curtain relative h-[560px] md:h-[727px]" style={{ backgroundImage: `url(${BASE}${img.stoneSink.src})`, backgroundPosition: "50% 80%" }} role="img" aria-label={t(img.stoneSink.alt, locale)}>
+        <div className="curtain relative h-[560px] md:h-[727px]" data-bg={`${BASE}${img.stoneSink.src}`} style={{ backgroundPosition: "50% 80%" }} role="img" aria-label={t(img.stoneSink.alt, locale)}>
           <div aria-hidden="true" className="absolute inset-0 bg-black/25" />
           <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 80% 55% at 50% 34%, rgba(42,35,27,.62), rgba(42,35,27,0) 100%)" }} />
           <div className="relative z-10 h-full flex items-start justify-center px-6 pt-20 md:pt-40 text-center">
@@ -180,7 +180,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
           photo banner with a centred serif title + curtain wipe (fixed background, page scrolls over it, 25% dark overlay)
           → a rounded sage card overlaps the bottom of the photo (half over the photo, half over the cream). */}
       <section aria-labelledby="jolt-h" className="pb-16 md:pb-24">
-        <div className="curtain pink-sink relative h-[460px] md:h-[727px]" style={{ backgroundImage: `url(${BASE}${img.pinkSink.src})` }} role="img" aria-label={t(img.pinkSink.alt, locale)}>
+        <div className="curtain pink-sink relative h-[460px] md:h-[727px]" data-bg={`${BASE}${img.pinkSink.src}`} style={{}} role="img" aria-label={t(img.pinkSink.alt, locale)}>
           <div aria-hidden="true" className="absolute inset-0 bg-black/25" />
           {/* extra soft scrim behind the title only: our wall is lighter than SAMA's photos, 25% alone gave 2.6:1 (needs 3:1) */}
           <div aria-hidden="true" className="absolute inset-0" style={{ background: "radial-gradient(ellipse 70% 42% at 50% 30%, rgba(42,35,27,.38), rgba(42,35,27,0) 100%)" }} />
@@ -381,7 +381,7 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
       {/* Her yes 29 Nov (SAMA transition): the lips photo becomes a full-width curtain banner (fixed on desktop, normal scroll on phones)
           and the approved title + line sit in a sage card that slides onto its lower edge. Words unchanged. */}
       <section className="pb-20 md:pb-28" aria-labelledby="speaks-h">
-        <div className="curtain relative h-[460px] md:h-[727px]" style={{ backgroundImage: `url(${BASE}${img.lipsBrush.src})`, backgroundPosition: "50% 30%" }} role="img" aria-label={t(img.lipsBrush.alt, locale)} />
+        <div className="curtain relative h-[460px] md:h-[727px]" data-bg={`${BASE}${img.lipsBrush.src}`} style={{ backgroundPosition: "50% 30%" }} role="img" aria-label={t(img.lipsBrush.alt, locale)} />
         <div className="relative z-10 -mt-[36px] md:-mt-[60px] mx-auto max-w-[760px] px-4">
           <Reveal delay={150}>
             <div className="c-sage panel px-7 py-9 md:px-14 md:py-12 text-center grid gap-5 shadow-[0_10px_30px_rgba(42,35,27,.12)]">

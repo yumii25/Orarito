@@ -499,3 +499,10 @@ section[aria-labelledby="speaks-h"] .c-sage { --em: #E8C4B8; } /* QA 29 Nov: key
 .rt-daily { --rt-base:#FEFCF4; --rt-main:#E7D5C3; --rt-acc:#D4BBA4; --rt-em:#7F4726; }
 
 .rt-tongue { --rt-base:#F7EEE6; --rt-main:#E9D3C0; --rt-acc:#D7B49A; --rt-em:#7F4726; } /* the Tongue Edit (30 Nov): copper-clay close tones, like the copper scraper */
+
+/* 30 Nov (her order): SAMA reveal on every page (src/components/SiteMotion.tsx), same values as .fx: rise 68 px, 1.25 s, photos fade only. */
+[data-sr="0"] { opacity: 0; transform: translateY(68px); }
+[data-sr="0"][data-sr-fade] { transform: none; }
+[data-sr="1"] { animation: fadeInUp 1.25s ease both; }
+[data-sr="1"][data-sr-fade] { animation-name: fadeIn; }
+@media (prefers-reduced-motion: reduce) { [data-sr] { opacity: 1 !important; transform: none !important; animation: none !important; } }

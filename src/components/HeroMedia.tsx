@@ -23,7 +23,7 @@ export function HeroMedia({ src, alt, video }: { src: string; alt: string; video
   }, []);
   return (
     <>
-      <Image src={BASE + src} alt={alt} fill priority sizes="(max-width: 767px) 350vw, 100vw" className="object-cover object-[50%_30%] md:object-[50%_0%]" />
+      <Image src={BASE + src} alt={alt} fill priority sizes="(max-width: 767px) 230vw, 100vw" className="object-cover object-[50%_30%] md:object-[50%_0%]" />
       {video && useVideo && (
         <video
           aria-hidden="true"

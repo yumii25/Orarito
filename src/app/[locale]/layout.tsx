@@ -4,6 +4,7 @@ import { LOCALES, type Locale, ALLOW_INDEX, BRAND_NAME, SITE_URL } from "@/lib/c
 import { dir } from "@/lib/i18n";
 import { fontVars } from "@/lib/fonts";
 import { Header, BottomNav, Footer, LamaButton, ConsentBanner } from "@/components/Shell";
+import { SiteMotionScript, SiteMotionOnNavigate } from "@/components/SiteMotion";
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
@@ -44,6 +45,8 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         </a>
         <Header locale={locale} />
         <main id="main">{children}</main>
+        <SiteMotionScript />
+        <SiteMotionOnNavigate />
         <Footer locale={locale} />
         <BottomNav locale={locale} />
         <LamaButton locale={locale} />
