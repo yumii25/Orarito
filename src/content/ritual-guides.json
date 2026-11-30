@@ -29,7 +29,10 @@
     ],
     "strength": "Established",
     "np": "how much decay not rinsing prevents on its own. The trials behind this advice are thinner than the advice.",
-    "source": "UK Delivering Better Oral Health (2025) · NHS (2025)"
+    "source": "UK Delivering Better Oral Health (2025) · NHS (2025)",
+    "img": "/img/rinse-tap-brush.jpg",
+    "imgAlt": "Tap water running over toothpaste on a bamboo toothbrush, an Orarito tube behind",
+    "imgPos": "55% 50%"
    },
    {
     "q": "Does whitening toothpaste actually whiten?",
