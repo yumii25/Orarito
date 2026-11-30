@@ -83,3 +83,4 @@ Needs her decision before build: header, Night 6, Night 9, Night 15, Night 18, N
 - 30 Nov: HA = every good thing, from Mouth Loob (her final word). Night 18 not a 'trend'.
 - 30 Nov: day 7/14/21 timeline lines in challenge.ts STAY as they are (her decision: small studies exist).
 - 30 Nov (her direction): the day 7 / 14 / 21 milestone lines get a VERY AESTHETIC display, numbers big and visible in colour. Visual director proposes in words first, her yes, then build.
+- 30 Nov: Night 9 APPROVED (her "Approve the proposed"), body replaced by: "The bristles should fit snugly, touching both teeth, without the wire rubbing them. If it feels too tight or you have to push, try a smaller size. Where even the smallest brush won't pass, use floss." Sources: NHS (fit snugly; try a smaller size if too tight, don't force), SDCEP periodontal care, oral hygiene aids (snug, wire not rubbing; floss where too small).
