@@ -24,13 +24,14 @@ const MOMENT: Record<string, [number, string]> = {
 const CARD = ["rt-acc", "rt-main"];
 // Her order 30 Nov: the routine rows climb from light to dark inside the chapter's own colour (never one flat colour).
 const SHADE = [
-  "color-mix(in srgb, var(--rt-main) 55%, var(--rt-base))",
+  "color-mix(in srgb, var(--rt-main) 45%, var(--rt-base))",
   "var(--rt-main)",
-  "color-mix(in srgb, var(--rt-acc) 60%, var(--rt-main))",
   "var(--rt-acc)",
-  "color-mix(in srgb, var(--rt-em) 18%, var(--rt-acc))",
-  "color-mix(in srgb, var(--rt-em) 30%, var(--rt-acc))",
+  "color-mix(in srgb, var(--rt-em) 55%, var(--rt-acc))",
+  "color-mix(in srgb, var(--rt-em) 70%, var(--rt-acc))",
+  "color-mix(in srgb, var(--rt-em) 82%, var(--rt-acc))",
 ];
+const SHADE_DARK = 3; // from this step on the row is dark: cream text
 
 function NotProven({ id, text }: { id: string; text: string }) {
   if (!text) return null;
@@ -119,8 +120,8 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
           <ol className="mt-8 grid gap-3">
             {g.routine.map((r, i) => (hero && i === 0) ? null : (
               <Reveal key={i} delay={150 + i * 150}>
-                <li className="panel rt-acc p-5 md:p-6 grid grid-cols-[auto_1fr] gap-5 items-baseline" style={{ backgroundColor: SHADE[Math.min(i, SHADE.length - 1)] }}>
-                  <span className="font-numeral text-[34px] leading-none text-olive">{String(i + 1).padStart(2, "0")}</span>
+                <li className="panel rt-acc p-5 md:p-6 grid grid-cols-[auto_1fr] gap-5 items-baseline" style={{ backgroundColor: SHADE[Math.min(i, SHADE.length - 1)], color: i >= SHADE_DARK ? "#FEFCF4" : undefined, fontWeight: i >= SHADE_DARK ? 400 : undefined }}>
+                  <span className={`font-numeral text-[34px] leading-none ${i >= SHADE_DARK ? "" : "text-olive"}`}>{String(i + 1).padStart(2, "0")}</span>
                   <span className="text-[17px] md:text-[18px] leading-relaxed"><Rich text={r} /></span>
                 </li>
               </Reveal>
