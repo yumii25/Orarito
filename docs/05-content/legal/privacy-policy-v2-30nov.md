@@ -11,7 +11,7 @@ At Orarito, your trust is part of the ritual. This page explains what we collect
 
 ### Who we are
 Orarito is an oral care platform written and reviewed by a dentist. We bring everything about caring for your mouth into one place: the method, the tools, the science, and a community of women who already care for their skin and now care for their smile.
-When this page says "Orarito", "we" or "us", it means the team behind orarito.
+When this page says "Orarito", "we" or "us", it means the team behind Orarito.
 
 ### What we collect, and why
 
