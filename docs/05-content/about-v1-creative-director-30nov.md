@@ -1,7 +1,7 @@
 # About page v1 · creative director · 30 Nov 2026 (ENGLISH ONLY, Arabic hidden on the site)
 Status: DRAFT, waits her yes. Replaces the live `about` entry in src/content/pages.ts (the "oral-care platform, led by a dentist" text, "Independence" heading, "a dentist" plain).
 Basis: her 30 Nov decision (About led by her name, Doctor Saliva hero pattern), the approved About text (her yes 30 Nov), her ChatGPT draft (ideas only), Dr. Reem Nouman's "gap" idea in her words.
-Never used: "platform", "independent", "a dentist in Kuwait", "!", numbers, medical claims. Degree letters left as [DEGREE LETTERS?] for her.
+Never used: "platform", "independent", "a dentist in Kuwait", "!", numbers, medical claims. Degree letters left as orthodontist with a Master’s in Aesthetics for her.
 
 THE IDEA: Doctor Saliva opens with a person who explains. We open with a person who LISTENED. The page is the story of the questions women asked her in the chair, and the one calm room she built to answer them. Feeling first (the confession), then the why (the chair, the gap), then what she does tonight (come with a concern, leave with tonight's step).
 
@@ -15,12 +15,12 @@ Eyebrow (caps): DENTIST-LED · EVIDENCE-INFORMED
 Headline (two short sentences, one italic key word): Your smile. Your *ritual*.
 
 ### Option A
-I'm Dr. Yumna Aboughaly, [DEGREE LETTERS?], orthodontist and aesthetic dentist, and founder of Orarito: one calm room where the method, the tools and the science of oral care come together. Come with a concern, and leave knowing what to do at the sink tonight.
+I'm Dr. Yumna Aboughaly, orthodontist with a Master’s in Aesthetics, and founder of Orarito: one calm room where the method, the tools and the science of oral care come together. Come with a concern, and leave knowing what to do at the sink tonight.
 - Idea: says what Orarito IS in one image ("one calm room", her approved words), then the benefit.
 - Job: trust in the first five words (her name + both specialties), then a promise she can act on tonight.
 
 ### Option B (PICK)
-I'm Dr. Yumna Aboughaly, [DEGREE LETTERS?], orthodontist and aesthetic dentist. I founded Orarito to give your smile the ritual your skin already has: the method, the tools and the science, gathered in one calm room. Explore what your mouth is telling you, and what to do about it tonight.
+I'm Dr. Yumna Aboughaly, orthodontist with a Master’s in Aesthetics. I founded Orarito to give your smile the ritual your skin already has: the method, the tools and the science, gathered in one calm room. Explore what your mouth is telling you, and what to do about it tonight.
 - Idea: carries the approved core line ("your smile deserves the ritual your skin already has") into her own voice, so the hero IS the brand idea, signed by her.
 - Job: oral care as skincare is said in the first screen, by the person who stands behind it; ends on curiosity ("what your mouth is telling you") and the execution ("tonight"), like Doctor Saliva's "Explore how…".
 - Why B over A: A describes a place; B gives her a reason to care and a reason to scroll.
@@ -170,7 +170,7 @@ Button: [Start tonight's step]
 ---
 
 ## OPEN for her
-- [DEGREE LETTERS?] after her name.
+- orthodontist with a Master’s in Aesthetics after her name.
 - Her small photo file.
 - Eyebrow "DENTIST-LED · EVIDENCE-INFORMED": "dentist" here is a compound, not plain "a dentist"; say if it reads too plain.
 - "at seventy" stays from her own draft; it is an image, not a claim.
