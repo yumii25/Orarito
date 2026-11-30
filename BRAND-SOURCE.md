@@ -27,6 +27,9 @@ Last updated: 25 Nov 2026 (cloud session). Repo: `yumii25/orarito` (own repo sin
    - Unreviewed medical pages carry "Prototype · content under medical review". AI images never shown as real results.
    - Build sessions WAIT for the approved 03/04 guide before restyling pages.
 
+## 0-COLOUR · Ritual chapter tones (her decisions 30 Nov, live)
+- 30 Nov (her decisions, colour, live on the site): RITUAL CHAPTER TONES (her board v3, scratchpad mock) replace the 28 Nov "two colours only" card rule on the Ritual pages: each chapter = 3 CLOSE light tones (very light base + main + accent, pinks near nude near light brown, never pink next to dark green) + the signature MOCHA #6B4E37 as the closing "Tonight" block. Toothpaste cream/ivory/sand · Brush linen/khaki/pale sage · Space Between blush/nude/soft rose · Rinse & care ivory with the HYALURONIC ACID HERO in rose bar + green onyx body · Miswak ivory/sand/light taupe · Oils linen/pale khaki/khaki. Wide textured COLOUR BARS divide the slides (number + her question). Routine steps = photo cards climbing light→dark (never one flat colour). Comparison cards coloured by evidence level. Code: globals.css "RITUAL CHAPTER TONES" + .rt-hero; src/components/Guide.tsx. Same system on /en/daily-ritual.
+
 ## 0. Refinements of 26 Nov (her answers in the MIMO session, relayed by that session; recorded here, confirm with her if anything looks off)
 1. "Independent" removed everywhere (confirmed). Plain "a dentist" has no impact: the description should work like SAMA's press line idea (a dentist who cares about your long life), written in Orarito's OWN words, never copied. Final line: OPEN (she is choosing from options).
 2. Voice = one blend that sounds like HER: close to the audience + SAMA's voice + Mouthloob's "oral skin care" tone and direction.
