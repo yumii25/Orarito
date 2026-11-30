@@ -4,7 +4,7 @@
 Same batch as the redirect fix 8455888 (already on this branch). Site check: only the expected diffs below + the 2 old ones (Home film, toothpaste GIF->MP4). Baseline NOT re-saved (after her yes: --save).
 - Miswak chapter: miswak-natural-flatlay-01.jpg as its one routine photo (caption "Miswak"); the approved banner ritual-miswak.jpg untouched.
 - Dry mouth: /en/guide/dry-mouth photo = dry-mouth-night-01.jpg (was the GLP-1 water photo), shown tall (3:4). Side effect: the "Dry mouth products" card on /en/guide uses the same photo.
-- Tongue Edit: breath-check-hand-01.jpg added beside the scrapers photo, hand cropped out (caption "The breath check").
+- Tongue Edit: breath-check-hand-01.jpg added beside the scrapers photo (caption "The breath check"). Her order 1 Dec: show the hand near the face, not only the face → crop moved to 62% 40% (face + hand in frame).
 - Brush chapter: friends-electric-brushes-01.jpg = PROPOSED slot, the block "Do I need an electric toothbrush?" (had no photo).
 - Home 'Every age' + About: group-every-age-01.jpg replaced by her HQ version (2000x1131, same file name and alt).
 - NOT placed (pages are Coming soon): tongue-scraper-mirror-01.jpg (Bad breath), tools-aligner-counter-01.jpg (braces / tool hygiene). Files ready in public/img + images.ts.
