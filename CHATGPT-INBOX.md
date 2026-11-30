@@ -10,7 +10,7 @@ Your GitHub connection can READ this repo but cannot SAVE to it. So: give the fo
 - Daily Ritual v1 (her decisions recorded in CLAUDE.md, "29 Nov her decisions on Daily Ritual v1"). The Daily Ritual PAGE was built on 30 Nov from v1 + her decisions; write v2 only if the founder asks.
 
 ## To write now, in this order (deadline: today)
-1. **Daily Ritual v2** — the full brief is docs/05-content/CHATGPT-PROMPT-task1b-daily-ritual-v2-hyaluronic-29nov.md. Hyaluronic acid = the hero, the Mouth Loob way, "preferable". Order: brush + toothpaste → spit, don't rinse → between the teeth (twice a day) → tongue scraper → hyaluronic acid mouthwash at another time of day. Toothpaste range 1,350–1,500 ppm, no adult amount line.
+1. ~~Daily Ritual v2~~ DONE: she pasted it 30 Nov, built on /en/daily-ritual. Start with task 2.
 2. **Hyaluronic acid hero page** — master prompt task 2. Every evidence point from docs/content/medical/routine-04 Part 8. Her decision 30 Nov: write every good thing about it, taken from Mouth Loob (docs/research/desktop-comparison/evidence/mouthloob-source/). No "your mouth needs it most", no "for hours".
 3. **Four "how to deal with" pages** — master prompt task 6: bleeding gums · bad breath · dry mouth · sensitivity.
 4. **About** — master prompt task 8. Voice "we". No founder portrait, never "a dentist in Kuwait", never "independent".
@@ -19,5 +19,5 @@ Your GitHub connection can READ this repo but cannot SAVE to it. So: give the fo
 7. **Teeth whitening** — docs/05-content/CHATGPT-TASK-10-whitening-30nov.md. WAIT: its facts file docs/content/medical/whitening-methods-30nov.md is not in the repo yet; Claude will say when it is.
 
 ## How the founder starts each one (one line to ChatGPT)
-"Read CHATGPT-INBOX.md in yumii25/orarito and do task 1. Give me the full text."
+"Read CHATGPT-INBOX.md in yumii25/orarito and do task 2. Give me the full text."
 (then task 2, 3 … one at a time)
