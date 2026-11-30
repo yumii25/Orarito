@@ -12,7 +12,6 @@ export const COMING_SOON = new Set<string>([
   "/ar/p/contact",
   "/ar/p/cookies",
   "/ar/p/medical-disclaimer",
-  "/ar/p/privacy",
   "/ar/p/terms",
   "/en/admin",
   "/en/braces",
@@ -25,7 +24,6 @@ export const COMING_SOON = new Set<string>([
   "/en/p/contact",
   "/en/p/cookies",
   "/en/p/medical-disclaimer",
-  "/en/p/privacy",
   "/en/p/terms",
 ]);
 
