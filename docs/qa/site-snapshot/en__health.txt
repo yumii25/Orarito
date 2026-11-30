@@ -8,6 +8,8 @@ tex-cream.py-20.md:py-28
 c-sage.py-20.md:py-28
 tex-cream.pb-24.md:pb-32
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/oral-lab-beakers.jpg | alt: A young woman with curly hair resting her chin on her arms behind clear lab glass
 video /video/oral-lab-petri-drop.mp4
 img /img/longevity-60s-01.jpg | alt: An elegant woman with silver hair laughing

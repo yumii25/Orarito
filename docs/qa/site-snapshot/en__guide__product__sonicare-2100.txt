@@ -3,6 +3,8 @@
 grid.gap-3
 grid.gap-3
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 ## WORDS
 Electric brushes
 Philips Sonicare

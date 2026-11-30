@@ -1,6 +1,8 @@
 # /en/routine
 ## SECTIONS
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 ## WORDS
 My routine · question 1 of 5
 How often do you brush?

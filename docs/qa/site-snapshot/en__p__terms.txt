@@ -2,6 +2,8 @@
 ## SECTIONS
 c-sage.min-h-[70vh].grid
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 ## WORDS
 This step is being
 prepared

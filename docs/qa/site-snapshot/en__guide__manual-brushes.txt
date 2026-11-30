@@ -3,6 +3,8 @@
 grid.md:grid-cols-[1.2fr_1fr].gap-8
 grid.gap-6
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/tools-manual-orarito.jpg | alt: A cream Orarito manual toothbrush standing on a travertine disc in warm window light
 ## WORDS
 Manual brushes

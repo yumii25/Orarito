@@ -10,6 +10,8 @@ tex-cream.text-ink.border-t
 tex-cream.text-ink.border-t
 c-sage.py-16.md:py-24
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/glp1-tape-card.jpg | alt: A weekly injection pen wrapped in a green measuring tape, with the line: On a GLP-1? The scale is not the only thing that changes. Your mouth can, too.
 ## WORDS
 Chapter 1 · Your gums

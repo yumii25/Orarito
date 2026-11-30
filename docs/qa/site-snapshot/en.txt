@@ -21,6 +21,8 @@ mx-auto.max-w-6xl.px-4
 mx-auto.max-w-6xl.px-4
 bg-blush.py-20.md:py-28
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/hero-room-hq.jpg | alt: A calm travertine room with an arched niche, an olive tree in a terracotta pot and a cushioned bench in soft window light
 video /video/hero-montage.mp4
 img /img/profile-routine-01.jpg | alt: A woman in profile holding a toothbrush like a skincare serum

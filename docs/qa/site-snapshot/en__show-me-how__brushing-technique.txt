@@ -2,6 +2,8 @@
 ## SECTIONS
 bg-linen.panel.p-6
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/poster-brushing-technique.jpg | alt: Hands brushing a pearl-finish dental model
 ## WORDS
 Evening routine · step 1 of 4

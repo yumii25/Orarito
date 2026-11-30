@@ -2,6 +2,8 @@
 ## SECTIONS
 bg-linen.panel.p-6
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/tools-mouthwash-01.jpg | alt: A ribbed glass of pale mouthwash
 ## WORDS
 The mouthwash guide

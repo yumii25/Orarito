@@ -2,6 +2,8 @@
 ## SECTIONS
 grid.md:grid-cols-[1.2fr_1fr].gap-8
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/teen-braces-01.jpg | alt: A smiling teenager with braces
 ## WORDS
 Braces & aligners care

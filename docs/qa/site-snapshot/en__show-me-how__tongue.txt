@@ -2,6 +2,8 @@
 ## SECTIONS
 bg-linen.panel.p-6
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/poster-tongue.jpg | alt: A hand holding a copper tongue cleaner over a stone basin
 ## WORDS
 Evening routine · step 3 of 4

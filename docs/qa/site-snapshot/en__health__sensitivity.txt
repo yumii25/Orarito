@@ -9,6 +9,8 @@ tex-cream.text-ink.border-t
 tex-cream.text-ink.border-t
 c-sage.py-16.md:py-24
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 ## WORDS
 Chapter 1 · Your gums
 —

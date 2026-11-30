@@ -3,6 +3,8 @@
 grid.md:grid-cols-[1.2fr_1fr].gap-8
 grid.gap-6
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/glp1-water-01.jpg | alt: A woman sipping water in morning light
 ## WORDS
 Dry mouth products

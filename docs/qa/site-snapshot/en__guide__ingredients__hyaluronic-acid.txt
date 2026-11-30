@@ -2,6 +2,8 @@
 ## SECTIONS
 grid.gap-2
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 ## WORDS
 Ingredient
 Hyaluronic acid

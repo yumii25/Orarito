@@ -1,6 +1,8 @@
 # /en/guide/compare/floss-vs-interdental-vs-water
 ## SECTIONS
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 ## WORDS
 Floss vs interdental brush vs water flosser
 Written and reviewed by a dentist

@@ -6,6 +6,8 @@ tex-cream.py-14.md:py-20
 rt-base.py-14.md:py-20
 moment-mocha.py-16.md:py-24
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/poster-tongue.jpg
 img /img/tools-tongue-01.jpg | alt: Copper and steel tongue scrapers
 ## WORDS

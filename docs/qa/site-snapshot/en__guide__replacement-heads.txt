@@ -4,6 +4,8 @@ grid.md:grid-cols-[1.2fr_1fr].gap-8
 grid.gap-4
 grid.gap-6
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/tools-heads-01.jpg | alt: Three replacement brush heads
 ## WORDS
 Replacement heads

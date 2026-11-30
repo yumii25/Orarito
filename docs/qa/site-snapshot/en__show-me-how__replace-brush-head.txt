@@ -2,6 +2,8 @@
 ## SECTIONS
 bg-linen.panel.p-6
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/poster-replace-brush-head.jpg | alt: An old splayed brush head next to a new one
 ## WORDS
 Every 3 months · one small step

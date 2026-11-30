@@ -1,6 +1,8 @@
 # /en/p/how-we-compare
 ## SECTIONS
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 ## WORDS
 Draft
 How we compare

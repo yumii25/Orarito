@@ -1,6 +1,8 @@
 # /en/guide/compare/daily-vs-therapeutic-mouthwash
 ## SECTIONS
 ## MEDIA
+img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 ## WORDS
 Daily vs therapeutic mouthwash
 Written and reviewed by a dentist
