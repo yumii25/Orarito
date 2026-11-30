@@ -44,9 +44,10 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
               <Reveal delay={300}>
                 <Link href={L("daily-ritual") + "#evening"} className="btn-hero mt-1">Start tonight&rsquo;s step</Link>
               </Reveal>
-              {/* Identity line ADDED under the hero button (her pick 30 Nov, option 1; the hero itself is unchanged). Friends did not understand what Orarito is. */}
+              {/* Identity line ADDED under the hero button (her pick 30 Nov, option 1; the hero itself is unchanged). Friends did not understand what Orarito is.
+                  30 Nov later (her pick 3): khaki box with the site's khaki paper texture (.bg-khaki), ink text, so the line pops. */}
               <Reveal delay={450}>
-                <p className="font-display text-[19px] md:text-[24px] leading-snug max-w-xl" style={{ textShadow: "0 1px 10px rgba(0,0,0,.5)" }}>
+                <p className="bg-khaki font-display text-[18px] md:text-[22px] leading-snug max-w-xl md:max-w-3xl px-5 py-3 md:px-8" style={{ color: "#2A231B", boxShadow: "0 8px 24px rgba(42,35,27,.18)" }}>
                   Orarito is the oral care guide for every chapter of a woman&rsquo;s life.
                 </p>
               </Reveal>

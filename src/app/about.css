@@ -17,7 +17,9 @@
 .abt .label{display:flex;align-items:baseline;margin-bottom:22px}
 .abt .label .caps{color:var(--mocha)}
 .abt .hero{position:relative;color:var(--cream);padding:130px 0 110px;background:#3b2f24 url(/img/hero-room-hq.jpg) center 38%/cover no-repeat}
-.abt .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,35,27,.78) 0%,rgba(42,35,27,.55) 55%,rgba(42,35,27,.30) 100%)}
+.abt .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,35,27,.90) 0%,rgba(42,35,27,.80) 45%,rgba(42,35,27,.45) 75%,rgba(42,35,27,.25) 100%)}
+/* 30 Nov her note: text was faint over the tree. Darker veil behind the text + text shadow; phones: photo zoomed out and moved so the tree is not behind the text. */
+.abt .hero .intro p,.abt .hero h1,.abt .hero .caps{text-shadow:0 1px 14px rgba(0,0,0,.45)}
 .abt .hero .wrap{position:relative}
 .abt .hero .caps{color:var(--blush);margin-bottom:26px}
 .abt .hero h1 em{color:var(--blush)}
@@ -71,8 +73,8 @@
 .abt .close .btn{background:var(--cream);color:var(--mocha);border-color:var(--cream)}
 @media(max-width:820px){.abt .wrap{padding:0 22px}
 .abt section{padding:72px 0}
-.abt .hero{padding:84px 0 70px;background-position:30% 40%}
-.abt .hero::before{background:linear-gradient(180deg,rgba(42,35,27,.55),rgba(42,35,27,.78))}
+.abt .hero{padding:84px 0 70px;background-color:#2f251c;background-size:auto 72%;background-position:100% 0}
+.abt .hero::before{background:linear-gradient(180deg,rgba(42,35,27,.55) 0%,rgba(42,35,27,.72) 40%,rgba(47,37,28,1) 62%)}
 .abt .intro{gap:16px;margin:30px 0}
 .abt .intro p{font-size:17px}
 .abt .btn{padding:15px 22px}
