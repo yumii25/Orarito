@@ -7,7 +7,7 @@ import { track } from "@/lib/track";
 const STALE_DAYS = 60;
 const isStale = (d: string) => (Date.now() - new Date(d).getTime()) / 86400000 > STALE_DAYS;
 
-// Local availability: store, KWD price, last-verified date. Stale (>60 days) → "check price at store".
+// Local availability: store, link, last-verified date. PRICES ARE HIDDEN (her decision 30 Nov); the data stays in guide.ts.
 // Outbound links go through /go/[id] (tracked redirect, rel="sponsored nofollow" when a commission exists).
 export function Offers({ product, locale }: { product: Product; locale: Locale }) {
   const en = locale === "en";
@@ -20,7 +20,7 @@ export function Offers({ product, locale }: { product: Product; locale: Locale }
           <li key={i} className="flex flex-wrap items-center justify-between gap-2 border-t hairline pt-2 text-[14px]">
             <span>{o.store} · <span className="text-muted">{o.stock}</span></span>
             <span className="flex items-center gap-3">
-              <span className="font-numeral text-lg">{stale || o.priceKWD == null ? (en ? "Check price at store" : "تحققي من السعر في المتجر") : `${o.priceKWD.toFixed(3)} KWD`}</span>
+              {/* Prices hidden at launch (her decision 30 Nov: "not showing prices for now"). Data stays in guide.ts; to show again, restore the priceKWD span. */}
               <Link
                 href={`/${locale}/go/${product.id}-${i}`}
                 rel={product.commission ? "sponsored nofollow" : "nofollow"}

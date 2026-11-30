@@ -1,5 +1,8 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 30 Nov 2026
 
+## TO-DO (her order 30 Nov): product links + prices
+Prices are hidden on all 24 guide/product pages (Offers.tsx). Later: decide how products appear with store links (commercial links) and whether prices ever show. See docs/proposals/PARKED.md.
+
 ## LAUNCH BATCH READY ON THE BRANCH (30 Nov, late) · waits her go + 2 Vercel settings
 On claude/affectionate-pasteur-hcp6ao (NOT on main): About page (her yes) built from Claude Design · approved logo in header (full on desktop, name only on phone) and footer (her pick: ORARITO caps + ORAL SKINCARE · LONGEVITY; name alone allowed where small) · favicon + app icons + share picture (approved set) · privacy page (her design) is already live.
 Baseline of the site check updated (70 pages). Next: she confirms; Claude merges to main ONCE; she adds NEXT_PUBLIC_PROTOTYPE_MODE=off and NEXT_PUBLIC_SITE_URL=https://orarito.app in Vercel and attaches orarito.app.
