@@ -51,6 +51,7 @@ export const img = {
   tOrMouthwash: { src: "/img/orarito-mouthwash.gif", alt: { en: "An amber ORARITO Mouthwash bottle with a dosing cup on a marble bathroom counter", ar: "زجاجة غسول Orarito كهرمانية مع كوب صغير على رخام الحمام" }, source: "Temporary", note: "Founder's animated image 30 Nov (360×640, 30 frames): ask her for a larger file · kept for another area (her order 30 Nov)", dentistChecked: false },
   oil: { src: "/img/ritual-oil.jpg", alt: { en: "An amber glass dropper bottle of oil on linen, with eucalyptus leaves and a rolled towel", ar: "زجاجة زيت كهرمانية بقطّارة على الكتان مع أوراق أوكالبتوس ومنشفة ملفوفة" }, source: "Temporary", note: "Founder's image 30 Nov, for Natural oils (coconut oil pulling); origin/licence to record", dentistChecked: false },
   tHygiene: { src: "/img/tools-hygiene-tablet.jpg", alt: { en: "A hand drops a cleaning tablet into a sage cup beside a travertine basin and two toothbrushes", ar: "يد تُسقط قرص تنظيف في كوب أخضر بجانب حوض حجري وفرشاتي أسنان" }, source: "Temporary", note: "Founder's image 30 Nov, for Tool hygiene", dentistChecked: false },
+  tManual: { src: "/img/tools-manual-orarito.jpg", alt: { en: "A cream Orarito manual toothbrush standing on a travertine disc in warm window light", ar: "فرشاة أسنان Orarito يدوية كريمية واقفة على قرص من الترافرتين في ضوء نافذة دافئ" }, source: "Temporary", note: "Founder's image 30 Nov, made from the Magnific electric-brush scene (tools-brushes-01)", dentistChecked: false },
   miswak: { src: "/img/ritual-miswak.jpg", alt: { en: "Miswak sticks with frayed tips on a stone slab, beside a bowl of leaves", ar: "أعواد مسواك بأطراف ليفية على حجر بجانب وعاء أوراق" }, source: "Temporary", note: "Founder's image 30 Nov (Orarito wordmark top right); tiny faint ghost mark left of the centre sticks (not retouched); her clinical check: tips look like added bristles", dentistChecked: false },
   tHeads: { src: "/img/tools-heads-01.jpg", alt: { en: "Three replacement brush heads", ar: "ثلاثة رؤوس فرش بديلة" }, source: "Temporary", note: ai("JNuPyXKOq4", "GPT 2.6"), dentistChecked: true },
   tBetween: { src: "/img/tools-between-01.jpg", alt: { en: "A strand of floss and an interdental brush on ceramic", ar: "خيط أسنان وفرشاة بينية على سيراميك" }, source: "Temporary", note: ai("4Rq6Nv39Aa", "GPT 2.6"), dentistChecked: true },
@@ -70,7 +71,7 @@ export const posters: Record<string, Img> = {
 };
 
 export const categoryImage: Record<string, Img> = {
-  "electric-brushes": img.tElectric, "manual-brushes": img.tBrushes, "replacement-heads": img.tHeads,
+  "electric-brushes": img.tElectric, "manual-brushes": img.tManual, "replacement-heads": img.tHeads,
   floss: posters["between-the-teeth"], "interdental-brushes": img.tBetween, "water-flossers": img.tWater,
   "tongue-cleaners": img.tTongue, toothpaste: img.tPaste, mouthwash: img.tMouthwashAmber,
   "braces-aligners": img.tOrtho, "dry-mouth": img.glp1, "tool-hygiene": img.tHygiene,
