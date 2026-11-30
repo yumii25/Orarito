@@ -14,6 +14,7 @@ Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthet
 2. Every new message from her is sorted first: (a) answers the current task → apply it; (b) a new idea or another page → one line in docs/proposals/PARKED.md, tell her "parked", keep going; (c) it would change something already approved → say in one line exactly what it changes and wait for her yes.
 3. Before every push: `node scripts/qa/site-snapshot.js --check` (site running locally on :3401). Any page that changed and is NOT the current task = stop and fix before pushing. After her yes on a change: `--save` to update the baseline.
 4. Every paid generation gets a line in docs/logs/cost-log.csv.
+6. WRITING OWNER (her order 30 Nov): every piece of writing left (privacy and legal pages, About, the 4 "how to deal with" pages, tool hygiene, hyaluronic acid hero page (later), banners, buttons) is written by the agent `orarito-arabic-creative-director` (it replaces the ChatGPT queue). Medical facts still come from `orarito-evidence-writer` files; Claude checks facts against the code; she approves the words; then Claude builds.
 5. NEVER push work straight to `main` (her order 30 Nov; `main` = the live site, every push publishes it). Work on the session branch → show her screenshots / the claude.ai preview → her yes → ONE merge to `main` per approved batch, after the snapshot check.
 
 Map of every document: docs/INDEX.md (add any new file there).
