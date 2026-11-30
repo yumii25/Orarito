@@ -174,23 +174,16 @@
   "tab": "Your Toothpaste",
   "title": "The front promises. The back *decides*.",
   "dek": "You read every serum label twice. One line on your toothpaste matters more than all the others.",
-  "routineImg": [
-   null,
+  "routinePhotos": [
    [
-    "/img/mirror-morning-02.jpg",
-    "50% 35%"
+    "/img/tools-toothpaste-01.jpg",
+    "50% 50%",
+    "Toothpaste"
    ],
    [
-    "/img/wet-hair-brushing.jpg",
-    "50% 30%"
-   ],
-   [
-    "/img/poster-spit-dont-rinse.jpg",
-    "50% 50%"
-   ],
-   [
-    "/img/vanity-tray-candle.jpg",
-    "50% 50%"
+    "/img/ritual-lineup-vertical.jpg",
+    "40% 55%",
+    "Orarito toothpaste"
    ]
   ]
  },
@@ -369,26 +362,21 @@
   "tab": "Your Brush",
   "title": "Not harder. *Closer* to the gum.",
   "dek": "Scrubbing feels thorough, the way scrubbing a pan does. Your gums were asking for something gentler, and closer.",
-  "routineImg": [
+  "routinePhotos": [
    [
     "/img/tools-manual-orarito.jpg",
-    "50% 40%"
+    "50% 40%",
+    "Manual brush"
    ],
    [
-    "/img/lips-metal-brush.jpg",
-    "50% 50%"
+    "/img/tools-electric-01.jpg",
+    "50% 60%",
+    "Electric brush"
    ],
    [
-    "/img/profile-routine-02-wide.jpg",
-    "60% 35%"
-   ],
-   [
-    "/img/poster-brushing-technique.jpg",
-    "50% 50%"
-   ],
-   [
-    "/img/poster-spit-dont-rinse.jpg",
-    "50% 50%"
+    "/img/tools-heads-01.jpg",
+    "50% 50%",
+    "Replacement heads"
    ]
   ]
  },
@@ -540,26 +528,21 @@
   "tab": "The Space Between",
   "title": "Every space has its own *tool*.",
   "dek": "It caught at lunch, or the floss came out pink. That small surprise is where better care begins.",
-  "routineImg": [
-   [
-    "/img/tools-brushes-01.jpg",
-    "50% 45%"
-   ],
+  "routinePhotos": [
    [
     "/img/poster-between-the-teeth.jpg",
-    "62% 50%"
+    "62% 50%",
+    "Floss"
    ],
    [
     "/img/tools-between-01.jpg",
-    "50% 50%"
+    "50% 50%",
+    "Interdental brush"
    ],
    [
-    "/img/banner-pink-sink.jpg",
-    "30% 50%"
-   ],
-   [
-    "/img/smile-closeup-02.jpg",
-    "50% 45%"
+    "/img/tools-waterflosser-01.jpg",
+    "50% 55%",
+    "Water flosser"
    ]
   ]
  },
@@ -736,26 +719,11 @@
   "tab": "Rinse & Care",
   "title": "Not every mouth step should *sting*.",
   "dek": "The burn always felt like proof. Your mouth deserves a step that feels like care.",
-  "routineImg": [
-   [
-    "/img/poster-spit-dont-rinse.jpg",
-    "50% 50%"
-   ],
+  "routinePhotos": [
    [
     "/img/tools-mouthwash-amber.jpg",
-    "45% 50%"
-   ],
-   [
-    "/img/orarito-mouthwash.gif",
-    "50% 50%"
-   ],
-   [
-    "/img/orarito-box-vanity.jpg",
-    "50% 60%"
-   ],
-   [
-    "/img/glp1-water-01.jpg",
-    "50% 50%"
+    "45% 50%",
+    "Hyaluronic acid mouthwash"
    ]
   ]
  },
@@ -892,26 +860,11 @@
   "tab": "The Miswak",
   "title": "Keep your miswak. Add the *fluoride*.",
   "dek": "It lives in your handbag, by the prayer mat, in your father's pocket. It counts, and it has limits.",
-  "routineImg": [
-   [
-    "/img/tools-toothpaste-01.jpg",
-    "50% 50%"
-   ],
+  "routinePhotos": [
    [
     "/img/ritual-miswak.jpg",
-    "50% 50%"
-   ],
-   [
-    "/img/ritual-miswak.jpg",
-    "30% 30%"
-   ],
-   [
-    "/img/ritual-miswak.jpg",
-    "70% 75%"
-   ],
-   [
-    "/img/ritual-miswak.jpg",
-    "75% 20%"
+    "50% 50%",
+    "Miswak"
    ]
   ]
  },
@@ -1039,26 +992,11 @@
   "tab": "Natural Oils",
   "title": "Oil pulling: an extra, never a *swap*.",
   "dek": "A spoon of coconut oil and ten slow minutes feel like care. Keep it if you love it, never in place of the brush.",
-  "routineImg": [
+  "routinePhotos": [
    [
     "/img/ritual-oil.jpg",
-    "55% 55%"
-   ],
-   [
-    "/img/ritual-oil.jpg",
-    "30% 30%"
-   ],
-   [
-    "/img/tools-manual-orarito.jpg",
-    "50% 40%"
-   ],
-   [
-    "/img/poster-between-the-teeth.jpg",
-    "62% 50%"
-   ],
-   [
-    "/img/poster-spit-dont-rinse.jpg",
-    "50% 50%"
+    "55% 55%",
+    "Natural oil"
    ]
   ]
  }
