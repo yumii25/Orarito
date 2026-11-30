@@ -47,6 +47,7 @@ export const img = {
   tBrushes: { src: "/img/tools-brushes-01.jpg", alt: { en: "An electric and a manual toothbrush on travertine", ar: "فرشاة كهربائية وأخرى عادية على حجر الترافرتين" }, source: "Temporary", note: ai("yiF94eyPW9", "GPT 2.6"), dentistChecked: true },
   tElectric: { src: "/img/tools-electric-01.jpg", alt: { en: "A cream electric toothbrush on its charging base with a spare brush head, on travertine by a mirror", ar: "فرشاة كهربائية كريمية على قاعدة الشحن مع رأس إضافي على حجر الترافرتين" }, source: "Temporary", note: "Founder's image 29 Nov, her pick for the electric brush card", dentistChecked: false },
   boxVanity: { src: "/img/orarito-box-vanity.jpg", alt: { en: "The Orarito box among everyday skincare on a bathroom sink", ar: "علبة Orarito بين منتجات العناية بالبشرة على حوض الحمام" }, source: "Temporary", note: "Founder's image 30 Nov; real skincare brands visible, her decision to keep them · placed by the visual director (Mouthwash chapter, The story)", dentistChecked: false },
+  tOrMouthwash: { src: "/img/orarito-mouthwash.gif", alt: { en: "An amber ORARITO Mouthwash bottle with a dosing cup on a marble bathroom counter", ar: "زجاجة غسول Orarito كهرمانية مع كوب صغير على رخام الحمام" }, source: "Temporary", note: "Founder's animated image 30 Nov (360×640, 30 frames): ask her for a larger file", dentistChecked: false },
   tHeads: { src: "/img/tools-heads-01.jpg", alt: { en: "Three replacement brush heads", ar: "ثلاثة رؤوس فرش بديلة" }, source: "Temporary", note: ai("JNuPyXKOq4", "GPT 2.6"), dentistChecked: true },
   tBetween: { src: "/img/tools-between-01.jpg", alt: { en: "A strand of floss and an interdental brush on ceramic", ar: "خيط أسنان وفرشاة بينية على سيراميك" }, source: "Temporary", note: ai("4Rq6Nv39Aa", "GPT 2.6"), dentistChecked: true },
   tWater: { src: "/img/tools-waterflosser-01.jpg", alt: { en: "A water flosser beside a glass of water", ar: "جهاز خيط مائي بجانب كوب ماء" }, source: "Temporary", note: ai("CqWQu2bEEy", "GPT 2.6"), dentistChecked: true },
@@ -67,7 +68,7 @@ export const posters: Record<string, Img> = {
 export const categoryImage: Record<string, Img> = {
   "electric-brushes": img.tElectric, "manual-brushes": img.tBrushes, "replacement-heads": img.tHeads,
   floss: posters["between-the-teeth"], "interdental-brushes": img.tBetween, "water-flossers": img.tWater,
-  "tongue-cleaners": img.tTongue, toothpaste: img.tPaste, mouthwash: img.tRinse,
+  "tongue-cleaners": img.tTongue, toothpaste: img.tPaste, mouthwash: img.tOrMouthwash,
   "braces-aligners": img.tOrtho, "dry-mouth": img.glp1, "tool-hygiene": img.tBrushes,
 };
 
