@@ -76,8 +76,24 @@ export type RitualGuideT = {
   slug: string; tab: string; name: string; title: string; dek: string; routine: string[];
   blocks: { q: string; title: string; body: string[]; strength: string; np: string; source: string; img?: string; imgAlt?: string; imgPos?: string; imgWide?: boolean; hero?: boolean }[];
   extras: { heading: string; items: string[] }[]; compare: { head: string[]; rows: string[][] } | null;
-  myths: { myth: string; know: string }[]; tonight: string; when: { level: string; text: string }[]; method: { name: string; text: string }[];
+  myths: { myth: string; know: string }[]; tonight: string; routineImg?: (string[] | null)[]; when: { level: string; text: string }[]; method: { name: string; text: string }[];
 };
+
+// Photo for a routine step, chosen from its words (her order 30 Nov: steps must be illustrated).
+function stepImg(t: string): string {
+  const x = t.toLowerCase();
+  if (/hyaluronic/.test(x)) return "/img/tools-mouthwash-amber.jpg";
+  if (/tongue/.test(x)) return "/img/poster-tongue.jpg";
+  if (/miswak/.test(x)) return "/img/ritual-miswak.jpg";
+  if (/oil/.test(x)) return "/img/ritual-oil.jpg";
+  if (/floss|interdental|between|gap|space/.test(x)) return "/img/poster-between-the-teeth.jpg";
+  if (/mouthwash|rinse|alcohol|swish/.test(x)) return "/img/tools-mouthwash-01.jpg";
+  if (/spit|bed|night/.test(x)) return "/img/poster-spit-dont-rinse.jpg";
+  if (/replace|new brush|head/.test(x)) return "/img/its-time-4x5.jpg";
+  if (/toothpaste|fluoride|ppm|tube/.test(x)) return "/img/tools-toothpaste-01.jpg";
+  if (/soft|medium|bristle|brush|gum|tilt|angle|minutes|surface|route/.test(x)) return "/img/mirror-morning-02.jpg";
+  return "/img/ritual-lineup-vertical.jpg";
+}
 
 export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: string; all: RitualGuideT[] }) {
   const L = (p: string) => `/${locale}/${p}`;
@@ -117,12 +133,18 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
               <p className="text-[17px] md:text-[19px] leading-relaxed"><Rich text={g.routine[0]} /></p>
             </div></Reveal>
           )}
-          <ol className="mt-8 grid gap-3">
+          {/* Her order 30 Nov: the steps were "poor and weak" as plain rows. Each step is now a card with its own photo,
+              a big numeral and the chapter's light-to-dark ladder. Photo picked by the step's words (stepImg). */}
+          <ol className={`mt-8 grid gap-4 sm:grid-cols-2 ${g.routine.length - (hero ? 1 : 0) >= 5 ? "lg:grid-cols-5" : g.routine.length - (hero ? 1 : 0) === 4 ? "lg:grid-cols-4" : "lg:grid-cols-3"}`}>
             {g.routine.map((r, i) => (hero && i === 0) ? null : (
-              <Reveal key={i} delay={150 + i * 150}>
-                <li className="panel rt-acc p-5 md:p-6 grid grid-cols-[auto_1fr] gap-5 items-baseline" style={{ backgroundColor: SHADE[Math.min(i, SHADE.length - 1)], color: i >= SHADE_DARK ? "#FEFCF4" : undefined, fontWeight: i >= SHADE_DARK ? 400 : undefined }}>
-                  <span className={`font-numeral text-[34px] leading-none ${i >= SHADE_DARK ? "" : "text-olive"}`}>{String(i + 1).padStart(2, "0")}</span>
-                  <span className="text-[17px] md:text-[18px] leading-relaxed"><Rich text={r} /></span>
+              <Reveal key={i} delay={150 + i * 150} className="h-full">
+                <li className="panel overflow-hidden h-full flex flex-col shadow-[0_10px_30px_rgba(42,35,27,.10)]" style={{ backgroundColor: SHADE[Math.min(i, SHADE.length - 1)], color: i >= SHADE_DARK ? "#FEFCF4" : undefined }}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={BASE + (g.routineImg?.[i]?.[0] || stepImg(r))} alt="" loading="lazy" className="w-full aspect-[4/3] object-cover" style={{ objectPosition: g.routineImg?.[i]?.[1] || "50% 50%" }} />
+                  <div className="p-5 flex-1">
+                    <span className={`font-numeral text-[40px] leading-none ${i >= SHADE_DARK ? "" : "text-olive"}`}>{String(i + 1).padStart(2, "0")}</span>
+                    <p className="mt-2 text-[16px] leading-relaxed" style={{ fontWeight: i >= SHADE_DARK ? 400 : undefined }}><Rich text={r} /></p>
+                  </div>
                 </li>
               </Reveal>
             ))}

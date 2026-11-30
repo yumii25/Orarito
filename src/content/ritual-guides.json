@@ -173,7 +173,26 @@
   "slug": "toothpaste",
   "tab": "Your Toothpaste",
   "title": "The front promises. The back *decides*.",
-  "dek": "You read every serum label twice. One line on your toothpaste matters more than all the others."
+  "dek": "You read every serum label twice. One line on your toothpaste matters more than all the others.",
+  "routineImg": [
+   null,
+   [
+    "/img/mirror-morning-02.jpg",
+    "50% 35%"
+   ],
+   [
+    "/img/wet-hair-brushing.jpg",
+    "50% 30%"
+   ],
+   [
+    "/img/poster-spit-dont-rinse.jpg",
+    "50% 50%"
+   ],
+   [
+    "/img/vanity-tray-candle.jpg",
+    "50% 50%"
+   ]
+  ]
  },
  {
   "name": "Toothbrush and the Gum-Line Method",
@@ -349,16 +368,38 @@
   "slug": "toothbrush-gum-line-method",
   "tab": "Your Brush",
   "title": "Not harder. *Closer* to the gum.",
-  "dek": "Scrubbing feels thorough, the way scrubbing a pan does. Your gums were asking for something gentler, and closer."
+  "dek": "Scrubbing feels thorough, the way scrubbing a pan does. Your gums were asking for something gentler, and closer.",
+  "routineImg": [
+   [
+    "/img/tools-manual-orarito.jpg",
+    "50% 40%"
+   ],
+   [
+    "/img/lips-metal-brush.jpg",
+    "50% 50%"
+   ],
+   [
+    "/img/profile-routine-02-wide.jpg",
+    "60% 35%"
+   ],
+   [
+    "/img/poster-brushing-technique.jpg",
+    "50% 50%"
+   ],
+   [
+    "/img/poster-spit-dont-rinse.jpg",
+    "50% 50%"
+   ]
+  ]
  },
  {
   "name": "The Space Between (cleaning between the teeth)",
   "routine": [
-   "Once a day, before you brush (UK guidance).",
+   "Brush first: fluoride toothpaste, two minutes, spit.",
    "Floss or tape where teeth sit tight, curved into a C shape against each tooth.",
    "A small interdental brush wherever it slides in without forcing.",
-   "If a spot bleeds, clean it gently again tomorrow night. Do not skip it.",
-   "Then brush, spit, and do not rinse."
+   "If a spot bleeds, clean it gently again tomorrow. Do not skip it.",
+   "Twice a day: after the morning brush and after the night brush."
   ],
   "blocks": [
    {
@@ -498,7 +539,29 @@
   "slug": "the-space-between",
   "tab": "The Space Between",
   "title": "Every space has its own *tool*.",
-  "dek": "It caught at lunch, or the floss came out pink. That small surprise is where better care begins."
+  "dek": "It caught at lunch, or the floss came out pink. That small surprise is where better care begins.",
+  "routineImg": [
+   [
+    "/img/tools-brushes-01.jpg",
+    "50% 45%"
+   ],
+   [
+    "/img/poster-between-the-teeth.jpg",
+    "62% 50%"
+   ],
+   [
+    "/img/tools-between-01.jpg",
+    "50% 50%"
+   ],
+   [
+    "/img/banner-pink-sink.jpg",
+    "30% 50%"
+   ],
+   [
+    "/img/smile-closeup-02.jpg",
+    "50% 45%"
+   ]
+  ]
  },
  {
   "name": "Mouthwash and hyaluronic acid",
@@ -562,16 +625,6 @@
     "strength": "Moderate",
     "np": "a long-term benefit from daily antiseptic rinses in a healthy mouth.",
     "source": "Cochrane, 37 trials (2016) · Cochrane, 51 trials (2017) · meta-analysis, 14 papers (2025)"
-   },
-   {
-    "q": "Everyone around me uses mouthwash. Am I missing a step?",
-    "title": "A rinse needs a *reason*.",
-    "body": [
-     "Probably not. Brushing with fluoride toothpaste and cleaning between your teeth are the steps every guideline asks for. No UK guidance tells healthy adults to use an antiseptic rinse every day. The American Dental Association calls mouthwash a helpful addition for some people, never a replacement."
-    ],
-    "strength": "Established",
-    "np": "that a daily antiseptic rinse protects a healthy mouth over years.",
-    "source": "UK Delivering Better Oral Health (2025) · American Dental Association (2026)"
    }
   ],
   "extras": [
@@ -579,9 +632,7 @@
     "heading": "The oral skincare order",
     "items": [
      "Cleanse. Brush twice a day. Clean between your teeth.",
-     "Protect. Fluoride toothpaste at night. Spit, do not rinse.",
-     "Balance, only with a reason. A rinse at another time of day, chosen for your situation.",
-     "Care, only when needed. Comfort for a mouth that is dry or healing. This is where hyaluronic acid belongs."
+     "Protect. Fluoride toothpaste morning and night. Spit, do not rinse."
     ]
    }
   ],
@@ -684,7 +735,29 @@
   "slug": "mouthwash-and-hyaluronic-acid",
   "tab": "Rinse & Care",
   "title": "Not every mouth step should *sting*.",
-  "dek": "The burn always felt like proof. Your mouth deserves a step that feels like care."
+  "dek": "The burn always felt like proof. Your mouth deserves a step that feels like care.",
+  "routineImg": [
+   [
+    "/img/poster-spit-dont-rinse.jpg",
+    "50% 50%"
+   ],
+   [
+    "/img/tools-mouthwash-amber.jpg",
+    "45% 50%"
+   ],
+   [
+    "/img/orarito-mouthwash.gif",
+    "50% 50%"
+   ],
+   [
+    "/img/orarito-box-vanity.jpg",
+    "50% 60%"
+   ],
+   [
+    "/img/glp1-water-01.jpg",
+    "50% 50%"
+   ]
+  ]
  },
  {
   "name": "Miswak",
@@ -799,7 +872,7 @@
     "know": "read the fluoride on the tube; for adults, 1,350 to 1,500 parts per million."
    }
   ],
-  "tonight": "Fluoride toothpaste at night. The miswak tomorrow, gently, everywhere.",
+  "tonight": "Fluoride toothpaste, morning and night. The miswak tomorrow, gently, everywhere.",
   "when": [
    {
     "level": "Today",
@@ -818,7 +891,29 @@
   "slug": "miswak",
   "tab": "The Miswak",
   "title": "Keep your miswak. Add the *fluoride*.",
-  "dek": "It lives in your handbag, by the prayer mat, in your father's pocket. It counts, and it has limits."
+  "dek": "It lives in your handbag, by the prayer mat, in your father's pocket. It counts, and it has limits.",
+  "routineImg": [
+   [
+    "/img/tools-toothpaste-01.jpg",
+    "50% 50%"
+   ],
+   [
+    "/img/ritual-miswak.jpg",
+    "50% 50%"
+   ],
+   [
+    "/img/ritual-miswak.jpg",
+    "30% 30%"
+   ],
+   [
+    "/img/ritual-miswak.jpg",
+    "70% 75%"
+   ],
+   [
+    "/img/ritual-miswak.jpg",
+    "75% 20%"
+   ]
+  ]
  },
  {
   "name": "Natural oils",
@@ -943,6 +1038,28 @@
   "slug": "natural-oils",
   "tab": "Natural Oils",
   "title": "Oil pulling: an extra, never a *swap*.",
-  "dek": "A spoon of coconut oil and ten slow minutes feel like care. Keep it if you love it, never in place of the brush."
+  "dek": "A spoon of coconut oil and ten slow minutes feel like care. Keep it if you love it, never in place of the brush.",
+  "routineImg": [
+   [
+    "/img/ritual-oil.jpg",
+    "55% 55%"
+   ],
+   [
+    "/img/ritual-oil.jpg",
+    "30% 30%"
+   ],
+   [
+    "/img/tools-manual-orarito.jpg",
+    "50% 40%"
+   ],
+   [
+    "/img/poster-between-the-teeth.jpg",
+    "62% 50%"
+   ],
+   [
+    "/img/poster-spit-dont-rinse.jpg",
+    "50% 50%"
+   ]
+  ]
  }
 ]
