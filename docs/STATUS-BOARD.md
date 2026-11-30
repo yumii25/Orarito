@@ -1,5 +1,12 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 30 Nov 2026
 
+## HANDOFF 1 Dec (launch QA chat closed: too long) · read first
+- READY, NOT ON MAIN: commit 8455888 on branch claude/orarito-launch-qa-audit-827cey = bare address www.orarito.app/orarito.app redirects to /en/ from the server (before: a blank page with a 0-second refresh and no share picture; links on Facebook/WhatsApp looked broken and opened slowly). Site check passed. Put it in the SAME batch as the 6 photos (cherry-pick 8455888), one push to main.
+- NEXT TASK (her full brief): place the 6 approved photos from branch claude/affectionate-pasteur-hcp6ao (commit 09df882, docs/07-images/generated/): miswak-natural-flatlay-v1 -> Miswak chapter; dry-mouth-night-v1 -> Dry mouth page; tongue-scraper-mirror-v1 -> Bad breath page; breath-check-hand-v1 -> Tongue Edit (SMALL or hand cropped: AI hand); tools-aligner-counter-v1 -> braces & aligners page (or tool hygiene if no slot: tell her); friends-electric-brushes-v1 -> propose an empty brushing slot. 6 phone screenshots before any push.
+- OPEN: her iPhone showed the Home identity box WHITE while the server sends it khaki (#D2CEAB + paper texture, multiply). Unknown if old cached copy or Safari rendering: she was asked for a Safari Private-tab screenshot of www.orarito.app/en/. If white there too: fix .bg-khaki for Safari.
+- OPEN (needs her yes): Home first screen waits for the page code before text shows (audit finding 5); photo fade 1.25 s -> 0.5 s (show her a before/after video first).
+- Until the redirect is live: send people https://www.orarito.app/en/ (full link). Never send Vercel deployment links (orarito-xxxx.vercel.app): they ask for "Request access".
+
 ## LIVE FOR EVERYONE (1 Dec 2026, ~00:58 Kuwait) · read first
 www.orarito.app is OPEN: no password, no brown strip (Vercel env NEXT_PUBLIC_PROTOTYPE_MODE=off + NEXT_PUBLIC_SITE_URL=https://www.orarito.app, Production). Live build = main 747583f (launch QA fixes) redeployed by her. Google still kept out (noindex) until NEXT_PUBLIC_ALLOW_INDEX=on.
 Launch QA audit #1: docs/qa/launch-audit-30nov/REPORT.md (agent orarito-launch-qa-editor). Done: cards no longer animate twice, photos load 1,500 px early and start their fade at the first pixel (same 1.25 s), Daily Ritual hero compressed + first, Home film poster when near.
