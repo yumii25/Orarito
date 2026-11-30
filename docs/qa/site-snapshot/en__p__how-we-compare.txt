@@ -1,12 +1,13 @@
 # /en/p/how-we-compare
 ## SECTIONS
+c-sage.min-h-[70vh].grid
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
 img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 ## WORDS
-Draft
-How we compare
-We compare only differences you can verify: head motion, pressure sensor, compatible heads and their local price, battery, ingredients on the label.
-We never give 'worth it' verdicts on brands. We say who a tool may suit, and the decision is yours.
-Every price and availability shows the date we last checked it. Records older than 60 days say 'check price at store'.
-Facts come only from manufacturer specs, labels and local store listings. We don't copy product photos or descriptions.
+This step is being
+prepared
+.
+It opens in the full version. For now, start with what you know.
+Back to Home
+Test what you know

@@ -1,5 +1,8 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 30 Nov 2026
 
+## HOW WE COMPARE (her order 30 Nov): rewrite from scratch
+The old page is hidden behind Coming soon. The writer is producing v1 (benefits + key ingredients per case + evidence levels): docs/05-content/how-we-compare-v1-30nov.md. Waits her yes, then Claude Design, then build.
+
 ## TO-DO (her order 30 Nov): product links + prices
 Prices are hidden on all 24 guide/product pages (Offers.tsx). Later: decide how products appear with store links (commercial links) and whether prices ever show. See docs/proposals/PARKED.md.
 

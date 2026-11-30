@@ -2,6 +2,7 @@
 // Her decision 30 Nov: they open the clean "Coming soon" page until their content is written and approved.
 // Remove a path from this list once its page is clean (re-scan: grep the build output for the markers).
 export const COMING_SOON = new Set<string>([
+  "/en/p/how-we-compare", "/ar/p/how-we-compare", // her rule 30 Nov: "How we compare" was never really written (benefits + ingredients + research); Coming soon until the writer's v1 is approved
   "/ar/admin",
   "/ar/braces",
   "/ar/health/bad-breath",
