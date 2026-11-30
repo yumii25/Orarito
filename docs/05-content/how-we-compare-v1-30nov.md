@@ -18,7 +18,15 @@ Nav and footer name stay: "How we compare".
 
 ---
 
-## 1. THE HOOK (pick one; starts with "We" or "I")
+## 1. THE HOOK
+
+### MERGED A + B (her order 1 Dec: "Mix A and B together") · creative director · waits her yes on the exact words
+Headline: We do not rank products. We explain them.
+Paragraph: We start with your mouth, never with a brand. Every tube, rinse and brush has a front that promises and a back that tells. Tell us what you notice, and I will explain that back the way I would to a friend: which ingredients matter for you, what each one does, and how sure the research really is.
+Shorter alternative: We start with your mouth, never with a brand. Every tube has a front that promises and a back that tells. Tell us what you notice, and I will explain the back the way I would to a friend, one ingredient at a time, with how sure the research is.
+Still open after the hook: her clinical yes on the 14 points in §7.
+
+### Earlier options (history)
 
 ### Option A · MY PICK
 We do not rank products. We explain them.
