@@ -1,4 +1,24 @@
-# Orarito · STATUS BOARD (the one page to look at) · updated 29 Nov 2026
+# Orarito · STATUS BOARD (the one page to look at) · updated 30 Nov 2026
+
+## SESSION 30 NOV (Ritual + photos chat) · what was done, what still waits her
+DONE (on main + preview https://claude.ai/artifact/KWLaKFbcKwEddHqR2cbvfA):
+- Ritual chapter tones + colour bars + light-to-dark step cards + mocha closing (rule in CLAUDE.md / BRAND-SOURCE).
+- Ritual = 7 chapters: The Tongue Edit added (04). One photo set per chapter about its topic.
+- Rinse & care: HYALURONIC ACID = HERO (first, rose bar + green onyx, Mouth Loob text, "our hero" card first); "still being studied", the anti-HA myth, "A rinse needs a reason" and the 2 "only when needed" cards REMOVED; chlorhexidine now says what it is for.
+- THE DAILY RITUAL page (/en/daily-ritual) = ChatGPT v2; Home hero button + first card link to it. Kiss / meeting lines removed (her order).
+- Brushing line everywhere = "twice a day, morning and night, with fluoride toothpaste".
+- Photos placed: electric + manual brush, mouthwash amber, box vanity (mouthwash story), miswak, oil, tool hygiene, sensitivity glass, rinse GIF (no hand), teen (inside braces page only).
+- ChatGPT list: CHATGPT-INBOX.md (repo root).
+WAITING HER (not confirmed yet):
+1. The Daily Ritual page: her yes on the page as built.
+2. The Tongue Edit page: her yes (words taken from ChatGPT v2 + Show me how + NHS).
+3. Rinse & care hyaluronic acid text (Mouth Loob lines written by Claude): her yes.
+4. 3 ChatGPT lines left out of the Daily Ritual (HA "still unproven", "healthy mouth can go without a rinse", "maker-funded"): keep out?
+5. Words Claude changed: Rinse card "Fluoride toothpaste morning and night"; Space Between steps 01 + 05.
+6. Placement of 2 unused people photos: woman in her 70s, hijabi woman in the room.
+7. Photos still missing: miswak in use (more than one), retouch of miswak tips (look like bristles), the "meraki" label on the vanity-tray candle.
+8. Tool hygiene page text (ChatGPT task in the inbox).
+9. Hyaluronic acid hero page, 4 "how to deal with" pages, About, whitening (ChatGPT queue).
 
 ## PUBLIC LAUNCH · MINIMUM LIST (her goal 30 Nov: publish for people)
 Must be done before the password comes off (her yes needed for that last step):
