@@ -5,7 +5,7 @@ You are a senior growth and quiz strategist with 15 years building health-educat
 <context>
 Orarito (repo yumii25/orarito) is an oral-care PLATFORM (not a product seller): it gathers everything about oral care in one place and teaches, for women in Kuwait and the Gulf, written and reviewed by a dentist. Read CLAUDE.md ("Decisions taken", "How to work with the founder") for voice and rules.
 The founder wants visitors to SIGN UP with their email, the way Doctor Saliva does it: no pop-up; a free quiz ("Test Navigator", about 8 steps, 2 minutes) shows a preliminary result, then asks for the email (and 2 consents) to show the full personalised result. Our analysis of her site stopped before the questions: docs/research/doctorsaliva/doctorsaliva-report-ar.md (section 28 "طرق التحويل") and docs/research/doctorsaliva/evidence/screenshots/TestNavigator-390.jpg.
-Orarito already has two quizzes that could carry the same email step: the Awareness Quiz (/en/awareness, src/content/awareness*.ts) and Your Smile Profile / routine quiz (/en/routine, src/components/RoutineQuiz.tsx).
+Orarito already has two quizzes that could carry the same email step: the Awareness Quiz (/en/awareness, src/content/awareness-quiz.json) and Your Smile Profile / routine quiz (/en/routine, src/components/RoutineQuiz.tsx).
 Claude cannot open Doctor Saliva's quiz from its environment. You can browse: do it.
 </context>
 
