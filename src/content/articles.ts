@@ -1,3 +1,4 @@
+import { scrubContent } from "@/lib/i18n";
 import type { L } from "@/lib/i18n";
 
 // Mouth & health library (brief §3.6). Status: DRAFT. Every source must be verified
@@ -181,3 +182,6 @@ export const articles: Article[] = [
 ];
 
 export const articleBySlug = (s: string) => articles.find((a) => a.slug === s);
+
+// Display copy without review markers (her decision 30 Nov); markers stay in this file for the team.
+scrubContent(articles);

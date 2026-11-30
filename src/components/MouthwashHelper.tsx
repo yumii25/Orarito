@@ -31,7 +31,7 @@ export function MouthwashHelper({ locale }: { locale: Locale }) {
         <div className="grid gap-3" aria-live="polite">
           <p className="text-[17px] leading-relaxed">{en ? a.en : a.ar}</p>
           {a.link && <Link href={`/${locale}/guide/${a.link}`} className="underline">{en ? "Read more" : "اقرئي المزيد"}</Link>}
-          <p className="text-[15px] text-olive">{a.therapeutic ? (en ? "Use therapeutic rinses only as your dentist prescribes. Exact strength and duration: [DENTIST TO WRITE]." : "استخدمي الغسولات العلاجية فقط كما يصفها طبيبك. التركيز والمدة: [تكتبه الطبيبة].") : (en ? "If in doubt, ask your dentist." : "إن كنتِ مترددة، اسألي طبيبك.")}</p>
+          <p className="text-[15px] text-olive">{a.therapeutic ? (en ? "Use therapeutic rinses only as your dentist prescribes. Exact strength and duration:." : "استخدمي الغسولات العلاجية فقط كما يصفها طبيبك. التركيز والمدة:.") : (en ? "If in doubt, ask your dentist." : "إن كنتِ مترددة، اسألي طبيبك.")}</p>
         </div>
       )}
     </section>

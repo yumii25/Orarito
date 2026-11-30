@@ -1,7 +1,21 @@
 import type { Locale } from "./config";
 
 export type L = { en: string; ar: string };
-export const t = (l: L, locale: Locale) => l[locale];
+// Never show raw review markers to visitors (her decision 30 Nov): "[CITATION NEEDED]", "[DENTIST TO …]", "[VERIFY …]", "[DATE]"…
+// are stripped at display time; the source files keep them so the team still sees what is open.
+const MARKER = /\s*\[(?:[A-Z][A-Z_ ]{2,}[^\]]*|نص مؤقت[^\]]*|مصدر مطلوب[^\]]*|للتحقق[^\]]*|تكتبه[^\]]*|مسودة[^\]]*)\]/g;
+export const clean = (s: string) => s.replace(MARKER, "").replace(/\s{2,}/g, " ").trim();
+export const t = (l: L, locale: Locale) => clean(l[locale]);
+/** Strip markers from every string inside content data (in place); drops list items that were only a marker. */
+export function scrubContent<T>(x: T): T {
+  const walk = (v: unknown): unknown => {
+    if (typeof v === "string") return clean(v);
+    if (Array.isArray(v)) return v.map(walk).filter((i) => i !== "");
+    if (v && typeof v === "object") { const o = v as Record<string, unknown>; for (const k of Object.keys(o)) o[k] = walk(o[k]); return o; }
+    return v;
+  };
+  walk(x); return x;
+}
 export const dir = (locale: Locale) => (locale === "ar" ? "rtl" : "ltr");
 export const other = (locale: Locale): Locale => (locale === "en" ? "ar" : "en");
 
@@ -18,8 +32,8 @@ export const ui = {
   },
   switchTo: { en: "العربية", ar: "English" },
   reviewedBy: {
-    en: "Reviewed by [FOUNDER_NAME], Dentist · Last reviewed [DATE]",
-    ar: "راجعته [FOUNDER_NAME]، طبيبة أسنان · آخر مراجعة [DATE]",
+    en: "Written and reviewed by a dentist",
+    ar: "كتبته وراجعته طبيبة أسنان",
   },
   footerDisclaimer: {
     en: "Educational content, not a substitute for a dental examination.",

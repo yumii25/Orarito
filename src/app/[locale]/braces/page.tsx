@@ -44,7 +44,7 @@ export default async function Braces({ params }: { params: Promise<{ locale: Loc
               <h3 className="font-display text-[22px] flex gap-2"><Num n={i + 1} />{en ? e : a}</h3>
               <p className="text-muted"><span className="text-ink">{en ? "Why: " : "السبب: "}</span>{en ? we : wa}</p>
               <p className="text-muted"><span className="text-ink">{en ? "Prevent it: " : "الوقاية: "}</span>{en ? pe : pa}</p>
-              <p className="text-[14px] text-olive">{en ? "Contact your orthodontist if it doesn't settle in a week or two. [DENTIST TO CONFIRM]" : "تواصلي مع طبيب التقويم إذا لم يتحسن خلال أسبوع أو اثنين. [تأكيد من الطبيبة]"}</p>
+              <p className="text-[14px] text-olive">{en ? "Contact your orthodontist if it doesn't settle in a week or two." : "تواصلي مع طبيب التقويم إذا لم يتحسن خلال أسبوع أو اثنين. [تأكيد من الطبيبة]"}</p>
             </div>
           </div>
         ))}
@@ -72,7 +72,7 @@ export default async function Braces({ params }: { params: Promise<{ locale: Loc
       <section className="grid gap-3">
         <h2 className="font-display text-[30px]">{en ? "4. Special notes" : "٤. ملاحظات خاصة"}</h2>
         <ul className="grid gap-2 text-muted">
-          <li>{en ? "Whitening during treatment: ask your orthodontist first. [DENTIST TO WRITE]" : "التبييض أثناء العلاج: اسألي طبيب التقويم أولًا. [تكتبه الطبيبة]"}</li>
+          <li>{en ? "Whitening during treatment: ask your orthodontist first." : "التبييض أثناء العلاج: اسألي طبيب التقويم أولًا."}</li>
           <li>{en ? "A bracket breaks: cover sharp edges with wax and call your orthodontist." : "انكسرت حاصرة: غطّي الحواف الحادة بالشمع واتصلي بطبيب التقويم."}</li>
           <li>{en ? "After braces: wear your retainer exactly as instructed." : "بعد التقويم: البسي المثبّت تمامًا كما طُلب منكِ."}</li>
         </ul>

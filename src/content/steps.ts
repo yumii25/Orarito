@@ -1,3 +1,4 @@
+import { scrubContent } from "@/lib/i18n";
 import type { L } from "@/lib/i18n";
 
 // "Show me how" steps (brief §3.2). Status: DRAFT, to be reviewed by the dentist.
@@ -212,3 +213,6 @@ export const steps: Step[] = [
 ];
 
 export const stepBySlug = (s: string) => steps.find((x) => x.slug === s);
+
+// Display copy without review markers (her decision 30 Nov); markers stay in this file for the team.
+scrubContent(steps);

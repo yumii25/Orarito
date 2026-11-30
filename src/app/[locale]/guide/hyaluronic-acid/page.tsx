@@ -26,7 +26,7 @@ export default async function HA({ params }: { params: Promise<{ locale: Locale 
       <dl className="grid gap-5">{sec.map(([e, a, de, da]) => <div key={e} className="border-t hairline pt-3"><dt className="font-display text-[22px]">{en ? e : a}</dt><dd className="text-[17px] leading-relaxed text-muted">{en ? de : da}</dd></div>)}</dl>
       <section className="bg-olive text-cream panel p-7 grid gap-4">
         <h2 className="font-display text-[26px]">{en ? "What the evidence says" : "ماذا تقول الأدلة"}</h2>
-        <div className="grid gap-2"><EvidenceMeter level="studied" locale={locale} dark /><p className="leading-relaxed">{en ? "Some studies suggest benefits for gum comfort and soft-tissue healing; evidence is still developing. [CITATION NEEDED]" : "تشير بعض الدراسات إلى فوائد لراحة اللثة والتئام الأنسجة، والأدلة ما زالت تتطور. [مصدر مطلوب]"}</p></div>
+        <div className="grid gap-2"><EvidenceMeter level="studied" locale={locale} dark /><p className="leading-relaxed">{en ? "Some studies suggest benefits for gum comfort and soft-tissue healing; evidence is still developing." : "تشير بعض الدراسات إلى فوائد لراحة اللثة والتئام الأنسجة، والأدلة ما زالت تتطور."}</p></div>
         <p className="text-on-olive-muted text-[15px]">{en ? "Not yet settled: whether daily use prevents gum disease." : "غير محسوم بعد: هل الاستخدام اليومي يقي من أمراض اللثة."}</p>
       </section>
       <div className="flex flex-wrap gap-4 text-[15px]">

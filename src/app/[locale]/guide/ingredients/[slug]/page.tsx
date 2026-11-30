@@ -26,7 +26,7 @@ export default async function Ingredient({ params }: { params: Promise<{ locale:
       <EvidenceMeter level={x.level} locale={locale} />
       <Byline locale={locale} />
       <dl className="grid gap-5">{rows.map(([k, v]) => <div key={k} className="border-t hairline pt-3"><dt className="text-[13px] text-olive">{k}</dt><dd className="text-[17px] leading-relaxed">{v}</dd></div>)}</dl>
-      <section className="grid gap-2"><h2 className="font-display text-[24px]">{en ? "Products containing it" : "منتجات تحتويه"}</h2><p className="text-muted">{en ? "[PLACEHOLDER: linked from the Kuwait dataset after review]" : "[نص مؤقت: يُربط ببيانات الكويت بعد المراجعة]"}</p></section>
+      
       <section className="grid gap-2"><h2 className="font-display text-[24px]">{en ? "Sources" : "المصادر"}</h2><ul className="text-[14px] text-muted">{x.sources.map((s) => <li key={s}>{s}</li>)}</ul></section>
     </article>
   );

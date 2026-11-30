@@ -168,3 +168,21 @@ export const ingredients: { slug: string; name: L; does: L; level: "established"
   { slug: "xylitol", name: v("Xylitol", "الزيليتول"), does: v("A sugar alcohol that decay bacteria cannot use for energy.", "كحول سكري لا تستطيع بكتيريا التسوّس استخدامه كطاقة."), level: "moderate", goodFor: v("Sugar-free gum after meals.", "علكة بلا سكر بعد الوجبات."), notIdeal: v("Large amounts can upset the stomach. Toxic to dogs.", "الكميات الكبيرة قد تزعج المعدة. سام للكلاب."), notSubstitute: v("Fluoride and brushing.", "الفلورايد والتفريش."), sources: ["[CITATION NEEDED]"] },
   { slug: "cpc", name: v("CPC (cetylpyridinium chloride)", "CPC (كلوريد السيتيل بيريدينيوم)"), does: v("An antibacterial ingredient in some daily mouthwashes.", "مادة مضادة للبكتيريا في بعض الغسولات اليومية."), level: "moderate", goodFor: v("Extra plaque support as part of a full routine.", "دعم إضافي ضد البلاك ضمن روتين كامل."), notIdeal: v("May stain in some people. [VERIFY]", "قد يسبب تصبّغًا لدى البعض. [للتحقق]"), notSubstitute: v("Cleaning between teeth.", "التنظيف بين الأسنان."), sources: ["[CITATION NEEDED]"] },
 ];
+
+// Investor/public view (her decision 30 Nov): never show raw review markers. Strip "[VERIFY…]" / "[PLACEHOLDER…]" (EN + AR)
+// from the displayed text; a spec whose whole value was a marker is hidden. The unverified facts stay listed in this file's
+// comments and in docs/kuwait-market-research-2026-11-25.csv for checking.
+const MARK = /\s*\[(?:VERIFY|PLACEHOLDER|MISSING|للتحقق|نص مؤقت)[^\]]*\]/g;
+function scrub(x: unknown): void {
+  if (Array.isArray(x)) { x.forEach(scrub); return; }
+  if (x && typeof x === "object") {
+    const o = x as Record<string, unknown>;
+    for (const k of Object.keys(o)) {
+      if (typeof o[k] === "string") o[k] = (o[k] as string).replace(MARK, "").trim();
+      else scrub(o[k]);
+    }
+  }
+}
+[categories, products, differences, ingredients].forEach(scrub);
+ingredients.forEach((i) => { i.sources = i.sources.map((x) => x.replace(MARK, "").replace(/\s*\[CITATION NEEDED\]/g, "").trim()).filter(Boolean); });
+products.forEach((p) => { if (Array.isArray((p as { specs?: unknown[] }).specs)) (p as { specs: { value: L }[] }).specs = (p as { specs: { value: L }[] }).specs.filter((r) => r.value.en !== ""); });

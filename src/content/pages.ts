@@ -10,7 +10,7 @@ export const pages: Page[] = [
     { en: "What we believe: oral care is a daily ritual. The mouth is a gateway to beauty, health and healthy ageing. Evidence comes before hype.", ar: "ما نؤمن به: العناية بالفم طقس يومي. والفم بوابة إلى الجمال والصحة والتقدّم الصحي في العمر. والدليل قبل الضجيج." },
     { en: "Our values: scientific honesty · simplicity · beauty from health.", ar: "قيمنا: الأمانة العلمية · البساطة · الجمال من الصحة." },
     { en: "Independence: no company can pay to change a comparison. If we earn a commission on a link, we say so, and it never changes the order or the wording.", ar: "الاستقلالية: لا تستطيع أي شركة أن تدفع لتغيير مقارنة. وإذا حصلنا على عمولة من رابط، نقول ذلك، ولا يغيّر ذلك الترتيب ولا الصياغة." },
-    { en: "Who reviews the content: [FOUNDER_NAME], Dentist. Every article shows its review date and sources.", ar: "من يراجع المحتوى: [FOUNDER_NAME]، طبيبة أسنان. كل مقال يحمل تاريخ مراجعته ومصادره." },
+    { en: "Who reviews the content: a dentist. Every article shows its sources.", ar: "من يراجع المحتوى: طبيبة أسنان. كل مقال يحمل تاريخ مراجعته ومصادره." },
   ] },
   { slug: "how-we-compare", title: { en: "How we compare", ar: "كيف نقارن" }, draft: true, body: [
     { en: "We compare only differences you can verify: head motion, pressure sensor, compatible heads and their local price, battery, ingredients on the label.", ar: "نقارن فقط الفروق التي يمكن التحقق منها: حركة الرأس، حسّاس الضغط، الرؤوس المتوافقة وسعرها المحلي، البطارية، المكوّنات على الملصق." },

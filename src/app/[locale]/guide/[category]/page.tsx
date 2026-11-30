@@ -26,8 +26,8 @@ export default async function CategoryPage({ params }: { params: Promise<{ local
         <div className="grid gap-4">
           <h1 className="font-display text-[42px] leading-tight">{t(c.name, locale)}</h1>
           <dl className="grid gap-3 text-[16px]">
-            <div><dt className="text-[13px] text-olive">{en ? "What it does" : "ماذا تفعل"}</dt><dd>{t(c.does, locale)}</dd></div>
-            <div><dt className="text-[13px] text-olive">{en ? "Who needs it" : "لمن"}</dt><dd>{t(c.who, locale)}</dd></div>
+            {c.does.en && <div><dt className="text-[13px] text-olive">{en ? "What it does" : "ماذا تفعل"}</dt><dd>{t(c.does, locale)}</dd></div>}
+            {c.who.en && <div><dt className="text-[13px] text-olive">{en ? "Who needs it" : "لمن"}</dt><dd>{t(c.who, locale)}</dd></div>}
             <div><dt className="text-[13px] text-olive">{en ? "What it cannot replace" : "ما لا تغني عنه"}</dt><dd>{t(c.cannotReplace, locale)}</dd></div>
           </dl>
           {c.step && <Link href={`/${locale}/show-me-how/${c.step}`} className="btn-secondary justify-self-start">{en ? "Show me how to use it" : "ورّيني طريقة الاستخدام"}</Link>}
@@ -52,14 +52,13 @@ export default async function CategoryPage({ params }: { params: Promise<{ local
               </tbody>
             </table>
           </div>
-          <p className="text-[15px]"><span className="text-olive">{en ? "May suit you more if… " : "قد يناسبكِ أكثر إذا… "}</span>{en ? "[DENTIST TO WRITE: neutral, needs-based guidance for each option]" : "[تكتبه الطبيبة: إرشاد محايد حسب الاحتياج لكل خيار]"}</p>
           <aside className="bg-palesage panel p-5 text-[15px]">{en ? "Dentist's note: technique matters more than the tool." : "ملاحظة الطبيبة: التقنية أهم من الأداة."}</aside>
         </section>
       )}
 
-      <section className="grid gap-6">
+      {list.length > 0 && <section className="grid gap-6">
         <h2 className="font-display text-[30px]">{en ? "Where to find them in Kuwait" : "أين تجدينها في الكويت"}</h2>
-        {list.length === 0 && <p className="text-muted">{en ? "[PLACEHOLDER] Kuwait research for this category is pending." : "[نص مؤقت] بحث السوق لهذه الفئة قيد الإنجاز."}</p>}
+        
         {list.map((p) => (
           <article key={p.id} className="grid gap-2">
             <Link href={`/${locale}/guide/product/${p.id}`} className="font-display text-[22px] underline-offset-4 hover:underline">{p.brand} {p.name}</Link>
@@ -67,7 +66,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ local
           </article>
         ))}
         <p className="text-[13px] text-muted border-t hairline pt-4">{en ? "Independence: no company can pay to change this page. Some links may earn a commission; it never changes the order or the wording. " : "الاستقلالية: لا تستطيع أي شركة أن تدفع لتغيير هذه الصفحة. قد نحصل على عمولة من بعض الروابط، ولا يغيّر ذلك الترتيب ولا الصياغة. "}<Link href={`/${locale}/p/affiliate-disclosure`} className="underline">{en ? "Disclosure" : "الإفصاح"}</Link></p>
-      </section>
+      </section>}
     </div>
   );
 }
