@@ -1,0 +1,22 @@
+# /en/guide/tongue-cleaners
+## SECTIONS
+grid.md:grid-cols-[1.2fr_1fr].gap-8
+grid.gap-6
+## MEDIA
+img /img/tools-tongue-01.jpg | alt: Copper and steel tongue cleaners on linen
+## WORDS
+Tongue cleaners
+What it does
+Remove coating from the tongue's surface.
+Who needs it
+Anyone who wants a fresher-feeling mouth.
+What it cannot replace
+Brushing and cleaning between teeth.
+Show me how to use it
+Where to find them in Kuwait
+Arta Copper tongue scraper
+Pharmazone · In stock
+3.510 KWD
+View
+Last checked 2026-11-25
+Independence: no company can pay to change this page. Some links may earn a commission; it never changes the order or the wording. Disclosure

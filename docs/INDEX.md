@@ -133,3 +133,6 @@ If a file is not listed here, add it here in the same commit.
 - CHATGPT-INBOX.md (repo root): the one list of what Claude needs from ChatGPT, in order (30 Nov).
 - TASKS-WHO-DOES-WHAT.md: who does what to make the site live (Yumna · ChatGPT · Claude), 30 Nov.
 - docs/05-content/CHATGPT-TASK-11-doctorsaliva-quiz-reverse-30nov.md: ChatGPT brief, reverse-engineer Doctor Saliva's Test Navigator for Orarito's email sign-up (30 Nov).
+
+- `docs/qa/site-snapshot/` + `scripts/qa/site-snapshot.js`: the approved baseline of every English page (words, photos, sections); `--check` before every push.
+- `docs/proposals/PARKED.md`: ideas parked during another task.

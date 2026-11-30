@@ -1,0 +1,10 @@
+# /en/awareness
+## SECTIONS
+mx-auto.max-w-3xl.px-5
+## MEDIA
+img /img/dyson-story-portrait.jpg | alt: A woman using a camera toothbrush
+## WORDS
+WHAT WE WERE TOLD
+Nine beliefs we were taught. Not all of them hold.
+No judgement, only reasons. Every answer comes with its why.
+TEST MY INSTINCTS

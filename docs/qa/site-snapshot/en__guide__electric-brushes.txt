@@ -1,0 +1,57 @@
+# /en/guide/electric-brushes
+## SECTIONS
+grid.md:grid-cols-[1.2fr_1fr].gap-8
+grid.gap-4
+grid.gap-6
+## MEDIA
+img /img/tools-electric-01.jpg | alt: A cream electric toothbrush on its charging base with a spare brush head, on travertine by a mirror
+## WORDS
+Electric brushes
+What it does
+Move the bristles for you; many add a timer and pressure sensor.
+Who needs it
+Anyone; helpful if you tend to brush too hard or too fast.
+What it cannot replace
+Cleaning between the teeth.
+Show me how to use it
+Side by side
+Sample data · verify before publishing
+Oral-B iO2	Philips Sonicare 2100 Series (HX3651/12)	Oral-B Pro 1000
+1
+Head motion
+Oscillating-rotating (round head)	Sonic (side-to-side)	Oscillating-rotating (round head)
+2
+Modes
+3 (per listing)	—	—
+3
+Plug
+—	—	US plug on import listing
+Dentist's note: technique matters more than the tool.
+Where to find them in Kuwait
+Oral-B iO2
+Lulu Hypermarket KW · Listed
+23.990 KWD
+View
+Last checked 2026-11-25
+Philips Sonicare 2100 Series (HX3651/12)
+Lulu Hypermarket KW · Listed
+16.900 KWD
+View
+Last checked 2026-11-25
+Oral-B Pro 1000
+Tilga · Listed
+16.500 KWD
+View
+Last checked 2026-11-25
+Desertcart KW · In stock
+25.970 KWD
+View
+Last checked 2026-11-25
+Philips Sonicare ProtectiveClean 5300 (HX6423/34)
+Tilga · Listed
+43.500 KWD
+View
+Last checked 2026-11-25
+Dyson CameraJet
+Not found in Kuwait in our last check.
+Independence: no company can pay to change this page. Some links may earn a commission; it never changes the order or the wording. Disclosure

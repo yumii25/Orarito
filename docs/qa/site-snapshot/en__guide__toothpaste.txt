@@ -1,0 +1,45 @@
+# /en/guide/toothpaste
+## SECTIONS
+grid.md:grid-cols-[1.2fr_1fr].gap-8
+grid.gap-4
+grid.gap-6
+## MEDIA
+img /img/tools-toothpaste-01.jpg | alt: A swirl of toothpaste texture on stone
+## WORDS
+Toothpaste
+What it does
+Explained by ingredient, not ranked by brand.
+Who needs it
+Everyone; fluoride is the reference for cavity protection.
+What it cannot replace
+Technique.
+Show me how to use it
+Side by side
+Sample data · verify before publishing
+Marvis Sensitive Gums Gentle Mint 75 ml	Marvis Whitening Mint 85 ml
+1
+Purpose
+Sensitive gums (per brand listings)	Surface stains (per brand listings)
+2
+Key ingredients
+Fluoride + hyaluronic acid (per listings)	Silica abrasives + fluoride + xylitol (per listings)
+3
+Sensitive TEETH?
+No desensitising agent such as potassium nitrate is listed: it is for gums, not tooth sensitivity	—
+Dentist's note: technique matters more than the tool.
+Where to find them in Kuwait
+Marvis Sensitive Gums Gentle Mint 75 ml
+Pinoy Hyper · Listed (search result)
+2.490 KWD
+View
+Last checked 2026-11-25
+Moon Kuwait · Listed (search result)
+Check price at store
+View
+Last checked 2026-11-25
+Marvis Whitening Mint 85 ml
+Pinoy Hyper · Listed
+2.490 KWD
+View
+Last checked 2026-11-25
+Independence: no company can pay to change this page. Some links may earn a commission; it never changes the order or the wording. Disclosure

@@ -9,6 +9,12 @@ Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthet
 1. **No artifact before the content is approved.** Never build, publish or update any artifact, page, mock, preview or render before she has approved the CONTENT itself (the words and the idea). Content first, her yes, then build.
 2. **Stay aligned with the reference (SAMA) and change nothing without her approval.** Every build follows the approved reference and the approved versions; nothing approved (copy, colours, layout, sections, images, the Home carousel) is changed, added or removed without her explicit yes.
 
+## WORK LOOP (her order 30 Nov: "every new info in the chat breaks other things"; method = docs/method/method-instructions-dentral-guide.md)
+1. ONE task at a time, taken from the top of docs/STATUS-BOARD.md. Finish it, report "done / next", then the next one.
+2. Every new message from her is sorted first: (a) answers the current task → apply it; (b) a new idea or another page → one line in docs/proposals/PARKED.md, tell her "parked", keep going; (c) it would change something already approved → say in one line exactly what it changes and wait for her yes.
+3. Before every push: `node scripts/qa/site-snapshot.js --check` (site running locally on :3401). Any page that changed and is NOT the current task = stop and fix before pushing. After her yes on a change: `--save` to update the baseline.
+4. Every paid generation gets a line in docs/logs/cost-log.csv.
+
 Map of every document: docs/INDEX.md (add any new file there).
 **SITE STRUCTURE (her words 28 Nov late):** Oral boutique = the THINGS we use (toothpaste, brushes, floss, interdental brushes, water flossers, mouthwash: every routine tool). Ritual = the WAY of doing it / the habits; ALL methods live here (right brushing, right flossing, every technique) + the "how to deal with" pages (bad breath, dry mouth, bleeding, sensitivity). Oral Lab = the oral microbiome + the mouth's relation to the rest of the body.
 **LIVE SITE (29 Nov): https://orarito.vercel.app (password-protected Prototype Mode; auto-deploys from main). Whisper It saves to Supabase (table whisper_questions).**
