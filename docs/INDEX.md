@@ -143,3 +143,4 @@ If a file is not listed here, add it here in the same commit.
 - `docs/07-images/logo-vs-photos-opinion-30nov.md`: visual director opinion on photos that carry the name vs the approved logo.
 - `docs/05-content/CHATGPT-TASK-12-home-identity-30nov.md`: prompt for ChatGPT to write the Home identity magazine script (her order 30 Nov).
 - `docs/ar/ARABIC-WORKPLAN-30nov.md` + `docs/ar/source-en/`: Arabic plan, ChatGPT prompt and the English text of every live page.
+- `docs/06-design/CLAUDE-DESIGN-BRIEF-contrast-readability-30nov.md` + ref-home-*/ref-oral-lab-* screenshots: brief for Claude Design to fix the pale / low-contrast look (friends feedback).
