@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: { default: BRAND_NAME, template: `%s · ${BRAND_NAME}` },
     description: locale === "ar"
       ? "اعرفي فمكِ كما تعرفين بشرتك: خطوة واحدة صحيحة الليلة، بشرح طبيبة أسنان، بلغتك."
-      : "Understand your mouth the way you understand your skin: one correct step tonight, explained by a dentist, in your language.",
+      : "Orarito is the oral care guide for every chapter of a woman’s life: the daily ritual, the tools, the science of your mouth.",
     robots: ALLOW_INDEX ? undefined : { index: false, follow: false },
     // Approved logo set (Claude Design, 30 Nov): files in public/brand, favicon.ico in public/
     icons: {

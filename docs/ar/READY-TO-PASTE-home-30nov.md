@@ -86,6 +86,10 @@ I am the dentist among us, and I am one of us: I stand at the same shelf and ask
 
 ---
 
+=====================  3b. NEW IDENTITY LINE (her pick, to be added under the hero button; write its Arabic too)  =====================
+"Orarito is the oral care guide for every chapter of a woman's life."
+(Arabic: one calm line, same feeling; "guide" = دليل; "chapter" = مرحلة/فصل, choose the most natural.)
+
 =====================  4. THE PAGE TO ADAPT: THE HOME PAGE (English, as it is live)  =====================
 # SOURCE (English) · /en
 Title tag: Orarito

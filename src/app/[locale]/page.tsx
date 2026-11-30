@@ -44,6 +44,12 @@ export default async function Home({ params }: { params: Promise<{ locale: Local
               <Reveal delay={300}>
                 <Link href={L("daily-ritual") + "#evening"} className="btn-hero mt-1">Start tonight&rsquo;s step</Link>
               </Reveal>
+              {/* Identity line ADDED under the hero button (her pick 30 Nov, option 1; the hero itself is unchanged). Friends did not understand what Orarito is. */}
+              <Reveal delay={450}>
+                <p className="font-display text-[19px] md:text-[24px] leading-snug max-w-xl" style={{ textShadow: "0 1px 10px rgba(0,0,0,.5)" }}>
+                  Orarito is the oral care guide for every chapter of a woman&rsquo;s life.
+                </p>
+              </Reveal>
             </div>
           ) : (
             <Reveal>
