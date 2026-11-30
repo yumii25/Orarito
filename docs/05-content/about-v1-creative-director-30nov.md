@@ -1,7 +1,7 @@
 # About page v1 · creative director · 30 Nov 2026 (ENGLISH ONLY, Arabic hidden on the site)
 Status: DRAFT, waits her yes. Replaces the live `about` entry in src/content/pages.ts (the "oral-care platform, led by a dentist" text, "Independence" heading, "a dentist" plain).
 Basis: her 30 Nov decision (About led by her name, Doctor Saliva hero pattern), the approved About text (her yes 30 Nov), her ChatGPT draft (ideas only), Dr. Reem Nouman's "gap" idea in her words.
-Never used: "platform", "independent", "a dentist in Kuwait", "!", numbers, medical claims. Degree letters left as [CREDENTIAL LINE: double specialty, orthodontics + aesthetic dentistry; her pick of highlight 1 or 2 pending] for her.
+Never used: "platform", "independent", "a dentist in Kuwait", "!", numbers, medical claims. Credentials (her words 30 Nov): "aesthetic dentist and orthodontist" (double specialty, in this order).
 
 THE IDEA: Doctor Saliva opens with a person who explains. We open with a person who LISTENED. The page is the story of the questions women asked her in the chair, and the one calm room she built to answer them. Feeling first (the confession), then the why (the chair, the gap), then what she does tonight (come with a concern, leave with tonight's step).
 
@@ -9,21 +9,29 @@ THE IDEA: Doctor Saliva opens with a person who explains. We open with a person 
 
 ## 1. HERO (Doctor Saliva pattern)
 
-Mirror: DS "CLINICIAN-LED · EVIDENCE-INFORMED" / "Your Saliva. Your Health." / "I'm Dr. Neusha Najafi, DDS — founder of Doctor Saliva, an educational platform on… Explore how your mouth connects to…"
+Mirror: DS "CLINICIAN-LED · EVIDENCE-INFORMED" / "Your Saliva. Your Health." / "I'm Dr. Neusha Najafi, DDS — founder of Doctor Saliva, an educational platform on saliva diagnostics, the oral microbiome, and oral-systemic health. Explore how your mouth connects to fertility, pregnancy, menopause, and heart health."
 
 Eyebrow (caps): DENTIST-LED · EVIDENCE-INFORMED
 Headline (two short sentences, one italic key word): Your smile. Your *ritual*.
 
-### Option A
-I'm Dr. Yumna Aboughaly, [CREDENTIAL LINE: double specialty, orthodontics + aesthetic dentistry; her pick of highlight 1 or 2 pending], and founder of Orarito: one calm room where the method, the tools and the science of oral care come together. Come with a concern, and leave knowing what to do at the sink tonight.
-- Idea: says what Orarito IS in one image ("one calm room", her approved words), then the benefit.
-- Job: trust in the first five words (her name + both specialties), then a promise she can act on tonight.
+Hero sentence v2 (her feedback 30 Nov: as simple as Doctor Saliva; credentials "aesthetic dentist and orthodontist"; must say "founder of Orarito"; no explaining of the specialties). Structure: I'm [name], [credentials] — founder of Orarito, [what it is]. [Explore sentence].
 
-### Option B (PICK)
-I'm Dr. Yumna Aboughaly, [CREDENTIAL LINE: double specialty, orthodontics + aesthetic dentistry; her pick of highlight 1 or 2 pending]. I founded Orarito to give your smile the ritual your skin already has: the method, the tools and the science, gathered in one calm room. Explore what your mouth is telling you, and what to do about it tonight.
-- Idea: carries the approved core line ("your smile deserves the ritual your skin already has") into her own voice, so the hero IS the brand idea, signed by her.
-- Job: oral care as skincare is said in the first screen, by the person who stands behind it; ends on curiosity ("what your mouth is telling you") and the execution ("tonight"), like Doctor Saliva's "Explore how…".
-- Why B over A: A describes a place; B gives her a reason to care and a reason to scroll.
+### Option 1 (PICK) · 33 words
+I'm Dr. Yumna Aboughaly, aesthetic dentist and orthodontist — founder of Orarito, where oral care becomes a ritual, as considered as your skincare. Explore the method, the tools and the science behind your smile.
+- Idea: the brand idea (oral care as skincare) in one short phrase, then three things she can explore, like Doctor Saliva's list.
+- Job: she knows who, what and why in one breath; "your skincare" makes it hers.
+
+### Option 2 · 33 words
+I'm Dr. Yumna Aboughaly, aesthetic dentist and orthodontist — founder of Orarito, a dentist-written guide to the ritual your smile deserves. Explore the right method, the right tools and what your mouth is telling you.
+- Idea: closest to Doctor Saliva's "an educational … on" (a guide, written by a dentist), and ends on curiosity.
+- Job: trust first ("dentist-written"), then the pull ("what your mouth is telling you").
+
+### Option 3 · 32 words
+I'm Dr. Yumna Aboughaly, aesthetic dentist and orthodontist — founder of Orarito, the oral care ritual your skin already taught you. Explore how to care for your smile tonight, step by step, tool by tool.
+- Idea: she already knows how to care for her skin; Orarito brings that habit to her smile.
+- Job: makes the new feel familiar, then ends on the execution ("tonight").
+
+Why Option 1: it is the simplest to read aloud, names the brand idea without explaining it, and the Explore sentence mirrors Doctor Saliva's three-part list.
 
 Buttons: [Start tonight's step] (approved CTA, solid) · [Whisper it] (outline, approved button text)
 Chips (like DS's four pills): THE RITUAL · ORAL BOUTIQUE · ORAL LAB · WHISPER IT
@@ -34,7 +42,7 @@ Chips (like DS's four pills): THE RITUAL · ORAL BOUTIQUE · ORAL LAB · WHISPER
 
 Title: It began in my chair. *With the questions women ask quietly.*
 
-Body (approved text, moved into her story where it reads naturally; changes marked in section 9):
+Body (approved text, moved into her story where it reads naturally; changes marked in section 10):
 
 We have a confession: for years, our skin got the whole evening, and our smile got the last minute of it.
 
@@ -86,7 +94,7 @@ Three doors (three cards, cream/stone, each with its tab icon):
 
 - Idea: the approved belief line becomes the title; the three nav places become three doors of the same room (her site structure, 28 Nov).
 - Job: turns the story into a map; every card is a click with a benefit.
-- Note: approved sentence "We believe your smile deserves…" is split: "We believe" dropped from the title (see section 9).
+- Note: approved sentence "We believe your smile deserves…" is split: "We believe" dropped from the title (see section 10).
 
 ---
 
@@ -170,7 +178,7 @@ Button: [Start tonight's step]
 ---
 
 ## OPEN for her
-- [CREDENTIAL LINE: double specialty, orthodontics + aesthetic dentistry; her pick of highlight 1 or 2 pending] after her name.
+- Hero sentence: her pick of Option 1, 2 or 3.
 - Her small photo file.
 - Eyebrow "DENTIST-LED · EVIDENCE-INFORMED": "dentist" here is a compound, not plain "a dentist"; say if it reads too plain.
 - "at seventy" stays from her own draft; it is an image, not a claim.
