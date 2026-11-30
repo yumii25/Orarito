@@ -1,0 +1,19 @@
+# /en/guide/ingredients/xylitol
+## SECTIONS
+grid.gap-2
+## MEDIA
+## WORDS
+Ingredient
+Xylitol
+Evidence:
+Moderate
+Written and reviewed by a dentist
+What it does
+A sugar alcohol that decay bacteria cannot use for energy.
+Good for
+Sugar-free gum after meals.
+Not ideal for
+Large amounts can upset the stomach. Toxic to dogs.
+Not a substitute for
+Fluoride and brushing.
+Sources

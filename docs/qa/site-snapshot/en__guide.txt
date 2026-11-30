@@ -1,0 +1,96 @@
+# /en/guide
+## SECTIONS
+grid.gap-4
+grid.md:grid-cols-2.gap-4
+grid.gap-4
+grid.gap-4
+grid.gap-4
+## MEDIA
+img /img/tools-manual-orarito.jpg | alt: A cream Orarito manual toothbrush standing on a travertine disc in warm window light
+img /img/tools-electric-01.jpg | alt: A cream electric toothbrush on its charging base with a spare brush head, on travertine by a mirror
+img /img/tools-heads-01.jpg | alt: Three replacement brush heads
+img /img/poster-between-the-teeth.jpg | alt: Hands guiding floss on a dental model
+img /img/tools-between-01.jpg | alt: A strand of floss and an interdental brush on ceramic
+img /img/tools-waterflosser-01.jpg | alt: A water flosser beside a glass of water
+img /img/tools-tongue-01.jpg | alt: Copper and steel tongue cleaners on linen
+img /img/tools-toothpaste-01.jpg | alt: A swirl of toothpaste texture on stone
+img /img/tools-mouthwash-amber.jpg | alt: An amber mouthwash bottle with a dosing cup on a stone bathroom counter, olive plant and bamboo toothbrushes
+img /img/tools-ortho-01.jpg | alt: Braces and aligner care tools laid out like a set
+img /img/glp1-water-01.jpg | alt: A woman sipping water in morning light
+img /img/tools-hygiene-tablet.jpg | alt: A hand drops a cleaning tablet into a sage cup beside a travertine basin and two toothbrushes
+## WORDS
+The guide
+Every tool your routine might need, with verifiable differences and where to find it in Kuwait. Technique matters more than the tool.
+By tool
+Manual brushes
+Electric brushes
+Replacement heads
+Floss and floss picks
+Interdental brushes
+Water flossers
+Tongue cleaners
+Toothpaste
+Mouthwash
+Braces & aligners care
+Dry mouth products
+Tool hygiene
+High priority
+Which mouthwash fits my situation?
+Featured
+Hyaluronic acid in your mouth: what it can and can't do
+What's the difference?
+Toothpaste vs mouthwash vs floss
+Manual vs electric; oscillating vs sonic
+Floss vs interdental brush vs water flosser
+Daily vs therapeutic mouthwash
+Ingredients
+Fluoride
+Nano-hydroxyapatite
+Hyaluronic acid
+Xylitol
+CPC (cetylpyridinium chloride)
+By brand
+Arta
+:
+Copper tongue scraper
+Biotene
+:
+Gentle Oral Rinse
+Curaprox
+:
+CS 1560 Soft
+Dyson
+:
+CameraJet
+Gengigel
+:
+Mouthrinse 150 ml
+Marvis
+:
+Sensitive Gums Gentle Mint 75 ml
+,
+Whitening Mint 85 ml
+Oral-B
+:
+iO2
+,
+Pro 1000
+,
+iO Ultimate Clean heads (2)
+,
+Cross Action EB50-4
+Philips Sonicare
+:
+2100 Series (HX3651/12)
+,
+ProtectiveClean 5300 (HX6423/34)
+,
+C2 Optimal Plaque Control (HX9023/65)
+,
+Compact Flosser 1000 (HX3333)
+TePe
+:
+Original Red 0.5 mm (6)
+Waterpik
+:
+Cordless Express (WF-02)

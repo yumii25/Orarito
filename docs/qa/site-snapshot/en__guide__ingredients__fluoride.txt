@@ -1,0 +1,19 @@
+# /en/guide/ingredients/fluoride
+## SECTIONS
+grid.gap-2
+## MEDIA
+## WORDS
+Ingredient
+Fluoride
+Evidence:
+Established
+Written and reviewed by a dentist
+What it does
+Strengthens enamel and helps prevent decay.
+Good for
+Everyone, at the right strength for age.
+Not ideal for
+Swallowing large amounts; follow age guidance.
+Not a substitute for
+Brushing technique.
+Sources

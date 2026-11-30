@@ -1,0 +1,27 @@
+# /en/guide/manual-brushes
+## SECTIONS
+grid.md:grid-cols-[1.2fr_1fr].gap-8
+grid.gap-6
+## MEDIA
+img /img/tools-manual-orarito.jpg | alt: A cream Orarito manual toothbrush standing on a travertine disc in warm window light
+## WORDS
+Manual brushes
+What it does
+Clean every surface when used with good technique.
+Who needs it
+Anyone. Choose soft bristles.
+What it cannot replace
+Cleaning between the teeth.
+Show me how to use it
+Where to find them in Kuwait
+Curaprox
+CS 1560 Soft
+Lulu Hypermarket KW
+·
+Listed
+3.530 KWD
+View
+Last checked
+2026-11-25
+Independence: no company can pay to change this page. Some links may earn a commission; it never changes the order or the wording.
+Disclosure

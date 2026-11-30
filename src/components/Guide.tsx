@@ -75,7 +75,7 @@ function When({ items, title = "When to see your dentist" }: { items: { level: s
 
 export type RitualGuideT = {
   slug: string; tab: string; name: string; title: string; dek: string; routine: string[];
-  blocks: { q: string; title: string; body: string[]; strength: string; np: string; source: string; img?: string; imgAlt?: string; imgPos?: string; imgWide?: boolean; hero?: boolean }[];
+  blocks: { q: string; title: string; body: string[]; strength: string; np: string; source: string; img?: string; imgAlt?: string; imgPos?: string; imgWide?: boolean; imgSmall?: boolean; hero?: boolean }[];
   extras: { heading: string; items: string[] }[]; compare: { head: string[]; rows: string[][] } | null;
   myths: { myth: string; know: string }[]; tonight: string; routinePhotos?: string[][]; heroImg?: string[]; when: { level: string; text: string }[]; method: { name: string; text: string }[];
 };
@@ -173,7 +173,7 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
               <Reveal delay={450}>
                 {b.img && (
                   /* eslint-disable-next-line @next/next/no-img-element */
-                  <img src={BASE + b.img} alt={b.imgAlt || ""} loading="lazy" style={{ objectPosition: b.imgPos || "60% 40%" }} className={b.imgWide ? "mt-6 mb-2 panel w-full aspect-[16/9] object-cover" : "mt-6 md:mt-4 md:float-right md:ms-8 md:mb-4 panel w-full max-w-[420px] md:w-[40%] aspect-[4/5] object-cover"} />
+                  <img src={BASE + b.img} alt={b.imgAlt || ""} loading="lazy" style={{ objectPosition: b.imgPos || "60% 40%" }} className={b.imgSmall ? "mt-6 md:mt-4 md:float-right md:ms-8 md:mb-4 panel w-full max-w-[528px] md:w-[44%] aspect-[16/9] object-cover" : b.imgWide ? "mt-6 mb-2 panel w-full aspect-[16/9] object-cover" : "mt-6 md:mt-4 md:float-right md:ms-8 md:mb-4 panel w-full max-w-[420px] md:w-[40%] aspect-[4/5] object-cover"} />
                 )}
                 {b.body.map((p, k) => <p key={k} className="mt-4 text-[17px] md:text-[19px] leading-relaxed font-light"><Rich text={p} /></p>)}
                 {b.strength && <p className="mt-5 caps-label text-olive">Strength · {b.strength}</p>}

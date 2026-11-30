@@ -33,7 +33,7 @@
     "img": "/img/rinse-tap-brush.gif",
     "imgAlt": "Tap water running over toothpaste on a bamboo toothbrush, an Orarito tube behind",
     "imgPos": "50% 50%",
-    "imgWide": true
+    "imgSmall": true
    },
    {
     "q": "Does whitening toothpaste actually whiten?",

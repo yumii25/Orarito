@@ -1,0 +1,13 @@
+# /en/guide/braces-aligners
+## SECTIONS
+grid.md:grid-cols-[1.2fr_1fr].gap-8
+## MEDIA
+img /img/teen-braces-01.jpg | alt: A smiling teenager with braces
+## WORDS
+Braces & aligners care
+What it does
+Tools for cleaning around brackets and caring for trays.
+Who needs it
+Anyone in orthodontic treatment.
+What it cannot replace
+Your orthodontist's instructions.

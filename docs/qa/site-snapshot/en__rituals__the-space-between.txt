@@ -1,0 +1,197 @@
+# /en/rituals/the-space-between
+## SECTIONS
+rt-base.py-16.md:py-20
+rt-base.py-14.md:py-20
+tex-cream.py-14.md:py-20
+rt-base.py-14.md:py-20
+tex-cream.py-14.md:py-20
+rt-base.py-14.md:py-20
+tex-cream.border-t.hairline
+tex-cream.border-t.hairline
+moment-mocha.py-16.md:py-24
+## MEDIA
+img /img/banner-pink-sink.jpg
+img /img/poster-between-the-teeth.jpg | alt: Floss
+img /img/tools-between-01.jpg | alt: Interdental brush
+img /img/tools-waterflosser-01.jpg | alt: Water flosser
+## WORDS
+Your Toothpaste
+Your Brush
+The Space Between
+The Tongue
+Rinse & Care
+The Miswak
+Natural Oils
+THE RITUAL ·
+THE SPACE BETWEEN
+Every space has its own
+tool
+.
+It caught at lunch, or the floss came out pink. That small surprise is where better care begins.
+Prototype · content under medical review
+The
+routine
+Floss
+Interdental brush
+Water flosser
+01
+Brush first: fluoride toothpaste, two minutes, spit.
+02
+Floss or tape where teeth sit tight, curved into a C shape against each tooth.
+03
+A small interdental brush wherever it slides in without forcing.
+04
+If a spot bleeds, clean it gently again tomorrow. Do not skip it.
+05
+Twice a day: after the morning brush and after the night brush.
+01
+“
+Wasn't flossing proven useless?
+”
+The advice is unanimous. The trials are
+quieter
+.
+Every major body, from UK guidance to the European gum specialists, says: clean between your teeth every day. The trials behind that advice are short and rated low certainty, partly because people find it hard to do well. Weak evidence is not negative evidence: the experts say people who clean correctly may still benefit.
+Strength ·
+Moderate
+Not proven
+That it prevents decay between the teeth. No trial has shown it either way.
+Source:
+Cochrane, 35 trials (2019) · European Federation of Periodontology (2016)
+02
+“
+Which is better, floss or the little brushes?
+”
+Where it fits, the brush
+wins
+.
+Where a small interdental brush slides in without force, it usually cleans better than floss. UK and European guidance now recommend it first. Where teeth sit tight, floss or tape is the tool. Young, healthy gums may simply have no room for a brush, so never force one in.
+Strength ·
+Moderate
+Not proven
+The long-term benefit. Most trials lasted one to three months.
+Source:
+Cochrane, 9 trials (2019) · European Federation of Periodontology (2015) · UK Delivering Better Oral Health (2025)
+03
+“
+How do I know which size is mine?
+”
+Snug, never
+forced
+.
+The right brush fills the space and slides in without force: no bending, no pain. Many mouths need more than one size, and sizes change as gums heal. Your first size is best chosen with your dentist or hygienist, who can also show you how.
+Strength ·
+Established
+Source:
+UK Delivering Better Oral Health (2025) · NHS, the UK National Health Service (2025) · European Federation of Periodontology (2016)
+04
+“
+Can a water flosser replace floss?
+”
+A beautiful addition. Never a
+substitute
+.
+For bleeding gums, recent reviews put water flossers roughly level with floss, and ahead of brushing alone, in the short term. For plaque, they are weaker. They suit braces, bridges, implants, hands that find floss hard, and anyone who stopped flossing because it bled. They never replace brushing.
+Strength ·
+Moderate
+Not proven
+Any effect beyond a few months, or on plaque. Manufacturers fund many of these trials.
+Source:
+review of 16 trials (2023) · review of 18 trials (2025)
+05
+“
+I started flossing and my gums bleed. Am I hurting them?
+”
+It bleeds because it was already
+inflamed
+.
+Healthy gums do not bleed from gentle cleaning; inflamed gums do. The bleeding is the inflammation showing itself, and gentle daily cleaning is what lets it settle. Stopping is the one thing that keeps it that way. If it hurts, check the tool: a brush that bends or hurts is too big.
+Strength ·
+Established
+Not proven
+How long it takes to settle. No guideline gives a number.
+Source:
+NHS (2026) · American Dental Association (2026)
+Side by
+side
+Evidence:
+●●●
+established ·
+●●○
+moderate ·
+●○○
+still being studied
+Floss or dental tape
+Moderate to low
+Best for
+Tight contacts; healthy narrow spaces
+Watch out
+Hard to do well; the C shape matters; waxed and unwaxed work equally well
+Floss picks and holders
+Still being studied
+Best for
+Hands that struggle; on the go
+Watch out
+The evidence is a handful of small trials
+Interdental brushes
+Moderate
+Best for
+Spaces they fit without force; gaps; gums pulling back; treated gum disease; under a brace wire
+Watch out
+Size must match; often more than one size; never forced into healthy tight spaces
+Water flosser
+Moderate
+Bleeding, short term) · Still being studied (plaque
+Best for
+An addition with braces, bridges, implants, or after bleeding made you stop
+Watch out
+Not a replacement for brushing
+Air flosser
+Still being studied
+Best for
+Preference
+Watch out
+No evidence it beats floss
+Soft rubber picks
+Still being studied
+Best for
+Comfort; travel; when brushes feel harsh
+Watch out
+Half the trials were paid for by one maker
+Dental wood sticks
+Still being studied
+Best for
+Occasional use in open spaces
+Watch out
+Not the same as a food toothpick
+What you heard. What we
+know
+.
+Myth
+“
+If it bleeds, stop and let it heal.
+”
+What we know
+Bleeding is a sign of inflammation; gentle daily cleaning is what lets it settle.
+Myth
+“
+A water flosser replaces brushing.
+”
+What we know
+It neither replaces brushing nor makes up for brushing done poorly.
+Myth
+“
+A wooden toothpick does the same job.
+”
+What we know
+The NHS advises against wooden toothpicks for trapped food.
+TONIGHT
+Before the brush, one quiet pass through every space. Then let the brush finish.
+Start tonight’s step
+When to see your dentist
+Today
+gums that are very sore and swollen; a tooth that feels loose; bleeding with fever or a swollen face.
+Within a week
+one space that bleeds heavily every time; a space that traps food and is sore, or shows a dark spot; bleeding gums if you are pregnant or living with diabetes.
+At your next check-up
+bleeding that is getting less with daily cleaning; to choose your brush sizes; floss that shreds in the same place.

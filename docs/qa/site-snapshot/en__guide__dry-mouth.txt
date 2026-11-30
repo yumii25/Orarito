@@ -1,0 +1,26 @@
+# /en/guide/dry-mouth
+## SECTIONS
+grid.md:grid-cols-[1.2fr_1fr].gap-8
+grid.gap-6
+## MEDIA
+img /img/glp1-water-01.jpg | alt: A woman sipping water in morning light
+## WORDS
+Dry mouth products
+What it does
+Moisturise and soothe a dry mouth.
+Who needs it
+Dry mouth from medicines, including GLP-1, or other causes.
+What it cannot replace
+Finding the cause with your doctor.
+Where to find them in Kuwait
+Biotene
+Gentle Oral Rinse
+Tilga
+·
+Listed
+5.500 KWD
+View
+Last checked
+2026-11-25
+Independence: no company can pay to change this page. Some links may earn a commission; it never changes the order or the wording.
+Disclosure
