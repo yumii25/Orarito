@@ -139,3 +139,4 @@ If a file is not listed here, add it here in the same commit.
 - `docs/05-content/legal/privacy-policy-v2-30nov.md`: privacy policy v2 (brand voice, future-ready), waits her yes.
 - `docs/05-content/legal/privacy-intro-hook-v1-30nov.md`: privacy page intro hook (Vogue + L'Oréal reverse-engineered), waits her yes.
 - `docs/06-design/CLAUDE-DESIGN-BRIEF-privacy-page-30nov.md` + docs/06-design/ref-*-for-claude-design.jpg: brief for Claude Design (privacy page).
+- `docs/06-design/CLAUDE-DESIGN-BRIEF-logo-icon-share-30nov.md` + ref-room-wall-sign-for-claude-design.jpg: brief for Claude Design (logo set, tab icon, share picture).
