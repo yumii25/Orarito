@@ -4,12 +4,12 @@ grid.gap-3
 grid.gap-3
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /img/dyson-story-portrait.jpg | alt: A woman using a camera toothbrush
 ## WORDS
 Electric brushes
 Dyson
 CameraJet
 Sample data · verify before publishing
-Product photo: our own shoot or official media kit (pending)
 Verifiable specs
 1
 Head motion
