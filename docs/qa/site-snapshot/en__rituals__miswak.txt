@@ -13,6 +13,7 @@ moment-mocha.py-16.md:py-24
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
 img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/ritual-miswak.jpg
+img /img/miswak-natural-flatlay-01.jpg | alt: Miswak
 ## WORDS
 Your Toothpaste
 Your Brush
@@ -30,6 +31,7 @@ It lives in your handbag, by the prayer mat, in your father's pocket. It counts,
 Prototype · content under medical review
 The
 routine
+Miswak
 01
 Morning and night: brush with fluoride toothpaste. Spit, do not rinse.
 02

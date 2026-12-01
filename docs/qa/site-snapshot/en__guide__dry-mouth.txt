@@ -5,7 +5,7 @@ grid.gap-6
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
 img /brand/orarito-logo-short-mocha.svg | alt: Orarito
-img /img/glp1-water-01.jpg | alt: A woman sipping water in morning light
+img /img/dry-mouth-night-01.jpg | alt: A woman awake at night in bed, a glass of water on the bedside table
 ## WORDS
 Dry mouth products
 What it does
