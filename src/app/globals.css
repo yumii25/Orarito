@@ -148,13 +148,20 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 @media (prefers-reduced-motion: reduce) { .curtain { background-attachment: scroll; } }
 /* Sage card: her plaster texture re-toned to #969D7D (approved supporting green), ink text. */
 .sage-card { background-color: var(--color-sagegreen); background-size: cover; background-position: center; color: var(--color-ink); box-shadow: 0 10px 30px rgba(42,35,27,.12); }
+/* iPhone colour fix (1 Dec 2026, her yes): Safari on iPhone showed blended surfaces (e.g. the Home khaki identity box) as white.
+   The paper/linen textures are no longer "multiplied" by the browser: each surface = its own colour + a faint warm wash
+   + a ready-made shade layer (public/img/shade-*.webp, made from the same texture files). Same look as before in Chrome
+   (measured), and nothing for Safari to blend. */
+:root {
+  --shade-paper: url("/img/shade-paper.webp"), linear-gradient(rgba(255,170,0,.03), rgba(255,170,0,.03));
+  --shade-linen: url("/img/shade-linen.webp"), linear-gradient(rgba(255,170,0,.03), rgba(255,170,0,.03));
+}
 /* Her standing order (28 Nov): EVERY light cream surface carries the paper wallpaper texture B, never flat cream/white.
    Applies to cream and linen panels, cards, the footer, the mobile tab bar, dialogs and the cookie card.
    Form fields (inputs, selects) stay plain for legibility. Multiply keeps each surface's own colour (linen stays linen). */
 .bg-cream, .bg-linen, .tex-cream {
-  background-image: url("/img/texture-paper-cream.jpg");
-  background-size: 352px 352px;
-  background-blend-mode: multiply;
+  background-image: var(--shade-paper);
+  background-size: 352px 352px, auto;
 }
 .tex-cream { background-color: var(--color-cream); }
 /* Section button on light backgrounds: same family as the SAMA hero button (rectangle, small caps, wide spacing), ink outline. */
@@ -196,7 +203,7 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 /* Key italic word in section titles: SAMA prints part of some titles in its olive/sage green. Ours: SAMA olive #606A4D (5.8:1 on cream, AA). */
 .title-accent em { color: var(--color-samaolive); }
 /* Surfaces rotate block to block like SAMA: cream · linen (=SAMA stone) · khaki strips · sage cards · one dark block. All light ones carry paper texture B. */
-.bg-khaki { background-color: var(--color-khaki); background-image: url("/img/texture-paper-cream.jpg"); background-size: 352px 352px; background-blend-mode: multiply; }
+.bg-khaki { background-color: var(--color-khaki); background-image: var(--shade-paper); background-size: 352px 352px, auto; }
 .surface-dark { background: var(--color-olive); color: var(--color-cream); }
 /* Signature carousel (SAMA "Signature Services", measured): full-bleed row, 20 px gaps, square tall cards, 4 visible desktop / 1 mobile. */
 .sig-track { display: flex; gap: 20px; overflow-x: auto; scrollbar-width: none; padding-inline: 24px; }
@@ -253,7 +260,7 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 .lab-answer { border-radius: 14px; padding: 18px 20px; box-shadow: 0 6px 18px rgba(42,35,27,.10); }
 @media (min-width: 768px) { .lab-answer { padding: 22px 26px; } }
 /* Her linen-weave texture (texture-linen-cream.jpg) as a band surface, kept linen-coloured. */
-.tex-weave { background-color: var(--color-linen); background-image: url("/img/texture-linen-cream.jpg"); background-size: 512px 512px; background-blend-mode: multiply; }
+.tex-weave { background-color: var(--color-linen); background-image: var(--shade-linen); background-size: 512px 512px, auto; }
 /* Her new textures 28 Nov, re-toned to the approved palette (scripts in the session; files in public/img):
    sand plaster → SAMA sage #969D7D · onyx marble → pale sage #E3E6D6 · linen canvas → SAMA olive #606A4D.
    Every SAMA-olive and pale-sage surface now carries its texture, never flat. */
@@ -261,7 +268,7 @@ html[lang="ar"] .font-display { font-family: var(--font-serif-ar); font-weight: 
 .bg-palesage { background-image: url("/img/texture-onyx-pale.jpg"); background-size: cover; background-position: center; }
 .tex-sand { background: linear-gradient(rgba(150,157,125,.62), rgba(150,157,125,.62)), url("/img/texture-sand-sage.jpg") center / cover; color: var(--color-ink); }
 .tex-sand .text-olive, .bg-palesage .text-olive { color: var(--color-ink); }
-.bg-sand { background-image: url("/img/texture-paper-cream.jpg"); background-size: 352px 352px; background-blend-mode: multiply; }
+.bg-sand { background-image: var(--shade-paper); background-size: 352px 352px, auto; }
 /* KEY WORD COLOUR (her standing rule 28 Nov, learned from SAMA): the italic key word the eye must read is always in a different
    colour from the line. Light surfaces: SAMA olive; green/khaki/sand surfaces: terracotta; dark/olive/terracotta surfaces: a light accent.
    The home hero keeps its approved cream (her order: never change the hero). */
@@ -305,7 +312,7 @@ header .fx-in { animation-duration: .8s; }
 .c-sage .sig-btn, .tex-cream .c-sage .sig-btn, .moment-terra .sig-btn, .moment-mocha .sig-btn { color: var(--color-cream); border-color: rgba(254,252,244,.65); }
 
 /* Home colour table (her yes 28 Nov): blush surface for Whisper It; shelf photo hover zoom. */
-.bg-blush { background-color: #F0E6DB; background-image: url("/img/texture-paper-cream.jpg"); background-size: 352px 352px; background-blend-mode: multiply; color: var(--color-ink); --em: #7F4726; }
+.bg-blush { background-color: #F0E6DB; background-image: var(--shade-paper); background-size: 352px 352px, auto; color: var(--color-ink); --em: #7F4726; }
 .shelf-photo img { transition: transform .9s cubic-bezier(.2,.7,.2,1); }
 .shelf-photo:hover img { transform: scale(1.06); }
 /* Awareness quiz: answer states */
@@ -314,7 +321,7 @@ header .fx-in { animation-duration: .8s; }
 .quiz-opt.quiz-wrong { border-color: #7F4726; background-color: #F0E6DB; color: #7F4726; }
 .quiz-opt:disabled { cursor: default; }
 /* Awareness quiz answer (her correction 28 Nov): light card, ink text, coloured verdict + evidence level, decision band in sage. */
-.quiz-answer { background: var(--color-cream) url("/img/texture-paper-cream.jpg"); background-size: 352px 352px; background-blend-mode: multiply; color: var(--color-ink); box-shadow: 0 10px 30px rgba(42,35,27,.12); }
+.quiz-answer { background-color: var(--color-cream); background-image: var(--shade-paper); background-size: 352px 352px, auto; color: var(--color-ink); box-shadow: 0 10px 30px rgba(42,35,27,.12); }
 .quiz-verdict { display: inline-flex; align-items: center; min-height: 34px; padding: 0 16px; border-radius: 999px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
 .quiz-answer[data-state="right"] .quiz-verdict { background: #606A4D; color: #FEFCF4; }
 .quiz-answer[data-state="wrong"] .quiz-verdict { background: #7F4726; color: #FEFCF4; }
@@ -468,19 +475,19 @@ section[aria-labelledby="speaks-h"] .c-sage { --em: #E8C4B8; } /* QA 29 Nov: key
 .pink-sink { background-position: 16% 50%; } @media (min-width: 768px) { .pink-sink { background-position: 50% 50%; } } /* her pink-sink photo (29 Nov): phones show the gold brush side, desktop the whole basin */
 
 /* ===== RITUAL CHAPTER TONES (her yes 30 Nov, board v3): each chapter = 3 close light tones + mocha closing ===== */
-.rt { --rt-base:#FEFCF4; --rt-main:#E7D5C3; --rt-acc:#D4BBA4; --rt-em:#7F4726; --rt-tex:url("/img/texture-linen-cream.jpg"); }
+.rt { --rt-base:#FEFCF4; --rt-main:#E7D5C3; --rt-acc:#D4BBA4; --rt-em:#7F4726; --rt-tex:var(--shade-linen); }
 .rt-toothpaste { --rt-base:#FEFCF4; --rt-main:#E7D5C3; --rt-acc:#D4BBA4; --rt-em:#7F4726; }
 .rt-toothbrush-gum-line-method { --rt-base:#F1EFE4; --rt-main:#D2CEAB; --rt-acc:#B9BC9C; --rt-em:#606A4D; }
 .rt-the-space-between { --rt-base:#F6EBE6; --rt-main:#E8CFC4; --rt-acc:#D3AFA6; --rt-em:#8A5F57; }
 .rt-mouthwash-and-hyaluronic-acid { --rt-base:#FEFCF4; --rt-main:#EFE6DA; --rt-acc:#DCCFC0; --rt-em:#7F4726; } /* her order 30 Nov: no green start; the colour moment is the hyaluronic acid hero */
 .rt-miswak { --rt-base:#F3E9DE; --rt-main:#D4BBA4; --rt-acc:#BE9F86; --rt-em:#7F4726; }
 .rt-natural-oils { --rt-base:#F1EFE4; --rt-main:#E3DFC4; --rt-acc:#D2CEAB; --rt-em:#6F6B57; }
-.rt-base, .rt-main, .rt-acc { color: var(--color-ink); --em: var(--rt-em); background-image: var(--rt-tex); background-size: 420px 420px; background-blend-mode: multiply; }
+.rt-base, .rt-main, .rt-acc { color: var(--color-ink); --em: var(--rt-em); background-image: var(--rt-tex); background-size: 420px 420px, auto; }
 .rt-base { background-color: var(--rt-base); }
 .rt-main { background-color: var(--rt-main); }
 .rt-acc { background-color: var(--rt-acc); }
 /* HYALURONIC ACID = THE HERO (her order 30 Nov): rose bar + green onyx body + rose card in the comparison */
-.rt-hero { background: #AF837A url("/img/texture-linen-cream.jpg"); background-size: 420px 420px; background-blend-mode: multiply; color: #FEFCF4; --em: #F3E4DF; }
+.rt-hero { background-color: #AF837A; background-image: var(--shade-linen); background-size: 420px 420px, auto; color: #FEFCF4; --em: #F3E4DF; }
 .rt-hero-body { background: #C9D2C0 url("/textures/green-onyx.webp") center / cover; color: var(--color-ink); --em: #7F4726; }
 .rt-hero-body .text-olive { color: #7F4726; }
 .rt .rt-base .text-olive, .rt .rt-main .text-olive, .rt .rt-acc .text-olive { color: var(--rt-em); }

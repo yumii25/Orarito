@@ -5,7 +5,7 @@
 .pvd h1,.pvd h2,.pvd h3,.pvd .lead,.pvd .serif-line,.pvd .quote{font-family:var(--font-serif-en);font-weight:300}
 .pvd em{font-style:italic;color:var(--terra)}
 .pvd .paper{background:var(--cream) url(/textures/pvd-1161bf3a.jpg) repeat}
-.pvd .linen{background:var(--linen) url(/textures/pvd-99da6072.jpg);background-size:420px;background-blend-mode:multiply}
+.pvd .linen{background-color:var(--linen);background-image:var(--shade-linen);background-size:420px 420px,auto}
 .pvd .wrap{max-width:1080px;margin:auto;padding:0 28px}
 .pvd .narrow{max-width:680px;margin:auto;padding:0 24px}
 .pvd .center{text-align:center}
@@ -22,7 +22,7 @@
 .pvd .intro2{padding:84px 0;text-align:center}
 .pvd .lead{font-size:30px;line-height:1.25}
 .pvd .serif-line{font-size:26px;line-height:1.35;margin:26px 0}
-.pvd .bar{min-height:150px;display:flex;align-items:center;padding:0 24px;background-image:url(/textures/pvd-99da6072.jpg);background-size:420px;background-blend-mode:multiply}
+.pvd .bar{min-height:150px;display:flex;align-items:center;padding:0 24px;background-image:var(--shade-linen);background-size:420px 420px,auto}
 .pvd .bar.khaki{background-color:#E7D5C3}
 .pvd .bar.sand{background-color:var(--sand)}
 .pvd .bar.sage{background:#7C8466;color:var(--cream)}
@@ -33,11 +33,11 @@
 .pvd .bar h2{font-size:40px;line-height:1.1}
 .pvd .sec{padding:72px 0 80px}
 .pvd .sub{font-family:var(--font-serif-en);font-style:italic;font-size:24px;margin-bottom:26px}
-.pvd .card{background:#F3E9DE url(/textures/pvd-99da6072.jpg);background-size:420px;background-blend-mode:multiply;border-radius:24px;padding:28px 30px;margin-top:18px}
+.pvd .card{background-color:#F3E9DE;background-image:var(--shade-linen);background-size:420px 420px,auto;border-radius:24px;padding:28px 30px;margin-top:18px}
 .pvd .card h3{font-size:15px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:10px}
 .pvd .small{font-size:14px;opacity:.8}
 .pvd .trio{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:26px 0}
-.pvd .trio li{background:#EAD9CF url(/textures/pvd-99da6072.jpg);background-size:420px;background-blend-mode:multiply;border-radius:20px;padding:22px;font-size:16px;line-height:1.5}
+.pvd .trio li{background-color:#EAD9CF;background-image:var(--shade-linen);background-size:420px 420px,auto;border-radius:20px;padding:22px;font-size:16px;line-height:1.5}
 .pvd .ic{display:block;font-size:22px;color:var(--terra);line-height:1;margin-bottom:8px}
 .pvd .big-promise{margin-top:34px;text-align:center;font-family:var(--font-serif-en);font-size:32px}
 .pvd .dots{padding-left:20px;margin-top:18px}

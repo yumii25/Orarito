@@ -1,5 +1,10 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
 
+## BATCH READY ON THE BRANCH (1 Dec, after the PWA) · NOT on main, waits her yes
+- Phone header = full logo (her pick 2). Hero video stays desktop only (her words).
+- iPhone colour fix: no more browser "blend" (Safari on iPhone showed the Home khaki box white). 12 textured surfaces now = colour + shade layer (public/img/shade-paper.webp 38 KB, shade-linen.webp 77 KB). Measured in Chrome before/after: every surface within 2/255 of before. Picture: docs/qa/pwa-1dec/colour-fix-before-after.png. Must be confirmed on HER iPhone after the push (no Safari here).
+- App (service worker): no longer keeps logo files; only fingerprinted page code, so every update reaches the installed app.
+
 ## PWA (install Orarito as an app) · 1 Dec · MERGED TO MAIN at her "Yes" (one push) · app icon C, name under it "Orarito"
 - Built: src/app/manifest.ts (/manifest.webmanifest: name Orarito, start /en/, full screen, cream #FEFCF4), public/sw.js (small: keeps page code + logo files only, no offline promise), src/components/RegisterSW.tsx (registers after load), layout: theme colour + iPhone home-screen settings.
 - App icon = her pick C (main logo on cream). Tab icon unchanged (O).
