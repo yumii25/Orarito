@@ -1,10 +1,32 @@
-# Orarito app reel (motion graphic) · 1 Dec 2026
+# Orarito launch ad (motion graphic) · storyboard v7 · 1 Dec 2026
 
-Brief: her PDF "orarito-motion-reverse-engineering-and-prompt" (ViralGrow promo reference, HyperFrames, 1080x1920, 15 s).
-Status: WAITING her. Missing: the reference video file + the full prompt text (the PDF cuts every long line at the right edge). Not started over the open board task (Whisper It -> Make) until she says «تخطّى».
+Sources: her handoff `orarito-launch-ad-handoff-1dec.md` (strategy + decisions, final) and `orarito-motion-reverse-engineering-and-prompt.md` (ViralGrow breakdown). Status: v7 PROPOSED, waits her yes. Nothing built, no credits spent.
 
-## Decisions (hers)
-- 1 Dec: the CHARACTERS MUST APPEAR in the reel: the older woman, the group, the mother with her daughter. Files: longevity-60s-01.jpg and/or keep-teeth-70s-01.jpg (older woman: which one is open), group-every-age-01.jpg, mother-daughter-01.jpg.
+## Her strategy (final, not re-asked)
+Many REAL screens of the Orarito site, moving with the ViralGrow motion/speed/timing; English; a TEASER that makes people go inside; screens rendered from the repo at phone size; film shots only where the reference plays video.
 
-## Flags said once
-- mirror-morning-01.jpg is listed in scene 2 of her prompt but she ordered it replaced (reflection wrong, grip wrong).
+## Her decisions (1 Dec)
+- Characters MUST appear: the older woman, the group, the mother with her daughter.
+- "For us. For all." + group-every-age-v2-hq-1dec.jpg (every woman visible) = the most important moment.
+- Lab = oral-lab-beakers.jpg only · signature rituals = profile-routine-01.jpg · GLP-1 = glp1-tape-notext.jpg.
+- NEVER: sinks, taps, running water, miswak, split/stacked photos, any photo or screen twice, the ORARITO room twice.
+- Hook = real questions people ask.
+
+## Storyboard v7 (1080x1920, 15 s; reference's left text goes ABOVE, its right visual BELOW)
+| # | Time (s) | Reference | Orarito (only site content) | Source of every word |
+|---|---|---|---|---|
+| 1 | 0.00–3.30 | dot → pill with faces → headline, last word rolls | terracotta dot → pill with 3 faces: mother-daughter-01, keep-teeth-70s-01, teen-braces-01. Line 1: "With the questions women ask quietly." Line 2 rolls the real questions: "Why do my gums bleed when I brush?" → "Which toothpaste should I take home?" → "Electric or manual?" → lands on "Is this normal?" | About page h2 + About quotes + quiz q2 |
+| 2 | 3.70–5.60 | slot-machine card column lands on one card + outline + check | Above: "The new beauty ritual is happening in your *mouth*." Below: real site screens spin (Daily Ritual hero, Rituals hub, Boutique, Show me how) and land on Home "Our signature rituals" card 1 (profile-routine-01) + terracotta outline + check | Home hero line |
+| 2→3 | 5.50–6.00 | card becomes a phone playing video | the card becomes a phone playing the film's mirror shot (film 4–7 s) | — |
+| 3 | 6.00–7.40 | centre phone + 4 fanned cards | Above: "Your skin has a daily routine. Now your smile does *too*." Fanned: Rituals page cards toothpaste swirl, brush, floss, tongue scrapers | Rituals hub title |
+| 4 | 7.60–9.20 | text + 3 overlapping phones + 3 icons pop | Above: "The Orarito *Experience*." Three phones: Ritual (21-Day), Oral boutique, Oral Lab (girl behind the glass). The 3 real tab icons pop in: toothbrush+drop · storefront · flask+olive leaf, with their tab names | Home section title + tab labels |
+| 5 | 9.40–11.10 | analytics card: number counts, line draws, 3 thumbnails, one "winner" | Above: "Nine beliefs we were taught. Not all of them *hold*." Card: the quiz screen; 3 real quiz statements pop in; each gets the quiz's own Fact/Myth answer (from awareness-quiz.json, e.g. "Harder bristles give a deeper clean." = Myth); the last one gets the terracotta outline (the reference's "winner") | Quiz page title + quiz file |
+| 6 | 11.30–12.80 | tilted grid of many cards scrolling diagonally | Above: "For us. *For all.*" Grid of site screens: GLP-1 tape, Oral Lab cold-water chapter, older woman 60s (Oral Lab), Hyaluronic acid page, Whisper It, Seen map, boutique pouch, Every age | Her words (handoff) |
+| 6→7 | 12.80–13.10 | collage collapses to one card → square | collapses into the GROUP photo card (see open point) → terracotta square | — |
+| 7 | 13.10–15.06 | icon → wordmark → tagline → button → cursor click | Orarito icon → logo → "Oral care is the new *skincare*." → button "Step inside" + orarito.app → cursor click | approved 29 Nov / 28 Nov |
+
+## Open points
+- Group moment: the reference gives it only 0.3 s. Options: (A) keep timing, the group photo is the big centre card of the scene-6 grid, untilted, full width; (B) break the reference by +1 s and hold the group photo full screen before the logo.
+- Scene 2→3: the film's mirror woman is not the woman on signature card 1 (the reference plays "that person's" video).
+- Older woman: keep-teeth-70s-01 in the pill, longevity-60s-01 in the grid (two different women, no repeat).
+- Film shots not used: room (Home hero already shows it), every age, boutique (the boutique wall screen is left out of the grid for the same reason).
