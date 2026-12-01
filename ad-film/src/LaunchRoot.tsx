@@ -3,9 +3,11 @@ import { LaunchAd, laTestFrames, LA_FPS } from "./LaunchAd";
 import { Beat2Type } from "./Beat2Type";
 import { Beat5Quiz } from "./Beat5Quiz";
 import { Beat4Tabs } from "./Beat4Tabs";
+import { Beats45, b45Frames, B45_FPS } from "./Beats45";
 export const LaunchRoot: React.FC = () => (
   <>
     <Composition id="LaunchAdTest" component={LaunchAd} durationInFrames={laTestFrames} fps={LA_FPS} width={1080} height={1920} />
+    <Composition id="Beats45" component={Beats45} durationInFrames={b45Frames} fps={B45_FPS} width={1080} height={1920} />
     <Still id="Beat4Tabs" component={Beat4Tabs} width={1080} height={1920} />
     <Still id="Beat5Quiz" component={Beat5Quiz} width={1080} height={1920} />
     <Still id="Beat2Type" component={Beat2Type} width={1080} height={1920} />
