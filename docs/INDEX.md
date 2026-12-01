@@ -146,4 +146,5 @@ If a file is not listed here, add it here in the same commit.
 - `docs/06-design/CLAUDE-DESIGN-BRIEF-contrast-readability-30nov.md` + ref-home-*/ref-oral-lab-* screenshots: brief for Claude Design to fix the pale / low-contrast look (friends feedback).
 - `docs/method/LESSONS-save-your-limit-30nov.md`: mistakes to avoid so the usage limit lasts.
 - `docs/method/GUARDIAN-RULES.md`: portable editor rules (copy into any project); summary also in CLAUDE.md.
+- `docs/method/MOTION-RULES-her-comments-and-my-mistakes.md`: her motion/ad-video rules (from the Dalalid reel, copied 1 Dec); read before any motion work. Director skill: `.claude/skills/ad-campaign-director/SKILL.md` (copied from Yummi-brand-, Orarito section added).
 - docs/qa/launch-audit-30nov/REPORT.md — launch QA audit #1 of the live site (speed, late photos, motion, health) by orarito-launch-qa-editor
