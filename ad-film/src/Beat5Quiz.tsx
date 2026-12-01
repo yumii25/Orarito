@@ -1,5 +1,5 @@
 // Beat 5 still, laid out like the reference (text on the side, graph card, 3 photo tiles: 2 wrong, 1 right).
-// Her items (1 Dec): wrong = "Brush at night only", "Floss instead of brushing"; right = "Spit. Don't rinse." (quiz q3, site).
+// Her items (1 Dec): wrong = "Brush at night only", "Floss instead of brushing"; right = "Brush, then floss. Twice a day." (her order 1 Dec; her routine order 29 Nov); headline "Don't rinse." (no "spit").
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { loadFont } from "@remotion/fonts";
@@ -21,7 +21,7 @@ export const Beat5Quiz: React.FC = () => (
     <div style={{ position: "absolute", left: 160, top: 1590, width: 760, height: 420, borderRadius: "50%", background: SAGE, filter: "blur(110px)", opacity: 0.8 }} />
     {/* words on the side, like "It learns / what works." */}
     <div style={{ position: "absolute", left: 60, top: 820, width: 380, fontFamily: "Cormorant", fontSize: 92, lineHeight: 1.02, color: INK }}>
-      Spit.<br />Don’t <span style={{ fontStyle: "italic", color: TERRA }}>rinse.</span>
+      Don’t <span style={{ fontStyle: "italic", color: TERRA }}>rinse.</span>
     </div>
     {/* the card on the other side: header, number slot, drawn line, 3 tiles */}
     <div style={{ position: "absolute", left: 420, top: 780, width: 610, background: "#FFFFFF", borderRadius: 30, padding: "30px 30px 30px", boxShadow: "0 30px 70px rgba(42,35,27,.14)" }}>
@@ -30,7 +30,7 @@ export const Beat5Quiz: React.FC = () => (
       <div style={{ display: "flex", gap: 14, marginTop: 22 }}>
         <Tile src="launch/dry-mouth-night-01.jpg" pos="45% 40%" label="Brush at night only" />
         <Tile src="launch/poster-between-the-teeth.jpg" pos="55% 50%" label="Floss instead of brushing" />
-        <Tile src="launch/wet-hair-brushing.jpg" pos="50% 30%" label="Spit. Don’t rinse." ok />
+        <Tile src="launch/wet-hair-brushing.jpg" pos="50% 30%" label="Brush, then floss. Twice a day." ok />
       </div>
     </div>
   </AbsoluteFill>
