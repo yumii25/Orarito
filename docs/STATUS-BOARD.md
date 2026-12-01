@@ -1,7 +1,7 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 30 Nov 2026
 
-## FIX READY, NOT LIVE (1 Dec, after the photo batch) · branch claude/orarito-launch-qa-audit-827cey
-- Aligner kit card on /en/guide: the blurred-sides version did not fit well (her words). Now the photo FILLS the card like the others, crop 56% 50% keeps brush, cleaning box, water flosser, case and aligner. Screen: docs/qa/photo-batch-1dec/ortho-fit-v2.jpg. Waits her yes to publish (now alone, or with the next batch).
+## FIX LIVE (1 Dec, after the photo batch, her "Ok") · branch claude/orarito-launch-qa-audit-827cey
+- Aligner kit card on /en/guide: the blurred-sides version did not fit well (her words). Now the photo FILLS the card like the others, crop 56% 50% keeps brush, cleaning box, water flosser, case and aligner. Screen: docs/qa/photo-batch-1dec/ortho-fit-v2.jpg. Published 1 Dec at her "Ok".
 
 ## PHOTO BATCH (1 Dec) · MERGED TO MAIN 1 Dec after her yes ("apply all the changes now") · baseline re-saved
 Same batch as the redirect fix 8455888 (already on this branch). Site check: only the expected diffs below + the 2 old ones (Home film, toothpaste GIF->MP4). Baseline NOT re-saved (after her yes: --save).
