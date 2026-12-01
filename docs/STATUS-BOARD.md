@@ -2,7 +2,7 @@
 
 ## HANDOFF 1 Dec (technical chat: link previews + visitor counter) · read first
 - DONE, live: link previews (og:url, About card), privacy line removed, visitor counter (Accept only).
-- READY on branch claude/link-previews-whatsapp-facebook-628694, NOT on main: counter counts EVERY visitor (her decision). Banner + privacy lines stay as they are (her decision). Needs only her word "publish".
+- READY on branch claude/link-previews-whatsapp-facebook-628694, NOT on main: counter counts EVERY visitor (her decision). Banner + privacy lines stay as they are (her decision). PUBLISHED to main 1 Dec at her word "انشري".
 - Technical roadmap: docs/08-build/TECH-ROADMAP-1dec.md (13 items left). NEXT = item 2: Whisper It question → email to her via MAKE (she opens Make; Claude gives steps with pictures).
 - Start line for the new chat: "Read docs/STATUS-BOARD.md, CLAUDE.md and docs/method/GUARDIAN-RULES.md. You are the Technical Director. Task: roadmap item 2 in docs/08-build/TECH-ROADMAP-1dec.md (Whisper It → email via Make)."
 
