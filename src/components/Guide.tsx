@@ -99,7 +99,6 @@ export function RitualGuide({ g, locale, all }: { g: RitualGuideT; locale: strin
         <Reveal><p className="caps-label text-olive">THE RITUAL · {g.tab.toUpperCase()}</p></Reveal>
         <Reveal delay={150}><h1 className="mt-4 font-display font-light text-[36px] md:text-[64px] leading-[1.06] max-w-4xl mx-auto"><Rich text={g.title} /></h1></Reveal>
         <Reveal delay={300}><p className="mt-5 font-display text-[18px] md:text-[23px] leading-snug max-w-2xl mx-auto"><Rich text={g.dek} /></p></Reveal>
-        <Reveal delay={450}><p className="text-[12px] opacity-90 mt-6">Prototype · content under medical review</p></Reveal>
       </header>
       {/* Her order 30 Nov: each Ritual chapter opens with its main photo (full-width banner under the title, like the Ritual hub). */}
       {g.heroImg && (
@@ -333,7 +332,6 @@ export function LabArticle({ a, locale, chapter, hero, spreads = {} }: { a: LabA
           <Reveal delay={150}><h1 className="mt-4 font-display font-light text-[34px] md:text-[58px] leading-[1.08]"><Rich text={a.door.title} /></h1></Reveal>
           <Reveal delay={300}><p className="mt-5 font-display text-[18px] md:text-[23px] leading-snug max-w-2xl mx-auto opacity-95"><Rich text={a.door.dek} /></p></Reveal>
           {a.explainer && <Reveal delay={300}><p className="mt-8 text-[16px] md:text-[17px] leading-relaxed font-light max-w-2xl mx-auto opacity-90"><Rich text={a.explainer} /></p></Reveal>}
-          <Reveal delay={300}><p className="text-[12px] opacity-90 mt-6">Prototype · content under medical review</p></Reveal>
         </div>
       </header>
 

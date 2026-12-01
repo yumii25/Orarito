@@ -49,7 +49,6 @@ export default async function Chapter({ params }: { params: Promise<{ locale: Lo
         <p className="caps-label opacity-90">ORAL BOUTIQUE · CHAPTER {n + 1}</p>
         <h1 className="mt-4 font-display font-light text-[36px] md:text-[60px] leading-[1.06] max-w-4xl mx-auto"><Rich text={c.question} /></h1>
         <p className="mt-4 font-display text-[18px] md:text-[22px]">{c.name}</p>
-        <p className="text-[14px] mt-6">Prototype · content under medical review</p>
       </header>
       {/* In this chapter: the parts, so she can jump */}
       <section className="tex-cream px-6 py-10 border-b hairline">

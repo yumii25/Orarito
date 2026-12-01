@@ -123,7 +123,6 @@ export default async function DailyRitualPage({ params }: { params: Promise<{ lo
           <Reveal><p className="caps-label">THE DAILY RITUAL</p></Reveal>
           <Reveal delay={150}><h1 className="mt-3 font-display font-light text-[34px] md:text-[60px] leading-[1.08] max-w-4xl mx-auto">Your evening serum has its place. Where does your <em style={{ color: "#F3E4DF" }}>floss</em> belong?</h1></Reveal>
           <Reveal delay={300}><p className="mt-4 font-display text-[19px] md:text-[24px] max-w-2xl mx-auto">Morning and evening, start with fluoride toothpaste and your brush.</p></Reveal>
-          <Reveal delay={450}><p className="text-[12px] opacity-90 mt-5">Prototype · content under medical review</p></Reveal>
         </div>
       </header>
 

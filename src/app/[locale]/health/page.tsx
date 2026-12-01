@@ -78,7 +78,6 @@ export default async function Health({ params }: { params: Promise<{ locale: Loc
               Before the products, before the routine, a lab begins with one question: what is actually happening in there?
             </p>
           </Reveal>
-          <Reveal delay={450}><p className="text-[12px] opacity-80 mt-4">Prototype · content under medical review</p></Reveal>
         </div>
       </section>
 

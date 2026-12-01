@@ -48,7 +48,7 @@ export function TheEdit() {
         })}
       </ul>
       <button type="button" className="edit-all mt-5" data-edit-all aria-expanded="false">See all 8 types</button>
-      <p className="mt-4 text-[13px] opacity-80">Written by a dentist · content under medical review</p>
+      <p className="mt-4 text-[13px] opacity-80">Written by a dentist</p>
     </div>
   );
 }
