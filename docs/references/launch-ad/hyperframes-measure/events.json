@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "video": "/home/user/Orarito/docs/references/launch-ad/viralgrow-reference-15s.mp4",
+ "roi": [ 0, 0, 1920, 1080 ],
+ "start": 0,
+ "end": 15.061,
+ "fps": 60,
+ "frames": 900,
+ "thr": 5,
+ "counts": { "cut": 2, "flash": 0, "appear": 0, "disappear": 1, "change": 8, "hold": 4 },
+ "holds": { "longest_s": 1.13, "median_s": 0.35, "count": 4 },
+ "strip": "/tmp/claude-0/-home-user-Orarito/a1bc5f67-7a63-5f73-997b-2cd0ced90156/scratchpad/hf/.hyperframes/measure/events/events-0-15.06s.png",
+ "strip_events": "11 of 11 (cuts and flashes, then the largest steps, then changes)",
+ "events": [
+  { "type": "hold", "frame": 1, "t": 0.017, "seconds": 0.47 },
+  { "type": "change", "frame": 59, "t": 0.983, "frames": 43, "magnitude": 15 },
+  { "type": "change", "frame": 113, "t": 1.883, "frames": 5, "magnitude": 4.2 },
+  { "type": "change", "frame": 128, "t": 2.133, "frames": 1, "magnitude": 2.4 },
+  { "type": "change", "frame": 141, "t": 2.35, "frames": 7, "magnitude": 5.9 },
+  { "type": "change", "frame": 188, "t": 3.133, "frames": 90, "magnitude": 37 },
+  { "type": "change", "frame": 290, "t": 4.833, "frames": 7, "magnitude": 5.3 },
+  { "type": "hold", "frame": 306, "t": 5.1, "seconds": 0.35 },
+  { "type": "cut", "frame": 337, "t": 5.617, "magnitude": 17.6 },
+  { "type": "change", "frame": 363, "t": 6.05, "frames": 25, "magnitude": 9.3 },
+  { "type": "change", "frame": 432, "t": 7.2, "frames": 38, "magnitude": 20.1 },
+  { "type": "hold", "frame": 529, "t": 8.817, "seconds": 0.33 },
+  { "type": "disappear", "frame": 550, "t": 9.167, "frames": 17, "magnitude": 54 },
+  { "type": "cut", "frame": 673, "t": 11.217, "magnitude": 18.1 },
+  { "type": "hold", "frame": 832, "t": 13.867, "seconds": 1.13 }
+ ],
+ "_meta": { "version": "0.10.6", "latestVersion": "0.10.6", "updateAvailable": false, "checkedAt": "2026-12-01T23:40:59.178Z" }
+}

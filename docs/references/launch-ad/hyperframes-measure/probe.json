@@ -1,0 +1,18 @@
+{
+ "ok": true,
+ "video": "/home/user/Orarito/docs/references/launch-ad/viralgrow-reference-15s.mp4",
+ "width": 1920,
+ "height": 1080,
+ "fps": 60,
+ "fps_text": "60",
+ "duration": 15.061,
+ "frames": 900,
+ "picture_duration": 15,
+ "audio": true,
+ "vfr": false,
+ "hdr": false,
+ "codec": "h264",
+ "canvas": { "width": 1920, "height": 1080, "fps": "60", "duration": 15, "note": "data-width, data-height and data-duration (the picture's length) on the root composition; render with --fps at this rate" },
+ "notes": [],
+ "_meta": { "version": "0.10.6", "updateAvailable": false }
+}

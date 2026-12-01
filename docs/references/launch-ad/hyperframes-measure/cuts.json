@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "video": "/home/user/Orarito/docs/references/launch-ad/viralgrow-reference-15s.mp4",
+ "start": 0,
+ "end": 15.061,
+ "fps": 60,
+ "cuts": [
+  { "t": 5.617, "frame": 337, "frames": 2, "change": 15.9 },
+  { "t": 9.317, "frame": 559, "frames": 2, "change": 34.9 },
+  { "t": 11.167, "frame": 670, "frames": 4, "change": 15.4 },
+  { "t": 12.817, "frame": 769, "frames": 3, "change": 12.5 }
+ ],
+ "not_cuts": [],
+ "shots": [
+  { "start": 0, "end": 5.617, "seconds": 5.62 },
+  { "start": 5.617, "end": 9.317, "seconds": 3.7 },
+  { "start": 9.317, "end": 11.167, "seconds": 1.85 },
+  { "start": 11.167, "end": 12.817, "seconds": 1.65 },
+  { "start": 12.817, "end": 15.061, "seconds": 2.24 }
+ ],
+ "_meta": { "version": "0.10.6", "latestVersion": "0.10.6", "updateAvailable": false, "checkedAt": "2026-12-01T23:40:59.178Z" }
+}
