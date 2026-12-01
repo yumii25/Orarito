@@ -1,5 +1,5 @@
 // Beat 5 still, laid out like the reference (text on the side, graph card, 3 photo tiles: 2 wrong, 1 right).
-// Her items (1 Dec): wrong = "Brush at night only", "Floss instead of brushing"; right = "Brush, then floss. Twice a day." (her order 1 Dec; her routine order 29 Nov); headline "Don't rinse." (no "spit").
+// Her items (1 Dec): wrong = "Brush at night only", "Floss instead of brushing"; right = "Brush, then floss. Twice a day." (her order 1 Dec; her routine order 29 Nov); headline "What's right. / What's wrong." (her meaning 1 Dec).
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { loadFont } from "@remotion/fonts";
@@ -20,8 +20,8 @@ export const Beat5Quiz: React.FC = () => (
     <AbsoluteFill style={{ backgroundImage: `url(${staticFile("launch/texture-paper-cream.jpg")})`, backgroundSize: "1080px auto", opacity: 0.55 }} />
     <div style={{ position: "absolute", left: 160, top: 1590, width: 760, height: 420, borderRadius: "50%", background: SAGE, filter: "blur(110px)", opacity: 0.8 }} />
     {/* words on the side, like "It learns / what works." */}
-    <div style={{ position: "absolute", left: 60, top: 820, width: 380, fontFamily: "Cormorant", fontSize: 92, lineHeight: 1.02, color: INK }}>
-      Don’t <span style={{ fontStyle: "italic", color: TERRA }}>rinse.</span>
+    <div style={{ position: "absolute", left: 50, top: 800, width: 380, fontFamily: "Cormorant", fontSize: 84, lineHeight: 1.02, color: INK }}>
+      What’s right.<br />What’s <span style={{ fontStyle: "italic", color: TERRA }}>wrong.</span>
     </div>
     {/* the card on the other side: header, number slot, drawn line, 3 tiles */}
     <div style={{ position: "absolute", left: 420, top: 780, width: 610, background: "#FFFFFF", borderRadius: 30, padding: "30px 30px 30px", boxShadow: "0 30px 70px rgba(42,35,27,.14)" }}>

@@ -43,3 +43,4 @@ Many REAL screens of the Orarito site, moving with the ViralGrow motion/speed/ti
 - HyperFrames measure (docs/references/launch-ad/hyperframes-measure/): 4 very fast cuts (2–4 frames) at 5.62, 9.32, 11.17, 12.82 s, so the PDF's "0 hard cuts" is corrected: scene changes are whips that end in a 2–4-frame cut. Holds: median 0.35 s, longest 1.13 s (end card).
 - Beat 5 (her order 1 Dec): layout EXACTLY like the reference (words on the side, graph card, 3 photo tiles). Tiles: ✕ "Brush at night only" (dry-mouth-night-01) · ✕ "Floss instead of brushing" (poster-between-the-teeth) · ✓ "Spit. Don't rinse." (wet-hair-brushing). Graph REMOVED (her words 1 Dec: "the graph seems very fake").
 - Beat 5 wording (her order 1 Dec): no word "spit" (not understood). Headline "Don't *rinse*." Right tile "Brush, then floss. Twice a day."
+- Beat 5 side line (her meaning 1 Dec, "say what is right and what is wrong"): "What's right. / What's *wrong*." ("Don't rinse." dropped).
