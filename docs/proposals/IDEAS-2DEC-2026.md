@@ -4,10 +4,12 @@ Labels: **Observed** = seen · **Inferred** = my reading · **Proposed** = sugge
 Parts 1–12 = her text of 2 Dec, saved as she sent it. Part 13 = what Claude checked on the live site / repo on 2 Dec. Part 14 = OLDER ideas already discussed (each with its source file), added at her order.
 
 ## 1. Positioning — DECIDED
+> **CORRECTION, her words 2 Dec (later): "No, don't change the logo. I only wanted to mention in the video that I will talk about holistic. That's it. Don't change anything."** = NOTHING changes on the site or the brand: logo, "ORAL SKINCARE · LONGEVITY", "Oral care is the new skincare." and BRAND-SOURCE all STAY. "Holistic" = a topic she talks about in her videos only. The lines below are kept as she first sent them, read them with this correction.
+
 - Orarito is an **oral holistic approach platform, NOT oral skincare** (her words, 2 Dec).
 - Proposed line: "A dentist-led, evidence-based holistic oral-health platform from the Arab world, in English and Arabic."
 - Growth path (Proposed): Gulf + Egypt → wider Arab world → global via English search.
-- OPEN: live logo still says "ORAL SKINCARE · LONGEVITY". Change it? (waiting yes/no)
+- ~~OPEN: live logo still says "ORAL SKINCARE · LONGEVITY". Change it?~~ ANSWERED 2 Dec: NO, logo stays.
 
 ## 2. Top focus — DECIDED ⭐
 Her 3 most important points for Orarito:
@@ -78,12 +80,12 @@ Big risk: "free month then pay for content" alone will likely fail. Keep educati
 ## 11. Live site fix list (one upload batch)
 - Dyson CameraJet page: her photo of the girl holding the Dyson is NOT on the page (empty khaki box "pending"). Fix: place her photo.
 - Same page shows public draft label "Sample data · verify before publishing". Check all boutique pages; remove.
-- Logo line (see 1).
+- ~~Logo line (see 1).~~ NO change (her answer 2 Dec).
 - Status: Claude has not read the code yet (download stopped twice).
 
 ## 12. Open questions for her
 - Approve the guide outline?
-- Change the logo line?
+- ~~Change the logo line?~~ NO (2 Dec).
 - Orarito Instagram/TikTok accounts: none yet? (read from her "No")
 - "Bridge section" = braces?
 
@@ -94,7 +96,7 @@ Big risk: "free month then pay for content" alone will likely fail. Keep educati
 - **Item 11, "Sample data · verify before publishing": STILL LIVE** on the Dyson page (src/lib/i18n.ts line 52, shown by src/components/bits.tsx line 61 on every product marked sample). Still to do in the fix batch.
 - **Item 11, "Claude has not read the code yet":** out of date; the code was read and the fixes above checked on 2 Dec.
 - **Item 1, logo:** the line "ORAL SKINCARE · LONGEVITY" is inside the logo picture (header, footer) AND the app icon (public/brand/orarito-app-icon-*.png, her pick C, 1 Dec). Changing it = a new logo file + new app icons.
-- **Item 1, risk (said once):** "NOT oral skincare" also touches approved lines live today, e.g. the Home quote strip "Oral care is the new skincare.", the share picture ("Oral care is the new skincare."), the house image style ("oral care shown like skincare") and BRAND-SOURCE.md. Nothing on the site changes until she says which ones go (one list, her yes).
+- **Item 1, risk (said once; CLOSED by her correction above, nothing changes):** "NOT oral skincare" also touches approved lines live today, e.g. the Home quote strip "Oral care is the new skincare.", the share picture ("Oral care is the new skincare."), the house image style ("oral care shown like skincare") and BRAND-SOURCE.md. Nothing on the site changes until she says which ones go (one list, her yes).
 - **Item 6, domain:** live and correct, https://www.orarito.app.
 - **Item 4, "start counting now":** visitor counter is LIVE since 1 Dec (Vercel Web Analytics, counts every visitor). Numbers: Vercel → project orarito → Analytics.
 - **Item 2, braces page:** /en/braces and tool hygiene are still "Coming soon" (src/lib/coming-soon.ts). Photos ready for them: tools-aligner-counter-01.jpg (aligner kit), teen with braces (inside the braces page only).
