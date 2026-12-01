@@ -6,8 +6,8 @@ import type { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/en/",
-    name: "Orarito",
-    short_name: "Orarito",
+    name: "ORARITO",
+    short_name: "ORARITO", // her order 1 Dec: the brand signature is in capitals
     description: "Orarito is the oral care guide for every chapter of a woman’s life.",
     start_url: "/en/",
     scope: "/",
