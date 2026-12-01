@@ -1,5 +1,10 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
 
+## LINK PREVIEWS (roadmap item 2) · checked 1 Dec · nothing changed on the site
+- Checked live as WhatsApp/Facebook read it: www.orarito.app and orarito.app go to /en/ (redirect live); share picture (room + ORARITO + "Oral care is the new skincare.", 1200x630, 99 KB) loads; title + description present. She confirmed: the link opens with the picture in WhatsApp.
+- Gap found: EVERY page shares the same card (title "Orarito", same picture, same line); even About shows title "Orarito". No og:url. robots.txt points the sitemap to orarito.app (should be www).
+- Proposed: (a) technical only, no new words: each card takes the page's own title (About -> "About · Orarito"), add og:url, fix the sitemap line; (b) a title + one line per main page (Daily Ritual, Ritual, Boutique, Oral Lab, quiz...) = WRITER job (orarito-arabic-creative-director) + her yes. Waits her pick.
+
 ## BATCH 2 (1 Dec, after the PWA) · MERGED TO MAIN at her yes ("نزليها على الموقع الحي")
 - Phone header = full logo (her pick 2). Hero video stays desktop only (her words).
 - iPhone colour fix: no more browser "blend" (Safari on iPhone showed the Home khaki box white). 12 textured surfaces now = colour + shade layer (public/img/shade-paper.webp 38 KB, shade-linen.webp 77 KB). Measured in Chrome before/after: every surface within 2/255 of before. Picture: docs/qa/pwa-1dec/colour-fix-before-after.png. Must be confirmed on HER iPhone after the push (no Safari here).
