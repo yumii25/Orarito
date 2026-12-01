@@ -1,5 +1,11 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
 
+## HANDOFF 1 Dec (technical chat: link previews + visitor counter) · read first
+- DONE, live: link previews (og:url, About card), privacy line removed, visitor counter (Accept only).
+- READY on branch claude/link-previews-whatsapp-facebook-628694, NOT on main: counter counts EVERY visitor (her decision). Banner + privacy lines stay as they are (her decision). Needs only her word "publish".
+- Technical roadmap: docs/08-build/TECH-ROADMAP-1dec.md (13 items left). NEXT = item 2: Whisper It question → email to her via MAKE (she opens Make; Claude gives steps with pictures).
+- Start line for the new chat: "Read docs/STATUS-BOARD.md, CLAUDE.md and docs/method/GUARDIAN-RULES.md. You are the Technical Director. Task: roadmap item 2 in docs/08-build/TECH-ROADMAP-1dec.md (Whisper It → email via Make)."
+
 ## LINK PREVIEWS (roadmap item 2) · checked 1 Dec · nothing changed on the site
 - Checked live as WhatsApp/Facebook read it: www.orarito.app and orarito.app go to /en/ (redirect live); share picture (room + ORARITO + "Oral care is the new skincare.", 1200x630, 99 KB) loads; title + description present. She confirmed: the link opens with the picture in WhatsApp.
 - Gap found: EVERY page shares the same card (title "Orarito", same picture, same line); even About shows title "Orarito". No og:url. robots.txt points the sitemap to orarito.app (should be www).
