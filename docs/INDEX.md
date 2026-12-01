@@ -148,3 +148,4 @@ If a file is not listed here, add it here in the same commit.
 - `docs/method/GUARDIAN-RULES.md`: portable editor rules (copy into any project); summary also in CLAUDE.md.
 - docs/qa/launch-audit-30nov/REPORT.md — launch QA audit #1 of the live site (speed, late photos, motion, health) by orarito-launch-qa-editor
 - docs/08-build/PROMPT-technical-director-1dec.md — prompt for the Technical Director chat (roadmap + PWA first), 1 Dec
+- docs/05-content/PROMPT-writing-legal-and-compare-1dec.md — prompt for the writing batch: How we compare (finish) + 5 policy pages, 1 Dec
