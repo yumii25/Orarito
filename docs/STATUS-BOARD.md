@@ -1,6 +1,6 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
 
-## BATCH READY ON THE BRANCH (1 Dec, after the PWA) · NOT on main, waits her yes
+## BATCH 2 (1 Dec, after the PWA) · MERGED TO MAIN at her yes ("نزليها على الموقع الحي")
 - Phone header = full logo (her pick 2). Hero video stays desktop only (her words).
 - iPhone colour fix: no more browser "blend" (Safari on iPhone showed the Home khaki box white). 12 textured surfaces now = colour + shade layer (public/img/shade-paper.webp 38 KB, shade-linen.webp 77 KB). Measured in Chrome before/after: every surface within 2/255 of before. Picture: docs/qa/pwa-1dec/colour-fix-before-after.png. Must be confirmed on HER iPhone after the push (no Safari here).
 - App (service worker): no longer keeps logo files; only fingerprinted page code, so every update reaches the installed app.
