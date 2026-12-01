@@ -1,4 +1,12 @@
-# Orarito · STATUS BOARD (the one page to look at) · updated 30 Nov 2026
+# Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
+
+## PWA (install Orarito as an app) · 1 Dec · branch claude/orarito-audit-pwa-ugpxdp · NOT on main, waits her yes on the pictures
+- Built: src/app/manifest.ts (/manifest.webmanifest: name Orarito, start /en/, full screen, cream #FEFCF4), public/sw.js (small: keeps page code + logo files only, no offline promise), src/components/RegisterSW.tsx (registers after load), layout: theme colour + iPhone home-screen settings.
+- App icon = her pick C (main logo on cream). Tab icon unchanged (O).
+- Checks (local): Chrome installability errors = none; manifest errors = none; service worker active; site-snapshot --check = no change on any page.
+- After her yes: one push to main; she may need Vercel → Deployments → Promote to Production; then she tests: iPhone Safari → Share → Add to Home Screen; Android Chrome → Install app; computer Chrome → install icon in the address bar.
+- Install hint text (iPhone has no install button): writer + her yes, later.
+- Technical roadmap (13 items, 1 Dec) is in the chat; next after PWA = item 2 (link previews on WhatsApp/Facebook). Whisper It email to her = candidate for a MAKE automation (her order 1 Dec).
 
 ## FIX LIVE (1 Dec, after the photo batch, her "Ok") · branch claude/orarito-launch-qa-audit-827cey
 - Aligner kit card on /en/guide: the blurred-sides version did not fit well (her words). Now the photo FILLS the card like the others, crop 56% 50% keeps brush, cleaning box, water flosser, case and aligner. Screen: docs/qa/photo-batch-1dec/ortho-fit-v2.jpg. Published 1 Dec at her "Ok".
