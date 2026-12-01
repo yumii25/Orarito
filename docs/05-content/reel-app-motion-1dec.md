@@ -46,3 +46,4 @@ Many REAL screens of the Orarito site, moving with the ViralGrow motion/speed/ti
 - Beat 5 side line (her meaning 1 Dec, "say what is right and what is wrong"): "What's right. / What's *wrong*." ("Don't rinse." dropped).
 - Beat 5 (her order 1 Dec): "What's *wrong?*" with a question mark; card and photos enlarged. Video "in the middle": which spot = asked her.
 - Beat 5 APPROVED by her (1 Dec, draft6 still). Beat 4 (her order: a video plays in this slide): 3 overlapping phones playing video: Ritual = campaign film mirror shot (4–7 s) · Oral boutique = film boutique shelf (15–21 s) · Oral Lab = site video oral-lab-petri-drop.mp4; site tab icons pop one by one. Draft still waits her yes.
+- Beat 4 (her orders 1 Dec): Oral Lab phone = oral-lab-beakers.jpg (the girl with the lab, not the petri video); middle phone shows the face (film boutique shot at 19 s, framed on the grey-haired woman); tab headlines pop in olive #606A4D, bigger.

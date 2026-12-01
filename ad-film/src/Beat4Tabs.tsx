@@ -1,5 +1,5 @@
 // Beat 4 still (reference scene 4: words on the side, 3 icons popping one by one, 3 overlapping phones playing video).
-// Her order 1 Dec: a video plays in this slide. Phones = 3 tabs: Ritual (film: mirror) · Oral boutique (film: boutique shelf) · Oral Lab (site video: petri drop).
+// Her order 1 Dec: a video plays in this slide. Phones = 3 tabs: Ritual (film: mirror) · Oral boutique (film: boutique shelf) · Oral Lab = oral-lab-beakers.jpg (her order: the girl with the lab).
 // Tab lines = writer's script v3 (draft, waits her yes).
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
@@ -7,6 +7,7 @@ import { loadFont } from "@remotion/fonts";
 loadFont({ family: "Cormorant", url: staticFile("launch/cormorant-400-normal.woff2"), weight: "400" });
 loadFont({ family: "Cormorant", url: staticFile("launch/cormorant-400-italic.woff2"), weight: "400", style: "italic" });
 loadFont({ family: "SourceSans", url: staticFile("launch/source-sans-var.woff2"), weight: "200 900" });
+const OLIVE = "#606A4D"; // site SAMA olive: headline pop (her order 1 Dec)
 const INK = "#2A231B", MOCHA = "#6B4E37", TERRA = "#7F4726", SAGE = "#969D7D", CREAM = "#FEFCF4";
 
 // the site's own tab icons (src/components/Shell.tsx, approved 27 Nov)
@@ -22,7 +23,7 @@ const Row: React.FC<{ icon: string; name: string; line: React.ReactNode }> = ({ 
       <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke={MOCHA} strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">{ICONS[icon]}</svg>
     </div>
     <div>
-      <div style={{ fontFamily: "SourceSans", fontWeight: 600, fontSize: 24, letterSpacing: 4, color: MOCHA }}>{name}</div>
+      <div style={{ fontFamily: "SourceSans", fontWeight: 700, fontSize: 30, letterSpacing: 4, color: OLIVE }}>{name}</div>
       <div style={{ fontFamily: "Cormorant", fontSize: 42, lineHeight: 1.05, color: INK, marginTop: 6 }}>{line}</div>
     </div>
   </div>
@@ -51,8 +52,8 @@ export const Beat4Tabs: React.FC = () => (
     {/* 3 overlapping phones playing video */}
     <div style={{ position: "absolute", left: 560, top: 680, width: 500, height: 600 }}>
       <Phone src="launch/film-mirror.jpg" pos="62% 40%" x={0} y={50} z={1} scale={0.72} />
-      <Phone src="launch/petri.jpg" pos="50% 50%" x={300} y={50} z={1} scale={0.72} />
-      <Phone src="launch/film-boutique.jpg" pos="55% 45%" x={115} y={0} z={2} scale={0.86} />
+      <Phone src="launch/oral-lab-beakers.jpg" pos="50% 35%" x={300} y={50} z={1} scale={0.72} />
+      <Phone src="launch/film-boutique.jpg" pos="64% 40%" x={115} y={0} z={2} scale={0.86} />
     </div>
   </AbsoluteFill>
 );
