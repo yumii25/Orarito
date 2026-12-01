@@ -1,17 +1,9 @@
 "use client";
-// Visitor counter (her order 1 Dec: "of course we measure visits"; "keep it" = only after Accept, as the cookie banner says).
-// Vercel Web Analytics: no cookies; she turns it on in Vercel -> project -> Analytics -> Enable, and reads the numbers there.
-import { useEffect, useState } from "react";
+// Visitor counter = Vercel Web Analytics (no cookies). Her decision 1 Dec (later): count EVERY visitor,
+// without waiting for "Accept" (replaces her earlier "keep it" = Accept only). She reads it in Vercel -> orarito -> Analytics.
+// The cookie banner still controls the detailed step events in src/lib/track.ts.
 import { Analytics } from "@vercel/analytics/next";
-import { hasConsent } from "@/lib/track";
 
 export function VisitorCounter() {
-  const [on, setOn] = useState(false);
-  useEffect(() => {
-    const check = () => setOn(hasConsent());
-    check();
-    window.addEventListener("orarito-consent", check);
-    return () => window.removeEventListener("orarito-consent", check);
-  }, []);
-  return on ? <Analytics /> : null;
+  return <Analytics />;
 }
