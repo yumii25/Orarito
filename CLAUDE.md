@@ -5,6 +5,18 @@
 **MAIN BRAND SOURCE: read `BRAND-SOURCE.md` FIRST — it merges everything and wins over every other file; update it first when anything changes.** Then this file, then `docs/parts/` (11 separate parts from MIMO, saved verbatim; later overrides listed in docs/parts/00-README.md), `docs/02-decisions-log.md` (decisions log from the MIMO strategist session; where it conflicts with this file, this file wins: conflicts listed at its top), `docs/FULL-HANDOFF.md` (EVERYTHING from the first chat: timeline, casting per section, missing images, open questions), `docs/image-prompts-used.md` (all 22 prompts verbatim), then `docs/01-website-build-prompt.md` (the full brief, the source of truth) and `README.md` (what is built / not built). Where FULL-HANDOFF and this file differ, this file is newer (it holds the 25 Nov cloud-session decisions).
 Everything below was decided with the founder (Dr. Yumna, orthodontist & aesthetic dentist, Kuwait) in a previous Claude chat (24–25 Nov 2026).
 
+## HOW WE WORK · read before anything (her method for every brand and project, added 1 Dec 2026 at her order)
+1. ONE CYCLE for every task: inputs → plan + cost → HER APPROVAL → execute → review. Your FIRST answer to any task is the plan, not the finished work. Never execute before her yes.
+2. STAGES in order: 00 Brief → 01 Research → 02 References → 03 Brand guide → 04 Strategy → 05 Content → 06 Design → 07 Images → 08 Build → 09 QA. A jump ahead = stop, say where we are and what is open, park it in docs/proposals/PARKED.md. Only «تخطّى» lets her skip, once.
+3. ONE TASK AT A TIME from the top of docs/STATUS-BOARD.md; report "done / next".
+4. Sort every new message: (a) answers the current task → apply; (b) new idea/other page → one line in PARKED.md, say "parked", continue; (c) changes something approved → say exactly what changes, wait for her yes.
+5. Label: Observed / Inferred / Proposed. Never guess; say "I don't know" and check.
+6. Problems: exact spot + real example + the fix + what you need from her (yes/no). One question per message.
+7. Proof before "done" (screenshot, number, link). Pictures instead of descriptions. Plain simple Egyptian Arabic, no jargon.
+8. Record every decision the same turn (CLAUDE.md "Decisions taken" or STATUS-BOARD); every paid action in docs/logs/cost-log.csv.
+9. End every reply with: Where we are · What waits for her · Next step.
+Full method: docs/method/method-instructions-dentral-guide.md · docs/method/GUARDIAN-RULES.md.
+
 ## HER STANDING INSTRUCTIONS (29 Nov 2026, "write an instruction to be saved") — read before anything else
 1. **No artifact before the content is approved.** Never build, publish or update any artifact, page, mock, preview or render before she has approved the CONTENT itself (the words and the idea). Content first, her yes, then build.
 2. **Stay aligned with the reference (SAMA) and change nothing without her approval.** Every build follows the approved reference and the approved versions; nothing approved (copy, colours, layout, sections, images, the Home carousel) is changed, added or removed without her explicit yes.
