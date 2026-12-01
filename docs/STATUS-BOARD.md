@@ -1,6 +1,6 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
 
-## PWA (install Orarito as an app) · 1 Dec · branch claude/orarito-audit-pwa-ugpxdp · NOT on main, waits her yes on the pictures
+## PWA (install Orarito as an app) · 1 Dec · MERGED TO MAIN at her "Yes" (one push) · app icon C, name under it "Orarito"
 - Built: src/app/manifest.ts (/manifest.webmanifest: name Orarito, start /en/, full screen, cream #FEFCF4), public/sw.js (small: keeps page code + logo files only, no offline promise), src/components/RegisterSW.tsx (registers after load), layout: theme colour + iPhone home-screen settings.
 - App icon = her pick C (main logo on cream). Tab icon unchanged (O).
 - Checks (local): Chrome installability errors = none; manifest errors = none; service worker active; site-snapshot --check = no change on any page.
