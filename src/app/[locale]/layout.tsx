@@ -1,11 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import "../globals.css";
-import { LOCALES, type Locale, ALLOW_INDEX, BRAND_NAME, SITE_URL } from "@/lib/config";
+import { LOCALES, type Locale, ALLOW_INDEX, BRAND_NAME, SITE_URL, SHARE_IMAGE } from "@/lib/config";
 import { dir } from "@/lib/i18n";
 import { fontVars } from "@/lib/fonts";
 import { Header, BottomNav, Footer, LamaButton, ConsentBanner } from "@/components/Shell";
 import { SiteMotionScript, SiteMotionOnNavigate } from "@/components/SiteMotion";
 import { RegisterSW } from "@/components/RegisterSW";
+import { VisitorCounter } from "@/components/VisitorCounter";
 
 // Phone top bar colour = cream (globals.css --color-cream), PWA 1 Dec 2026.
 export const viewport: Viewport = { themeColor: "#FEFCF4" };
@@ -36,8 +37,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     // Installed app (PWA, her yes 1 Dec): name under the icon on iPhone, full-screen, cream status bar.
     manifest: "/manifest.webmanifest",
     appleWebApp: { capable: true, title: BRAND_NAME, statusBarStyle: "default" },
-    openGraph: { title: BRAND_NAME, siteName: BRAND_NAME, type: "website", images: [{ url: "/brand/orarito-share-1200x630.jpg", width: 1200, height: 630, alt: "ORARITO · Oral care is the new skincare." }] },
-    twitter: { card: "summary_large_image", title: BRAND_NAME, images: ["/brand/orarito-share-1200x630.jpg"] },
+    openGraph: { title: BRAND_NAME, siteName: BRAND_NAME, type: "website", images: [SHARE_IMAGE] },
+    twitter: { card: "summary_large_image", title: BRAND_NAME, images: [SHARE_IMAGE.url] },
   };
 }
 
@@ -59,6 +60,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         <LamaButton locale={locale} />
         <ConsentBanner locale={locale} />
         <RegisterSW />
+        <VisitorCounter />
       </body>
     </html>
   );

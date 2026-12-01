@@ -1,5 +1,20 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
 
+## HANDOFF 1 Dec (technical chat: link previews + visitor counter) · read first
+- DONE, live: link previews (og:url, About card), privacy line removed, visitor counter (Accept only).
+- READY on branch claude/link-previews-whatsapp-facebook-628694, NOT on main: counter counts EVERY visitor (her decision). Banner + privacy lines stay as they are (her decision). PUBLISHED to main 1 Dec at her word "انشري".
+- Technical roadmap: docs/08-build/TECH-ROADMAP-1dec.md (13 items left). NEXT = item 2: Whisper It question → email to her via MAKE (she opens Make; Claude gives steps with pictures).
+- Start line for the new chat: "Read docs/STATUS-BOARD.md, CLAUDE.md and docs/method/GUARDIAN-RULES.md. You are the Technical Director. Task: roadmap item 2 in docs/08-build/TECH-ROADMAP-1dec.md (Whisper It → email via Make)."
+
+## LINK PREVIEWS (roadmap item 2) · checked 1 Dec · nothing changed on the site
+- Checked live as WhatsApp/Facebook read it: www.orarito.app and orarito.app go to /en/ (redirect live); share picture (room + ORARITO + "Oral care is the new skincare.", 1200x630, 99 KB) loads; title + description present. She confirmed: the link opens with the picture in WhatsApp.
+- Gap found: EVERY page shares the same card (title "Orarito", same picture, same line); even About shows title "Orarito". No og:url. robots.txt points the sitemap to orarito.app (should be www).
+- Proposed: (a) technical only, no new words: each card takes the page's own title (About -> "About · Orarito"), add og:url, fix the sitemap line; (b) a title + one line per main page (Daily Ritual, Ritual, Boutique, Oral Lab, quiz...) = WRITER job (orarito-arabic-creative-director) + her yes. Waits her pick.
+- 1 Dec: she chose (a) "continue with the technicality". BUILT on this branch, NOT on main: og:url on every page, About card = "About · Orarito", robots sitemap -> www. Local check: tags correct; site-snapshot --check = no change on any page. Waits her yes for ONE push to main (can join the next batch). (b) per-page lines = still open (writer).
+- 1 Dec (her order "شيلي ده من الخصوصيه"): privacy sentence "We do not run analytics today." REMOVED (picture docs/qa/link-previews-1dec/privacy-analytics-line-removed.png). Site check: only /en/p/privacy changed; baseline saved. NOTE: the earlier "no change" check ran against an old local server; re-run on the real build = only the privacy diff.
+- 1 Dec: VISITOR COUNTER BUILT on the branch (NOT on main): Vercel Web Analytics, runs ONLY after Accept on the cookie banner (her "keep it"); she enabled Analytics in Vercel. Tested locally: before Accept 0 loads, after Accept loads, Essential only 0. Site check = no change. Privacy 2nd sentence ("If we add them one day…"): HER DECISION 1 Dec "Don't change the sentence" = stays as is (writer's 2 options not used; risk said once). MERGED TO MAIN 1 Dec at her "Ok" (one push: link previews + privacy line + visitor counter). LIVE CHECK after Vercel 'success': About card = "About · Orarito" + og:url; privacy line gone; counter: before Accept 0 loads, after Accept loads (Vercel serves it from a hidden address /<code>/script.js, 200), Essential only 0. NEXT: roadmap item 3 (list is in the 1 Dec chat, not in a file).
+- 1 Dec (later, HER DECISION, replaces "keep it"): the counter counts EVERY visitor without waiting for Accept. BUILT on the branch, NOT on main: tested locally (counts before Accept and with Essential only); site check = no change. Cookie-banner line "…only if you agree…" must change in the same push: writer gave 2 options (1: "We count visits for everyone, with no cookies and no names. Accept, and we also see which steps help you most."), HER DECISION: banner line stays as is ("زي ما هي"). On the branch, NOT on main: waits her "publish". Privacy sentence "they will run only after you say yes" now also untrue: said once, her call. Numbers: Vercel -> project orarito -> Analytics tab.
+- (done) TASK (her words "of course we measure visits"): visitor counter = Vercel Web Analytics. Needs her: Vercel -> project -> Analytics -> Enable. Then Claude adds the code. The cookie-banner line already says analytics run only if she agrees: decide whether the counter waits for Accept.
 ## HANDOFF 1 Dec (technical chat closed: ~25 messages) · read first
 DONE and CONFIRMED by her on her iPhone ("Yes it's working"):
 - Item 1 PWA: Orarito installs as an app (iPhone Share → Add to Home Screen; Android Install app; computer install icon). Icon = pick C, name under it "Orarito".
@@ -27,7 +42,7 @@ Start line for the new chat: "Read docs/STATUS-BOARD.md (HANDOFF 1 Dec), CLAUDE.
 - Checks (local): Chrome installability errors = none; manifest errors = none; service worker active; site-snapshot --check = no change on any page.
 - After her yes: one push to main; she may need Vercel → Deployments → Promote to Production; then she tests: iPhone Safari → Share → Add to Home Screen; Android Chrome → Install app; computer Chrome → install icon in the address bar.
 - Install hint text (iPhone has no install button): writer + her yes, later.
-- Technical roadmap (13 items, 1 Dec) is in the chat; next after PWA = item 2 (link previews on WhatsApp/Facebook). Whisper It email to her = candidate for a MAKE automation (her order 1 Dec).
+- Technical roadmap: docs/08-build/TECH-ROADMAP-1dec.md (rebuilt from files 1 Dec; the chat list was not saved); next after PWA = item 2 (link previews on WhatsApp/Facebook). Whisper It email to her = candidate for a MAKE automation (her order 1 Dec).
 
 ## FIX LIVE (1 Dec, after the photo batch, her "Ok") · branch claude/orarito-launch-qa-audit-827cey
 - Aligner kit card on /en/guide: the blurred-sides version did not fit well (her words). Now the photo FILLS the card like the others, crop 56% 50% keeps brush, cleaning box, water flosser, case and aligner. Screen: docs/qa/photo-batch-1dec/ortho-fit-v2.jpg. Published 1 Dec at her "Ok".

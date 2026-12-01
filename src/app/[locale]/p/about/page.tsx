@@ -1,12 +1,19 @@
 import Link from "next/link";
-import { LOCALES, type Locale } from "@/lib/config";
+import { LOCALES, type Locale, BRAND_NAME, SHARE_IMAGE } from "@/lib/config";
 import "../../../about.css";
 
 // About = her approved Claude Design file (30 Nov): docs/06-design/claude-design-30nov/about/orarito-about.html.
 // Text word for word. The site's own header and footer wrap it (the design's nav and footer are not repeated).
 // Open items done: door icons = the site's real tab icons · buttons and links wired · hero photo = hero-room-hq.jpg (2752 px).
 // English only (Arabic hidden).
-export const metadata = { title: "About", description: "Dr. Yumna Aboughaly, Aesthetic dentist and orthodontist, founder of Orarito: oral care as considered as your skincare." };
+const ABOUT_DESC = "Dr. Yumna Aboughaly, Aesthetic dentist and orthodontist, founder of Orarito: oral care as considered as your skincare.";
+// Link preview (1 Dec): the share card shows "About · Orarito" (its existing page title), not just "Orarito".
+export const metadata = {
+  title: "About",
+  description: ABOUT_DESC,
+  openGraph: { title: `About · ${BRAND_NAME}`, description: ABOUT_DESC, siteName: BRAND_NAME, type: "website", images: [SHARE_IMAGE] },
+  twitter: { card: "summary_large_image", title: `About · ${BRAND_NAME}`, description: ABOUT_DESC, images: [SHARE_IMAGE.url] },
+};
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));

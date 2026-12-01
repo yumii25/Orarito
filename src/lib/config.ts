@@ -1,5 +1,7 @@
 // Single source for names that may change (brief §1, "Later").
 export const BRAND_NAME = "Orarito";
+// Share picture for WhatsApp/Facebook/X link previews (approved set, 30 Nov). One place, used by the layout and any page with its own title.
+export const SHARE_IMAGE = { url: "/brand/orarito-share-1200x630.jpg", width: 1200, height: 630, alt: "ORARITO · Oral care is the new skincare." };
 export const GUIDE_NAME = { en: "Lama", ar: "لمى" };
 export const FOUNDER_NAME = "[FOUNDER_NAME]";
 export const LAST_REVIEWED = "[DATE]";

@@ -19,6 +19,8 @@ export function hasConsent(): boolean {
 }
 export function setConsent(v: boolean) {
   try { localStorage.setItem(KEY, v ? "yes" : "no"); } catch {}
+  // Tell the visitor counter the choice changed (1 Dec), so it starts right after "Accept" without a reload.
+  try { window.dispatchEvent(new Event("orarito-consent")); } catch {}
 }
 
 export function track(name: EventName, props: Record<string, unknown> = {}) {

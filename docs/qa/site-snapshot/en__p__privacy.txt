@@ -42,9 +42,7 @@ Like every website, our hosting provider keeps standard technical logs, such as 
 02
 Cookies and on-device
 storage
-We use only what the site needs to work: the storage that remembers your ritual and your cookie choice.
-We do not run analytics today.
-If we add them one day, to learn which steps help you most, they will run only after you say yes, and you can change your choice at any time.
+We use only what the site needs to work: the storage that remembers your ritual and your cookie choice. If we add them one day, to learn which steps help you most, they will run only after you say yes, and you can change your choice at any time.
 03
 Who helps us run
 Orarito

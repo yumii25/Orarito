@@ -35,6 +35,7 @@ export function Header({ locale }: { locale: Locale }) {
   return (
     <header className="sticky top-0 z-30 header-tex border-b hairline">
       <link rel="canonical" href={abs(path)} />
+      <meta property="og:url" content={abs(path)} />
       <link rel="alternate" hrefLang="en" href={abs(enPath)} />
       {ARABIC_LIVE && <link rel="alternate" hrefLang="ar" href={abs(arPath)} />}
       <link rel="alternate" hrefLang="x-default" href={abs(enPath)} />
