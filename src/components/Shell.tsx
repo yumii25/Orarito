@@ -110,7 +110,7 @@ export function Footer({ locale }: { locale: Locale }) {
           {legal.map(([s, l]) => <li key={s}><Link className="underline-offset-4 hover:underline" href={`/${locale}/p/${s}`}>{t(l, locale)}</Link></li>)}
         </ul>
         <p className="text-sm text-muted">{t(ui.footerDisclaimer, locale)}</p>
-        <Link href={`/${locale}/admin`} className="text-xs text-muted underline">{locale === "en" ? "Prototype admin & launch checklist" : "لوحة النسخة التجريبية وقائمة الإطلاق"}</Link>
+        {PROTOTYPE_MODE && <Link href={`/${locale}/admin`} className="text-xs text-muted underline">{locale === "en" ? "Prototype admin & launch checklist" : "لوحة النسخة التجريبية وقائمة الإطلاق"}</Link>}
       </div>
     </footer>
   );

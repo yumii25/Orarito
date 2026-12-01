@@ -10,6 +10,7 @@ tex-cream.text-ink.border-t
 c-sage.py-16.md:py-24
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
+img /img/sensitivity-cold-glass.jpg | alt: A woman sips iced water from a ribbed glass and rests her fingertips on her cheek
 ## WORDS
 Chapter 1 · Your gums
 —
@@ -22,7 +23,6 @@ That sharp little
 wince
 at the first cold sip.
 It is a sign that a surface is open. It can often be calmed.
-Prototype · content under medical review
 “
 Why does the first cold sip hurt, and only for a second?
 ”
