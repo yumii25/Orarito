@@ -17,8 +17,8 @@ img /img/tools-waterflosser-01.jpg | alt: A water flosser beside a glass of wate
 img /img/tools-tongue-01.jpg | alt: Copper and steel tongue cleaners on linen
 img /img/tools-toothpaste-01.jpg | alt: A swirl of toothpaste texture on stone
 img /img/tools-mouthwash-amber.jpg | alt: An amber mouthwash bottle with a dosing cup on a stone bathroom counter, olive plant and bamboo toothbrushes
-img /img/tools-ortho-01.jpg | alt: Braces and aligner care tools laid out like a set
-img /img/glp1-water-01.jpg | alt: A woman sipping water in morning light
+img /img/tools-aligner-counter-01.jpg | alt: An electric brush, an aligner case, a cleaning box and a water flosser on a stone counter
+img /img/dry-mouth-night-01.jpg | alt: A woman awake at night in bed, a glass of water on the bedside table
 img /img/tools-hygiene-tablet.jpg | alt: A hand drops a cleaning tablet into a sage cup beside a travertine basin and two toothbrushes
 ## WORDS
 The guide

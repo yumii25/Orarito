@@ -15,7 +15,7 @@ img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/tools-toothpaste-01.jpg
 img /img/ritual-lineup-vertical.jpg | alt: Orarito toothpaste
 img /img/mirror-morning-02.jpg | alt: A woman brushing her teeth at a mirror
-img /img/rinse-tap-brush.gif | alt: Tap water running over toothpaste on a bamboo toothbrush, an Orarito tube behind
+video /img/rinse-tap-brush.mp4
 img /img/sensitivity-cold-glass.jpg | alt: A woman sips iced water from a ribbed glass and rests her fingertips on her cheek
 ## WORDS
 Your Toothpaste

@@ -32,7 +32,6 @@ img /img/hero-smile-01.jpg | alt: A woman laughing in a calm, sunlit spa room
 img /img/mirror-morning-01.jpg | alt: A woman smiling at the mirror with her toothbrush in the morning
 img /img/vanity-tray-candle.jpg | alt: An onyx tray on a wooden vanity with an electric toothbrush, toothpaste, a manual brush and a lit candle
 img /img/ritual-lineup-vertical.jpg | alt: The Orarito ritual laid out in order on travertine: Orarito toothpaste, a soft toothbrush in a stone cup, a hyaluronic rinse, a water flosser, floss, interdental brushes and a copper tongue scraper
-video /video/orarito-ad-1080p-silent.mp4
 img /img/pouch-orarito.jpg | alt: An open brown travel pouch with an Orarito toothpaste, a gold tongue cleaner, a toothbrush and floss
 img /img/space-room-sign.jpg | alt: A calm plaster room engraved ORARITO · Oral skincare · Longevity, an olive tree in a terracotta pot and a low cushioned bench
 img /img/booth-boutique-wall.jpg | alt: A travertine boutique wall engraved 'Oral care is the new skincare' with oral-care products on stone shelves

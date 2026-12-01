@@ -32,7 +32,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ local
           </dl>
           {c.step && <Link href={`/${locale}/show-me-how/${c.step}`} className="btn-secondary justify-self-start">{en ? "Show me how to use it" : "ورّيني طريقة الاستخدام"}</Link>}
         </div>
-        <div className={`${["electric-brushes", "mouthwash", "manual-brushes", "braces-aligners"].includes(c.slug) ? "relative aspect-[3/4] max-h-[620px] w-full" : "h-80"} panel overflow-hidden`}>{categoryImage[c.slug] && <Photo image={c.slug === "braces-aligners" ? img.teen : categoryImage[c.slug]} locale={locale} pos={c.slug === "electric-brushes" ? "50% 62%" : c.slug === "mouthwash" ? "40% 50%" : c.slug === "manual-brushes" ? "50% 50%" : c.slug === "braces-aligners" ? "50% 30%" : undefined} />}</div>
+        <div className={`${["electric-brushes", "mouthwash", "manual-brushes", "braces-aligners", "dry-mouth"].includes(c.slug) ? "relative aspect-[3/4] max-h-[620px] w-full" : "h-80"} panel overflow-hidden`}>{categoryImage[c.slug] && <Photo image={c.slug === "braces-aligners" ? img.teen : categoryImage[c.slug]} locale={locale} pos={c.slug === "electric-brushes" ? "50% 62%" : c.slug === "mouthwash" ? "40% 50%" : c.slug === "manual-brushes" ? "50% 50%" : c.slug === "braces-aligners" ? "50% 30%" : c.slug === "dry-mouth" ? "45% 40%" : undefined} />}</div>
       </section>
 
       {compare.length >= 2 && (

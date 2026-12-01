@@ -17,6 +17,7 @@ img /img/profile-routine-02-wide.jpg
 img /img/tools-manual-orarito.jpg | alt: Manual brush
 img /img/tools-electric-01.jpg | alt: Electric brush
 img /img/tools-heads-01.jpg | alt: Replacement heads
+img /img/friends-electric-brushes-01.jpg | alt: Two friends laughing on a sofa, each holding an electric toothbrush
 img /img/its-time-4x5.jpg | alt: Three toothbrush heads on cream, from worn to new
 ## WORDS
 Your Toothpaste

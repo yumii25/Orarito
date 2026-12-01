@@ -10,6 +10,7 @@ img /brand/orarito-logo-main-mocha.svg | alt: Orarito
 img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/poster-tongue.jpg
 img /img/tools-tongue-01.jpg | alt: Copper and steel tongue scrapers
+img /img/breath-check-hand-01.jpg | alt: The breath check
 ## WORDS
 Your Toothpaste
 Your Brush
@@ -28,6 +29,7 @@ Prototype · content under medical review
 The
 routine
 Copper and steel tongue scrapers
+The breath check
 01
 After you brush and clean between your teeth: your tongue.
 02

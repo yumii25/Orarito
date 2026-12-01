@@ -1,5 +1,23 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 30 Nov 2026
 
+## FIX LIVE (1 Dec, after the photo batch, her "Ok") · branch claude/orarito-launch-qa-audit-827cey
+- Aligner kit card on /en/guide: the blurred-sides version did not fit well (her words). Now the photo FILLS the card like the others, crop 56% 50% keeps brush, cleaning box, water flosser, case and aligner. Screen: docs/qa/photo-batch-1dec/ortho-fit-v2.jpg. Published 1 Dec at her "Ok".
+
+## PHOTO BATCH (1 Dec) · MERGED TO MAIN 1 Dec after her yes ("apply all the changes now") · baseline re-saved
+Same batch as the redirect fix 8455888 (already on this branch). Site check: only the expected diffs below + the 2 old ones (Home film, toothpaste GIF->MP4). Baseline NOT re-saved (after her yes: --save).
+- Miswak chapter: miswak-natural-flatlay-01.jpg as its one routine photo (caption "Miswak"); the approved banner ritual-miswak.jpg untouched.
+- Dry mouth: /en/guide/dry-mouth photo = dry-mouth-night-01.jpg (was the GLP-1 water photo), shown tall (3:4). Side effect: the "Dry mouth products" card on /en/guide uses the same photo.
+- Tongue Edit: breath-check-hand-01.jpg added beside the scrapers photo (caption "The breath check"). Her order 1 Dec: show the hand near the face, not only the face → crop moved to 62% 40% (face + hand in frame).
+- Brush chapter: friends-electric-brushes-01.jpg = PROPOSED slot, the block "Do I need an electric toothbrush?" (had no photo).
+- Home 'Every age' + About: group-every-age-01.jpg replaced by her HQ version (2000x1131, same file name and alt).
+- NOT placed (pages are Coming soon): tongue-scraper-mirror-01.jpg (Bad breath), tools-aligner-counter-01.jpg (braces / tool hygiene). Files ready in public/img + images.ts.
+- Captions "Miswak" and "The breath check" written by Claude: need her yes (or the writer).
+- Phone screenshots: docs/qa/photo-batch-1dec/.
+- 1 Dec (her order): My routine result (/en/routine) photo: the Home girl profile-routine-01 REMOVED there → mirror-morning-02 (not on Home). Braces & aligners kit photo: tools-ortho-01 (wrong brush) → tools-aligner-counter-01 (guide card + braces page). Screenshot docs/qa/photo-batch-1dec/routine-and-ortho.jpg.
+- 1 Dec (her order): the aligner kit card on /en/guide shows the WHOLE photo (brush, case, cleaning box, water flosser) inside the card, on a soft blurred copy of itself (object-contain). Screens: ortho-full-frame.jpg, guide-ortho-phone.jpg.
+- 1 Dec (her order): Natural oils banner was cut on desktop (tall photo in a wide frame) → desktop shows the WHOLE photo on a soft blurred copy of itself (heroImg 3rd value "contain"); phones unchanged. Screen: oil-frame.jpg. My routine photo mirror-morning-02 CONFIRMED by her ("the left is the one").
+- Natural oils: she declined the paid expand (130 credits); the blurred-sides version went live.
+
 ## HANDOFF 1 Dec (launch QA chat closed: too long) · read first
 - READY, NOT ON MAIN: commit 8455888 on branch claude/orarito-launch-qa-audit-827cey = bare address www.orarito.app/orarito.app redirects to /en/ from the server (before: a blank page with a 0-second refresh and no share picture; links on Facebook/WhatsApp looked broken and opened slowly). Site check passed. Put it in the SAME batch as the 6 photos (cherry-pick 8455888), one push to main.
 - NEXT TASK (her full brief): place the 6 approved photos from branch claude/affectionate-pasteur-hcp6ao (commit 09df882, docs/07-images/generated/): miswak-natural-flatlay-v1 -> Miswak chapter; dry-mouth-night-v1 -> Dry mouth page; tongue-scraper-mirror-v1 -> Bad breath page; breath-check-hand-v1 -> Tongue Edit (SMALL or hand cropped: AI hand); tools-aligner-counter-v1 -> braces & aligners page (or tool hygiene if no slot: tell her); friends-electric-brushes-v1 -> propose an empty brushing slot. 6 phone screenshots before any push.
