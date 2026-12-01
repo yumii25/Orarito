@@ -37,3 +37,5 @@ Many REAL screens of the Orarito site, moving with the ViralGrow motion/speed/ti
 - The 4 signature ritual cards (The Morning & Evening Ritual · The Space Between · Your Smile Profile · The 21-Day Smile Ritual) are shown on a phone switching fast.
 - The ad must GIVE ANSWERS (deliver the message), not only moods. Main categories "based on the 21 days, organised as ChatGPT recommended": which list is meant = asked her (open).
 - Beat 2: the long line is set the Vogue way (her word 1 Dec): ORARITO big · thin rule · YOUR HOLISTIC ORAL CARE GUIDE small caps · "for every chapter / of a woman's *life*." serif. Draft still: docs/references/launch-ad/beat2-vogue-type-draft1.jpg
+- 1 Dec (her words): the card names alone ("The Space Between", "Your Smile Profile", "The 21-Day Smile Ritual") are NOT understood: each must say plainly what it is / what she gets.
+- 1 Dec (her words "25 ثانية برضه"): the ad is 25 SECONDS (not 15). Transitions keep the reference's speed (0.2–0.3 s whips, blur-in text); the extra 10 s go to reading time and content.
