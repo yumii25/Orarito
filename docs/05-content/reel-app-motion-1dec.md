@@ -31,3 +31,8 @@ Many REAL screens of the Orarito site, moving with the ViralGrow motion/speed/ti
 - Scene 2→3: the film's mirror woman is not the woman on signature card 1 (the reference plays "that person's" video).
 - Older woman: keep-teeth-70s-01 in the pill, longevity-60s-01 in the grid (two different women, no repeat).
 - Film shots not used: room (Home hero already shows it), every age, boutique (the boutique wall screen is left out of the grid for the same reason).
+
+## Her decisions on script v1 (1 Dec, later)
+- Beat 2 line REPLACES "Meet Orarito. / Oral skincare.": "Orarito, your holistic oral care guide for every chapter of a woman's life." (overrides the 30 Nov "no holistic" for the ad; flagged once).
+- The 4 signature ritual cards (The Morning & Evening Ritual · The Space Between · Your Smile Profile · The 21-Day Smile Ritual) are shown on a phone switching fast.
+- The ad must GIVE ANSWERS (deliver the message), not only moods. Main categories "based on the 21 days, organised as ChatGPT recommended": which list is meant = asked her (open).
