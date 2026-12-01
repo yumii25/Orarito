@@ -6,6 +6,7 @@ import { fontVars } from "@/lib/fonts";
 import { Header, BottomNav, Footer, LamaButton, ConsentBanner } from "@/components/Shell";
 import { SiteMotionScript, SiteMotionOnNavigate } from "@/components/SiteMotion";
 import { RegisterSW } from "@/components/RegisterSW";
+import { VisitorCounter } from "@/components/VisitorCounter";
 
 // Phone top bar colour = cream (globals.css --color-cream), PWA 1 Dec 2026.
 export const viewport: Viewport = { themeColor: "#FEFCF4" };
@@ -59,6 +60,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
         <LamaButton locale={locale} />
         <ConsentBanner locale={locale} />
         <RegisterSW />
+        <VisitorCounter />
       </body>
     </html>
   );
