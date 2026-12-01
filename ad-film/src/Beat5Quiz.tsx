@@ -8,9 +8,9 @@ loadFont({ family: "Cormorant", url: staticFile("launch/cormorant-400-italic.wof
 loadFont({ family: "SourceSans", url: staticFile("launch/source-sans-var.woff2"), weight: "200 900" });
 const INK = "#2A231B", MOCHA = "#6B4E37", TERRA = "#7F4726", SAGE = "#969D7D", ROSE = "#AF837A", CREAM = "#FEFCF4";
 const Tile: React.FC<{ src: string; pos: string; label: string; ok?: boolean }> = ({ src, pos, label, ok }) => (
-  <div style={{ position: "relative", width: 172, height: 290, borderRadius: 16, overflow: "hidden", border: `4px solid ${ok ? SAGE : ROSE}`, boxShadow: "0 8px 20px rgba(42,35,27,.15)" }}>
+  <div style={{ position: "relative", width: 212, height: 380, borderRadius: 16, overflow: "hidden", border: `4px solid ${ok ? SAGE : ROSE}`, boxShadow: "0 8px 20px rgba(42,35,27,.15)" }}>
     <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: pos }} />
-    <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: "34px 10px 10px", background: "linear-gradient(to bottom, rgba(42,35,27,0), rgba(42,35,27,.75))", color: CREAM, fontFamily: "SourceSans", fontWeight: 600, fontSize: 19, lineHeight: 1.15 }}>{label}</div>
+    <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: "34px 10px 10px", background: "linear-gradient(to bottom, rgba(42,35,27,0), rgba(42,35,27,.75))", color: CREAM, fontFamily: "SourceSans", fontWeight: 600, fontSize: 23, lineHeight: 1.15 }}>{label}</div>
     <div style={{ position: "absolute", right: 8, top: 8, width: 36, height: 36, borderRadius: "50%", background: ok ? SAGE : ROSE, color: CREAM, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 21, fontWeight: 700, fontFamily: "SourceSans" }}>{ok ? "✓" : "✕"}</div>
     {ok && <div style={{ position: "absolute", left: 8, top: 10, background: SAGE, color: CREAM, fontFamily: "SourceSans", fontWeight: 700, fontSize: 15, letterSpacing: 2, padding: "5px 10px", borderRadius: 20 }}>RIGHT</div>}
   </div>
@@ -20,11 +20,11 @@ export const Beat5Quiz: React.FC = () => (
     <AbsoluteFill style={{ backgroundImage: `url(${staticFile("launch/texture-paper-cream.jpg")})`, backgroundSize: "1080px auto", opacity: 0.55 }} />
     <div style={{ position: "absolute", left: 160, top: 1590, width: 760, height: 420, borderRadius: "50%", background: SAGE, filter: "blur(110px)", opacity: 0.8 }} />
     {/* words on the side, like "It learns / what works." */}
-    <div style={{ position: "absolute", left: 50, top: 800, width: 380, fontFamily: "Cormorant", fontSize: 84, lineHeight: 1.02, color: INK }}>
-      What’s right.<br />What’s <span style={{ fontStyle: "italic", color: TERRA }}>wrong.</span>
+    <div style={{ position: "absolute", left: 40, top: 790, width: 290, fontFamily: "Cormorant", fontSize: 78, lineHeight: 1.02, color: INK }}>
+      What’s right.<br />What’s <span style={{ fontStyle: "italic", color: TERRA }}>wrong?</span>
     </div>
     {/* the card on the other side: header, number slot, drawn line, 3 tiles */}
-    <div style={{ position: "absolute", left: 420, top: 780, width: 610, background: "#FFFFFF", borderRadius: 30, padding: "30px 30px 30px", boxShadow: "0 30px 70px rgba(42,35,27,.14)" }}>
+    <div style={{ position: "absolute", left: 320, top: 700, width: 730, background: "#FFFFFF", borderRadius: 30, padding: "30px 30px 30px", boxShadow: "0 30px 70px rgba(42,35,27,.14)" }}>
       <div style={{ fontFamily: "SourceSans", fontWeight: 600, fontSize: 19, letterSpacing: 4, color: MOCHA }}>WHAT WE WERE TOLD</div>
       
       <div style={{ display: "flex", gap: 14, marginTop: 22 }}>

@@ -44,3 +44,4 @@ Many REAL screens of the Orarito site, moving with the ViralGrow motion/speed/ti
 - Beat 5 (her order 1 Dec): layout EXACTLY like the reference (words on the side, graph card, 3 photo tiles). Tiles: ✕ "Brush at night only" (dry-mouth-night-01) · ✕ "Floss instead of brushing" (poster-between-the-teeth) · ✓ "Spit. Don't rinse." (wet-hair-brushing). Graph REMOVED (her words 1 Dec: "the graph seems very fake").
 - Beat 5 wording (her order 1 Dec): no word "spit" (not understood). Headline "Don't *rinse*." Right tile "Brush, then floss. Twice a day."
 - Beat 5 side line (her meaning 1 Dec, "say what is right and what is wrong"): "What's right. / What's *wrong*." ("Don't rinse." dropped).
+- Beat 5 (her order 1 Dec): "What's *wrong?*" with a question mark; card and photos enlarged. Video "in the middle": which spot = asked her.
