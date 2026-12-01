@@ -19,3 +19,4 @@ Ideas that come up in the middle of another task wait here. They are picked up o
 - 1 Dec (her idea): a MAKE automation that sends her the visitor numbers (how many, which pages) instead of opening Vercel. Unknown yet: whether Vercel Web Analytics lets Make read the numbers on her plan (check first, then tell her the steps in Make).
 
 - 1 Dec (her words): make the 21-Day Smile Ritual "calendar" more visible (now: Home signature card 3, Ritual hub button, menu). Propose a spot with a picture, her yes.
+- 1 Dec (her words "Glp 1 also there's a photo of girl injecting her self"): GLP-1 chapter page (/en/health/glp1-weight-loss-and-your-mouth) — place the injection photo public/img/glp1-pen-belly.jpg (images.ts key glp1Pen; today only on the Oral Lab GLP-1 door). Next photo task after (b) medical-review line and (c) calendar.

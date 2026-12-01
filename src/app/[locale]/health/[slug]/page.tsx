@@ -28,7 +28,10 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
   if (la && locale === "en") {
     const chapter = slug === "sensitivity" ? "Chapter 3" : "Chapter 2";
     // GLP-1: her re-coloured tape image (4:5, text in the image) shown whole on linen, like a magazine opener.
-    const hero = slug.startsWith("glp1") ? <div className="tex-cream py-10 md:py-14"><div className="relative mx-auto w-[min(88vw,520px)] aspect-[4/5] panel overflow-hidden shadow-[0_10px_30px_rgba(42,35,27,.14)]"><Photo image={img.glp1Tape} locale={locale} priority sizes="520px" /></div></div> : undefined;
+    // Sensitivity: her cold-water photo (wide, 1 Dec "Yes. This is the one"), same framed opener on cream.
+    const hero = slug.startsWith("glp1") ? <div className="tex-cream py-10 md:py-14"><div className="relative mx-auto w-[min(88vw,520px)] aspect-[4/5] panel overflow-hidden shadow-[0_10px_30px_rgba(42,35,27,.14)]"><Photo image={img.glp1Tape} locale={locale} priority sizes="520px" /></div></div>
+      : slug === "sensitivity" ? <div className="tex-cream py-10 md:py-14"><div className="relative mx-auto w-[min(92vw,960px)] aspect-[4/5] md:aspect-[16/9] panel overflow-hidden shadow-[0_10px_30px_rgba(42,35,27,.14)]"><Photo image={img.sensitivityCold} locale={locale} priority sizes="(max-width: 768px) 92vw, 960px" pos="62% 45%" /></div></div>
+      : undefined;
     // Option C · Vogue photo spread before "The trend, and the silence" (her pen image, 28 Nov).
     const spreads = {}; // pen photo moved to the GLP-1 door on the Oral Lab page (her order 28 Nov)
     return <LabArticle a={la} locale={locale} chapter={chapter} hero={hero} spreads={spreads} />;
