@@ -1,5 +1,20 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
 
+## HANDOFF 1 Dec (technical chat closed: ~25 messages) · read first
+DONE and CONFIRMED by her on her iPhone ("Yes it's working"):
+- Item 1 PWA: Orarito installs as an app (iPhone Share → Add to Home Screen; Android Install app; computer install icon). Icon = pick C, name under it "Orarito".
+- Item 9 iPhone colours: khaki box and all 12 textured surfaces fixed (no browser blending). Phone header = full logo. Live = main dd28457.
+TECHNICAL ROADMAP left, in order (one task per chat):
+2. Link previews on WhatsApp/Facebook (Vercel bot protection answered 403 to fake crawler requests from the cloud; she checks by sending the link to herself).
+3. Home speed (Lighthouse mobile 75, LCP 6.2 s; audit finding 5 + photo fade need her yes with a before/after video). Also measure live before/after for the PWA batch.
+4. 404 page + 5 legal pages (writer first, her yes, then build).
+5. Whisper It: email to her for each question + spam guard → candidate for a MAKE automation (tell her "this needs you to open Make").
+6. Visitor counter after consent (privacy line must change; check free-tier limits).
+7. Uptime + error alerts. 8. Google: robots.txt sitemap says orarito.app but canonical is www (fix) + Search Console on announcement day.
+10. Accounts/saving/reminders. 11. Arabic switch. 12. Vercel Pro before product links (~$20/month, confirm price). 13. App Store = options only.
+Optional, she may ask: browser-tab/share title in capitals ORARITO (only the app name was decided).
+Start line for the new chat: "Read docs/STATUS-BOARD.md (HANDOFF 1 Dec), CLAUDE.md and docs/method/GUARDIAN-RULES.md. You are the Technical Director. Task: roadmap item 2, link previews on WhatsApp/Facebook."
+
 ## BATCH 2 (1 Dec, after the PWA) · MERGED TO MAIN at her yes ("نزليها على الموقع الحي")
 - Phone header = full logo (her pick 2). Hero video stays desktop only (her words).
 - iPhone colour fix: no more browser "blend" (Safari on iPhone showed the Home khaki box white). 12 textured surfaces now = colour + shade layer (public/img/shade-paper.webp 38 KB, shade-linen.webp 77 KB). Measured in Chrome before/after: every surface within 2/255 of before. Picture: docs/qa/pwa-1dec/colour-fix-before-after.png. Must be confirmed on HER iPhone after the push (no Safari here).
