@@ -4,6 +4,7 @@
 - Checked live as WhatsApp/Facebook read it: www.orarito.app and orarito.app go to /en/ (redirect live); share picture (room + ORARITO + "Oral care is the new skincare.", 1200x630, 99 KB) loads; title + description present. She confirmed: the link opens with the picture in WhatsApp.
 - Gap found: EVERY page shares the same card (title "Orarito", same picture, same line); even About shows title "Orarito". No og:url. robots.txt points the sitemap to orarito.app (should be www).
 - Proposed: (a) technical only, no new words: each card takes the page's own title (About -> "About · Orarito"), add og:url, fix the sitemap line; (b) a title + one line per main page (Daily Ritual, Ritual, Boutique, Oral Lab, quiz...) = WRITER job (orarito-arabic-creative-director) + her yes. Waits her pick.
+- 1 Dec: she chose (a) "continue with the technicality". BUILT on this branch, NOT on main: og:url on every page, About card = "About · Orarito", robots sitemap -> www. Local check: tags correct; site-snapshot --check = no change on any page. Waits her yes for ONE push to main (can join the next batch). (b) per-page lines = still open (writer).
 
 ## BATCH 2 (1 Dec, after the PWA) · MERGED TO MAIN at her yes ("نزليها على الموقع الحي")
 - Phone header = full logo (her pick 2). Hero video stays desktop only (her words).

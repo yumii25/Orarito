@@ -14,3 +14,5 @@ Ideas that come up in the middle of another task wait here. They are picked up o
 - 30 Nov (her words): "I want to connect the site to automation". Which automation is not said yet (ask her when this item opens). Parked behind: speed + SAMA motion on all pages.
 - 30 Nov (her decisions): cookie banner stays as is · 404 page later (writer) · Whisper It spam guard later · Arabic postponed (credit until Wednesday) · domain/Pro/password-off after launch prep.
 - 30 Nov (launch QA chat): she sent a moodboard (docs/proposals/moodboard-her-30nov.jpg: gold brush, Orarito tube, travertine, olive, water glass, script line "Your daily ritual deserves to feel extraordinary.") with no words. Parked: ask what it is for after the QA audit.
+
+- 1 Dec (her question): how many people visited the site. Today NOTHING counts visitors (privacy page says "We do not run analytics today"). Option: Vercel Web Analytics (built into her Vercel; small code line + privacy line change by the writer). Next task after link previews.
