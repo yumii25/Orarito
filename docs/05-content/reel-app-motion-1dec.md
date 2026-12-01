@@ -1,5 +1,6 @@
 # Orarito launch ad (motion graphic) · storyboard v7 · 1 Dec 2026
 
+Reference video saved: docs/references/launch-ad/viralgrow-reference-15s.mp4 (15.06 s, 1920x1080, 60 fps, music) + frame sheet.
 Sources: her handoff `orarito-launch-ad-handoff-1dec.md` (strategy + decisions, final) and `orarito-motion-reverse-engineering-and-prompt.md` (ViralGrow breakdown). Status: v7 PROPOSED, waits her yes. Nothing built, no credits spent.
 
 ## Her strategy (final, not re-asked)
