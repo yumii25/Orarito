@@ -1,5 +1,9 @@
-import { Composition } from "remotion";
+import { Composition, Still } from "remotion";
 import { LaunchAd, laTestFrames, LA_FPS } from "./LaunchAd";
+import { Beat2Type } from "./Beat2Type";
 export const LaunchRoot: React.FC = () => (
-  <Composition id="LaunchAdTest" component={LaunchAd} durationInFrames={laTestFrames} fps={LA_FPS} width={1080} height={1920} />
+  <>
+    <Composition id="LaunchAdTest" component={LaunchAd} durationInFrames={laTestFrames} fps={LA_FPS} width={1080} height={1920} />
+    <Still id="Beat2Type" component={Beat2Type} width={1080} height={1920} />
+  </>
 );
