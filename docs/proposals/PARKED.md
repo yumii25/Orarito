@@ -17,3 +17,5 @@ Ideas that come up in the middle of another task wait here. They are picked up o
 
 - 1 Dec (her question): how many people visited the site. Today NOTHING counts visitors (privacy page says "We do not run analytics today"). Option: Vercel Web Analytics (built into her Vercel; small code line + privacy line change by the writer). Next task after link previews.
 - 1 Dec (her idea): a MAKE automation that sends her the visitor numbers (how many, which pages) instead of opening Vercel. Unknown yet: whether Vercel Web Analytics lets Make read the numbers on her plan (check first, then tell her the steps in Make).
+
+- 1 Dec (her words): make the 21-Day Smile Ritual "calendar" more visible (now: Home signature card 3, Ritual hub button, menu). Propose a spot with a picture, her yes.
