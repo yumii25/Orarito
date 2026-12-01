@@ -1,5 +1,10 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
 
+## WHISPER IT → EMAIL VIA MAKE (roadmap item 2) · 1 Dec · PLAN WAITS HER YES
+- Plan: docs/08-build/whisper-it-email-make-plan-1dec.md. Supabase Database Webhook (on new question) → Make custom webhook → Make "Send an email to a team member" (no Gmail setup). No site code, no deploy. Free plan: 2 credits per question (~500/month).
+- Risk said once: privacy page names only Supabase; a Make line = writer + her yes.
+- NEXT: her yes → she does steps 1–3 in Make and sends a screenshot.
+
 ## HANDOFF 1 Dec (technical chat: link previews + visitor counter) · read first
 - DONE, live: link previews (og:url, About card), privacy line removed, visitor counter (Accept only).
 - READY on branch claude/link-previews-whatsapp-facebook-628694, NOT on main: counter counts EVERY visitor (her decision). Banner + privacy lines stay as they are (her decision). PUBLISHED to main 1 Dec at her word "انشري".

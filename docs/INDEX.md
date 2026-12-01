@@ -148,3 +148,4 @@ If a file is not listed here, add it here in the same commit.
 - `docs/method/GUARDIAN-RULES.md`: portable editor rules (copy into any project); summary also in CLAUDE.md.
 - docs/qa/launch-audit-30nov/REPORT.md — launch QA audit #1 of the live site (speed, late photos, motion, health) by orarito-launch-qa-editor
 - docs/08-build/TECH-ROADMAP-1dec.md · technical roadmap (13 items left, order + who does what), rebuilt 1 Dec
+- docs/08-build/whisper-it-email-make-plan-1dec.md · Whisper It → email via Make (plan, 1 Dec)
