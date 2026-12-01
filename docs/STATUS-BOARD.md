@@ -4,6 +4,7 @@
 DONE and CONFIRMED by her on her iPhone ("Yes it's working"):
 - Item 1 PWA: Orarito installs as an app (iPhone Share → Add to Home Screen; Android Install app; computer install icon). Icon = pick C, name under it "Orarito".
 - Item 9 iPhone colours: khaki box and all 12 textured surfaces fixed (no browser blending). Phone header = full logo. Live = main dd28457.
+FIRST TASK for the next chat (her order 1 Dec, screenshot of /en/guide/product/dyson-camerajet on her phone): the product page shows an EMPTY khaki box "Product photo: our own shoot or official media kit (pending)" + the strip "Sample data · verify before publishing". Cause: src/app/[locale]/guide/product/[id]/page.tsx line 26 always shows a placeholder (no product page has a photo). Her order: put the Dyson girl photo there (public/img/dyson-story-portrait.jpg, images.ts key "dyson"; her 29 Nov decision allows it with the Dyson story; note says retouch teeth/yellow tone before launch). Ask her: what to do with the "Sample data" strip (data not verified: CameraJet not sold in Kuwait) and with the other product pages that also show the empty box. Then branch → screenshot → her yes → one push.
 TECHNICAL ROADMAP left, in order (one task per chat):
 2. Link previews on WhatsApp/Facebook (Vercel bot protection answered 403 to fake crawler requests from the cloud; she checks by sending the link to herself).
 3. Home speed (Lighthouse mobile 75, LCP 6.2 s; audit finding 5 + photo fade need her yes with a before/after video). Also measure live before/after for the PWA batch.
@@ -13,7 +14,7 @@ TECHNICAL ROADMAP left, in order (one task per chat):
 7. Uptime + error alerts. 8. Google: robots.txt sitemap says orarito.app but canonical is www (fix) + Search Console on announcement day.
 10. Accounts/saving/reminders. 11. Arabic switch. 12. Vercel Pro before product links (~$20/month, confirm price). 13. App Store = options only.
 Optional, she may ask: browser-tab/share title in capitals ORARITO (only the app name was decided).
-Start line for the new chat: "Read docs/STATUS-BOARD.md (HANDOFF 1 Dec), CLAUDE.md and docs/method/GUARDIAN-RULES.md. You are the Technical Director. Task: roadmap item 2, link previews on WhatsApp/Facebook."
+Start line for the new chat: "Read docs/STATUS-BOARD.md (HANDOFF 1 Dec), CLAUDE.md and docs/method/GUARDIAN-RULES.md. You are the Technical Director. Task: the FIRST TASK in the handoff (Dyson product page photo), then roadmap item 2."
 
 ## BATCH 2 (1 Dec, after the PWA) · MERGED TO MAIN at her yes ("نزليها على الموقع الحي")
 - Phone header = full logo (her pick 2). Hero video stays desktop only (her words).
