@@ -13,7 +13,9 @@ const CREAM = "#FEFCF4";
 const INK = "#2A231B";
 const MOCHA = "#6B4E37";
 const TERRA = "#7F4726";
-const BLUSH = "#E8C4B8";
+const SAGE = "#969D7D"; // site sage green
+const KHAKI = "#D2CEAB"; // site khaki
+const LINEN = "#F1EFE4";
 
 loadFont({ family: "Cormorant", url: staticFile("launch/cormorant-400-normal.woff2"), weight: "400" });
 loadFont({ family: "Cormorant", url: staticFile("launch/cormorant-400-italic.woff2"), weight: "400", style: "italic" });
@@ -35,7 +37,7 @@ const Blur: React.FC<{ id: string; x: number; y: number }> = ({ id, x, y }) => (
 
 const FACES = [
   { src: "launch/teen-braces-01.jpg", pos: "50% 24%", zoom: 1.5 },
-  { src: "launch/mother-daughter-01.jpg", pos: "62% 33%", zoom: 2.4 },
+  { src: "launch/hijabi-closeup-01.jpg", pos: "61% 32%", zoom: 2.0 },
   { src: "launch/keep-teeth-70s-01.jpg", pos: "52% 22%", zoom: 1.7 },
   { src: "launch/longevity-60s-01.jpg", pos: "52% 24%", zoom: 1.6 },
 ];
@@ -101,14 +103,14 @@ const Pill: React.FC<{ f: number }> = ({ f }) => {
   if (stretch <= 0) {
     return (
       <div style={{ position: "absolute", left: -dotR, top: -dotR }}>
-        <div style={{ position: "absolute", left: dotR - (dotR + halo), top: dotR - (dotR + halo), width: (dotR + halo) * 2, height: (dotR + halo) * 2, borderRadius: "50%", background: TERRA, opacity: haloOp }} />
-        <div style={{ width: dotR * 2, height: dotR * 2, borderRadius: "50%", background: TERRA, position: "relative" }} />
+        <div style={{ position: "absolute", left: dotR - (dotR + halo), top: dotR - (dotR + halo), width: (dotR + halo) * 2, height: (dotR + halo) * 2, borderRadius: "50%", background: MOCHA, opacity: haloOp }} />
+        <div style={{ width: dotR * 2, height: dotR * 2, borderRadius: "50%", background: MOCHA, position: "relative" }} />
       </div>
     );
   }
   const w = interpolate(stretch, [0, 1], [dotR * 2, PILL_W]);
   const h = interpolate(stretch, [0, 1], [dotR * 2, PILL_H]);
-  const bg = white >= 1 ? "#FFFFFF" : `rgba(${Math.round(interpolate(white, [0, 1], [232, 255]))},${Math.round(interpolate(white, [0, 1], [196, 255]))},${Math.round(interpolate(white, [0, 1], [184, 255]))},1)`;
+  const bg = white >= 1 ? CREAM : `rgba(${Math.round(interpolate(white, [0, 1], [210, 254]))},${Math.round(interpolate(white, [0, 1], [206, 252]))},${Math.round(interpolate(white, [0, 1], [171, 244]))},1)`;
   return (
     <div style={{ position: "absolute", left: -w / 2, top: -h / 2, width: w, height: h }}>
       <Blur id="pillblur" x={sharp} y={sharp * 0.3} />
@@ -178,8 +180,8 @@ export const LaunchAd: React.FC = () => {
     <AbsoluteFill style={{ background: CREAM }}>
       {/* paper texture B + the reference's soft glow at the bottom centre */}
       <AbsoluteFill style={{ backgroundImage: `url(${staticFile("launch/texture-paper-cream.jpg")})`, backgroundSize: "1080px auto", opacity: 0.55 }} />
-      <div style={{ position: "absolute", left: W / 2 - 380, top: H - 330, width: 760, height: 420, borderRadius: "50%", background: BLUSH, filter: "blur(110px)", opacity: 0.75 }} />
-      <div style={{ position: "absolute", left: W / 2 - 300, top: -260, width: 600, height: 340, borderRadius: "50%", background: BLUSH, filter: "blur(110px)", opacity: 0.35 }} />
+      <div style={{ position: "absolute", left: W / 2 - 380, top: H - 330, width: 760, height: 420, borderRadius: "50%", background: SAGE, filter: "blur(110px)", opacity: 0.8 }} />
+      <div style={{ position: "absolute", left: W / 2 - 300, top: -260, width: 600, height: 340, borderRadius: "50%", background: KHAKI, filter: "blur(110px)", opacity: 0.7 }} />
 
       <Blur id="wordsblur" x={wordsBlur} y={0} />
       <Blur id="pushblur" x={pushBlur} y={pushBlur} />
