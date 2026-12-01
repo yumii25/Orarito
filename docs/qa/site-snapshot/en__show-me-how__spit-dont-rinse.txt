@@ -3,7 +3,6 @@
 bg-linen.panel.p-6
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/poster-spit-dont-rinse.jpg | alt: A toothbrush on a stone basin beside an untouched glass of water
 ## WORDS
 Evening routine · step 4 of 4

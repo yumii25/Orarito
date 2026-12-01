@@ -4,7 +4,6 @@ grid.md:grid-cols-[1.2fr_1fr].gap-8
 grid.gap-6
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/tools-between-01.jpg | alt: A strand of floss and an interdental brush on ceramic
 ## WORDS
 Interdental brushes

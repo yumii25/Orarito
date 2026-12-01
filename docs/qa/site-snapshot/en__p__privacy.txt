@@ -12,7 +12,6 @@ linen.sec
 mocha.closing
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 ## WORDS
 We have a confession: for years, our skin got the whole evening, and our
 smile

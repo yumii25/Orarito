@@ -5,7 +5,6 @@ grid.gap-4
 grid.gap-6
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/tools-toothpaste-01.jpg | alt: A swirl of toothpaste texture on stone
 ## WORDS
 Toothpaste

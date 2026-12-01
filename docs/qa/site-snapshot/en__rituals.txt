@@ -3,7 +3,6 @@
 tex-cream.py-16.md:py-24
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/profile-routine-02-wide.jpg | alt: A woman in profile brushing her teeth by a cream wall with soft olive-leaf shadows
 img /img/tools-toothpaste-01.jpg | alt: A swirl of toothpaste texture on stone
 img /img/tools-brushes-01.jpg | alt: An electric and a manual toothbrush on travertine

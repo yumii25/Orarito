@@ -7,7 +7,6 @@ grid.gap-4
 grid.gap-4
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/tools-manual-orarito.jpg | alt: A cream Orarito manual toothbrush standing on a travertine disc in warm window light
 img /img/tools-electric-01.jpg | alt: A cream electric toothbrush on its charging base with a spare brush head, on travertine by a mirror
 img /img/tools-heads-01.jpg | alt: Three replacement brush heads

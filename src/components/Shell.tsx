@@ -42,12 +42,11 @@ export function Header({ locale }: { locale: Locale }) {
         <p className="bg-olive text-cream text-center text-xs py-1">{t(ui.prototype, locale)}</p>
       )}
       <div className="mx-auto max-w-5xl flex items-center justify-between px-5 h-16">
-        {/* Approved logo (Claude Design, her pick 30 Nov: ORARITO in capitals + ORAL SKINCARE · LONGEVITY; name alone on phones). Latin letters on both sites. */}
+        {/* Approved logo (Claude Design, her pick 30 Nov: ORARITO in capitals + ORAL SKINCARE · LONGEVITY; full logo on phones too since 1 Dec). Latin letters on both sites. */}
         <Link href={`/${locale}`} aria-label={BRAND_NAME} lang="en" className="flex items-center">
+          {/* 1 Dec (her pick 2): the FULL logo on phones too, same as the computer (was: name alone on phones). */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/orarito-logo-main-mocha.svg" alt={BRAND_NAME} width={120} height={36} className="hidden md:block h-[26px] w-auto" />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/orarito-logo-short-mocha.svg" alt={BRAND_NAME} width={105} height={22} className="md:hidden h-[17px] w-auto" />
+          <img src="/brand/orarito-logo-main-mocha.svg" alt={BRAND_NAME} width={120} height={36} className="h-[26px] w-auto" />
         </Link>
         <nav className="hidden md:flex gap-6 text-[15px]" aria-label={t(ui.nav.main, locale)}>
           {(["home", "routine", "guide", "health"] as const).map((k) => (

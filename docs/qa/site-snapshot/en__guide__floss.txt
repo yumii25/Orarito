@@ -3,7 +3,6 @@
 grid.md:grid-cols-[1.2fr_1fr].gap-8
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/poster-between-the-teeth.jpg | alt: Hands guiding floss on a dental model
 ## WORDS
 Floss and floss picks

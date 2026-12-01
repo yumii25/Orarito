@@ -10,7 +10,6 @@ s-linen.tex.whisper
 s-mocha.tex.close
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/dr-yumna-avatar.jpg | alt: Dr. Yumna Aboughaly
 ## WORDS
 DENTIST-LED · EVIDENCE-INFORMED

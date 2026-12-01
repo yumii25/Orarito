@@ -5,7 +5,6 @@ grid.gap-4
 grid.gap-6
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/tools-electric-01.jpg | alt: A cream electric toothbrush on its charging base with a spare brush head, on travertine by a mirror
 ## WORDS
 Electric brushes

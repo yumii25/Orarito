@@ -12,7 +12,6 @@ tex-cream.py-14.md:py-20
 moment-mocha.py-16.md:py-24
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/ritual-lineup-wide.jpg | alt: The Orarito ritual laid out in order on travertine
 img /img/mirror-morning-02.jpg | alt: A woman brushing at the gum line in front of a mirror
 img /img/poster-between-the-teeth.jpg | alt: Guiding floss between the teeth

@@ -11,7 +11,6 @@ tex-cream.border-t.hairline
 moment-mocha.py-16.md:py-24
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/banner-pink-sink.jpg
 img /img/poster-between-the-teeth.jpg | alt: Floss
 img /img/tools-between-01.jpg | alt: Interdental brush

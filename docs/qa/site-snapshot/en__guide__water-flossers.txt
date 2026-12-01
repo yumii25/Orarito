@@ -5,7 +5,6 @@ grid.gap-4
 grid.gap-6
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/tools-waterflosser-01.jpg | alt: A water flosser beside a glass of water
 ## WORDS
 Water flossers

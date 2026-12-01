@@ -12,7 +12,6 @@ tex-cream.border-t.hairline
 moment-mocha.py-16.md:py-24
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/profile-routine-02-wide.jpg
 img /img/tools-manual-orarito.jpg | alt: Manual brush
 img /img/tools-electric-01.jpg | alt: Electric brush

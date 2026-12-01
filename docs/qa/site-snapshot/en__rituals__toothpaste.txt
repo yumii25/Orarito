@@ -11,7 +11,6 @@ tex-cream.border-t.hairline
 moment-mocha.py-16.md:py-24
 ## MEDIA
 img /brand/orarito-logo-main-mocha.svg | alt: Orarito
-img /brand/orarito-logo-short-mocha.svg | alt: Orarito
 img /img/tools-toothpaste-01.jpg
 img /img/ritual-lineup-vertical.jpg | alt: Orarito toothpaste
 img /img/mirror-morning-02.jpg | alt: A woman brushing her teeth at a mirror
