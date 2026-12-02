@@ -3,7 +3,7 @@ Senior digital art director, 15 years designing editorial pages for luxury beaut
 </persona>
 
 <context>
-Orarito is an oral care platform: "oral care is the new skincare", for women in the Gulf who already have a skincare ritual. This is a NEW article page in the Oral Lab section (the science of the mouth and the body). It must look like it belongs to the same site as the two attached Oral Lab pages (ref-oral-lab-glp1-article, ref-oral-lab-sensitivity-article): same fonts, colours, textures, spacing and calm rhythm.
+Orarito is an oral care platform: "oral care is the new skincare", for women in the Gulf who already have a skincare ritual. This is a NEW article page in the Oral Lab section (the science of the mouth and the body). It must look like it belongs to the same site as the two attached Oral Lab pages (ref-oral-lab-glp1-article, ref-oral-lab-sensitivity-article): same fonts, textures, spacing and calm rhythm (colours: see the colour rules below).
 
 Brand tokens (use exactly):
 - Fonts: titles Cormorant Garamond weight 300 (the key word in italic); body Source Sans 3 weight 300, 17px, line height 1.65; small caps labels Cormorant Garamond 15px weight 600, CAPS, letter spacing .14em.
@@ -51,7 +51,7 @@ Design the full article page "The Oral Hormone Gateway" for desktop (1440 px) an
 
 <constraints>
 - Use the text below EXACTLY. Do not change, add or remove any word. Words in *asterisks* = the italic key word in another colour.
-- "CAPS:" lines are the small caps labels. "Scene:" lines are short italic serif lines (a picture she can see). "Striking line:" is the biggest line of its block after the title (a pull line). "Bridge:" lines are short centred lines between blocks (on a khaki band or on cream, your call, following rule 3). "Body:" is normal body text.
+- "CAPS:" lines are the small caps labels. "Scene:" lines are short italic serif lines (a picture she can see). "Striking line:" is the biggest line of its block after the title (a pull line). "Bridge:" lines are short centred lines between blocks, on the colour bars of rule 4. "Body:" is normal body text.
 - Block 7: its six items are short sentences, one per line, set like a menu card, not bullets.
 - Block 9: the button "Whisper it" (rectangular, like the site). Sources in small text at the very end.
 - Each block keeps its own surface following the colour rules; show which surface each block uses.
@@ -209,7 +209,7 @@ Striking line: At your next visit, tell your dental team which chapter you are i
 ## Block 9 · Whisper It
 
 Line: Some questions feel too small for an appointment, or too private to say out loud. Whisper it to us.
-Button (approved): Whisper it
+Button: Whisper it
 
 Small line: For education only. It does not replace the dentist and doctor who know you.
 
