@@ -2,6 +2,14 @@
 Status: SOURCE ONLY, not for the site as is. Her order 2 Dec: add to Oral Lab (mouth and body entrance, per the ChatGPT structure review 29 Nov); rewrite to the REFERENCE she will send + the Orarito voice. Pipeline: reference from her → orarito-evidence-writer (facts + sources) → orarito-arabic-creative-director (words, Orarito voice) → her clinical yes → Claude Design → build.
 Medical lines to check with the evidence writer (said once, 2 Dec): see the list at the end.
 
+## REFERENCE (her screenshots, 2 Dec): Denté "The Saliva Issue" carousel, @dentecollective × @dr_ashley_abrams, 10 slides (9 saved, slides 1–9)
+Files: docs/05-content/oral-lab/ref-dente-hormones-2dec/slide-1..9.png (1 cover "Hormones leave a trail in the mouth" · 2 phrase dentists hear most · 3 estrogen + progesterone, molecule drawings · 4 puberty, gum photo · 5 cycle, hormone curve "illustrative" · 6 pregnancy risk (their text repeats slide 5) · 7 pregnancy: treat early, treat safely · 8 perimenopause and menopause · 9 prepare each life stage, quote "Dentistry has been reactive for too long.")
+Observed (Claude, 2 Dec):
+- Her draft above = a close English rewrite of slides 1–9 (same order, same points, most sentences reworded). Under the standing rule (patterns from references, never their sentences; borrowed lines go on the legal list) the Orarito version must be rewritten from the facts, not from their sentences, and cite real sources, not the carousel.
+- Lines that are Dr Abrams's own PRACTICE (slide 7 "In Dr. Abrams's practice… 2 to 3 month cleaning"; slide 9 "Dr. Abrams's ways to help") are her clinic's choices, not guidance. Her draft turned them into "some dentists" / general advice: the evidence writer must label them as practice or drop them.
+- Slide 8 (perimenopause + menopause: starts ~35, lasts 8–10 years, menopause = 12 months without a period, 45–55; less saliva → dry mouth, decay, gum disease, fungal infection, recession, sores, burning mouth; xylitol, saliva substitutes, probiotics, talk to your doctor about hormone therapy) is MISSING from her draft. This answers check #8: the reference covers menopause. The 25 Nov decision "Menopause = Later" applies; her call whether this article includes it.
+- What to take from the reference (pattern): magazine "issue" carousel, one idea per slide, a big title, a short paragraph, a simple drawing (molecules, hormone curve marked "illustrative"), one photo per life stage, a closing quote. Fits our Oral Lab article blocks + Instagram later.
+
 ---
 
 Your gums feel every chapter.
