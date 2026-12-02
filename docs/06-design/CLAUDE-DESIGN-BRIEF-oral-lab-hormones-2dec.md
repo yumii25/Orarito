@@ -9,14 +9,21 @@ Brand tokens (use exactly):
 - Fonts: titles Cormorant Garamond weight 300 (the key word in italic); body Source Sans 3 weight 300, 17px, line height 1.65; small caps labels Cormorant Garamond 15px weight 600, CAPS, letter spacing .14em.
 - Colours: cream page #FEFCF4 with a soft paper texture · stone/linen card #F1EFE4 · khaki #D2CEAB · marbled sage card #7C8466 (sage plaster texture, cream text) · mocha #6B4E37 (paper texture) · terracotta #7F4726 · blush #E8C4B8 · olive #606A4D · ink #2A231B · rose #AF837A (icons and small details only).
 
-COLOUR RULES (her latest rules; follow every one):
-1. The page base is cream everywhere.
-2. Content cards use TWO colours only, marbled SAGE and STONE, alternating. Never two sage cards or two stone cards in a row.
-3. KHAKI only for full-width quote or bridge bands between blocks.
-4. ONE rich "moment" on the whole page, at the story's turning point: MOCHA (or terracotta), never two. Use it for the closing quote band (Block 8).
-5. The closing call (Block 9, Whisper It) is a SAGE card.
-6. No brown, terracotta or multi-colour surfaces anywhere else. Emphasis comes from the key word colour, a big number or a photo, never from a new background colour.
-7. Key word rule: in every title one word is italic and in a different colour from its line: terracotta on cream/stone/khaki, blush on sage, light sand #E6D9B0 on mocha. The words in *asterisks* below are those key words.
+COLOUR RULES (her latest rules, 2 Dec: "not all green, we have other colours now"; follow every one):
+1. The page base is cream #FEFCF4 everywhere, with the paper texture.
+2. NOT A GREEN PAGE. Green (sage) appears ONCE only: the Whisper It card at the end. No other sage or green surface.
+3. Each life chapter has its own family of 3 CLOSE LIGHT TONES (very light base + main + accent), the same system as the site's Ritual pages. Use these exact hex values:
+   - Cover, Block 1 and Block 2 (intro): base #FEFCF4 · main #E7D5C3 (ivory) · accent #D4BBA4 (sand) · key word #7F4726.
+   - Chapter one, Puberty (Block 3): base #F6EBE6 · main #E8CFC4 (blush nude) · accent #D3AFA6 (soft rose) · key word #8A5F57.
+   - Chapter two, Your cycle (Block 4): base #F3E9DE · main #D4BBA4 (sand) · accent #BE9F86 (light taupe) · key word #7F4726.
+   - Chapter three, Pregnancy (Block 5): base #F1EFE4 (linen) · main #E3DFC4 (pale khaki) · accent #D2CEAB (khaki) · key word #6F6B57.
+   - Chapter four, Perimenopause and menopause (Block 6): base #FEFCF4 · main #EFE6DA (warm ivory) · accent #DCCFC0 · key word #7F4726.
+   - Your Chapter Plan (Block 7): stone/linen card #F1EFE4 · key word #7F4726.
+   Never put a pink family next to a dark green. Never one flat colour for a whole chapter.
+4. Chapters are divided by WIDE TEXTURED COLOUR BARS (like the Ritual pages): the chapter number + the caps label, in that chapter's main tone. The "Bridge:" lines sit on these bars or just above them.
+5. ONE rich "moment" on the whole page: MOCHA #6B4E37 with its paper texture, for the closing quote (Block 8). Never two.
+6. Rose #AF837A for thin icons and small details only. Taupe #765744 may be used for thin lines and small numbers. Emphasis comes from the key word colour, a big number or a photo, never from an extra loud background.
+7. Key word rule: in every title one word is italic and in a different colour from its line: the chapter's key word colour (rule 3) on light tones, blush #E8C4B8 on sage, light sand #E6D9B0 on mocha. The words in *asterisks* below are those key words.
 8. Rose #AF837A only for thin icons and small details. No new illustrations, drawings, charts or icons that are not already on the site.
 9. Every light cream surface carries the paper texture; form fields stay plain.
 10. No exclamation marks. Never change a word of the text.
@@ -32,7 +39,8 @@ Photos (only these two; no other people photos, no stock):
 Form idea from her reference (attached ref-dente-form-only-slide-1, FORM ONLY, never its words, logo or drawings): a magazine "issue" feel, one idea per block, a big title, a short paragraph, a closing quote.
 
 Attached files:
-1. ref-oral-lab-glp1-article.jpg and ref-oral-lab-sensitivity-article.jpg: the current Oral Lab pages (the style to match).
+1. ref-oral-lab-glp1-article.jpg and ref-oral-lab-sensitivity-article.jpg: the current Oral Lab pages. Match their FONTS, SPACING and calm rhythm, NOT their colours (they are too green).
+1b. ref-ritual-page-colours.jpg: a Ritual page of the site. This is the COLOUR SYSTEM to follow (chapter tones + colour bars + mocha closing).
 2. photo-menopause-woman-tea.jpg (Block 6) + photo-pregnancy (from the founder, Block 5).
 3. ref-dente-form-only-slide-1.png: form reference only.
 </context>
@@ -52,7 +60,7 @@ Design the full article page "The Oral Hormone Gateway" for desktop (1440 px) an
 
 <output_format>
 1. Desktop 1440 px full page and phone 390 px full page, as images or one HTML file.
-2. A short list: block number → surface (cream / stone / sage / khaki band / mocha) → photo (if any) → motion note.
+2. A short list: block number → surface (tone hex from rule 3, colour bar, mocha or sage) → photo (if any) → motion note.
 </output_format>
 
 <text>
