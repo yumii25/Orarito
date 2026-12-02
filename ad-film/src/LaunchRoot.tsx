@@ -5,8 +5,12 @@ import { Beat5Quiz } from "./Beat5Quiz";
 import { Beat4Tabs } from "./Beat4Tabs";
 import { Beats45, b45Frames, B45_FPS } from "./Beats45";
 import { LaunchFull, lfFrames, LF_FPS } from "./LaunchFull";
+import { GroupAlone, EndCard } from "./EndStills";
 export const LaunchRoot: React.FC = () => (
   <>
+    <Still id="GroupAlone" component={GroupAlone} width={1080} height={1920} />
+    <Still id="EndBoutique" component={EndCard} width={1080} height={1920} defaultProps={{ bg: "booth-boutique-wall.jpg" }} />
+    <Still id="EndLounge" component={EndCard} width={1080} height={1920} defaultProps={{ bg: "hero-room-hq.jpg" }} />
     <Composition id="LaunchFull" component={LaunchFull} durationInFrames={lfFrames} fps={LF_FPS} width={1080} height={1920} />
     <Composition id="LaunchAdTest" component={LaunchAd} durationInFrames={laTestFrames} fps={LA_FPS} width={1080} height={1920} />
     <Composition id="Beats45A" component={Beats45} durationInFrames={b45Frames} fps={B45_FPS} width={1080} height={1920} defaultProps={{ variant: "A" as const }} />
