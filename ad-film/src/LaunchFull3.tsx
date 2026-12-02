@@ -93,7 +93,10 @@ type Words = { a: string; b: string; c: string; m?: string };
 const Scene1: React.FC<{ f: number } & Words> = ({ f, a, b, c, m }) => {
   const L1 = m ? Y1 - 78 : Y1, L3 = m ? Y2 + 78 : Y2;
   const pillRef = useRef<HTMLDivElement>(null);
+  const rollRef = useRef<HTMLDivElement>(null);
+  const mouthRef = useRef<HTMLSpanElement>(null);
   const [pc, setPc] = useState<{ x: number; y: number } | null>(null);
+  const [mc, setMc] = useState<{ x: number; y: number } | null>(null);
   const [handle] = useState(() => delayRender("measure pill"));
   useLayoutEffect(() => {
     if (pillRef.current && !pc) {
@@ -102,6 +105,14 @@ const Scene1: React.FC<{ f: number } & Words> = ({ f, a, b, c, m }) => {
       let p = el.offsetParent as HTMLElement | null;
       while (p && p.dataset.root !== "1") { x += p.offsetLeft; y += p.offsetTop; p = p.offsetParent as HTMLElement | null; }
       setPc({ x, y });
+      // her note on draft 5: the camera zooms into "mouth." — measure the word's centre in scene coordinates
+      if (rollRef.current && mouthRef.current) {
+        const r = rollRef.current;
+        let mx = r.offsetLeft + mouthRef.current.offsetWidth / 2, my = r.offsetTop + 4 + mouthRef.current.offsetHeight / 2;
+        let q = r.offsetParent as HTMLElement | null;
+        while (q && q.dataset.root !== "1") { mx += q.offsetLeft; my += q.offsetTop; q = q.offsetParent as HTMLElement | null; }
+        setMc({ x: mx, y: my });
+      }
       continueRender(handle);
     }
   }, [pc, handle]);
@@ -109,6 +120,12 @@ const Scene1: React.FC<{ f: number } & Words> = ({ f, a, b, c, m }) => {
   const push = ip(f, 3.2, 3.5, 0, 1, easeIn);
   const s = interpolate(zo, [0, 1], [2.05, 1]) * (1 + push * 0.45);
   const P = pc ?? { x: W / 2, y: Y1 };
+  // zoom into "mouth." from the moment it lands (2.35) through the push-blur exit; word stays sharp to 3.0+
+  const zm = ip(f, 2.35, 3.5, 0, 1, Easing.bezier(0.3, 0.1, 0.6, 1));
+  const zk = 1 + zm * 1.6;
+  const M = mc ?? { x: W / 2, y: L3 };
+  const zSx = interpolate(zm, [0, 1], [M.x, W / 2]), zSy = interpolate(zm, [0, 1], [M.y, MID]);
+  const zBlur = ip(f, 2.4, 3.1, 0, 10, Easing.in(Easing.quad));
   const fx = interpolate(zo, [0, 1], [P.x, W / 2]);
   const fy = interpolate(zo, [0, 1], [P.y, MID]);
   const camX = W / 2 - fx * s;
@@ -121,19 +138,20 @@ const Scene1: React.FC<{ f: number } & Words> = ({ f, a, b, c, m }) => {
   const settled = ip(f, 2.45, 2.55, 0, 1, Easing.linear);
   const T: React.CSSProperties = { fontFamily: "CorB", fontWeight: 700, letterSpacing: "-0.01em", fontSize: FS, color: INK, lineHeight: 1, whiteSpace: "nowrap" };
   return (
-    <AbsoluteFill data-root="1" style={{ transformOrigin: "0 0", transform: `translate(${camX}px, ${camY}px) scale(${s})`, filter: flt("s1push", push * 26), opacity: interpolate(push, [0.4, 1], [1, 0], C) }}>
+    <AbsoluteFill data-root="1" style={{ transformOrigin: "0 0", transform: `translate(${camX}px, ${camY}px) scale(${s}) translate(${zSx}px, ${zSy}px) scale(${zk}) translate(${-M.x}px, ${-M.y}px)`, filter: flt("s1push", push * 26), opacity: interpolate(push, [0.4, 1], [1, 0], C) }}>
       <Blur id="s1words" x={whip * 40} />
-      <div style={{ position: "absolute", left: 0, top: L1 - FS / 2, width: W, display: "flex", justifyContent: "center", alignItems: "center", gap: 36 }}>
+      <div style={{ position: "absolute", left: 0, top: L1 - FS / 2, width: W, display: "flex", justifyContent: "center", alignItems: "center", gap: 36, filter: zBlur > 0.3 ? `blur(${zBlur}px)` : undefined }}>
         <div style={{ ...T, opacity: ip(f, 0.98, 1.04), transform: `translateX(${whip * 750}px)`, filter: flt("s1words", whip * 40) }}>{a}</div>
         <div ref={pillRef} style={{ width: PILL_W, height: PILL_H, position: "relative", flexShrink: 0 }}>
           <div style={{ position: "absolute", left: PILL_W / 2, top: PILL_H / 2 }}><Pill f={f} /></div>
         </div>
         <div style={{ ...T, opacity: ip(f, 0.98, 1.04), transform: `translateX(${whip * 750}px)`, filter: flt("s1words", whip * 40) }}>{b}</div>
       </div>
-      {m && <div style={{ position: "absolute", left: 0, top: (L1 + L3) / 2 - FS / 2, width: W, textAlign: "center", opacity: rise, transform: `translateY(${(1 - rise) * 40}px)`, filter: `blur(${(1 - rise) * 14}px)` }}><span style={T}>{m}</span></div>}
+      {m && <div style={{ position: "absolute", left: 0, top: (L1 + L3) / 2 - FS / 2, width: W, textAlign: "center", opacity: rise, transform: `translateY(${(1 - rise) * 40}px)`, filter: `blur(${(1 - rise) * 14 + zBlur}px)` }}><span style={T}>{m}</span></div>}
       <div style={{ position: "absolute", left: 0, top: L3 - FS / 2, width: W, height: FS + 20, opacity: rise, transform: `translateY(${(1 - rise) * 40}px)`, filter: `blur(${(1 - rise) * 14}px)`, display: "flex", justifyContent: "center", gap: 22 }}>
-        <div style={T}>{c}</div>
-        <div style={{ position: "relative", width: 500, height: FS + 20, overflow: "hidden" }}>
+        <div style={{ ...T, filter: zBlur > 0.3 ? `blur(${zBlur}px)` : undefined }}>{c}</div>
+        <div ref={rollRef} style={{ position: "relative", width: 500, height: FS + 20, overflow: "hidden" }}>
+          <span ref={mouthRef} style={{ ...T, position: "absolute", visibility: "hidden" }}>{ROLL[3]}</span>
           {qi > 0 && rollP < 1 && <div style={{ ...T, position: "absolute", left: 0, top: 4 - rollP * 120, color: MOCHA, opacity: 0.5 * (1 - rollP), filter: `blur(${rollP * 8}px)` }}>{ROLL[qi - 1]}</div>}
           <div style={{ ...T, position: "absolute", left: 0, top: 4 + (1 - rollP) * 120, filter: `blur(${(1 - rollP) * 8}px)`, color: qi === 3 && settled > 0 ? TERRA : MOCHA, opacity: qi === 3 ? 0.55 + 0.45 * settled : 0.55 }}>{ROLL[qi]}</div>
         </div>
@@ -276,7 +294,10 @@ const Scenes234: React.FC<{ f: number }> = ({ f }) => {
             <Img src={img("card-A-mirror.jpg")} style={{ ...fill, position: "absolute" }} />
             <div style={{ position: "absolute", inset: 0, opacity: ip(f, 5.78, 5.82, 0, 1, Easing.linear) }}>
               <Sequence from={t(5.6)} durationInFrames={t(7.6) - t(5.6)} layout="none"><OffthreadVideo src={img("clip-mirror.mp4")} trimBefore={60} muted style={{ ...fill, objectPosition: "58% 38%" }} /></Sequence>
-              <Sequence from={t(7.6)} layout="none"><OffthreadVideo src={img("clip-mirror.mp4")} trimBefore={96} muted style={{ ...fill, objectPosition: "58% 38%" }} /></Sequence>
+            </div>
+            {/* her note on draft 5: the mirror woman showed 3 times; the trio centre phone = the boutique brush hand-off (0.1 s crossfade while the phone moves) */}
+            <div style={{ position: "absolute", inset: 0, opacity: ip(f, 7.47, 7.57, 0, 1, Easing.linear) }}>
+              <Sequence from={t(7.45)} layout="none"><OffthreadVideo src={img("clip-boutique.mp4")} trimBefore={75} muted style={{ ...fill, objectPosition: "52% 50%" }} /></Sequence>
             </div>
           </Phone>
         </div>
@@ -286,12 +307,20 @@ const Scenes234: React.FC<{ f: number }> = ({ f }) => {
 };
 
 /* ── SCENE 5 · 9.33–11.17 (reference: text left, card right x 956–1780, y 170–920) ── */
-const Tile: React.FC<{ f: number; at: number; markAt: number; src: string; pos: string; label: string; ok?: boolean; grow?: number }> = ({ f, at, markAt, src, pos, label, ok, grow = 0 }) => {
-  const m = ip(f, markAt, markAt + 0.12, 0, 1, Easing.linear);
-  const mk = interpolate(f, [t(markAt), t(markAt + 0.08), t(markAt + 0.16)], [0, 1.2, 1], C);
+// her note on draft 5 (scene 5 "boring"): marks land sooner with a punch; wrong photos shake, dim and step back; the RIGHT photo pushes forward with a soft pulsing glow
+const Tile: React.FC<{ f: number; at: number; markAt: number; src: string; pos: string; label: string; ok?: boolean }> = ({ f, at, markAt, src, pos, label, ok }) => {
+  const m = ip(f, markAt, markAt + 0.06, 0, 1, Easing.linear);
+  const mk = interpolate(f, [t(markAt), t(markAt + 0.06), t(markAt + 0.11), t(markAt + 0.16)], [0, 1.35, 0.92, 1], C);
   const col = ok ? SAGE : ROSE;
+  const since = f / L3_FPS - markAt;
+  const shake = !ok && since > 0 && since < 0.3 ? Math.sin((f - t(markAt)) * 1.05) * 11 * (1 - since / 0.3) : 0;
+  const back = ok ? 0 : ip(f, markAt + 0.05, markAt + 0.35);
+  const fwd = ok ? interpolate(f, [t(markAt), t(markAt + 0.1), t(markAt + 0.22)], [0, 1.25, 1], C) : 0;
+  const slow = ok ? interpolate(f, [t(markAt + 0.22), t(11.1)], [0, 1], C) : 0;
+  const pulse = ok && since > 0.1 ? 0.5 + 0.5 * Math.sin((since - 0.1) * 7) : 0;
+  const scale = 1 - back * 0.06 + fwd * 0.09 + slow * 0.03;
   return (
-    <div style={{ position: "relative", width: 246, height: 600, borderRadius: 20, overflow: "hidden", border: `5px solid ${m > 0 ? col : "rgba(0,0,0,0)"}`, boxShadow: "0 8px 20px rgba(42,35,27,.15)", transform: `scale(${1 + grow})`, zIndex: ok ? 2 : 1 }}>
+    <div style={{ position: "relative", width: 246, height: 600, borderRadius: 20, overflow: "hidden", border: `5px solid ${m > 0 ? col : "rgba(0,0,0,0)"}`, boxShadow: ok && m > 0 ? `0 8px 20px rgba(42,35,27,.15), 0 0 ${18 + pulse * 26}px ${4 + pulse * 6}px rgba(150,157,125,${0.35 + pulse * 0.3})` : "0 8px 20px rgba(42,35,27,.15)", transform: `translateX(${shake}px) scale(${scale})`, filter: back > 0 ? `saturate(${1 - back * 0.45}) brightness(${1 - back * 0.22})` : undefined, zIndex: ok ? 2 : 1 }}>
       <Img src={img(src)} style={{ ...fill, objectPosition: pos, transform: `scale(${interpolate(f, [t(at - 0.3), t(11.1)], [1.12, 1], C)})` }} />
       <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: "44px 14px 14px", background: "linear-gradient(to bottom, rgba(42,35,27,0), rgba(42,35,27,.75))", color: CREAM, fontFamily: "SourceSans", fontWeight: 700, fontSize: 28, lineHeight: 1.15 }}>{label}</div>
       <div style={{ position: "absolute", right: 10, top: 10, width: 44, height: 44, borderRadius: "50%", background: col, color: CREAM, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 26, fontWeight: 700, fontFamily: "SourceSans", transform: `scale(${mk})` }}>{ok ? "✓" : "✕"}</div>
@@ -310,14 +339,14 @@ const Scene5: React.FC<{ f: number }> = ({ f }) => {
       <Blur id="s5" x={b} />
       <div style={{ position: "absolute", left: 130, top: 310, width: 780 }}>
         <BlurIn f={f} at={9.36} style={{ ...CB, fontSize: 150, lineHeight: 1.0 }}>What’s right.</BlurIn>
-        <BlurIn f={f} at={9.42} style={{ ...CB, fontSize: 150, lineHeight: 1.0 }}>What’s <i style={{ color: TERRA }}>wrong?</i></BlurIn>
+        <BlurIn f={f} at={9.42} style={{ ...CB, fontSize: 150, lineHeight: 1.0 }}>What’s <i style={{ color: TERRA, display: "inline-block", transformOrigin: "30% 70%", transform: `scale(${interpolate(f, [t(9.75), t(9.82), t(9.92), t(10.0)], [1, 1.14, 0.97, 1], C)}) rotate(${interpolate(f, [t(9.75), t(9.82), t(9.92), t(10.0)], [0, -3, 1, 0], C)}deg)` }}>wrong?</i></BlurIn>
       </div>
       <div style={{ position: "absolute", left: 956, top: 170, width: 824, height: 750, boxSizing: "border-box", background: CREAM, borderRadius: 34, padding: 30, boxShadow: "0 14px 40px rgba(42,35,27,.14)" }}>
         <div style={{ fontFamily: "SourceSans", fontWeight: 700, fontSize: 24, letterSpacing: 5, color: MOCHA }}>WHAT WE WERE TOLD</div>
         <div style={{ display: "flex", gap: 13, marginTop: 24 }}>
-          <Tile f={f} at={9.5} markAt={10.5} src="dry-mouth-night-01.jpg" pos="45% 40%" label="Brush at night only" />
-          <Tile f={f} at={9.55} markAt={10.6} src="poster-between-the-teeth.jpg" pos="55% 50%" label="Floss instead of brushing" />
-          <Tile f={f} at={9.6} markAt={10.8} src="wet-hair-brushing.jpg" pos="50% 30%" label="Brush, then floss. Twice a day." ok grow={ip(f, 11.0, 11.2) * 0.08} />
+          <Tile f={f} at={9.5} markAt={9.75} src="dry-mouth-night-01.jpg" pos="45% 40%" label="Brush at night only" />
+          <Tile f={f} at={9.55} markAt={9.9} src="poster-between-the-teeth.jpg" pos="55% 50%" label="Floss instead of brushing" />
+          <Tile f={f} at={9.6} markAt={10.05} src="wet-hair-brushing.jpg" pos="50% 30%" label="Brush, then floss. Twice a day." ok />
         </div>
       </div>
     </AbsoluteFill>
