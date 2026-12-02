@@ -324,7 +324,7 @@ const Scene5: React.FC<{ f: number }> = ({ f }) => {
 
 /* ── SCENE 6 · 11.10–13.10: text left, tilted grid of the site's sections scrolling on the right; collapses into the family portrait ──
    then her Family slide (13.10–15.10), which shrinks into the mocha square of the end card. */
-const Scene6AndFamily: React.FC<{ f: number }> = ({ f }) => {
+const Scene6AndFamily: React.FC<{ f: number; s6: string[]; s6Size: number }> = ({ f, s6, s6Size }) => {
   if (f < t(11.1) || f >= t(15.45)) return null;
   const inP = ip(f, 11.1, 11.3, 1, 0);
   const scroll = interpolate(f, [t(11.1), t(12.8)], [0, 1], C);
@@ -347,7 +347,7 @@ const Scene6AndFamily: React.FC<{ f: number }> = ({ f }) => {
       {f < t(13.1) && (
         <>
           <div style={{ position: "absolute", left: 140, top: 335, width: 800, opacity: textOut, filter: `blur(${(1 - textOut) * 12}px)`, zIndex: 3 }}>
-            <BlurIn f={f} at={11.5} style={{ ...CB, fontSize: 136, lineHeight: 1.0 }}>Written and reviewed by a <i style={{ color: TERRA }}>dentist.</i></BlurIn>
+            <BlurIn f={f} at={11.5} style={{ ...CB, fontSize: s6Size, lineHeight: 1.02, whiteSpace: "nowrap", letterSpacing: "-0.01em" }}>{s6.map((l, i) => <div key={i}>{i === s6.length - 1 && l.includes("*") ? <>{l.split("*")[0]}<i style={{ color: TERRA }}>{l.split("*")[1]}</i>{l.split("*")[2]}</> : l}</div>)}</BlurIn>
           </div>
           <div style={{ position: "absolute", left: 960, top: 0, width: W - 960, height: H, overflow: collapse > 0 ? "visible" : "hidden" }}>
             <div style={{ position: "absolute", left: 540 + inP * 1100, top: 540, transform: `scale(${1 - collapse * 0.75}) rotate(-20deg)`, filter: flt("s6", inP * 40), opacity: 1 - collapse }}>
@@ -420,7 +420,7 @@ const Scene7: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
-export const LaunchFull3: React.FC = () => {
+export const LaunchFull3: React.FC<{ s6?: string[]; s6Size?: number }> = ({ s6 = ["Orarito is the", "oral care guide for", "every chapter of", "a woman’s *life.*"], s6Size = 112 }) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ background: CREAM, overflow: "hidden" }}>
@@ -430,7 +430,7 @@ export const LaunchFull3: React.FC = () => {
       {f < t(3.55) && <Scene1 f={f} a="The new" b="beauty" m="Ritual is happening" c="in your" />}
       <Scenes234 f={f} />
       <Scene5 f={f} />
-      <Scene6AndFamily f={f} />
+      <Scene6AndFamily f={f} s6={s6} s6Size={s6Size} />
       <Scene7 f={f} />
     </AbsoluteFill>
   );
