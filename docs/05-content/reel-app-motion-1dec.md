@@ -70,3 +70,7 @@ Many REAL screens of the Orarito site, moving with the ViralGrow motion/speed/ti
 
 ### 2 Dec · slide 6 line changed (her words)
 "Written and reviewed by a dentist." REPLACED by her identity line: "Orarito is the oral care guide for every chapter of a woman's *life.*" (4 lines, Cormorant 700 at 112 px so it fits the left column; "life." italic terracotta). The writer's 3 options (Everything about your mouth… / All of oral care… / Every question…) not used. Risk said once: slide 2 already ends "for every chapter of a woman's life."
+
+### 2 Dec · draft 3 notes + website link (her words)
+- Draft 3: left card on the "Your skin has a daily routine" slide REPLACED by her photo (skincare at the mirror, Orarito tube; ad-film/public/launch/skincare-mirror-orarito.jpg), plain, no text. Middle phone must always show the mirror woman moving (clip retimed). Family slide shorter, words at once. Overall lag and "boards before their content" → she HIRED a professional video editor (agent .claude/agents/orarito-video-editor.md) who owns all technical quality.
+- The WEBSITE is the point of the ad. Her pick "Both" (option C): orarito.app small and fixed in a corner from the first second to the end card, AND big on the end card (as big as the wordmark), the small url beside the button removed.

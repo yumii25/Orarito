@@ -1,4 +1,4 @@
-// ORARITO LAUNCH AD · DRAFT 3 · 1920x1080 (landscape, like the reference), 60 fps, 17.36 s.
+// ORARITO LAUNCH AD · DRAFT 3 · 1920x1080 (landscape, like the reference), 60 fps, 16.36 s.
 // Her decisions 2 Dec (docs/05-content/reel-app-motion-1dec.md, bottom): everything as the reference (shape, sizes, positions, motion, speed)
 // except colours, background (her leaf image), photos and words. Words = her original lines; font = Cormorant BOLD, bigger; intro faces bigger.
 // Timing = draft 2 (already measured on the reference). Positions measured on reference frames (geo grid, 2 Dec).
@@ -20,18 +20,18 @@ loadFont({ family: "CorB", url: staticFile("launch/cormorant-latin-700-italic.wo
 loadFont({ family: "Signature", url: staticFile("launch/signature-400.ttf"), weight: "400" });
 
 export const L3_FPS = 60;
-export const l3Frames = Math.round(17.36 * L3_FPS);
+export const l3Frames = Math.round(16.36 * L3_FPS);
 const W = 1920, H = 1080;
 const CREAM = "#FEFCF4", INK = "#2A231B", MOCHA = "#6B4E37", TERRA = "#7F4726", SAGE = "#969D7D", OLIVE = "#606A4D", ROSE = "#AF837A";
 const t = (s: number) => s * L3_FPS;
 const C = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
-const ease = Easing.bezier(0.22, 1, 0.36, 1);
+const ease = Easing.bezier(0.33, 1, 0.68, 1); // editor 2 Dec: cubic-out (quint-out snapped to 90% then crawled = "lag")
 const easeIn = Easing.in(Easing.cubic);
 const ip = (f: number, a: number, b: number, from = 0, to = 1, e = ease) => interpolate(f, [t(a), t(b)], [from, to], { ...C, easing: e });
 const pop = (f: number, at: number) => interpolate(f, [t(at), t(at + 0.1), t(at + 0.18)], [0, 1.12, 1], C);
 const fill: React.CSSProperties = { width: "100%", height: "100%", objectFit: "cover" };
 const img = (n: string) => staticFile(`launch/${n}`);
-const END = 2.3; // extra seconds for her Family slide
+const END = 1.3; // extra seconds for her Family slide (her order 2 Dec: shorter, no silent hold)
 
 const Blur: React.FC<{ id: string; x: number; y?: number }> = ({ id, x, y = 0 }) => (
   <svg width="0" height="0" style={{ position: "absolute" }}>
@@ -105,7 +105,7 @@ const Scene1: React.FC<{ f: number } & Words> = ({ f, a, b, c, m }) => {
       continueRender(handle);
     }
   }, [pc, handle]);
-  const zo = ip(f, 1.0, 1.35);
+  const zo = ip(f, 1.0, 1.45, 0, 1, Easing.bezier(0.25, 0.1, 0.25, 1));
   const push = ip(f, 3.2, 3.5, 0, 1, easeIn);
   const s = interpolate(zo, [0, 1], [2.05, 1]) * (1 + push * 0.45);
   const P = pc ?? { x: W / 2, y: Y1 };
@@ -113,11 +113,11 @@ const Scene1: React.FC<{ f: number } & Words> = ({ f, a, b, c, m }) => {
   const fy = interpolate(zo, [0, 1], [P.y, MID]);
   const camX = W / 2 - fx * s;
   const camY = MID - fy * s + interpolate(zo, [0, 1], [H / 2 - MID, 0]);
-  const whip = ip(f, 1.0, 1.18, 1, 0);
+  const whip = ip(f, 1.0, 1.3, 1, 0);
   const rise = ip(f, 1.35, 1.6);
   let qi = 0; ROLLS.forEach((r) => { if (f >= t(r)) qi++; });
   const last = qi > 0 ? ROLLS[qi - 1] : -1;
-  const rollP = last < 0 ? 1 : ip(f, last, last + 0.12);
+  const rollP = last < 0 ? 1 : ip(f, last, last + 0.2);
   const settled = ip(f, 2.45, 2.55, 0, 1, Easing.linear);
   const T: React.CSSProperties = { fontFamily: "CorB", fontWeight: 700, letterSpacing: "-0.01em", fontSize: FS, color: INK, lineHeight: 1, whiteSpace: "nowrap" };
   return (
@@ -156,16 +156,16 @@ const Scenes234: React.FC<{ f: number }> = ({ f }) => {
   const CW = 474, CH = 840, GAP = 24, STEP = CH + GAP;
   const colX = 1136, colY = 110;
   const land = 3 + 4 * 3;
-  const spin = interpolate(f, [t(3.35), t(4.4)], [0, 1], { ...C, easing: Easing.bezier(0.15, 0.6, 0.25, 1) });
+  const spin = interpolate(f, [t(3.35), t(4.85)], [0, 1], { ...C, easing: Easing.bezier(0.2, 0.55, 0.3, 1) });
   const stripY = interpolate(spin, [0, 1], [H + 200, colY - land * STEP]);
-  const speed = Math.abs(interpolate(f, [t(3.35), t(3.6), t(4.1), t(4.4)], [0, 60, 25, 0], C));
+  const speed = Math.abs(interpolate(f, [t(3.35), t(3.6), t(4.3), t(4.8)], [0, 60, 14, 0], C));
   const outline = ip(f, 4.9, 5.0);
   const check = pop(f, 5.0);
   const morph = ip(f, 5.6, 6.0);
-  const fan = ip(f, 6.1, 6.35);
-  const drift = interpolate(f, [t(6.35), t(7.4)], [0, 1], C);
-  const fold = ip(f, 7.4, 7.6, 0, 1, easeIn);
-  const toTrio = ip(f, 7.4, 7.65);
+  const fan = ip(f, 6.1, 6.5);
+  const drift = interpolate(f, [t(6.5), t(7.3)], [0, 1], C);
+  const fold = ip(f, 7.3, 7.5, 0, 1, easeIn);
+  const toTrio = ip(f, 7.32, 7.62);
   const sides = ip(f, 7.6, 7.82);
   const whip = ip(f, 9.19, 9.34, 0, 1, easeIn);
   // the mirror-woman phone: card (1136,110,w474) → phone centre-left 5.7 (760,44,w480) → fan centre 6.2–7.0 (w430→380, x centred, y160→270) → trio centre (1240,200,w316)
@@ -214,14 +214,15 @@ const Scenes234: React.FC<{ f: number }> = ({ f }) => {
       )}
       {/* scene 3 headline, top centre (reference "Slideshows and reaction videos." y 100–190) */}
       {f >= t(6.0) && f < t(7.6) && (
-        <div style={{ position: "absolute", top: 30, left: 0, width: W, textAlign: "center", opacity: ip(f, 7.35, 7.5, 1, 0, Easing.linear), zIndex: 6 }}>
+        <div style={{ position: "absolute", top: 30, left: 0, width: W, textAlign: "center", opacity: ip(f, 7.28, 7.42, 1, 0, Easing.linear), zIndex: 6 }}>
           <BlurIn f={f} at={6.1} style={{ ...CB, fontSize: 120, lineHeight: 1.0 }}>Your skin has a daily routine.<br />Now your smile does <i style={{ color: TERRA }}>too.</i></BlurIn>
         </div>
       )}
       {/* scene 3: the visual director's 4 cards fan out from behind the phone */}
       {f >= t(6.1) && f < t(7.6) && (
         <div style={{ position: "absolute", inset: 0, transform: `translateX(${fold * 1400}px)`, filter: flt("fold", fold * 40) }}>
-          {S3_CARDS.map((c, i) => {
+          {S3_CARDS.map((c0, i) => {
+            const c = i === 0 ? { ...c0, src: "skincare-mirror-orarito.jpg", pos: "60% 30%", type: "none" as const } : c0;
             const k = FAN[i];
             const cardW = 310;
             const dx = k.x * fan * (k.d === 2 ? 700 : 400) * (1 + drift * 0.05);
@@ -274,7 +275,8 @@ const Scenes234: React.FC<{ f: number }> = ({ f }) => {
           <Phone w={phoneW} frame={morph}>
             <Img src={img("card-A-mirror.jpg")} style={{ ...fill, position: "absolute" }} />
             <div style={{ position: "absolute", inset: 0, opacity: ip(f, 5.78, 5.82, 0, 1, Easing.linear) }}>
-              <Sequence from={t(5.6)} layout="none"><OffthreadVideo src={img("clip-mirror.mp4")} trimBefore={60} muted style={{ ...fill, objectPosition: "58% 38%" }} /></Sequence>
+              <Sequence from={t(5.6)} durationInFrames={t(7.6) - t(5.6)} layout="none"><OffthreadVideo src={img("clip-mirror.mp4")} trimBefore={60} muted style={{ ...fill, objectPosition: "58% 38%" }} /></Sequence>
+              <Sequence from={t(7.6)} layout="none"><OffthreadVideo src={img("clip-mirror.mp4")} trimBefore={96} muted style={{ ...fill, objectPosition: "58% 38%" }} /></Sequence>
             </div>
           </Phone>
         </div>
@@ -289,8 +291,8 @@ const Tile: React.FC<{ f: number; at: number; markAt: number; src: string; pos: 
   const mk = interpolate(f, [t(markAt), t(markAt + 0.08), t(markAt + 0.16)], [0, 1.2, 1], C);
   const col = ok ? SAGE : ROSE;
   return (
-    <div style={{ position: "relative", width: 246, height: 600, borderRadius: 20, overflow: "hidden", border: `5px solid ${m > 0 ? col : "rgba(0,0,0,0)"}`, boxShadow: "0 8px 20px rgba(42,35,27,.15)", transform: `scale(${pop(f, at) * (1 + grow)})`, zIndex: ok ? 2 : 1 }}>
-      <Img src={img(src)} style={{ ...fill, objectPosition: pos }} />
+    <div style={{ position: "relative", width: 246, height: 600, borderRadius: 20, overflow: "hidden", border: `5px solid ${m > 0 ? col : "rgba(0,0,0,0)"}`, boxShadow: "0 8px 20px rgba(42,35,27,.15)", transform: `scale(${1 + grow})`, zIndex: ok ? 2 : 1 }}>
+      <Img src={img(src)} style={{ ...fill, objectPosition: pos, transform: `scale(${interpolate(f, [t(at - 0.3), t(11.1)], [1.12, 1], C)})` }} />
       <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: "44px 14px 14px", background: "linear-gradient(to bottom, rgba(42,35,27,0), rgba(42,35,27,.75))", color: CREAM, fontFamily: "SourceSans", fontWeight: 700, fontSize: 28, lineHeight: 1.15 }}>{label}</div>
       <div style={{ position: "absolute", right: 10, top: 10, width: 44, height: 44, borderRadius: "50%", background: col, color: CREAM, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 26, fontWeight: 700, fontFamily: "SourceSans", transform: `scale(${mk})` }}>{ok ? "✓" : "✕"}</div>
       {ok && <div style={{ position: "absolute", left: 10, top: 14, background: SAGE, color: CREAM, fontFamily: "SourceSans", fontWeight: 700, fontSize: 18, letterSpacing: 2, padding: "6px 12px", borderRadius: 20, transform: `scale(${mk})`, transformOrigin: "left center" }}>RIGHT</div>}
@@ -298,8 +300,8 @@ const Tile: React.FC<{ f: number; at: number; markAt: number; src: string; pos: 
   );
 };
 const Scene5: React.FC<{ f: number }> = ({ f }) => {
-  if (f < t(9.25) || f >= t(11.4)) return null;
-  const inP = ip(f, 9.33, 9.53, 1, 0);
+  if (f < t(9.2) || f >= t(11.4)) return null;
+  const inP = ip(f, 9.28, 9.52, 1, 0);
   const out = ip(f, 11.1, 11.3, 0, 1, easeIn);
   const x = inP * W - out * W;
   const b = inP * 40 + out * 60;
@@ -307,15 +309,15 @@ const Scene5: React.FC<{ f: number }> = ({ f }) => {
     <AbsoluteFill style={{ transform: `translateX(${x}px)`, filter: flt("s5", b) }}>
       <Blur id="s5" x={b} />
       <div style={{ position: "absolute", left: 130, top: 310, width: 780 }}>
-        <BlurIn f={f} at={9.46} style={{ ...CB, fontSize: 150, lineHeight: 1.0 }}>What’s right.</BlurIn>
-        <BlurIn f={f} at={9.53} style={{ ...CB, fontSize: 150, lineHeight: 1.0 }}>What’s <i style={{ color: TERRA }}>wrong?</i></BlurIn>
+        <BlurIn f={f} at={9.36} style={{ ...CB, fontSize: 150, lineHeight: 1.0 }}>What’s right.</BlurIn>
+        <BlurIn f={f} at={9.42} style={{ ...CB, fontSize: 150, lineHeight: 1.0 }}>What’s <i style={{ color: TERRA }}>wrong?</i></BlurIn>
       </div>
       <div style={{ position: "absolute", left: 956, top: 170, width: 824, height: 750, boxSizing: "border-box", background: CREAM, borderRadius: 34, padding: 30, boxShadow: "0 14px 40px rgba(42,35,27,.14)" }}>
         <div style={{ fontFamily: "SourceSans", fontWeight: 700, fontSize: 24, letterSpacing: 5, color: MOCHA }}>WHAT WE WERE TOLD</div>
         <div style={{ display: "flex", gap: 13, marginTop: 24 }}>
-          <Tile f={f} at={10.0} markAt={10.5} src="dry-mouth-night-01.jpg" pos="45% 40%" label="Brush at night only" />
-          <Tile f={f} at={10.03} markAt={10.6} src="poster-between-the-teeth.jpg" pos="55% 50%" label="Floss instead of brushing" />
-          <Tile f={f} at={10.06} markAt={10.8} src="wet-hair-brushing.jpg" pos="50% 30%" label="Brush, then floss. Twice a day." ok grow={ip(f, 11.0, 11.2) * 0.08} />
+          <Tile f={f} at={9.5} markAt={10.5} src="dry-mouth-night-01.jpg" pos="45% 40%" label="Brush at night only" />
+          <Tile f={f} at={9.55} markAt={10.6} src="poster-between-the-teeth.jpg" pos="55% 50%" label="Floss instead of brushing" />
+          <Tile f={f} at={9.6} markAt={10.8} src="wet-hair-brushing.jpg" pos="50% 30%" label="Brush, then floss. Twice a day." ok grow={ip(f, 11.0, 11.2) * 0.08} />
         </div>
       </div>
     </AbsoluteFill>
@@ -325,29 +327,29 @@ const Scene5: React.FC<{ f: number }> = ({ f }) => {
 /* ── SCENE 6 · 11.10–13.10: text left, tilted grid of the site's sections scrolling on the right; collapses into the family portrait ──
    then her Family slide (13.10–15.10), which shrinks into the mocha square of the end card. */
 const Scene6AndFamily: React.FC<{ f: number; s6: string[]; s6Size: number }> = ({ f, s6, s6Size }) => {
-  if (f < t(11.1) || f >= t(15.45)) return null;
+  if (f < t(11.1) || f >= t(14.45)) return null;
   const inP = ip(f, 11.1, 11.3, 1, 0);
   const scroll = interpolate(f, [t(11.1), t(12.8)], [0, 1], C);
   const collapse = ip(f, 12.8, 13.1, 0, 1, easeIn);
   const textOut = ip(f, 12.85, 13.05, 1, 0, Easing.linear);
   const CW = 300, G = 24, CH = (CW * 4) / 3;
   const famP = ip(f, 12.85, 13.25);
-  const shrink = ip(f, 15.1, 15.4, 0, 1, easeIn);
+  const shrink = ip(f, 14.1, 14.4, 0, 1, easeIn);
   const FW = 1000, FH = (1000 * 1520) / 2688;
   const famW = interpolate(famP, [0, 1], [CW, FW]) * interpolate(shrink, [0, 1], [1, 156 / FW]);
   const famH = interpolate(famP, [0, 1], [CH, FH]) * interpolate(shrink, [0, 1], [1, 156 / FH]);
   const famX = interpolate(famP, [0, 1], [1165, W / 2]) + interpolate(shrink, [0, 1], [0, -2]);
   const famY = interpolate(famP, [0, 1], [450, 560]) + interpolate(shrink, [0, 1], [0, 418 - 560]);
   const famRot = interpolate(famP, [0, 1], [-20, 0]);
-  const famText = ip(f, 13.25, 13.5) * ip(f, 15.05, 15.2, 1, 0, Easing.linear);
-  const sig = ip(f, 13.6, 13.9) * ip(f, 15.05, 15.2, 1, 0, Easing.linear);
+  const famText = ip(f, 13.0, 13.25) * ip(f, 14.05, 14.2, 1, 0, Easing.linear);
+  const sig = ip(f, 13.2, 13.45) * ip(f, 14.05, 14.2, 1, 0, Easing.linear);
   return (
     <AbsoluteFill>
       <Blur id="s6" x={inP * 40} />
       {f < t(13.1) && (
         <>
           <div style={{ position: "absolute", left: 140, top: 335, width: 800, opacity: textOut, filter: `blur(${(1 - textOut) * 12}px)`, zIndex: 3 }}>
-            <BlurIn f={f} at={11.5} style={{ ...CB, fontSize: s6Size, lineHeight: 1.02, whiteSpace: "nowrap", letterSpacing: "-0.01em" }}>{s6.map((l, i) => <div key={i}>{i === s6.length - 1 && l.includes("*") ? <>{l.split("*")[0]}<i style={{ color: TERRA }}>{l.split("*")[1]}</i>{l.split("*")[2]}</> : l}</div>)}</BlurIn>
+            <BlurIn f={f} at={11.4} style={{ ...CB, fontSize: s6Size, lineHeight: 1.02, whiteSpace: "nowrap", letterSpacing: "-0.01em" }}>{s6.map((l, i) => <div key={i}>{i === s6.length - 1 && l.includes("*") ? <>{l.split("*")[0]}<i style={{ color: TERRA }}>{l.split("*")[1]}</i>{l.split("*")[2]}</> : l}</div>)}</BlurIn>
           </div>
           <div style={{ position: "absolute", left: 960, top: 0, width: W - 960, height: H, overflow: collapse > 0 ? "visible" : "hidden" }}>
             <div style={{ position: "absolute", left: 540 + inP * 1100, top: 540, transform: `scale(${1 - collapse * 0.75}) rotate(-20deg)`, filter: flt("s6", inP * 40), opacity: 1 - collapse }}>
@@ -365,7 +367,7 @@ const Scene6AndFamily: React.FC<{ f: number; s6: string[]; s6Size: number }> = (
       {f >= t(12.4) && (
         <>
           <div style={{ position: "absolute", left: famX - famW / 2, top: famY - famH / 2, width: famW, height: famH, borderRadius: interpolate(shrink, [0, 1], [28, 36]), overflow: "hidden", transform: `rotate(${famRot}deg)`, boxShadow: "0 30px 70px rgba(42,35,27,.22)", background: MOCHA, opacity: ip(f, 12.4, 12.55) }}>
-            <Img src={img("group-v2.jpg")} style={{ ...fill, opacity: 1 - shrink }} />
+            <Img src={img("group-v2.jpg")} style={{ ...fill, opacity: interpolate(shrink, [0.55, 0.95], [1, 0], C), transform: `scale(${interpolate(f, [t(12.9), t(14.1)], [1, 1.09], C)})` }} />
           </div>
           <div style={{ position: "absolute", top: 70, width: W, textAlign: "center", ...CB, fontSize: 120, lineHeight: 1, color: INK, opacity: famText, transform: `translateY(${(1 - famText) * 26}px)`, filter: `blur(${(1 - famText) * 12}px)` }}>For us. For <i style={{ color: TERRA }}>all.</i></div>
           <div style={{ position: "absolute", top: 862, width: W, textAlign: "center", fontFamily: "Signature", fontSize: 50, lineHeight: 1.15, color: MOCHA, opacity: sig }}>Until tonight,<br />Dr. Yumna Aboughaly</div>
@@ -378,10 +380,10 @@ const Scene6AndFamily: React.FC<{ f: number; s6: string[]; s6Size: number }> = (
 /* ── SCENE 7 · end card on the lounge (reference 13.10–15.06, shifted by +2.3 s; icon 156 at y 340–496, tagline y 580, button y 656–726) ── */
 const Scene7: React.FC<{ f: number }> = ({ f }) => {
   const o = END;
-  if (f < t(15.1)) return null;
+  if (f < t(14.1)) return null;
   const sq = 156, cy = 418;
-  const bg = ip(f, 15.1, 15.45, 0, 1, Easing.linear);
-  const iconIn = ip(f, 13.2 + o, 13.3 + o);
+  const bg = ip(f, 14.1, 14.45, 0, 1, Easing.linear);
+  const iconIn = ip(f, 14.3, 14.42);
   const bump = interpolate(f, [t(13.25 + o), t(13.32 + o), t(13.4 + o)], [1, 1.08, 1], C);
   const slide = ip(f, 13.4 + o, 13.65 + o);
   const logoW = 560, groupW = sq + 40 + logoW;
@@ -400,7 +402,7 @@ const Scene7: React.FC<{ f: number }> = ({ f }) => {
       <div style={{ position: "absolute", left: iconX + sq + 40, top: cy - 110, width: logoW * slide, height: 220, overflow: "hidden", display: "flex", alignItems: "center" }}>
         <Img src={img("logo-mocha.svg")} style={{ width: logoW, flexShrink: 0, transform: `translateX(${(1 - slide) * -logoW * 0.6}px)` }} />
       </div>
-      <div style={{ position: "absolute", left: iconX, top: cy - sq / 2, width: sq, height: sq, borderRadius: 38, background: MOCHA, transform: `scale(${bump})`, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 16px 34px rgba(107,78,55,.3)", opacity: ip(f, 15.35, 15.42, 0, 1, Easing.linear) }}>
+      <div style={{ position: "absolute", left: iconX, top: cy - sq / 2, width: sq, height: sq, borderRadius: 38, background: MOCHA, transform: `scale(${bump})`, display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 16px 34px rgba(107,78,55,.3)", opacity: ip(f, 14.35, 14.42, 0, 1, Easing.linear) }}>
         <svg width={sq * 0.86} height={sq * 0.86} viewBox="0 0 512 512" style={{ opacity: iconIn, transform: `scale(${0.6 + iconIn * 0.4})` }}><path d={O_PATH} fill={CREAM} /></svg>
       </div>
       <BlurIn f={f} at={13.55 + o} style={{ position: "absolute", top: 545, width: W, textAlign: "center", ...CB, fontSize: 66, lineHeight: 1 }}>Oral care is the new <i style={{ color: TERRA }}>skincare.</i></BlurIn>
@@ -409,8 +411,9 @@ const Scene7: React.FC<{ f: number }> = ({ f }) => {
           STEP INSIDE →
           <div style={{ position: "absolute", inset: -ring * 26, borderRadius: 60, border: `3px solid ${MOCHA}`, opacity: ring > 0 ? 1 - ring : 0 }} />
         </div>
-        <div style={{ fontFamily: "SourceSans", fontWeight: 600, fontSize: 26, color: MOCHA, letterSpacing: 1 }}>orarito.app</div>
       </div>
+      {/* her decision 2 Dec (option C): the address as big as the wordmark, own line under the button, enters with the button */}
+      <div style={{ position: "absolute", left: 0, top: by + 62, width: W, textAlign: "center", ...CB, fontSize: 72, lineHeight: 1, color: MOCHA, opacity: btn, transform: `translateY(${(1 - btn) * 26}px)`, filter: `blur(${(1 - btn) * 10}px)` }}>orarito.app</div>
       {f >= t(14.0 + o) && (
         <svg width="48" height="48" viewBox="0 0 24 24" style={{ position: "absolute", left: interpolate(cur, [0, 1], [bx + 360, bx + 10]), top: interpolate(cur, [0, 1], [by + 300, by + 4]), transform: `scale(${press})`, filter: "drop-shadow(0 4px 6px rgba(0,0,0,.25))" }}>
           <path d="M4 2l15 9-6.5 1.4L16 20l-2.6 1.2-3.6-7.6L4 18z" fill={INK} stroke={CREAM} strokeWidth="1.2" strokeLinejoin="round" />
@@ -420,6 +423,17 @@ const Scene7: React.FC<{ f: number }> = ({ f }) => {
   );
 };
 
+// her note 2 Dec ("lag, very slow"): the stills held still between moves. A slow push per scene keeps every frame moving.
+const SEG = [0, 3.5, 9.34, 11.17, 13.1];
+const drift = (f: number) => {
+  const s = f / L3_FPS;
+  if (s >= 13.1) return 1 + 0.035 * Math.max(0, 1 - (s - 13.1) / 1.0); // family: eases back to 1 so it lands exactly on the end-card square
+  let i = 0;
+  while (i < SEG.length - 1 && s >= SEG[i + 1]) i++;
+  if (i >= SEG.length - 1) return 1;
+  const p = (s - SEG[i]) / (SEG[i + 1] - SEG[i]);
+  return 1 + 0.035 * p;
+};
 export const LaunchFull3: React.FC<{ s6?: string[]; s6Size?: number }> = ({ s6 = ["Orarito is the", "oral care guide for", "every chapter of", "a woman’s *life.*"], s6Size = 112 }) => {
   const f = useCurrentFrame();
   return (
@@ -427,10 +441,14 @@ export const LaunchFull3: React.FC<{ s6?: string[]; s6Size?: number }> = ({ s6 =
       <Img src={img("leaf-bg.jpg")} style={{ position: "absolute", width: W, height: H, objectFit: "cover" }} />
       <Glow y={820} />
       <Blur id="s1push" x={ip(f, 3.2, 3.5, 0, 26, easeIn)} y={ip(f, 3.2, 3.5, 0, 26, easeIn)} />
+      <AbsoluteFill style={{ transform: `scale(${drift(f)})` }}>
       {f < t(3.55) && <Scene1 f={f} a="The new" b="beauty" m="Ritual is happening" c="in your" />}
       <Scenes234 f={f} />
       <Scene5 f={f} />
       <Scene6AndFamily f={f} s6={s6} s6Size={s6Size} />
+      </AbsoluteFill>
+      {/* her decision 2 Dec (option C): corner link, still (outside drift/whip), until the end card comes in */}
+      <div style={{ position: "absolute", right: 56, bottom: 44, fontFamily: "SourceSans", fontWeight: 600, fontSize: 28, letterSpacing: 2, color: MOCHA, opacity: 0.85 * ip(f, 14.1, 14.3, 1, 0, Easing.linear), zIndex: 50 }}>orarito.app</div>
       <Scene7 f={f} />
     </AbsoluteFill>
   );
