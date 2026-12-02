@@ -42,7 +42,7 @@ Attached files:
 1. ref-oral-lab-glp1-article.jpg and ref-oral-lab-sensitivity-article.jpg: the current Oral Lab pages. Match their FONTS, SPACING and calm rhythm, NOT their colours (they are too green).
 1b. ref-ritual-page-colours.jpg: a Ritual page of the site. This is the COLOUR SYSTEM to follow (chapter tones + colour bars + mocha closing).
 2. photo-menopause-woman-tea.jpg (Block 6) + photo-pregnancy (from the founder, Block 5).
-3. ref-dente-form-only-slide-1.png: form reference only.
+3. ref-dente-form-only-slide-1.jpg: form reference only.
 </context>
 
 <task>
