@@ -7,8 +7,10 @@ import { Beats45, b45Frames, B45_FPS } from "./Beats45";
 import { LaunchFull, lfFrames, LF_FPS } from "./LaunchFull";
 import { GroupAlone, EndCard } from "./EndStills";
 import { Scene3Still, Scene5Still, Scene6Still } from "./AdCards";
+import { LaunchFull2, l2Frames, L2_FPS } from "./LaunchFull2";
 export const LaunchRoot: React.FC = () => (
   <>
+    <Composition id="LaunchFull2" component={LaunchFull2} durationInFrames={l2Frames} fps={L2_FPS} width={1080} height={1920} />
     <Still id="S3" component={Scene3Still} width={1080} height={1920} />
     <Still id="S5" component={Scene5Still} width={1080} height={1920} />
     <Still id="S6" component={Scene6Still} width={1080} height={1920} />
