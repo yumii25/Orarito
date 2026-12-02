@@ -152,3 +152,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/08-build/TECH-ROADMAP-1dec.md · technical roadmap (13 items left, order + who does what), rebuilt 1 Dec
 - docs/content/medical/hormones-and-the-mouth-2dec.md — evidence file, hormones and the mouth (2 Dec)
 - docs/05-content/oral-lab/hormones-article-v1-creative-director-2dec.md — Oral Lab hormones article v1 (EN, creative director), waits her yes
+- docs/05-content/oral-lab/hormones-article-v2-creative-director-2dec.md — Oral Lab hormones article v2 (Gateway name options, Vogue pass), waits her yes
