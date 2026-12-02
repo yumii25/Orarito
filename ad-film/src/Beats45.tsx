@@ -35,16 +35,16 @@ const ICONS: Record<string, React.ReactNode> = {
 const pop = (f: number, at: number) => interpolate(f, [t(at), t(at + 0.1), t(at + 0.18)], [0, 1.12, 1], C);
 const blurIn = (f: number, at: number, d = 0.25) => interpolate(f, [t(at), t(at + d)], [0, 1], { ...C, easing: ease });
 
-const Row: React.FC<{ f: number; at: number; icon: string; name: string; line: React.ReactNode }> = ({ f, at, icon, name, line }) => {
-  const p = blurIn(f, at + 0.05);
+const Row: React.FC<{ f: number; at: number; iconAt: number; icon: string; name: string; line: React.ReactNode }> = ({ f, at, iconAt, icon, name, line }) => {
+  const p = blurIn(f, at, 0.3);
   return (
     <div style={{ display: "flex", gap: 20, alignItems: "flex-start", marginBottom: 46 }}>
-      <div style={{ width: 74, height: 74, borderRadius: 20, background: CREAM, boxShadow: "0 8px 20px rgba(42,35,27,.14)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, transform: `scale(${pop(f, at)})` }}>
-        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke={MOCHA} strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">{ICONS[icon]}</svg>
+      <div style={{ width: 92, height: 92, borderRadius: 24, background: CREAM, boxShadow: "0 8px 20px rgba(42,35,27,.14)", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, transform: `scale(${pop(f, iconAt)})` }}>
+        <svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke={MOCHA} strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round">{ICONS[icon]}</svg>
       </div>
       <div style={{ opacity: p, transform: `translateY(${(1 - p) * 24}px)`, filter: `blur(${(1 - p) * 12}px)` }}>
-        <div style={{ fontFamily: "SourceSans", fontWeight: 700, fontSize: 30, letterSpacing: 4, color: OLIVE }}>{name}</div>
-        <div style={{ fontFamily: "Cormorant", fontSize: 42, lineHeight: 1.05, color: INK, marginTop: 6 }}>{line}</div>
+        <div style={{ fontFamily: "SourceSans", fontWeight: 700, fontSize: 36, letterSpacing: 5, color: OLIVE }}>{name}</div>
+        <div style={{ fontFamily: "Cormorant", fontSize: 56, lineHeight: 1.05, color: INK, marginTop: 6 }}>{line}</div>
       </div>
     </div>
   );
@@ -77,18 +77,19 @@ const Tile: React.FC<{ f: number; at: number; markAt: number; src: string; pos: 
 
 export const Beats45: React.FC<{ variant: "A" | "B" }> = ({ variant }) => {
   const f = useCurrentFrame();
-  // reference: the phones never stand still, they drift slowly (her note 2 Dec)
-  const drift = (ph: number, amp: number) => Math.sin(f / 60 * 1.3 + ph) * amp;
+  // Reference 7.60–7.80 s: the side phones slide OUT from behind the centre phone; then the phones stay put (no tilt, no float) while their videos play.
+  const fan = interpolate(f, [t(0.2), t(0.42)], [0, 1], { ...C, easing: ease });
   // whip into beat 4 (from the previous scene, in the full film)
   const inP = interpolate(f, [0, t(0.25)], [1, 0], { ...C, easing: ease });
   // whip pan left from beat 4 to beat 5 (B4-WHIP … B4)
-  const outP = interpolate(f, [t(B4 - WHIP), t(B4)], [0, 1], { ...C, easing: Easing.in(Easing.cubic) });
-  const b5in = interpolate(f, [t(B4 - WHIP), t(B4)], [1, 0], { ...C, easing: ease });
+  // reference 9.19–9.33: everything slides left with heavy blur; 9.33–9.53: the card slides in from the right
+  const outP = interpolate(f, [t(B4 - WHIP), t(B4 - 0.15)], [0, 1], { ...C, easing: Easing.in(Easing.cubic) });
+  const b5in = interpolate(f, [t(B4 - 0.15), t(B4 + 0.05)], [1, 0], { ...C, easing: ease });
   const b4x = inP * 1080 - outP * 1080;
   const b4blur = inP * 40 + outP * 40;
   const l5 = B4; // beat 5 local start
-  const phonesP = blurIn(f, 0.1, 0.35);
-  const textP5 = blurIn(f, l5 + 0.05);
+  const phonesP = 1;
+  const textP5 = blurIn(f, l5 + 0.05, 0.25);
   return (
     <AbsoluteFill style={{ background: CREAM, overflow: "hidden" }}>
       <AbsoluteFill style={{ backgroundImage: `url(${staticFile("launch/texture-paper-cream.jpg")})`, backgroundSize: "1080px auto", opacity: 0.55 }} />
@@ -100,24 +101,24 @@ export const Beats45: React.FC<{ variant: "A" | "B" }> = ({ variant }) => {
       {/* BEAT 4 */}
       {f < t(B4 + 0.05) && (
         <AbsoluteFill style={{ transform: `translateX(${b4x}px)`, filter: b4blur > 0.3 ? "url(#b4)" : undefined }}>
-          <div style={{ position: "absolute", left: 30, top: 700, width: 470 }}>
-            <Row f={f} at={0.25} icon="routine" name="RITUAL" line={<>How to brush, floss, <i style={{ color: TERRA }}>rinse.</i></>} />
-            <Row f={f} at={1.55} icon="guide" name="ORAL BOUTIQUE" line={<>Which paste. Which brush. <i style={{ color: TERRA }}>Yours.</i></>} />
-            <Row f={f} at={2.85} icon="health" name="ORAL LAB" line={<>Gums, GLP-1, sensitivity: the <i style={{ color: TERRA }}>why.</i></>} />
+          <div style={{ position: "absolute", left: 80, top: 250, width: 940 }}>
+            <Row f={f} at={0.13} iconAt={0.47} icon="routine" name="RITUAL" line={<>How to brush, floss, <i style={{ color: TERRA }}>rinse.</i></>} />
+            <Row f={f} at={0.2} iconAt={0.7} icon="guide" name="ORAL BOUTIQUE" line={<>Which paste. Which brush. <i style={{ color: TERRA }}>Yours.</i></>} />
+            <Row f={f} at={0.27} iconAt={0.93} icon="health" name="ORAL LAB" line={<>Gums, GLP-1, sensitivity: the <i style={{ color: TERRA }}>why.</i></>} />
           </div>
-          <div style={{ position: "absolute", left: 490, top: 600, width: 580, height: 760, opacity: phonesP, transform: `translateY(${(1 - phonesP) * 140}px)` }}>
-            <div style={{ position: "absolute", left: 0, top: 0, transform: `translate(${drift(0, 8)}px, ${70 + drift(1, 16)}px) rotate(${-3 + drift(2, 1)}deg)` }}>
-              <Phone x={0} y={0} z={1} scale={0.86}><OffthreadVideo src={staticFile("launch/clip-mirror.mp4")} muted style={{ ...fill, objectPosition: "62% 40%" }} /></Phone>
+          <div style={{ position: "absolute", left: 0, top: 900, width: 1080, height: 860, opacity: phonesP, transform: `translateY(${(1 - phonesP) * 140}px)` }}>
+            <div style={{ position: "absolute", left: 0, top: 0, transform: `translate(${330 - fan * 270}px, 90px)` }}>
+              <Phone x={0} y={0} z={1} scale={1.2}><OffthreadVideo src={staticFile("launch/clip-mirror.mp4")} muted style={{ ...fill, objectPosition: "62% 40%" }} /></Phone>
             </div>
-            <div style={{ position: "absolute", left: 0, top: 0, transform: `translate(${335 + drift(3, 8)}px, ${70 + drift(4, 16)}px) rotate(${3 + drift(5, 1)}deg)` }}>
-              <Phone x={0} y={0} z={1} scale={0.86}>
+            <div style={{ position: "absolute", left: 0, top: 0, transform: `translate(${330 + fan * 270}px, 90px)` }}>
+              <Phone x={0} y={0} z={1} scale={1.2}>
                 {variant === "A"
                   ? <OffthreadVideo src={staticFile("launch/clip-everyage.mp4")} muted playbackRate={0.55} style={{ ...fill, objectPosition: "17% 40%" }} />
                   : <Img src={staticFile("launch/oral-lab-beakers.jpg")} style={{ ...fill, objectPosition: `${interpolate(f, [0, t(B4)], [44, 56])}% 35%`, transform: `scale(${interpolate(f, [0, t(B4)], [1.05, 1.35])})`, transformOrigin: "50% 35%" }} />}
               </Phone>
             </div>
-            <div style={{ position: "absolute", left: 0, top: 0, zIndex: 3, transform: `translate(${150 + drift(6, 6)}px, ${drift(7, 12)}px) scale(${1 + drift(8, 0.015)})` }}>
-              <Phone x={0} y={0} z={2} scale={1.04}><OffthreadVideo src={staticFile("launch/clip-boutique.mp4")} muted style={{ ...fill, objectPosition: "64% 40%" }} /></Phone>
+            <div style={{ position: "absolute", left: 0, top: 0, zIndex: 3, transform: `translate(${540 - 125 * 1.45}px, 0px)` }}>
+              <Phone x={0} y={0} z={2} scale={1.45}><OffthreadVideo src={staticFile("launch/clip-boutique.mp4")} muted style={{ ...fill, objectPosition: "64% 40%" }} /></Phone>
             </div>
           </div>
         </AbsoluteFill>
@@ -132,9 +133,9 @@ export const Beats45: React.FC<{ variant: "A" | "B" }> = ({ variant }) => {
           <div style={{ position: "absolute", left: 320, top: 700, width: 730, background: "#FFFFFF", borderRadius: 30, padding: 30, boxShadow: "0 30px 70px rgba(42,35,27,.14)" }}>
             <div style={{ fontFamily: "SourceSans", fontWeight: 600, fontSize: 19, letterSpacing: 4, color: MOCHA }}>WHAT WE WERE TOLD</div>
             <div style={{ display: "flex", gap: 14, marginTop: 22 }}>
-              <Tile f={f} at={l5 + 0.15} markAt={l5 + 0.6} src="launch/dry-mouth-night-01.jpg" pos="45% 40%" label="Brush at night only" />
-              <Tile f={f} at={l5 + 0.3} markAt={l5 + 0.75} src="launch/poster-between-the-teeth.jpg" pos="55% 50%" label="Floss instead of brushing" />
-              <Tile f={f} at={l5 + 0.45} markAt={l5 + 1.0} src="launch/wet-hair-brushing.jpg" pos="50% 30%" label="Brush, then floss. Twice a day." ok />
+              <Tile f={f} at={l5 + 0.67} markAt={l5 + 1.17} src="launch/dry-mouth-night-01.jpg" pos="45% 40%" label="Brush at night only" />
+              <Tile f={f} at={l5 + 0.7} markAt={l5 + 1.27} src="launch/poster-between-the-teeth.jpg" pos="55% 50%" label="Floss instead of brushing" />
+              <Tile f={f} at={l5 + 0.73} markAt={l5 + 1.47} src="launch/wet-hair-brushing.jpg" pos="50% 30%" label="Brush, then floss. Twice a day." ok />
             </div>
           </div>
         </AbsoluteFill>
