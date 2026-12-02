@@ -36,15 +36,15 @@ Why: her words untouched in the label; the title promises the structure (four ch
 
 ---
 
-## (2) The article (built on option 1)
+## (2) The article (cover = HER PICK 2 Dec: caps label from option 1 + title and dek from option 2)
 
 ## Block 0 · Cover
 
 CAPS: THE ORAL HORMONE GATEWAY
 
-Title: Your gums feel every *chapter*.
+Title: Your hormones have a gateway. It is your *mouth*.
 
-Dek: Estrogen, progesterone, and the four chapters your mouth reads, from puberty to menopause.
+Dek: Your gums feel every chapter, from puberty to menopause.
 
 ---
 
