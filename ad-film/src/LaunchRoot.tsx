@@ -8,8 +8,12 @@ import { LaunchFull, lfFrames, LF_FPS } from "./LaunchFull";
 import { GroupAlone, EndCard } from "./EndStills";
 import { Scene3Still, Scene5Still, Scene6Still } from "./AdCards";
 import { LaunchFull2, l2Frames, L2_FPS } from "./LaunchFull2";
+import { LaunchH, lhFrames, LH_FPS } from "./LaunchH";
+import { LaunchFull3, l3Frames, L3_FPS } from "./LaunchFull3";
 export const LaunchRoot: React.FC = () => (
   <>
+    <Composition id="LaunchFull3" component={LaunchFull3} durationInFrames={l3Frames} fps={L3_FPS} width={1920} height={1080} />
+    <Composition id="LaunchH" component={LaunchH} durationInFrames={lhFrames} fps={LH_FPS} width={1920} height={1080} defaultProps={{ a: "The new", b: "beauty ritual", c: "is happening in your" }} />
     <Composition id="LaunchFull2" component={LaunchFull2} durationInFrames={l2Frames} fps={L2_FPS} width={1080} height={1920} />
     <Still id="S3" component={Scene3Still} width={1080} height={1920} />
     <Still id="S5" component={Scene5Still} width={1080} height={1920} />
