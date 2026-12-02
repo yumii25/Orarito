@@ -1,5 +1,9 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
 
+## ORAL LAB HORMONES ARTICLE (2 Dec, this chat) · read first
+- WORDS APPROVED by her 2 Dec: docs/05-content/oral-lab/hormones-article-v2-creative-director-2dec.md (cover = THE ORAL HORMONE GATEWAY / "Your hormones have a gateway. It is your *mouth*."; menopause IN; Arabic term سن الأمل; 3 sources).
+- Claude Design brief READY: docs/06-design/CLAUDE-DESIGN-BRIEF-oral-lab-hormones-2dec.md + files docs/06-design/claude-design-2dec/. Photos: her pregnancy photo (she sends) + the 70s woman with tea (keep-teeth-70s-01, only 600x800: ask her for the full-size file before build). NEXT: she sends design back → Claude builds exactly → site check → screenshots → her yes → one push.
+
 ## HANDOFF 2 Dec (chat closed: too long) · read first
 - LIVE (main c79d2f4, checked): sensitivity photo on Oral Lab ch.3 · "content under medical review" line removed (11 pages) · footer "Prototype admin" link hidden. Live site shows NO "Prototype" anywhere.
 - Ideas file: docs/proposals/IDEAS-2DEC-2026.md (her correction: brand/logo NOT changed; "holistic" = video topic only).
