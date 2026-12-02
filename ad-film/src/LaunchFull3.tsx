@@ -280,10 +280,10 @@ const Scenes234: React.FC<{ f: number }> = ({ f }) => {
       {f >= t(7.6) && (
         <>
           <div style={{ position: "absolute", left: 1398 - 138 - sides * 320, top: 240, zIndex: 1 }}>
-            <Phone w={276}><Sequence from={t(7.6)} layout="none"><OffthreadVideo src={img("clip-grey.mp4")} muted style={{ ...fill, objectPosition: "56% 40%" }} /></Sequence></Phone>
+            <Phone w={276}><Sequence from={t(7.6)} layout="none"><OffthreadVideo src={img("clip-boutique-hijabi.mp4")} muted style={{ ...fill, objectPosition: "30% 40%" }} /></Sequence></Phone>
           </div>
           <div style={{ position: "absolute", left: 1398 - 138 + sides * 320, top: 240, zIndex: 1 }}>
-            <Phone w={276}><Sequence from={t(7.6)} layout="none"><OffthreadVideo src={img("clip-boutique-hijabi.mp4")} muted style={{ ...fill, objectPosition: "30% 40%" }} /></Sequence></Phone>
+            <Phone w={276}><Sequence from={t(7.6)} layout="none"><OffthreadVideo src={img("clip-everyage.mp4")} muted style={{ ...fill, objectPosition: "50% 50%", filter: "blur(16px) brightness(0.92)", transform: "scale(1.15)" }} /></Sequence><Sequence from={t(7.6)} layout="none"><OffthreadVideo src={img("clip-everyage.mp4")} muted style={{ position: "absolute", left: 0, top: "50%", width: "100%", height: "auto", transform: "translateY(-50%)", boxShadow: "0 10px 24px rgba(42,35,27,.25)" }} /></Sequence></Phone>
           </div>
         </>
       )}
@@ -297,7 +297,9 @@ const Scenes234: React.FC<{ f: number }> = ({ f }) => {
             </div>
             {/* her note on draft 5: the mirror woman showed 3 times; the trio centre phone = the boutique brush hand-off (0.1 s crossfade while the phone moves) */}
             <div style={{ position: "absolute", inset: 0, opacity: ip(f, 7.47, 7.57, 0, 1, Easing.linear) }}>
-              <Sequence from={t(7.45)} layout="none"><OffthreadVideo src={img("clip-boutique.mp4")} trimBefore={75} muted style={{ ...fill, objectPosition: "52% 50%" }} /></Sequence>
+              {/* her order on draft 6: centre = the grey-haired lady ("she is a star"); left = the girl at the boutique; right = the two women chatting (16:9 clip fit to width on its blurred copy) */}
+              <Sequence from={t(7.45)} layout="none"><OffthreadVideo src={img("clip-grey.mp4")} muted style={{ ...fill, objectPosition: "56% 40%" }} /></Sequence>
+
             </div>
           </Phone>
         </div>
@@ -477,7 +479,7 @@ export const LaunchFull3: React.FC<{ s6?: string[]; s6Size?: number }> = ({ s6 =
       <Scene6AndFamily f={f} s6={s6} s6Size={s6Size} />
       </AbsoluteFill>
       {/* her decision 2 Dec (option C): corner link, still (outside drift/whip), until the end card comes in */}
-      <div style={{ position: "absolute", right: 56, bottom: 44, fontFamily: "SourceSans", fontWeight: 600, fontSize: 28, letterSpacing: 2, color: MOCHA, opacity: 0.85 * ip(f, 14.1, 14.3, 1, 0, Easing.linear), zIndex: 50 }}>orarito.app</div>
+      <div style={{ position: "absolute", left: 56, bottom: 44, fontFamily: "SourceSans", fontWeight: 600, fontSize: 28, letterSpacing: 2, color: MOCHA, opacity: 0.85 * ip(f, 14.1, 14.3, 1, 0, Easing.linear), zIndex: 50 }}>orarito.app</div>
       <Scene7 f={f} />
     </AbsoluteFill>
   );
