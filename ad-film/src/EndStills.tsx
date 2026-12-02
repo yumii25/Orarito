@@ -16,7 +16,7 @@ export const GroupAlone: React.FC = () => (
     <div style={{ position: "absolute", left: 40, top: 560, width: 1000, height: 1000 * 1520 / 2688, borderRadius: 28, overflow: "hidden", boxShadow: "0 30px 70px rgba(42,35,27,.2)" }}>
       <Img src={staticFile("launch/group-v2.jpg")} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
     </div>
-    <div style={{ position: "absolute", top: 1230, width: "100%", textAlign: "center", fontFamily: "Signature", fontSize: 96, lineHeight: 1.15, color: MOCHA }}>Until tonight,<br />Dr. Yumna Aboughaly</div>
+    <div style={{ position: "absolute", top: 1230, width: "100%", textAlign: "center", fontFamily: "Signature", fontSize: 60, lineHeight: 1.15, color: MOCHA }}>Until tonight,<br />Dr. Yumna Aboughaly</div>
   </AbsoluteFill>
 );
 export const EndCard: React.FC<{ bg: string }> = ({ bg }) => (
