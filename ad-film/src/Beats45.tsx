@@ -75,8 +75,10 @@ const Tile: React.FC<{ f: number; at: number; markAt: number; src: string; pos: 
   );
 };
 
-export const Beats45: React.FC = () => {
+export const Beats45: React.FC<{ variant: "A" | "B" }> = ({ variant }) => {
   const f = useCurrentFrame();
+  // reference: the phones never stand still, they drift slowly (her note 2 Dec)
+  const drift = (ph: number, amp: number) => Math.sin(f / 60 * 1.3 + ph) * amp;
   // whip into beat 4 (from the previous scene, in the full film)
   const inP = interpolate(f, [0, t(0.25)], [1, 0], { ...C, easing: ease });
   // whip pan left from beat 4 to beat 5 (B4-WHIP … B4)
@@ -98,17 +100,25 @@ export const Beats45: React.FC = () => {
       {/* BEAT 4 */}
       {f < t(B4 + 0.05) && (
         <AbsoluteFill style={{ transform: `translateX(${b4x}px)`, filter: b4blur > 0.3 ? "url(#b4)" : undefined }}>
-          <div style={{ position: "absolute", left: 40, top: 700, width: 500 }}>
+          <div style={{ position: "absolute", left: 30, top: 700, width: 470 }}>
             <Row f={f} at={0.25} icon="routine" name="RITUAL" line={<>How to brush, floss, <i style={{ color: TERRA }}>rinse.</i></>} />
             <Row f={f} at={1.55} icon="guide" name="ORAL BOUTIQUE" line={<>Which paste. Which brush. <i style={{ color: TERRA }}>Yours.</i></>} />
             <Row f={f} at={2.85} icon="health" name="ORAL LAB" line={<>Gums, GLP-1, sensitivity: the <i style={{ color: TERRA }}>why.</i></>} />
           </div>
-          <div style={{ position: "absolute", left: 560, top: 680, width: 500, height: 600, opacity: phonesP, transform: `translateY(${(1 - phonesP) * 120}px)` }}>
-            <Phone x={0} y={50} z={1} scale={0.72}><OffthreadVideo src={staticFile("launch/clip-mirror.mp4")} muted style={{ ...fill, objectPosition: "62% 40%" }} /></Phone>
-            <Phone x={300} y={50} z={1} scale={0.72}>
-              <Img src={staticFile("launch/oral-lab-beakers.jpg")} style={{ ...fill, objectPosition: "50% 35%", transform: `scale(${interpolate(f, [0, t(B4)], [1, 1.12])})` }} />
-            </Phone>
-            <Phone x={115} y={0} z={2} scale={0.86}><OffthreadVideo src={staticFile("launch/clip-boutique.mp4")} muted style={{ ...fill, objectPosition: "64% 40%" }} /></Phone>
+          <div style={{ position: "absolute", left: 490, top: 600, width: 580, height: 760, opacity: phonesP, transform: `translateY(${(1 - phonesP) * 140}px)` }}>
+            <div style={{ position: "absolute", left: 0, top: 0, transform: `translate(${drift(0, 8)}px, ${70 + drift(1, 16)}px) rotate(${-3 + drift(2, 1)}deg)` }}>
+              <Phone x={0} y={0} z={1} scale={0.86}><OffthreadVideo src={staticFile("launch/clip-mirror.mp4")} muted style={{ ...fill, objectPosition: "62% 40%" }} /></Phone>
+            </div>
+            <div style={{ position: "absolute", left: 0, top: 0, transform: `translate(${335 + drift(3, 8)}px, ${70 + drift(4, 16)}px) rotate(${3 + drift(5, 1)}deg)` }}>
+              <Phone x={0} y={0} z={1} scale={0.86}>
+                {variant === "A"
+                  ? <OffthreadVideo src={staticFile("launch/clip-everyage.mp4")} muted playbackRate={0.55} style={{ ...fill, objectPosition: "17% 40%" }} />
+                  : <Img src={staticFile("launch/oral-lab-beakers.jpg")} style={{ ...fill, objectPosition: `${interpolate(f, [0, t(B4)], [44, 56])}% 35%`, transform: `scale(${interpolate(f, [0, t(B4)], [1.05, 1.35])})`, transformOrigin: "50% 35%" }} />}
+              </Phone>
+            </div>
+            <div style={{ position: "absolute", left: 0, top: 0, zIndex: 3, transform: `translate(${150 + drift(6, 6)}px, ${drift(7, 12)}px) scale(${1 + drift(8, 0.015)})` }}>
+              <Phone x={0} y={0} z={2} scale={1.04}><OffthreadVideo src={staticFile("launch/clip-boutique.mp4")} muted style={{ ...fill, objectPosition: "64% 40%" }} /></Phone>
+            </div>
           </div>
         </AbsoluteFill>
       )}

@@ -7,7 +7,8 @@ import { Beats45, b45Frames, B45_FPS } from "./Beats45";
 export const LaunchRoot: React.FC = () => (
   <>
     <Composition id="LaunchAdTest" component={LaunchAd} durationInFrames={laTestFrames} fps={LA_FPS} width={1080} height={1920} />
-    <Composition id="Beats45" component={Beats45} durationInFrames={b45Frames} fps={B45_FPS} width={1080} height={1920} />
+    <Composition id="Beats45A" component={Beats45} durationInFrames={b45Frames} fps={B45_FPS} width={1080} height={1920} defaultProps={{ variant: "A" as const }} />
+    <Composition id="Beats45B" component={Beats45} durationInFrames={b45Frames} fps={B45_FPS} width={1080} height={1920} defaultProps={{ variant: "B" as const }} />
     <Still id="Beat4Tabs" component={Beat4Tabs} width={1080} height={1920} />
     <Still id="Beat5Quiz" component={Beat5Quiz} width={1080} height={1920} />
     <Still id="Beat2Type" component={Beat2Type} width={1080} height={1920} />
