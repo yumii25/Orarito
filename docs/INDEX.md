@@ -138,6 +138,7 @@ If a file is not listed here, add it here in the same commit.
 - `docs/qa/site-snapshot/` + `scripts/qa/site-snapshot.js`: the approved baseline of every English page (words, photos, sections); `--check` before every push.
 - `docs/proposals/PARKED.md`: ideas parked during another task.
 - `docs/proposals/IDEAS-2DEC-2026.md`: ALL ideas + decisions of 2 Dec (positioning holistic, ortho + children first, partnerships, growth) + 37 older ideas with their source.
+- `docs/05-content/oral-lab/hormones-SOURCE-her-draft-2dec.md`: her source draft (verbatim) for the new Oral Lab hormones article + 9 lines to check.
 - `docs/05-content/legal/privacy-policy-v2-30nov.md`: privacy policy v2 (brand voice, future-ready), waits her yes.
 - `docs/05-content/legal/privacy-intro-hook-v1-30nov.md`: privacy page intro hook (Vogue + L'Oréal reverse-engineered), waits her yes.
 - `docs/06-design/CLAUDE-DESIGN-BRIEF-privacy-page-30nov.md` + docs/06-design/ref-*-for-claude-design.jpg: brief for Claude Design (privacy page).

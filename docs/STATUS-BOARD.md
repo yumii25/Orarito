@@ -1,5 +1,14 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
 
+## HANDOFF 2 Dec (chat closed: too long) · read first
+- LIVE (main c79d2f4, checked): sensitivity photo on Oral Lab ch.3 · "content under medical review" line removed (11 pages) · footer "Prototype admin" link hidden. Live site shows NO "Prototype" anywhere.
+- Ideas file: docs/proposals/IDEAS-2DEC-2026.md (her correction: brand/logo NOT changed; "holistic" = video topic only).
+- NEW TOPIC (her 2 Dec): Oral Lab article on hormones ("Your gums feel every chapter"). Source saved verbatim: docs/05-content/oral-lab/hormones-SOURCE-her-draft-2dec.md. WAITS: her REFERENCE. Then evidence writer → creative director → her yes → Claude Design → build.
+- Still open, in order: (c) 21-day calendar more visible · GLP-1 injection photo in the chapter · ortho + children guide (her top focus) · "Sample data" label on product pages.
+- Start lines (ONE per new chat):
+  - "Read docs/STATUS-BOARD.md, CLAUDE.md and docs/method/GUARDIAN-RULES.md. Task: the Oral Lab hormones article (docs/05-content/oral-lab/hormones-SOURCE-her-draft-2dec.md). Here is the reference: [paste]."
+  - "Read docs/STATUS-BOARD.md, CLAUDE.md and docs/method/GUARDIAN-RULES.md. You are the Technical Director. Task: (c) make the 21-Day Smile Ritual calendar more visible."
+
 ## HANDOFF 1 Dec (technical chat: link previews + visitor counter) · read first
 - DONE, live: link previews (og:url, About card), privacy line removed, visitor counter (Accept only).
 - READY on branch claude/link-previews-whatsapp-facebook-628694, NOT on main: counter counts EVERY visitor (her decision). Banner + privacy lines stay as they are (her decision). PUBLISHED to main 1 Dec at her word "انشري".
