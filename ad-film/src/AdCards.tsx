@@ -48,7 +48,8 @@ export const S3_CARDS: CardSpec[] = [
 ];
 export const GRID: Record<string, CardSpec> = {
   G1: { src: "her-moodboard.jpg", pos: "50% 50%", type: "none" },
-  G2: { src: "dr-yumna-avatar.jpg", pos: "50% 50%", caps: "DENTIST-LED · EVIDENCE-INFORMED", head: "Your smile. Your ", key: "ritual", after: ".", type: "about" },
+  // her order 2 Dec: not her face; the mother and her daughter with braces (braces page h1)
+  G2: { src: "mother-daughter-01.jpg", pos: "60% 35%", caps: "BRACES", head: "Your teeth are ", key: "moving", after: ". Let’s keep them healthy on the way.", type: "A" },
   G3: { src: "oral-lab-beakers.jpg", pos: "50% 40%", caps: "THE ORAL LAB", head: "The science of your smile, in plain words.", type: "A" },
   G4: { src: "glp1-tape-notext.jpg", pos: "60% 50%", caps: "ON A GLP-1?", head: "The scale is not the only thing that changes. Your ", key: "mouth", after: " can, too.", type: "B" },
   G5: { src: "glp1-water-01.jpg", pos: "50% 35%", caps: "CHAPTER 3", head: "That sharp little ", key: "wince", after: " at the first cold sip.", type: "A" },
