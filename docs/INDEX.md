@@ -34,6 +34,7 @@ Updated 26 Nov 2026. Read in this order, then open the rest only when the task n
 | `05-content/founder-raw-lines-27nov.md` | HER raw lines and ideas (duo, story line, Time for yourself, Ritual Protocol, for you/her/us, body changes, mouth-first signs, long run) |
 | `05-content/voice-reverse-engineering-and-english-script-27nov.md` | Brief + reverse engineering of L'Oréal / SAMA / Doctor Saliva voice, the English Home script, and the Arabic prompt for ChatGPT |
 | `05-content/reel-app-motion-1dec.md` | App reel (motion graphic): her brief, her decisions (characters must appear), what is missing |
+| `05-content/LAUNCH-AD-HANDOFF-2dec.md` | Launch ad: FULL handoff for the next chat (strategy, decisions, refusals, pictures, code, render steps) |
 | `06-design/launch-ad-visual-direction-2dec.md` | Launch ad: the visual director's picks (designed cards: photo + section headline), background rule, capture list |
 | `stage-07-sama-visual-reverse-engineering-27nov.md` | SAMA photos, video and motion reverse engineered → our photos usable / missing / videos to generate |
 | `07-images/hero-video-prompt-v1-27nov.md` | Detailed prompt for the desktop hero video (6 shots, SAMA-style hard cuts, our characters) |

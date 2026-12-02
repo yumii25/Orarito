@@ -1,5 +1,9 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
 
+## HANDOFF 2 Dec (launch ad chat, closed: too long) · read first for the AD
+- Launch ad (motion graphic, Remotion, ViralGrow reference): draft 2 rendered and REFUSED by her, reason not given yet. Everything is in docs/05-content/LAUNCH-AD-HANDOFF-2dec.md (strategy, all decisions, refusals, every picture, code, render steps, open questions). Branch claude/beautiful-rubin-avmoid, nothing on main, no credits spent.
+- The Make task (Whisper It → email) is still open below; the ad was done first at her request.
+
 ## HANDOFF 1 Dec (technical chat: link previews + visitor counter) · read first
 - DONE, live: link previews (og:url, About card), privacy line removed, visitor counter (Accept only).
 - READY on branch claude/link-previews-whatsapp-facebook-628694, NOT on main: counter counts EVERY visitor (her decision). Banner + privacy lines stay as they are (her decision). PUBLISHED to main 1 Dec at her word "انشري".
