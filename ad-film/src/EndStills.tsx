@@ -10,7 +10,7 @@ loadFont({ family: "Signature", url: staticFile("launch/signature-400.ttf"), wei
 const CREAM = "#FEFCF4", INK = "#2A231B", MOCHA = "#6B4E37", TERRA = "#7F4726";
 export const GroupAlone: React.FC = () => (
   <AbsoluteFill style={{ background: CREAM }}>
-    <AbsoluteFill style={{ backgroundImage: `url(${staticFile("launch/texture-paper-cream.jpg")})`, backgroundSize: "1080px auto", opacity: 0.55 }} />
+    <Img src={staticFile("launch/leaf-bg.jpg")} style={{ position: "absolute", width: 1080, height: 1920, objectFit: "cover" }} />
     <div style={{ position: "absolute", top: 330, width: "100%", textAlign: "center", fontFamily: "Cormorant", fontSize: 110, color: INK }}>For us. For <i style={{ color: TERRA }}>all.</i></div>
     {/* the whole portrait, every woman visible (her decision) */}
     <div style={{ position: "absolute", left: 40, top: 560, width: 1000, height: 1000 * 1520 / 2688, borderRadius: 28, overflow: "hidden", boxShadow: "0 30px 70px rgba(42,35,27,.2)" }}>

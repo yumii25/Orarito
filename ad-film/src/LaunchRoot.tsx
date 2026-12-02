@@ -6,8 +6,12 @@ import { Beat4Tabs } from "./Beat4Tabs";
 import { Beats45, b45Frames, B45_FPS } from "./Beats45";
 import { LaunchFull, lfFrames, LF_FPS } from "./LaunchFull";
 import { GroupAlone, EndCard } from "./EndStills";
+import { Scene3Still, Scene5Still, Scene6Still } from "./AdCards";
 export const LaunchRoot: React.FC = () => (
   <>
+    <Still id="S3" component={Scene3Still} width={1080} height={1920} />
+    <Still id="S5" component={Scene5Still} width={1080} height={1920} />
+    <Still id="S6" component={Scene6Still} width={1080} height={1920} />
     <Still id="GroupAlone" component={GroupAlone} width={1080} height={1920} />
     <Still id="EndBoutique" component={EndCard} width={1080} height={1920} defaultProps={{ bg: "booth-boutique-wall.jpg" }} />
     <Still id="EndLounge" component={EndCard} width={1080} height={1920} defaultProps={{ bg: "hero-room-hq.jpg" }} />
