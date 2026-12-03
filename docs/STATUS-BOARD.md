@@ -5,7 +5,7 @@
 - Motion = the GLP-1 article's own <Reveal> (68 px, 1.25 s, 0/150/300/450 ms, h2 at 150 ms); photos fade only (SiteMotion); no curtain.
 - Proof: docs/qa/hormone-gateway-3dec/ (design vs build, desktop; full page desktop + phone). Site check: no approved page changed (only /en/admin listed as new = local footer link, not this change).
 - 3 Dec HER DECISION "added as a chapter 4": link "Chapter 4 · Your hormones" added to the Oral Lab chapter strip (Oral Lab hub, GLP-1, Sensitivity). Site check: only that line on those 3 pages + the new page. Picture docs/qa/hormone-gateway-3dec/chapter4-strip-*.png. Hub door card for it = later (writer first). The hormones page itself has no strip (the approved design has none).
-- WAITS HER: "publish" = ONE merge to main (page + chapter 4 link). Then site-snapshot --save.
+- PUBLISHED TO MAIN 3 Dec at her "انشري" (6766eed, Vercel success). Live check: www.orarito.app/en/health/hormones shows the page; Oral Lab strip shows Chapter 4. Snapshot baseline saved (on the branch). OPEN later: hub door card for chapter 4 (writer first), Arabic version.
 
 ## HANDOFF 3 Dec (claude.ai chat, Oral Lab "The Oral Hormone Gateway" design) · read first
 - DONE: design v1.3 APPROVED (her "Yes", 3 Dec). Everything is in `docs/06-design/claude-design-3dec-oral-hormone-gateway/` (README = layout per block, surfaces, images, motion rule, design source). Canvas: https://claude.ai/artifact/K6fu3qHL1qi9SdjVaHMW6r
