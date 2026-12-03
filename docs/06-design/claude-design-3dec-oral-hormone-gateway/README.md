@@ -1,6 +1,6 @@
 # Oral Lab · "The Oral Hormone Gateway" · Claude Design · v1.3 · 3 Dec 2026
 
-STATUS: v1.3 (layout revision after "I don't like the distribution") WAITS HER YES. Do NOT build this page until she approves the design.
+STATUS: v1.3 APPROVED by the founder on 3 Dec ("Yes"). NEXT: build it EXACTLY in the site code on a branch (CLAUDE.md work loop rule 7), then before/after screenshots, then her yes before main.
 
 - Canvas (Claude Design, open in claude.ai): https://claude.ai/artifact/K6fu3qHL1qi9SdjVaHMW6r (Desktop 1440 + Phone 390)
 - Design source: `design-source.dc.html` (the canvas's main artboard). Its `/_blob/...` links are canvas uploads; map them to the repo files below.
