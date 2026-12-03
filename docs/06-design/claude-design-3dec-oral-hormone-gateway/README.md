@@ -7,6 +7,14 @@ STATUS: v1.3 APPROVED by the founder on 3 Dec ("Yes"). NEXT: build it EXACTLY in
 - Text: the founder's brief text, word for word (source: claude.ai Project doc `claude/orarito-topic-hormones-draft-2dec.md` → final brief of 2 Dec). Never change a word.
 - Visual rules: `docs/06-design/ORARITO-VISUAL-IDENTITY.md`.
 
+## MOTION: EXACTLY the site's (her order 3 Dec: "I want the exact same motions")
+Build it as an Oral Lab article page like the GLP-1 and Sensitivity pages (`src/app/[locale]/health/[slug]/`), and use ONLY the motion those pages already use. No new animation, no new timing.
+- Site-wide reveal: `src/components/SiteMotion.tsx` (text rises 68px and fades in over 1.25s, ease, once, 150ms apart; photos fade only; photos already on the first screen stay still; reduced motion = everything shows at once).
+- Blocks that need their own timing: `src/components/Reveal.tsx` (`.fx`), with the same values as the GLP-1 page.
+- Article h2: 150ms (not 500ms). No curtain wipe on this page (the site uses it on Home only, desktop only).
+- Colour bars, bridge lines, the cycle line, the pull card, the mocha quote and the Whisper It card: the same reveal as the matching blocks on the GLP-1 / Sensitivity / Ritual pages.
+- Check before showing her: the page's motion side by side with the GLP-1 page (same timing, same order).
+
 ## Images (in `images/`)
 | File | Where | Notes |
 |---|---|---|
