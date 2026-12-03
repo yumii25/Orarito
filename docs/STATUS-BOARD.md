@@ -1,4 +1,11 @@
-# Orarito · STATUS BOARD (the one page to look at) · updated 1 Dec 2026
+# Orarito · STATUS BOARD (the one page to look at) · updated 3 Dec 2026
+
+## HANDOFF 3 Dec (claude.ai chat, Oral Lab "The Oral Hormone Gateway" design) · read first
+- DONE: design v1.3 APPROVED (her "Yes", 3 Dec). Everything is in `docs/06-design/claude-design-3dec-oral-hormone-gateway/` (README = layout per block, surfaces, images, motion rule, design source). Canvas: https://claude.ai/artifact/K6fu3qHL1qi9SdjVaHMW6r
+- DONE: `docs/06-design/ORARITO-VISUAL-IDENTITY.md` (real values from the code). CLAUDE.md now points to it.
+- NEXT: build the page EXACTLY as an Oral Lab article (`src/app/[locale]/health/[slug]/`), motion EXACTLY the site's (SiteMotion + Reveal, same as GLP-1), on a branch → before/after screenshots + snapshot check → her yes → one merge to main.
+- ONE-LINE START for the new chat: "Read docs/STATUS-BOARD.md (handoff 3 Dec), then build The Oral Hormone Gateway page from docs/06-design/claude-design-3dec-oral-hormone-gateway/README.md on a branch."
+- PARKED: orarito.vercel.app may still show the Prototype banner (www.orarito.app reportedly clean, not verified).
 
 ## HANDOFF 1 Dec (technical chat: link previews + visitor counter) · read first
 - DONE, live: link previews (og:url, About card), privacy line removed, visitor counter (Accept only).
