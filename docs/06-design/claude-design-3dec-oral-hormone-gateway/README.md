@@ -1,6 +1,6 @@
-# Oral Lab · "The Oral Hormone Gateway" · Claude Design · v1.2 · 3 Dec 2026
+# Oral Lab · "The Oral Hormone Gateway" · Claude Design · v1.3 · 3 Dec 2026
 
-STATUS: DESIGN NOT APPROVED YET. The founder said on 3 Dec "I don't like the distribution": the layout gets one more change before it is built. Do NOT build this page until she approves the design.
+STATUS: v1.3 (layout revision after "I don't like the distribution") WAITS HER YES. Do NOT build this page until she approves the design.
 
 - Canvas (Claude Design, open in claude.ai): https://claude.ai/artifact/K6fu3qHL1qi9SdjVaHMW6r (Desktop 1440 + Phone 390)
 - Design source: `design-source.dc.html` (the canvas's main artboard). Its `/_blob/...` links are canvas uploads; map them to the repo files below.
@@ -24,6 +24,19 @@ STATUS: DESIGN NOT APPROVED YET. The founder said on 3 Dec "I don't like the dis
 | mocha paper (`.mo`, Block 8) | public/img/texture-paper-mocha.jpg |
 | fonts | src/fonts/cormorant/*, src/fonts/source-sans/source-sans-var.woff2 |
 | logo | public/brand/orarito-logo-main-mocha.svg |
+
+## Layout v1.3 (each chapter its own shape; max 2 pull cards; never the same layout twice in a row)
+| Block | Layout |
+|---|---|
+| 0 Cover | title band, full-width HORMONES photo, sand strip (as v1.2) |
+| 1 What we hear | one column, rule, striking line (as v1.2) |
+| 2 Two hormones | title left / body right; striking line large centred italic on cream, NO card |
+| 3 Puberty | ONE centred column (~760px): title, scene, body; thin short rule + big centred italic striking line, NO card |
+| 4 Your cycle | editorial moment: striking line very large (54 / 33), full width on #D4BBA4 right under the bar; then title + scene left / body right |
+| 5 Pregnancy | photo LARGE LEFT (half width, 4:5); right: title, scene, the ONLY pull card (#E3DFC4); body in 2 columns below |
+| 6 Menopause | mirror: text LEFT, tea photo RIGHT; dry-mouth tips one per line with small rose #AF837A dots; striking line as a slim full-width #DCCFC0 band |
+| 7–9 | as v1.2 |
+Phone 390: one column; photos come right after their chapter bar.
 
 ## Surfaces
 | Block | Surface | Photo | Motion |
