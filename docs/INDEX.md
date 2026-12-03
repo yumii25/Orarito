@@ -148,3 +148,5 @@ If a file is not listed here, add it here in the same commit.
 - `docs/method/GUARDIAN-RULES.md`: portable editor rules (copy into any project); summary also in CLAUDE.md.
 - docs/qa/launch-audit-30nov/REPORT.md — launch QA audit #1 of the live site (speed, late photos, motion, health) by orarito-launch-qa-editor
 - docs/08-build/TECH-ROADMAP-1dec.md · technical roadmap (13 items left, order + who does what), rebuilt 1 Dec
+- `docs/06-design/ORARITO-VISUAL-IDENTITY.md`: the web visual identity in one file (logo, fonts, type scale, colours + rules, surfaces, textures, layout, buttons, motion, photos), values read from the code 3 Dec. Read before any design or build.
+- `docs/06-design/claude-design-3dec-oral-hormone-gateway/README.md`: Oral Lab article 'The Oral Hormone Gateway', Claude Design v1.2 (canvas link, design source, images, surfaces). NOT approved yet (layout change pending).

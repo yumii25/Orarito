@@ -1,0 +1,50 @@
+# Oral Lab · "The Oral Hormone Gateway" · Claude Design · v1.2 · 3 Dec 2026
+
+STATUS: DESIGN NOT APPROVED YET. The founder said on 3 Dec "I don't like the distribution": the layout gets one more change before it is built. Do NOT build this page until she approves the design.
+
+- Canvas (Claude Design, open in claude.ai): https://claude.ai/artifact/K6fu3qHL1qi9SdjVaHMW6r (Desktop 1440 + Phone 390)
+- Design source: `design-source.dc.html` (the canvas's main artboard). Its `/_blob/...` links are canvas uploads; map them to the repo files below.
+- Text: the founder's brief text, word for word (source: claude.ai Project doc `claude/orarito-topic-hormones-draft-2dec.md` → final brief of 2 Dec). Never change a word.
+- Visual rules: `docs/06-design/ORARITO-VISUAL-IDENTITY.md`.
+
+## Images (in `images/`)
+| File | Where | Notes |
+|---|---|---|
+| cover-hormones-gauge.jpg | Cover, full width under the title band, 16:9 | founder's image, 3 Dec |
+| block5-pregnancy-4x5.jpg | Block 5 Pregnancy, right column, 4:5 | cropped around the hands and belly |
+| block6-menopause-tea.jpg | Block 6 Menopause, left column, 3:4 | no text over the face |
+
+## Canvas uploads → repo files
+| In the design source | Repo file |
+|---|---|
+| texture-paper-cream (`.pp`, page) | public/img/texture-paper-cream.jpg |
+| shade-paper + rgba(255,170,0,.03) (`.tx`) | public/img/shade-paper.webp |
+| shade-linen (`.ln`, Block 7 card) | public/img/shade-linen.webp |
+| sage plaster under rgba(84,94,66,.52) (`.sg`) | public/img/texture-sage-plaster.jpg |
+| mocha paper (`.mo`, Block 8) | public/img/texture-paper-mocha.jpg |
+| fonts | src/fonts/cormorant/*, src/fonts/source-sans/source-sans-var.woff2 |
+| logo | public/brand/orarito-logo-main-mocha.svg |
+
+## Surfaces
+| Block | Surface | Photo | Motion |
+|---|---|---|---|
+| 0 Cover | ivory #E7D5C3 band (key word #7F4726) + photo + sand #D4BBA4 strip | HORMONES gauge | fade-up; photo fade only; no curtain (site: Home only) |
+| 1 What we hear | cream; bridge on ivory bar | — | fade-up 68px / 1.25s / 150ms |
+| 2 Two hormones | cream; pull card ivory | — | same |
+| 3 Puberty | bar #E8CFC4 "01"; base #F6EBE6; card #E8CFC4 + accent #D3AFA6; key #8A5F57 | — | same |
+| 4 Your cycle | bar #D4BBA4 "02"; base #F3E9DE; card #D4BBA4 + #BE9F86; key #7F4726 | — | same |
+| 5 Pregnancy | bar #E3DFC4 "03"; base #F1EFE4; card #E3DFC4 + #D2CEAB; key #6F6B57 | pregnancy | photo fade only |
+| 6 Menopause | bar #EFE6DA "04"; cream; card #EFE6DA + #DCCFC0; key #7F4726 | tea woman | photo fade only |
+| 7 Your Chapter Plan | bridge on #DCCFC0 bar; stone card #F1EFE4 (linen shade), six items as a menu | — | fade-up |
+| 8 Closing quote | MOCHA #6B4E37 + mocha paper, key word #E6D9B0 (the only mocha) | — | fade-up |
+| 9 Whisper It | sage #7C8466 + overlay + plaster (the only green); `.btn-closing`; sources 13px | — | button: none |
+
+## Decisions (3 Dec)
+- Site code values win over the brief where they differ.
+- Body text 19px desktop / 17px phone (site). Brief said 17px; founder has not chosen; site value kept.
+- Bridge lines and pull lines fully italic (site); key word by colour.
+- Prototype banner (mocha bar above the menu) is not part of the design.
+- Cover photo added at her request (v1.1). Logo = the approved main logo SVG (v1.2; the typed word was wrong).
+
+## Inferred (not in the code)
+Scene lines 22 / 20 italic · Block 7 and Block 9 card padding 48 / 24 · mocha quote size 54 / 34.
