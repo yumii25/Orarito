@@ -8,6 +8,9 @@ import { img } from "@/content/images";
 import { Photo, Slot, Byline, EvidenceMeter, Num } from "@/components/bits";
 import labArticles from "@/content/lab-articles.json";
 import { LabArticle, type LabArticleT } from "@/components/Guide";
+import { HormoneGateway } from "@/components/HormoneGateway";
+// 3 Dec: Oral Lab "The Oral Hormone Gateway" (Claude Design v1.3, her yes). English only for now (Arabic copy not written).
+const HORMONES_SLUG = "hormones";
 const lab = labArticles as LabArticleT[];
 
 const heroFor: Record<string, keyof typeof img> = {
@@ -18,11 +21,15 @@ const heroFor: Record<string, keyof typeof img> = {
 };
 
 export function generateStaticParams() {
-  return LOCALES.flatMap((locale) => articles.map((a) => ({ locale, slug: a.slug })));
+  return [...LOCALES.flatMap((locale) => articles.map((a) => ({ locale, slug: a.slug }))), { locale: "en" as Locale, slug: HORMONES_SLUG }];
 }
 
 export default async function ArticlePage({ params }: { params: Promise<{ locale: Locale; slug: string }> }) {
   const { locale, slug } = await params;
+  if (slug === HORMONES_SLUG) {
+    if (locale !== "en") notFound();
+    return <HormoneGateway locale={locale} />;
+  }
   // Oral Lab chapters 2 and 3 (28 Nov): new articles from the approved copy docs replace the old ones.
   const la = lab.find((x) => x.slug === slug);
   if (la && locale === "en") {

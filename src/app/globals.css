@@ -513,3 +513,10 @@ section[aria-labelledby="speaks-h"] .c-sage { --em: #E8C4B8; } /* QA 29 Nov: key
 [data-sr="1"] { animation: fadeInUp 1.25s ease both; }
 [data-sr="1"][data-sr-fade] { animation-name: fadeIn; }
 @media (prefers-reduced-motion: reduce) { [data-sr] { opacity: 1 !important; transform: none !important; animation: none !important; } }
+
+/* 3 Dec · Oral Lab "The Oral Hormone Gateway" (Claude Design v1.3): the design's own texture classes, same tiles as the site.
+   .hg-tx = shade paper + warm tint (352 px) under a solid colour set inline · .hg-ln = linen shade (512 px) · sources links terracotta. */
+.hg-tx { background-image: var(--shade-paper); background-size: 352px 352px, auto; }
+.hg-ln { background-image: var(--shade-linen); background-size: 512px 512px, auto; }
+.hg-src a { color: #7F4726; text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
+.hg-src a:hover { color: #6B4E37; }

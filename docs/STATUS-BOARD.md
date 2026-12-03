@@ -1,5 +1,11 @@
 # Orarito · STATUS BOARD (the one page to look at) · updated 3 Dec 2026
 
+## BUILD 3 Dec · The Oral Hormone Gateway · on branch claude/oral-hormone-gateway-page-8cnqq0, NOT on main · read first
+- BUILT exactly from design v1.3: address /en/health/hormones (English only; Arabic not written). Code: src/components/HormoneGateway.tsx, route in src/app/[locale]/health/[slug]/page.tsx, 3 photos in public/img/hormones-*.jpg (registered in images.ts), texture classes .hg-tx/.hg-ln in globals.css.
+- Motion = the GLP-1 article's own <Reveal> (68 px, 1.25 s, 0/150/300/450 ms, h2 at 150 ms); photos fade only (SiteMotion); no curtain.
+- Proof: docs/qa/hormone-gateway-3dec/ (design vs build, desktop; full page desktop + phone). Site check: no approved page changed (only /en/admin listed as new = local footer link, not this change).
+- WAITS HER: (1) yes on the screenshots; (2) the address "hormones" (my pick); (3) how visitors reach it: it is linked from NOWHERE yet (Oral Lab chapter strip / hub door = a change to approved pages, needs her yes); (4) "Whisper it" button goes to the Whisper It form on Home (my pick). Then ONE merge to main.
+
 ## HANDOFF 3 Dec (claude.ai chat, Oral Lab "The Oral Hormone Gateway" design) · read first
 - DONE: design v1.3 APPROVED (her "Yes", 3 Dec). Everything is in `docs/06-design/claude-design-3dec-oral-hormone-gateway/` (README = layout per block, surfaces, images, motion rule, design source). Canvas: https://claude.ai/artifact/K6fu3qHL1qi9SdjVaHMW6r
 - DONE: `docs/06-design/ORARITO-VISUAL-IDENTITY.md` (real values from the code). CLAUDE.md now points to it.
