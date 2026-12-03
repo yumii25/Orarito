@@ -4,7 +4,8 @@
 - BUILT exactly from design v1.3: address /en/health/hormones (English only; Arabic not written). Code: src/components/HormoneGateway.tsx, route in src/app/[locale]/health/[slug]/page.tsx, 3 photos in public/img/hormones-*.jpg (registered in images.ts), texture classes .hg-tx/.hg-ln in globals.css.
 - Motion = the GLP-1 article's own <Reveal> (68 px, 1.25 s, 0/150/300/450 ms, h2 at 150 ms); photos fade only (SiteMotion); no curtain.
 - Proof: docs/qa/hormone-gateway-3dec/ (design vs build, desktop; full page desktop + phone). Site check: no approved page changed (only /en/admin listed as new = local footer link, not this change).
-- WAITS HER: (1) yes on the screenshots; (2) the address "hormones" (my pick); (3) how visitors reach it: it is linked from NOWHERE yet (Oral Lab chapter strip / hub door = a change to approved pages, needs her yes); (4) "Whisper it" button goes to the Whisper It form on Home (my pick). Then ONE merge to main.
+- 3 Dec HER DECISION "added as a chapter 4": link "Chapter 4 · Your hormones" added to the Oral Lab chapter strip (Oral Lab hub, GLP-1, Sensitivity). Site check: only that line on those 3 pages + the new page. Picture docs/qa/hormone-gateway-3dec/chapter4-strip-*.png. Hub door card for it = later (writer first). The hormones page itself has no strip (the approved design has none).
+- WAITS HER: "publish" = ONE merge to main (page + chapter 4 link). Then site-snapshot --save.
 
 ## HANDOFF 3 Dec (claude.ai chat, Oral Lab "The Oral Hormone Gateway" design) · read first
 - DONE: design v1.3 APPROVED (her "Yes", 3 Dec). Everything is in `docs/06-design/claude-design-3dec-oral-hormone-gateway/` (README = layout per block, surfaces, images, motion rule, design source). Canvas: https://claude.ai/artifact/K6fu3qHL1qi9SdjVaHMW6r

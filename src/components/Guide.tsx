@@ -322,6 +322,8 @@ export function LabArticle({ a, locale, chapter, hero, spreads = {} }: { a: LabA
           <li><Link href={L("health/glp1-weight-loss-and-your-mouth")} className={a.slug.startsWith("glp1") ? "text-olive" : "hover:text-olive"}>Chapter 2 · GLP-1 and your mouth</Link></li>
           <li aria-hidden="true" className="text-sand">—</li>
           <li><Link href={L("health/sensitivity")} className={a.slug === "sensitivity" ? "text-olive" : "hover:text-olive"}>Chapter 3 · Tooth sensitivity</Link></li>
+          <li aria-hidden="true" className="text-sand">—</li>
+          <li><Link href={L("health/hormones")} className="hover:text-olive">Chapter 4 · Your hormones</Link></li>
         </ul>
       </nav>
 
