@@ -156,3 +156,4 @@ If a file is not listed here, add it here in the same commit.
 - docs/06-design/CLAUDE-DESIGN-BRIEF-oral-lab-hormones-2dec.md — Claude Design brief, Oral Lab hormones article (files in docs/06-design/claude-design-2dec/)
 - `docs/06-design/ORARITO-VISUAL-IDENTITY.md`: the web visual identity in one file (logo, fonts, type scale, colours + rules, surfaces, textures, layout, buttons, motion, photos), values read from the code 3 Dec. Read before any design or build.
 - `docs/06-design/claude-design-3dec-oral-hormone-gateway/README.md`: Oral Lab article 'The Oral Hormone Gateway', Claude Design v1.2 (canvas link, design source, images, surfaces). NOT approved yet (layout change pending).
+- `docs/06-design/CLAUDE-DESIGN-REVISION-oral-hormone-gateway-v1.3-3dec.md`: layout-only revision prompt for Claude Design (v1.2 → v1.3): each chapter its own shape, max 2 pull cards. Waits her paste + result.
